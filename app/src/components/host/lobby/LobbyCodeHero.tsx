@@ -18,9 +18,9 @@ export function LobbyCodeHero({ code }: { code: string }) {
 }
 
 // Code de la partie en lettres d'affiche, ombre dure rose adouci (salon, feuille « Inviter »).
-export function RoomCode({ code, size }: { code: string; size: 'hero' | 'short' | 'sheet' }) {
+export function RoomCode({ code, size }: { code: string; size: 'hero' | 'short' | 'sheet' | 'illustration' }) {
   return (
-    <Text style={[styles.code, size === 'short' && styles.shortCode, size === 'sheet' && styles.sheetCode]} accessibilityLabel={strings.hostLobby.codeAccessibility(code)}>
+    <Text style={[styles.code, size === 'short' && styles.shortCode, size === 'sheet' && styles.sheetCode, size === 'illustration' && styles.illustrationCode]} accessibilityLabel={strings.hostLobby.codeAccessibility(code)}>
       {code}
     </Text>
   );
@@ -29,6 +29,7 @@ export function RoomCode({ code, size }: { code: string; size: 'hero' | 'short' 
 const SHORT_SCREEN_HEIGHT = 640;
 const SHORT_CODE = 48;
 const SHEET_CODE = 44;
+const ILLUSTRATION_CODE = 34;
 
 const styles = StyleSheet.create({
   hero: {
@@ -58,6 +59,13 @@ const styles = StyleSheet.create({
     fontSize: SHORT_CODE,
     lineHeight: Math.round(SHORT_CODE * DISPLAY_LINE_HEIGHT),
     textShadowOffset: { width: 0, height: 4 },
+  },
+  // Illustration du tutoriel d'accueil.
+  illustrationCode: {
+    fontSize: ILLUSTRATION_CODE,
+    lineHeight: Math.round(ILLUSTRATION_CODE * DISPLAY_LINE_HEIGHT),
+    letterSpacing: 2,
+    textShadowOffset: { width: 0, height: 2 },
   },
   sheetCode: {
     fontSize: SHEET_CODE,

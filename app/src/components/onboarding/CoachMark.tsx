@@ -3,12 +3,12 @@ import { useState } from 'react';
 import { Animated, Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { ButtonLabel } from '@/components/ui/ButtonLabel';
-import { GRID, line, type Pen } from '@/components/ui/iconShapes';
 import { useEntrance, useLoop } from '@/components/ui/motion';
 import { AppColors, AppFonts, AppShadows, AppSizes, DISPLAY_LINE_HEIGHT } from '@/constants/appTheme';
 import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
+
+import { NextButton } from './NextButton';
 
 const SIDE_MARGIN = Spacing.three;
 const BORDER = 3;
@@ -21,11 +21,8 @@ const TITLE_SIZE = 24;
 const MAX_FONT_SCALE = 1.3;
 const FLOAT_LOOP_MS = 2400;
 const FLOAT_DISTANCE = 6;
-const BEAT_LOOP_MS = 2400;
-const BEAT_SCALE = 1.04;
 const ENTRY_MS = 200;
 const ENTRY_DISTANCE = 12;
-const ARROW_SIZE = 20;
 
 interface CoachMarkProps {
   hole: Rect;
@@ -87,7 +84,7 @@ export function CoachMark({ hole, preferred, screenHeight, stepNumber, title, te
       </Text>
       <View style={styles.actions}>
         <SkipLink onPress={onSkip} />
-        <NextButton onPress={onNext} isAnimated={isAnimated} />
+        <NextButton label={strings.onboarding.next} accessibilityLabel={strings.onboarding.nextLabel} onPress={onNext} isAnimated={isAnimated} />
       </View>
     </Animated.View>
   );
@@ -100,30 +97,6 @@ function SkipLink({ onPress }: { onPress: () => void }) {
         {strings.onboarding.skip}
       </Text>
     </Pressable>
-  );
-}
-
-function ArrowIcon() {
-  const pen: Pen = { k: ARROW_SIZE / GRID, color: AppColors.onHighlight };
-  return <View style={styles.arrow}>{[line(pen, 'shaft', 4, 12, 20, 12), line(pen, 'headUp', 20, 12, 14, 6), line(pen, 'headDown', 20, 12, 14, 18)]}</View>;
-}
-
-function NextButton({ onPress, isAnimated }: { onPress: () => void; isAnimated: boolean }) {
-  const beat = useLoop({ durationMs: BEAT_LOOP_MS, isAnimated });
-  const scale = beat.interpolate({ inputRange: [0, 0.5, 1], outputRange: [1, BEAT_SCALE, 1] });
-  return (
-    <Animated.View style={{ transform: [{ scale }] }}>
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel={strings.onboarding.nextLabel}
-        onPress={onPress}
-        style={({ pressed }) => [styles.next, pressed && styles.nextPressed]}>
-        <ButtonLabel inRow style={styles.nextLabel}>
-          {strings.onboarding.next}
-        </ButtonLabel>
-        <ArrowIcon />
-      </Pressable>
-    </Animated.View>
   );
 }
 
@@ -197,28 +170,5 @@ const styles = StyleSheet.create({
     fontFamily: AppFonts.black,
     fontSize: 16,
     textDecorationLine: 'underline',
-  },
-  next: {
-    minHeight: 52,
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: Spacing.two,
-    paddingHorizontal: Spacing.four,
-    borderRadius: AppSizes.radiusPill,
-    backgroundColor: AppColors.highlight,
-    boxShadow: AppShadows.submit,
-  },
-  nextPressed: {
-    transform: [{ translateY: 3 }],
-    boxShadow: AppShadows.submitPressed,
-  },
-  nextLabel: {
-    color: AppColors.onHighlight,
-    fontFamily: AppFonts.black,
-    fontSize: 18,
-  },
-  arrow: {
-    width: ARROW_SIZE,
-    height: ARROW_SIZE,
   },
 });

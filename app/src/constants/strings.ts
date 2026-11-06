@@ -45,7 +45,6 @@ export const strings = withNbspFr({
   appName: "Quiz'in",
   // Tutoriel d'accueil (spec 22).
   onboarding: {
-    provisionalTitle: 'Tutoriel (écran provisoire)',
     stepLabel: (step: number) => `Étape ${step} sur ${ONBOARDING_STEP_COUNT}`,
     skip: 'Passer',
     skipLabel: 'Passer le tutoriel',
@@ -66,6 +65,12 @@ export const strings = withNbspFr({
     showOnTv: {
       title: 'Affiche sur la TV',
       text: 'Touche ce bouton et choisis ta télé dans la liste Chromecast. Pas de Chromecast ? Touche « Autres façons d’afficher ».',
+    },
+    join: {
+      title: 'Comment rejoindre',
+      heading: 'Tes proches rejoignent',
+      text: 'Ils scannent le QR code affiché sur la TV, ou saisissent le code de la partie. Aucune installation : un navigateur suffit.',
+      scanner: 'Scanner',
     },
     pickQuiz: {
       title: 'Choisis ton quiz',

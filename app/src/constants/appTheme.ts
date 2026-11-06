@@ -425,5 +425,7 @@ export const AppShadows = {
   pressed: '0px 3px 0px rgba(0, 0, 0, 0.35)',
   // Bulle du tutoriel d'accueil.
   onboardingBubble: `0px 8px 0px ${Palette.bgBottom}`,
+  // TV de l'illustration du tutoriel.
+  onboardingTv: '0px 8px 0px rgba(0, 0, 0, 0.35)',
   textColor: 'rgba(0, 0, 0, 0.35)',
 } as const;
