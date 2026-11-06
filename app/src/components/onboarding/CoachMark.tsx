@@ -30,6 +30,7 @@ const ARROW_SIZE = 20;
 interface CoachMarkProps {
   hole: Rect;
   preferred: CoachMarkSide;
+  screenHeight: number;
   stepNumber: number;
   title: string;
   text: string;
@@ -41,7 +42,7 @@ interface CoachMarkProps {
 // Bulle d'explication du tutoriel : étape, titre, texte, « Passer » et « Suivant », avec une pointe vers le trou. Toujours
 // entière à l'écran (shared/coachMarkLayout.ts) : invisible le temps de mesurer sa hauteur. Flotte doucement ; rien ne
 // bouge avec « réduire les animations ».
-export function CoachMark({ hole, preferred, stepNumber, title, text, onSkip, onNext, isAnimated }: CoachMarkProps) {
+export function CoachMark({ hole, preferred, screenHeight, stepNumber, title, text, onSkip, onNext, isAnimated }: CoachMarkProps) {
   const window = useWindowDimensions();
   const insets = useSafeAreaInsets();
   const [bubbleHeight, setBubbleHeight] = useState(0);
@@ -53,7 +54,7 @@ export function CoachMark({ hole, preferred, stepNumber, title, text, onSkip, on
   const layout = coachMarkLayout({
     hole,
     bubbleHeight,
-    screenHeight: window.height,
+    screenHeight,
     preferred,
     safeTop: insets.top + SCREEN_MARGIN,
     safeBottom: insets.bottom + SCREEN_MARGIN,

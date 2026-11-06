@@ -7,6 +7,7 @@ import type { QuizEntry } from '@shared/quizValidation';
 import { useMemo, useState } from 'react';
 import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 
+import type { MeasureTarget } from '@/components/ui/measureTarget';
 import { Screen } from '@/components/ui/Screen';
 import { BackButton } from '@/components/ui/BackButton';
 import { textStyles } from '@/components/ui/textStyles';
@@ -41,6 +42,8 @@ interface CatalogViewProps {
     onPlay: (themes: string[], questionCount: number) => void;
     onSeeAll: () => void;
   };
+  // Tutoriel d'accueil : affiches mesurées pour les mettre en avant, par identifiant du quiz.
+  posterTargets?: Readonly<Record<string, MeasureTarget>>;
 }
 
 // Largeur d'une affiche : trois par largeur de colonne, dans les bornes du thème.
@@ -70,7 +73,7 @@ function threeAcross(columnWidth: number): number {
 // démo. En-tête : retour à l'accueil, nom du jeu, recherche et « Filtres » ; puis les rangées.
 // Quiz (maquette QN1-A) : carte « Thème de la semaine », rail « Tous les thèmes », puis les rangées
 // d'affiches (Nouveautés d'abord) ; une affiche reste un quiz fixe de 10 questions.
-export function CatalogView({ entries: allEntries, gameType, onOpenQuiz, onBack, played, themes: themeActions }: CatalogViewProps) {
+export function CatalogView({ entries: allEntries, gameType, onOpenQuiz, onBack, played, themes: themeActions, posterTargets }: CatalogViewProps) {
   // Tri et filtres (maquette QT1) : sans rien, les rangées ; sinon une grille dans l'ordre du tri.
   const [filters, setFilters] = useState<QuizFilters>(NO_QUIZ_FILTERS);
   const [isFiltersOpen, setIsFiltersOpen] = useState(false);
@@ -149,7 +152,7 @@ export function CatalogView({ entries: allEntries, gameType, onOpenQuiz, onBack,
             {themeActions && (
               <ThemesBlock entries={entries} played={played} tileWidth={themeTileWidthFor(columnWidth)} actions={themeActions} />
             )}
-            <Rows entries={entries} posterWidth={posterWidth} onOpenQuiz={onOpenQuiz} played={played} newFirst={themeActions !== undefined} />
+            <Rows entries={entries} posterWidth={posterWidth} onOpenQuiz={onOpenQuiz} played={played} newFirst={themeActions !== undefined} posterTargets={posterTargets} />
           </>
         )}
       </View>
@@ -210,13 +213,14 @@ interface RowsProps {
   played: ReadonlySet<string>;
   // Quiz (maquette QN1-A) : « Nouveautés » d'abord, sous le rail des thèmes.
   newFirst: boolean;
+  posterTargets?: Readonly<Record<string, MeasureTarget>>;
 }
 
 function byNewFirst(a: CatalogRow, b: CatalogRow): number {
   return (a.id === 'new' ? 0 : 1) - (b.id === 'new' ? 0 : 1);
 }
 
-function Rows({ entries, posterWidth, onOpenQuiz, played, newFirst }: RowsProps) {
+function Rows({ entries, posterWidth, onOpenQuiz, played, newFirst, posterTargets }: RowsProps) {
   const all = catalogRows(entries, null);
   const rows = newFirst ? [...all].sort(byNewFirst) : all;
   if (rows.length === 0) return <Text style={textStyles.body}>{strings.catalog.noMatch}</Text>;
@@ -231,6 +235,7 @@ function Rows({ entries, posterWidth, onOpenQuiz, played, newFirst }: RowsProps)
           ranked={row.id === 'featured'}
           onOpenQuiz={onOpenQuiz}
           played={played}
+          posterTargets={row.id === 'new' ? posterTargets : undefined}
         />
       ))}
     </>

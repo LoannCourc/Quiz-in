@@ -2,6 +2,7 @@ import { quizLevel } from '@shared/quizCatalog';
 import type { QuizEntry } from '@shared/quizValidation';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
+import type { MeasureTarget } from '@/components/ui/measureTarget';
 import { AppColors, AppFonts, AppSizes } from '@/constants/appTheme';
 import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
@@ -17,6 +18,8 @@ interface PosterRowProps {
   onOpenQuiz: (quizId: string) => void;
   // Quiz déjà joués sur ce téléphone (lot E).
   played: ReadonlySet<string>;
+  // Tutoriel d'accueil : affiches mesurées pour les mettre en avant.
+  posterTargets?: Readonly<Record<string, MeasureTarget>>;
 }
 
 function posterLabel(quiz: QuizEntry, ranked: boolean, isPlayed: boolean): string {
@@ -25,7 +28,7 @@ function posterLabel(quiz: QuizEntry, ranked: boolean, isPlayed: boolean): strin
 }
 
 // Rangée titrée d'affiches qui défile horizontalement, jusqu'aux bords de l'écran.
-export function PosterRow({ title, quizzes, posterWidth, ranked = false, onOpenQuiz, played }: PosterRowProps) {
+export function PosterRow({ title, quizzes, posterWidth, ranked = false, onOpenQuiz, played, posterTargets }: PosterRowProps) {
   return (
     <View style={styles.section}>
       <Text style={styles.title}>{title}</Text>
@@ -43,6 +46,7 @@ export function PosterRow({ title, quizzes, posterWidth, ranked = false, onOpenQ
               onPress={() => onOpenQuiz(quiz.id)}
               isPlayed={played.has(quiz.id)}
               level={quizLevel(quiz)}
+              target={posterTargets?.[quiz.id]}
             />
           </View>
         ))}

@@ -1,9 +1,9 @@
 import { HOME_TILE_METRICS, showsTileHint, type HomeTileDensity } from '@shared/homeLayout';
 import type { GameTileState } from '@shared/quizCatalog';
-import type { Ref } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { ButtonLabel } from '@/components/ui/ButtonLabel';
+import type { MeasureTarget } from '@/components/ui/measureTarget';
 import { AppColors, AppFonts, AppShadows, AppSizes, TEXT_FIT_SAFETY } from '@/constants/appTheme';
 import { strings, type GameType } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
@@ -23,7 +23,7 @@ interface GameTileProps {
   density?: HomeTileDensity;
   fill?: boolean;
   // Tutoriel d'accueil : tuile mesurée pour la mettre en avant.
-  target?: { ref: Ref<View>; onLayout: () => void };
+  target?: MeasureTarget;
 }
 
 // Tuile d'un jeu de l'accueil (maquette H1) : fond de la couleur du jeu, bord blanc, ombre dure encre,

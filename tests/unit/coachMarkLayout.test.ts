@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest'
 
-import { coachMarkLayout, coachMarkPointerLeft, holeAround } from '../../shared/coachMarkLayout'
+import { coachMarkLayout, coachMarkPointerLeft, holeAround, shiftToFitBelow } from '../../shared/coachMarkLayout'
 
 const base = { bubbleHeight: 220, screenHeight: 640, safeTop: 24, safeBottom: 0, gap: 16 }
 const holeAt = (y: number, height = 100) => ({ x: 20, y, width: 150, height })
@@ -32,6 +32,12 @@ describe('Bulle du tutoriel', () => {
   test('trou agrandi, jamais hors de la largeur de l’écran', () => {
     expect(holeAround({ x: 20, y: 100, width: 150, height: 80 }, 6, 360)).toEqual({ x: 14, y: 94, width: 162, height: 92 })
     expect(holeAround({ x: 2, y: 100, width: 356, height: 80 }, 6, 360)).toEqual({ x: 0, y: 94, width: 360, height: 92 })
+  })
+
+  test('écran remonté seulement si l’élément est trop bas ; hauteur pas encore connue : rien', () => {
+    expect(shiftToFitBelow(300, 320, 640)).toBe(0)
+    expect(shiftToFitBelow(760, 320, 640)).toBe(440)
+    expect(shiftToFitBelow(760, 320, 0)).toBe(0)
   })
 
   test('pointe sous le centre du trou, gardée loin des coins', () => {

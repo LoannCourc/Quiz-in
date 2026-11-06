@@ -47,6 +47,11 @@ export function holeAround(target: Rect, padding: number, screenWidth: number): 
   return { x, y: target.y - padding, width: right - x, height: target.height + 2 * padding }
 }
 
+// Élément trop bas pour laisser sa place à la bulle dessous : de combien remonter l'écran (comme s'il avait défilé).
+export function shiftToFitBelow(targetBottom: number, roomBelow: number, screenHeight: number): number {
+  return screenHeight > 0 ? Math.max(0, targetBottom + roomBelow - screenHeight) : 0
+}
+
 // Pointe de la bulle : sous le centre du trou, sans sortir des coins arrondis de la bulle.
 export function coachMarkPointerLeft(hole: Rect, bubbleLeft: number, bubbleWidth: number, cornerMargin: number): number {
   const center = hole.x + hole.width / 2 - bubbleLeft

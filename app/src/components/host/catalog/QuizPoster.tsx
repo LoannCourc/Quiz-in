@@ -8,6 +8,7 @@ import { PixelRatio, Pressable, StyleSheet, Text, View } from 'react-native';
 import { gradientStyle } from '@/components/ui/gradient';
 import { ThemeIcon } from '@/components/ui/ThemeIcon';
 import { MarkIcon } from '@/components/ui/MarkIcon';
+import type { MeasureTarget } from '@/components/ui/measureTarget';
 import { AppColors, AppFonts, AppPosterGradients, AppShadows, AppSizes, TEXT_FIT_SAFETY } from '@/constants/appTheme';
 import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
@@ -28,6 +29,8 @@ interface QuizPosterProps {
   isPlayed?: boolean;
   // Difficulté (maquette QT1) : pastille encre en haut à gauche, points or et libellé.
   level?: DifficultyLevel;
+  // Tutoriel d'accueil : affiche mesurée pour la mettre en avant.
+  target?: MeasureTarget;
 }
 
 // Largeur moyenne d'une capitale en Nunito Black, en fraction de la taille de police (avec marge).
@@ -123,7 +126,7 @@ function LevelPill({ level, width }: { level: DifficultyLevel; width: number }) 
 
 // Affiche portrait d'un quiz : dégradé propre au quiz (champ poster), icône du quiz (ou grand « ? »)
 // et titre en bas.
-export function QuizPoster({ title, poster, theme, icon: ownIcon, width, accessibilityLabel, onPress, isPlayed = false, level }: QuizPosterProps) {
+export function QuizPoster({ title, poster, theme, icon: ownIcon, width, accessibilityLabel, onPress, isPlayed = false, level, target }: QuizPosterProps) {
   const icon = quizIconOf({ theme, icon: ownIcon });
   const height = Math.round(width * AppSizes.posterRatio);
   const titleSize = titleSizeFor(title, width);
@@ -160,6 +163,7 @@ export function QuizPoster({ title, poster, theme, icon: ownIcon, width, accessi
   }
   return (
     <Pressable
+      {...target}
       accessibilityRole="button"
       accessibilityLabel={label}
       onPress={onPress}

@@ -56,6 +56,10 @@ export const strings = withNbspFr({
       title: 'Choisis ton jeu',
       text: 'Touche celui auquel vous allez jouer ce soir : Quiz, Blind test, Bluff ou Gribouille.',
     },
+    pickQuiz: {
+      title: 'Choisis ton quiz',
+      text: 'Choisis un thème pour des questions tirées au sort, ou un quiz tout prêt. Ses points indiquent la difficulté : un point, c’est facile, trois points, c’est costaud.',
+    },
   },
   // Flèche retour en haut à gauche (BackButton), sur tous les écrans qui ont un écran précédent.
   back: 'Retour',
