@@ -11,6 +11,8 @@ const FALLBACK_DOT = 12;
 // Le doigt arrive de ce décalage, en bas à droite de sa place.
 const ARRIVAL_OFFSET = 26;
 const PRESSED_SCALE = 0.86;
+// Instant où le doigt appuie, depuis son apparition (ce qu'il déclenche à l'écran se cale dessus).
+export const TAP_PRESS_AT_MS = CYCLE_MS * 0.55;
 
 type HandIcon = ComponentType<{ size: number; color: string }>;
 let handIcon: HandIcon | null | undefined;

@@ -159,6 +159,7 @@ export const AppColors = {
   onboardingScrim: 'rgba(12, 4, 40, 0.84)',
   onboardingBubble: Palette.violetPanel,
   onboardingBubbleBorder: Palette.cyan,
+  onboardingSheetBackdrop: 'rgba(12, 4, 40, 0.55)',
   // Panneau « Connexion requise ».
   connectionBackdrop: 'rgba(23, 6, 70, 0.6)',
   connectionCircle: Palette.pinkLight,

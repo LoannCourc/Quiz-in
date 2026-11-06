@@ -10,6 +10,7 @@ import { strings } from '@/constants/strings';
 // chaque ajout de quiz, sauf si le quiz mis en avant change de nom.
 export const SPOTLIGHT_QUIZ_ID = 'moyen-age';
 const FEATURED_THEME = 'Histoire';
+const SPOTLIGHT_QUIZ_DESCRIPTION = 'Donjons, croisades et rois légendaires : dix questions pour plonger dans le Moyen Âge.';
 const QUESTION_COUNT = 10;
 const MINUTES = 6;
 
@@ -92,3 +93,9 @@ export const ONBOARDING_CATALOG: QuizEntry[] = QUIZZES.map(([id, title, theme, p
   ...(icon && { icon }),
   ...(theme === FEATURED_THEME && { featuredTheme: true as const }),
 }));
+
+// Fiche du quiz mis en avant (étape 3).
+export const ONBOARDING_SPOTLIGHT_QUIZ: QuizEntry = {
+  ...(ONBOARDING_CATALOG.find((quiz) => quiz.id === SPOTLIGHT_QUIZ_ID) as QuizEntry),
+  description: nbspFr(SPOTLIGHT_QUIZ_DESCRIPTION),
+};

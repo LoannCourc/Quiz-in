@@ -9,6 +9,7 @@ import { StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { BackButton } from '@/components/ui/BackButton';
 import { BigButton } from '@/components/ui/BigButton';
 import { BluffRulesLink, BluffRulesSheet } from '@/components/ui/BluffRules';
+import type { MeasureTarget } from '@/components/ui/measureTarget';
 import { Screen } from '@/components/ui/Screen';
 import { textStyles } from '@/components/ui/textStyles';
 import { AppColors, AppFonts, AppSizes, DISPLAY_LINE_HEIGHT } from '@/constants/appTheme';
@@ -42,6 +43,8 @@ interface QuizDetailsProps {
   isPlayed?: boolean;
   // Démo (/debug/catalog) : feuille des réglages déjà ouverte.
   initialSettingsOpen?: boolean;
+  // Tutoriel d'accueil : boutons mesurés pour les mettre en avant.
+  targets?: { choose: MeasureTarget; settings: MeasureTarget };
 }
 
 function posterWidthFor(screenHeight: number): number {
@@ -53,7 +56,7 @@ function posterWidthFor(screenHeight: number): number {
 // carte des réglages, fixés en bas de l'écran pour être atteints sans défiler. La carte ouvre la feuille.
 export function QuizDetails(props: QuizDetailsProps) {
   const { quiz, settings, onSettingsChange, sound, onSoundChange, onChoose, isCreating = false, error, errorReference, unavailableReason } = props;
-  const { initialSettingsOpen = false, isPlayed = false } = props;
+  const { initialSettingsOpen = false, isPlayed = false, targets } = props;
   const { height } = useWindowDimensions();
   const [isSettingsOpen, setIsSettingsOpen] = useState(initialSettingsOpen);
   const [isRulesOpen, setIsRulesOpen] = useState(false);
@@ -65,12 +68,16 @@ export function QuizDetails(props: QuizDetailsProps) {
       {error && <Text style={textStyles.error}>{error}</Text>}
       {error && errorReference && <Text style={textStyles.muted}>{errorReference}</Text>}
       {unavailableReason && <Text style={textStyles.error}>{unavailableReason}</Text>}
-      <BigButton
-        label={isCreating ? strings.quizSetup.creating : quiz.gameType === 'draw' ? strings.quizSetup.createGameButton : strings.quizSetup.createButton}
-        onPress={onChoose}
-        disabled={isCreating || unavailableReason !== undefined}
-      />
-      <GameSettingsCard settings={settings} onPress={() => setIsSettingsOpen(true)} />
+      <View {...targets?.choose}>
+        <BigButton
+          label={isCreating ? strings.quizSetup.creating : quiz.gameType === 'draw' ? strings.quizSetup.createGameButton : strings.quizSetup.createButton}
+          onPress={onChoose}
+          disabled={isCreating || unavailableReason !== undefined}
+        />
+      </View>
+      <View {...targets?.settings}>
+        <GameSettingsCard settings={settings} onPress={() => setIsSettingsOpen(true)} />
+      </View>
     </View>
   );
 

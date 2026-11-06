@@ -749,6 +749,8 @@ Badges uniques :
 
 **Revoir.** « Revoir le tutoriel » dans « À propos et crédits », sans changer l'indicateur.
 
-**Contenu.** Répliques figées des écrans, données fictives : aucun réglage réel changé, aucune donnée de partie, aucun appel réseau, ni Cast ni Firebase pendant le tutoriel (il se suit hors ligne). « Réduire les animations » : tout est statique. Indicateur illisible ou impossible à écrire : l'accès à l'app n'est jamais bloqué.
+**Contenu.** Répliques figées des écrans, données fictives : aucun réglage réel changé, aucune donnée de partie, aucun appel réseau, ni Cast ni Firebase pendant le tutoriel (il se suit hors ligne). Étape 3 en quatre temps qui s'enchaînent en boucle (fiche, feuille des réglages, « Terminé », « Choisir ce quiz »), avec « Suivant » actif à tout moment ; la bascule sur « Réponse libre » reste dans cet écran. « Réduire les animations » : tout est statique, et le premier temps seul à l'étape 3. Indicateur illisible ou impossible à écrire : l'accès à l'app n'est jamais bloqué.
+
+**Copie figée du catalogue.** L'étape 2 affiche une copie du catalogue Quiz (`components/onboarding/catalogData.ts`) et met en avant « Châteaux et chevaliers » (quiz `moyen-age`), repris par la fiche de l'étape 3. Elle n'a pas à suivre chaque ajout de quiz, mais **elle est à mettre à jour si « Châteaux et chevaliers » est renommé**.
 
 **Données.** Seule la version vue reste sur le téléphone ; aucune statistique.

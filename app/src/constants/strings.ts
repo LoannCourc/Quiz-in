@@ -56,6 +56,13 @@ export const strings = withNbspFr({
       title: 'Choisis ton jeu',
       text: 'Touche celui auquel vous allez jouer ce soir : Quiz, Blind test, Bluff ou Gribouille.',
     },
+    // Étape 3, un texte par temps.
+    configureQuiz: [
+      { title: 'Configure ton quiz', text: 'Avant de lancer, règle ta partie. Touche « Réglages de la partie ».' },
+      { title: 'Comment on répond ?', text: 'Quatre propositions à choisir, ou une réponse à taper : à toi de décider.' },
+      { title: 'Ajuste le reste', text: 'Rapidité, rythme, son de la TV… Quand c’est bon, touche « Terminé ».' },
+      { title: 'Tout est prêt', text: 'Touche « Choisir ce quiz » pour ouvrir le salon.' },
+    ],
     pickQuiz: {
       title: 'Choisis ton quiz',
       text: 'Choisis un thème pour des questions tirées au sort, ou un quiz tout prêt. Ses points indiquent la difficulté : un point, c’est facile, trois points, c’est costaud.',

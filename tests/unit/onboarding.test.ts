@@ -1,8 +1,19 @@
 import { describe, expect, test } from 'vitest'
 
-import { ONBOARDING_VERSION, onboardingDecision } from '../../shared/onboarding'
+import { CONFIGURE_BEAT_DURATIONS_MS, isSheetOpenDuringBeat, nextConfigureBeat, ONBOARDING_VERSION, onboardingDecision } from '../../shared/onboarding'
 
 const current = String(ONBOARDING_VERSION)
+
+describe('Tutoriel, étape 3 : quatre temps', () => {
+  test('s’enchaînent puis repartent du premier', () => {
+    expect([0, 1, 2, 3].map(nextConfigureBeat)).toEqual([1, 2, 3, 0])
+    expect(CONFIGURE_BEAT_DURATIONS_MS.reduce((total: number, duration) => total + duration, 0)).toBe(14_000)
+  })
+
+  test('la feuille est ouverte pendant les temps 2 et 3 seulement', () => {
+    expect([0, 1, 2, 3].map(isSheetOpenDuringBeat)).toEqual([false, true, true, false])
+  })
+})
 
 describe('Tutoriel : première ouverture', () => {
   test('téléphone vierge : tutoriel, rien d’écrit avant la fin (app fermée au milieu : il revient)', () => {

@@ -17,6 +17,18 @@ export interface OnboardingDecision {
   versionToSave: number | null
 }
 
+// Étape 3 : quatre temps en boucle (environ 14 s). 0 : la fiche, carte des réglages ; 1 : la feuille, choix de la
+// réponse ; 2 : la feuille, « Terminé » ; 3 : la fiche, « Choisir ce quiz ».
+export const CONFIGURE_BEAT_DURATIONS_MS = [3500, 4500, 3000, 3000] as const
+
+export function nextConfigureBeat(beat: number): number {
+  return (beat + 1) % CONFIGURE_BEAT_DURATIONS_MS.length
+}
+
+export function isSheetOpenDuringBeat(beat: number): boolean {
+  return beat === 1 || beat === 2
+}
+
 function storedVersion(raw: string | null): number | null {
   const version = Number(raw)
   return raw !== null && Number.isInteger(version) && version >= 0 ? version : null

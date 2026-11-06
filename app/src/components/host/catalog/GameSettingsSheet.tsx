@@ -8,12 +8,13 @@ import {
   type GameOption,
 } from '@shared/quizCatalog';
 import type { AnswerMode, SessionSettings, SoundSettings } from '@shared/types';
-import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Animated, Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import type { SettingsIconName } from '@/components/host/settings/SettingsIcon';
 import { SettingTile, type SettingTileState } from '@/components/host/settings/SettingTile';
 import { SoundSettingsSection } from '@/components/host/settings/SoundSettingsSection';
 import { BigButton } from '@/components/ui/BigButton';
+import type { MeasureTarget } from '@/components/ui/measureTarget';
 import { AppColors, AppFonts, AppSizes, DISPLAY_LINE_HEIGHT } from '@/constants/appTheme';
 import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
@@ -54,12 +55,28 @@ interface GameSettingsSheetProps {
 // Changer de mode coupe les options devenues incompatibles (withAnswerMode).
 // Bluff et Dessine-moi : ni mode de réponse ni options (Contrôle, Rapidité), seulement le rythme.
 export function GameSettingsSheet({ visible, settings, onChange, sound, onSoundChange, onClose }: GameSettingsSheetProps) {
-  const isBluff = hasImposedAnswerMode(settings.answerMode);
-  const options = isBluff ? OPTIONS.filter(({ option }) => !BLUFF_HIDDEN_OPTIONS.includes(option)) : OPTIONS;
   return (
     <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
       <View style={styles.overlay}>
         <Pressable accessibilityRole="button" accessibilityLabel={strings.quizSetup.settingsDone} style={styles.backdrop} onPress={onClose} />
+        <GameSettingsPanel settings={settings} onChange={onChange} sound={sound} onSoundChange={onSoundChange} onClose={onClose} />
+      </View>
+    </Modal>
+  );
+}
+
+interface GameSettingsPanelProps extends Omit<GameSettingsSheetProps, 'visible'> {
+  // Tutoriel d'accueil (réplique statique, sans Modal) : éléments mesurés, fondu de la sélection, bouton enfoncé.
+  targets?: { answerModes: MeasureTarget; done: MeasureTarget };
+  answerModesOpacity?: Animated.Value;
+  doneOffset?: number;
+}
+
+// Contenu de la feuille, sans sa fenêtre.
+export function GameSettingsPanel({ settings, onChange, sound, onSoundChange, onClose, targets, answerModesOpacity, doneOffset = 0 }: GameSettingsPanelProps) {
+  const isBluff = hasImposedAnswerMode(settings.answerMode);
+  const options = isBluff ? OPTIONS.filter(({ option }) => !BLUFF_HIDDEN_OPTIONS.includes(option)) : OPTIONS;
+  return (
         <View style={styles.sheet}>
           <View style={styles.handle} />
           <Text style={styles.title}>{strings.quizSetup.settingsTitle}</Text>
@@ -68,18 +85,20 @@ export function GameSettingsSheet({ visible, settings, onChange, sound, onSoundC
             {!isBluff && (
               <>
                 <Text style={styles.sectionLabel}>{strings.quizSetup.answerModeLabel}</Text>
-                <View style={styles.grid}>
-                  {ANSWER_MODES.map(({ mode, icon }) => (
-                    <SettingTile
-                      key={mode}
-                      icon={icon}
-                      title={strings.quizSetup.answerModes[mode]}
-                      hint={strings.quizSetup.answerModeHints[mode]}
-                      state={answerModeState(settings, mode)}
-                      role="radio"
-                      onPress={() => onChange(withAnswerMode(settings, mode))}
-                    />
-                  ))}
+                <View {...targets?.answerModes}>
+                  <Animated.View style={[styles.grid, answerModesOpacity && { opacity: answerModesOpacity }]}>
+                    {ANSWER_MODES.map(({ mode, icon }) => (
+                      <SettingTile
+                        key={mode}
+                        icon={icon}
+                        title={strings.quizSetup.answerModes[mode]}
+                        hint={strings.quizSetup.answerModeHints[mode]}
+                        state={answerModeState(settings, mode)}
+                        role="radio"
+                        onPress={() => onChange(withAnswerMode(settings, mode))}
+                      />
+                    ))}
+                  </Animated.View>
                 </View>
               </>
             )}
@@ -130,10 +149,10 @@ export function GameSettingsSheet({ visible, settings, onChange, sound, onSoundC
             <SoundSettingsSection sound={sound} onChange={onSoundChange} />
           </ScrollView>
 
-          <BigButton label={strings.quizSetup.settingsDone} onPress={onClose} />
+          <View {...targets?.done} style={doneOffset !== 0 && { transform: [{ translateY: doneOffset }] }}>
+            <BigButton label={strings.quizSetup.settingsDone} onPress={onClose} />
+          </View>
         </View>
-      </View>
-    </Modal>
   );
 }
 
