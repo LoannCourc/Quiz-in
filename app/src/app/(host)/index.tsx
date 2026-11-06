@@ -1,15 +1,14 @@
 import type { BadgeId } from '@shared/badges';
-import { PRIVACY_URL } from '@shared/constants';
-import { HOME_COMPACT_BELOW_HEIGHT, homeBlockGap, homeTileDensity, type HomeTileDensity } from '@shared/homeLayout';
 import { isValidRoomCode } from '@shared/roomCode';
-import { Link, Redirect, router, useLocalSearchParams, type Href } from 'expo-router';
+import { Redirect, router, useLocalSearchParams, type Href } from 'expo-router';
 import { useEffect, useState, useSyncExternalStore } from 'react';
-import { Linking, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 
 import { BADGES_HOME_BUTTON_SIZE, BadgesHomeButton } from '@/components/badges/BadgesHomeButton';
 import { BadgeNotice } from '@/components/badges/LazyBadges';
 import { SupportAppDialog } from '@/components/badges/SupportAppDialog';
 import { SupportHomeButton } from '@/components/badges/SupportHomeButton';
+import { HomeFooterLinks, homeFooterLinkStyle } from '@/components/host/home/HomeFooterLinks';
 import { HomeView } from '@/components/host/home/HomeView';
 import { UpdateRequiredScreen } from '@/components/update/UpdateRequiredScreen';
 import { UpdateSheet } from '@/components/update/UpdateSheet';
@@ -17,13 +16,12 @@ import { BigButton } from '@/components/ui/BigButton';
 import { BottomSheet } from '@/components/ui/BottomSheet';
 import { Screen, ScreenBackground } from '@/components/ui/Screen';
 import { textStyles } from '@/components/ui/textStyles';
-import { AppColors } from '@/constants/appTheme';
 import { strings, type GameType } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
 import { useAppUpdate } from '@/hooks/useAppUpdate';
 import { useBlindTestEnabled } from '@/hooks/useBlindTestEnabled';
 import { useDrawEnabled } from '@/hooks/useDrawEnabled';
-import { useKeyboardInset } from '@/hooks/useKeyboardInset';
+import { useHomeFit } from '@/hooks/useHomeFit';
 import { useResumableGame } from '@/hooks/useResumableGame';
 import { getOnboardingStatus, resolveOnboarding, subscribeOnboarding } from '@/lib/onboardingStore';
 import { isPublishedWeb } from '@/lib/platform';
@@ -49,13 +47,6 @@ function openGame(game: GameType, room: string | undefined) {
   router.push({ pathname: '/catalog/[gameType]', params: room ? { gameType: game, room } : { gameType: game } });
 }
 
-// Page du site des joueurs, ouverte dans le navigateur du téléphone.
-function openPrivacy() {
-  Linking.openURL(PRIVACY_URL).catch((error: unknown) => {
-    if (__DEV__) console.warn('[accueil] Page de confidentialité non ouverte', error);
-  });
-}
-
 function HomeScreen() {
   const params = useLocalSearchParams<{ room?: string }>();
   const room = params.room && isValidRoomCode(params.room) ? params.room : undefined;
@@ -76,26 +67,7 @@ function HomeScreen() {
     />
   );
 
-  // Jamais de défilement (aussi avec « Reprendre la partie » ou le choix du prochain jeu, à la place du titre) :
-  // les tuiles prennent la hauteur restante, mesurée ; densité d'après cette hauteur et la police du système,
-  // jusqu'aux tuiles minimales (shared/homeLayout.ts). Les liens du bas restent toujours visibles.
-  // Clavier ouvert sur un autre écran (/join, l'accueil reste monté dessous) : la place du clavier est
-  // retirée de l'accueil aussi ; ces mesures-là sont ignorées (avant : l'accueil passait en défilement, tuiles
-  // agrandies, et y restait au retour).
-  const { height, fontScale } = useWindowDimensions();
-  const isKeyboardOpen = useKeyboardInset() > 0;
-  const sizeKey = `${height}|${fontScale}`;
-  const [measured, setMeasured] = useState<{ sizeKey: string; density: HomeTileDensity } | null>(null);
-  const density = measured?.sizeKey === sizeKey ? measured.density : 'normal';
-  const fit = {
-    density,
-    gap: homeBlockGap(height),
-    isCompact: height < HOME_COMPACT_BELOW_HEIGHT,
-    onGridHeight: (gridHeight: number) => {
-      const fitted = homeTileDensity(gridHeight, fontScale);
-      if (fitted !== null && !isKeyboardOpen) setMeasured({ sizeKey, density: fitted });
-    },
-  };
+  const fit = useHomeFit();
 
   if (update.prompt.kind === 'required') return <UpdateRequiredScreen storeUrl={update.prompt.storeUrl} />;
 
@@ -118,14 +90,7 @@ function HomeScreen() {
           }
         />
 
-        <View style={styles.footerLinks}>
-          <Link href="/about" style={styles.footerLink}>
-            {strings.about.link}
-          </Link>
-          <Text accessibilityRole="link" onPress={openPrivacy} style={styles.footerLink}>
-            {strings.about.privacyShortLink}
-          </Text>
-        </View>
+        <HomeFooterLinks />
         {/* Démos : en développement seulement (absentes de l'APK publié), en haut, à gauche du trophée des badges,
             hors de la mise en page : l'accueil a exactement la même disposition que dans le build publié. */}
         {__DEV__ && <DemosLink />}
@@ -158,7 +123,7 @@ function DemosLink() {
   const [isOpen, setIsOpen] = useState(false);
   return (
     <>
-      <Text accessibilityRole="link" onPress={() => setIsOpen(true)} style={[styles.footerLink, styles.demosLink]}>
+      <Text accessibilityRole="link" onPress={() => setIsOpen(true)} style={[homeFooterLinkStyle, styles.demosLink]}>
         {strings.catalog.demosLink}
       </Text>
       <BottomSheet isOpen={isOpen} onClose={() => setIsOpen(false)} title={strings.catalog.demosTitle}>
@@ -205,23 +170,9 @@ const styles = StyleSheet.create({
   roomText: {
     textAlign: 'center',
   },
-  // À propos et Confidentialité sur une ligne.
-  footerLinks: {
-    marginTop: 'auto',
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    justifyContent: 'center',
-    columnGap: Spacing.four,
-  },
   demosLink: {
     position: 'absolute',
     top: 0,
     right: 2 * BADGES_HOME_BUTTON_SIZE + HEADER_BUTTONS_GAP + Spacing.three,
-  },
-  footerLink: {
-    paddingVertical: Spacing.two,
-    color: AppColors.textMuted,
-    textAlign: 'center',
-    textDecorationLine: 'underline',
   },
 });

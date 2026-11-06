@@ -1,4 +1,5 @@
 import { drawHintText } from '@shared/drawGame';
+import { ONBOARDING_STEP_COUNT } from '@shared/onboarding';
 import { withNbspFr } from '@shared/typography';
 import {
   BLUFF_TRAP_POINTS,
@@ -45,9 +46,16 @@ export const strings = withNbspFr({
   // Tutoriel d'accueil (spec 22).
   onboarding: {
     provisionalTitle: 'Tutoriel (écran provisoire)',
+    stepLabel: (step: number) => `Étape ${step} sur ${ONBOARDING_STEP_COUNT}`,
     skip: 'Passer',
     skipLabel: 'Passer le tutoriel',
+    next: 'Suivant',
+    nextLabel: 'Étape suivante',
     finish: 'C’est parti !',
+    chooseGame: {
+      title: 'Choisis ton jeu',
+      text: 'Touche celui auquel vous allez jouer ce soir : Quiz, Blind test, Bluff ou Gribouille.',
+    },
   },
   // Flèche retour en haut à gauche (BackButton), sur tous les écrans qui ont un écran précédent.
   back: 'Retour',

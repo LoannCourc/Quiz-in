@@ -1,0 +1,42 @@
+import { describe, expect, test } from 'vitest'
+
+import { coachMarkLayout, coachMarkPointerLeft, holeAround } from '../../shared/coachMarkLayout'
+
+const base = { bubbleHeight: 220, screenHeight: 640, safeTop: 24, safeBottom: 0, gap: 16 }
+const holeAt = (y: number, height = 100) => ({ x: 20, y, width: 150, height })
+
+describe('Bulle du tutoriel', () => {
+  test('du côté demandé quand elle y tient', () => {
+    expect(coachMarkLayout({ ...base, hole: holeAt(100), preferred: 'below' })).toEqual({ top: 216, side: 'below', hasPointer: true })
+    expect(coachMarkLayout({ ...base, hole: holeAt(400), preferred: 'above' })).toEqual({ top: 164, side: 'above', hasPointer: true })
+  })
+
+  test('de l’autre côté si la place manque', () => {
+    expect(coachMarkLayout({ ...base, hole: holeAt(450), preferred: 'below' })).toEqual({ top: 214, side: 'above', hasPointer: true })
+    expect(coachMarkLayout({ ...base, hole: holeAt(60), preferred: 'above' })).toEqual({ top: 176, side: 'below', hasPointer: true })
+  })
+
+  test('aucun côté possible : entière à l’écran, sans pointe, posée sur le trou', () => {
+    const below = coachMarkLayout({ ...base, hole: holeAt(150, 300), preferred: 'above' })
+    expect(below).toEqual({ top: 420, side: 'below', hasPointer: false })
+    expect(below.top + base.bubbleHeight).toBeLessThanOrEqual(base.screenHeight)
+    const above = coachMarkLayout({ ...base, hole: holeAt(220, 400), preferred: 'below' })
+    expect(above).toEqual({ top: 24, side: 'above', hasPointer: false })
+  })
+
+  test('tout juste à la limite de l’écran : elle tient', () => {
+    expect(coachMarkLayout({ ...base, hole: holeAt(304), preferred: 'below' }).side).toBe('below')
+    expect(coachMarkLayout({ ...base, hole: holeAt(305), preferred: 'below' }).side).toBe('above')
+  })
+
+  test('trou agrandi, jamais hors de la largeur de l’écran', () => {
+    expect(holeAround({ x: 20, y: 100, width: 150, height: 80 }, 6, 360)).toEqual({ x: 14, y: 94, width: 162, height: 92 })
+    expect(holeAround({ x: 2, y: 100, width: 356, height: 80 }, 6, 360)).toEqual({ x: 0, y: 94, width: 360, height: 92 })
+  })
+
+  test('pointe sous le centre du trou, gardée loin des coins', () => {
+    expect(coachMarkPointerLeft(holeAt(100), 20, 320, 40)).toBe(75)
+    expect(coachMarkPointerLeft({ x: 0, y: 0, width: 20, height: 20 }, 20, 320, 40)).toBe(40)
+    expect(coachMarkPointerLeft({ x: 340, y: 0, width: 20, height: 20 }, 20, 320, 40)).toBe(280)
+  })
+})

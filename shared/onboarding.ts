@@ -2,6 +2,7 @@
 
 // Monter ce nombre réaffiche le tutoriel à tout le monde, sans autre code (après une grosse mise à jour).
 export const ONBOARDING_VERSION = 1
+export const ONBOARDING_STEP_COUNT = 5
 export const ONBOARDING_STORAGE_KEY = 'quizin:onboardingVersion'
 
 // Données laissées par une app d'avant le tutoriel : quelqu'un qui a déjà joué ou créé une partie sur ce téléphone.

@@ -1,7 +1,7 @@
 import { HOME_ROWS_GAP, HOME_TILE_MAX_HEIGHT, type HomeTileDensity } from '@shared/homeLayout';
 import { gameTileState } from '@shared/quizCatalog';
-import type { ReactNode } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import type { ReactNode, Ref } from 'react';
+import { Pressable, StyleSheet, Text, View, type View as ViewElement } from 'react-native';
 
 import { Logo } from '@/components/ui/Logo';
 import { ButtonLabel } from '@/components/ui/ButtonLabel';
@@ -36,11 +36,13 @@ interface HomeViewProps {
   fit?: { density: HomeTileDensity; gap: number; isCompact: boolean; onGridHeight: (height: number) => void };
   // À droite du logo (maquette G3 : trophée des badges).
   headerAction?: ReactNode;
+  // Tutoriel d'accueil : tuiles mesurées pour les mettre en avant.
+  tileTargets?: Partial<Record<GameType, { ref: Ref<ViewElement>; onLayout: () => void }>>;
 }
 
 // Accueil de l'hôte (maquette H1, « grille 2 × 2 ») : logo, « À quoi on joue ? », une tuile par jeu, qui
 // ouvre le catalogue de ce jeu. Pas de recherche ici : elle reste dans chaque catalogue.
-export function HomeView({ onOpenGame, banner, isBlindTestEnabled, isDrawEnabled, onJoinWithCode, fit, headerAction }: HomeViewProps) {
+export function HomeView({ onOpenGame, banner, isBlindTestEnabled, isDrawEnabled, onJoinWithCode, fit, headerAction, tileTargets }: HomeViewProps) {
   const isCompact = fit?.isCompact ?? false;
   const tile = (game: GameType) => (
     <GameTile
@@ -50,6 +52,7 @@ export function HomeView({ onOpenGame, banner, isBlindTestEnabled, isDrawEnabled
       onPress={() => onOpenGame(game)}
       density={fit?.density}
       fill={fit !== undefined}
+      target={tileTargets?.[game]}
     />
   );
   return (

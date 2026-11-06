@@ -1,5 +1,6 @@
 import { HOME_TILE_METRICS, showsTileHint, type HomeTileDensity } from '@shared/homeLayout';
 import type { GameTileState } from '@shared/quizCatalog';
+import type { Ref } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { ButtonLabel } from '@/components/ui/ButtonLabel';
@@ -21,18 +22,21 @@ interface GameTileProps {
   // tuile remplit sa rangée.
   density?: HomeTileDensity;
   fill?: boolean;
+  // Tutoriel d'accueil : tuile mesurée pour la mettre en avant.
+  target?: { ref: Ref<View>; onLayout: () => void };
 }
 
 // Tuile d'un jeu de l'accueil (maquette H1) : fond de la couleur du jeu, bord blanc, ombre dure encre,
 // disque encre avec l'icône dans la couleur de la tuile, nom et phrase en encre (ButtonLabel : jamais
 // coupés). Une tuile « Bientôt » (jeu coupé à distance) reste visible mais ne s'ouvre pas.
-export function GameTile({ game, onPress, state = 'open', density = 'normal', fill = false }: GameTileProps) {
+export function GameTile({ game, onPress, state = 'open', density = 'normal', fill = false, target }: GameTileProps) {
   const color = AppColors.gameTiles[game];
   const isOff = state !== 'open';
   const { disc, icon, padding, gap } = HOME_TILE_METRICS[density];
   const { name, hint } = strings.home.games[game];
   return (
     <Pressable
+      {...target}
       accessibilityRole="button"
       accessibilityLabel={`${name}. ${hint}`}
       accessibilityState={{ disabled: isOff }}

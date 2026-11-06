@@ -1,20 +1,31 @@
 import { router } from 'expo-router';
-import { useEffect } from 'react';
-import { BackHandler, Text } from 'react-native';
+import { useEffect, useState } from 'react';
+import { Animated, BackHandler, StyleSheet } from 'react-native';
 
-import { BigButton } from '@/components/ui/BigButton';
-import { Screen } from '@/components/ui/Screen';
-import { textStyles } from '@/components/ui/textStyles';
-import { strings } from '@/constants/strings';
+import { useEntrance, useReduceMotion } from '@/components/ui/motion';
 import { completeOnboarding } from '@/lib/onboardingStore';
 
-// Écran provisoire : seulement la logique de première ouverture ; les cinq étapes viennent ensuite.
+import { ONBOARDING_STEPS } from './steps';
+
+const STEP_FADE_MS = 200;
+
+// Tutoriel d'accueil (spec 22) : étape en cours, fondu entre les étapes, fin (« Passer » ou dernière étape) et bouton
+// retour d'Android. Revu depuis « À propos » : l'indicateur ne change pas.
 export function OnboardingScreen({ isReplay }: { isReplay: boolean }) {
+  const [stepIndex, setStepIndex] = useState(0);
+  const isAnimated = !useReduceMotion();
+
   useEffect(() => {
-    // Première ouverture, première étape : le retour d'Android ne fait rien. Revu depuis « À propos » : retour normal.
-    const subscription = BackHandler.addEventListener('hardwareBackPress', () => !isReplay);
+    // Étape précédente ; à la première étape, rien à la première ouverture, retour normal si le tutoriel est revu.
+    const subscription = BackHandler.addEventListener('hardwareBackPress', () => {
+      if (stepIndex > 0) {
+        setStepIndex(stepIndex - 1);
+        return true;
+      }
+      return !isReplay;
+    });
     return () => subscription.remove();
-  }, [isReplay]);
+  }, [stepIndex, isReplay]);
 
   function finish() {
     if (isReplay) {
@@ -25,11 +36,22 @@ export function OnboardingScreen({ isReplay }: { isReplay: boolean }) {
     router.replace('/');
   }
 
+  const Step = ONBOARDING_STEPS[stepIndex];
+  const isLast = stepIndex === ONBOARDING_STEPS.length - 1;
   return (
-    <Screen>
-      <Text style={textStyles.title}>{strings.onboarding.provisionalTitle}</Text>
-      <BigButton label={strings.onboarding.finish} onPress={finish} />
-      <BigButton label={strings.onboarding.skip} variant="secondary" onPress={finish} />
-    </Screen>
+    <StepFade key={stepIndex} isAnimated={isAnimated}>
+      <Step stepNumber={stepIndex + 1} isAnimated={isAnimated} onSkip={finish} onNext={isLast ? finish : () => setStepIndex(stepIndex + 1)} />
+    </StepFade>
   );
 }
+
+function StepFade({ isAnimated, children }: { isAnimated: boolean; children: React.ReactNode }) {
+  const opacity = useEntrance({ durationMs: STEP_FADE_MS, isAnimated });
+  return <Animated.View style={[styles.fill, { opacity }]}>{children}</Animated.View>;
+}
+
+const styles = StyleSheet.create({
+  fill: {
+    flex: 1,
+  },
+});

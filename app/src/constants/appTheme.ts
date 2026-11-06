@@ -155,6 +155,10 @@ export const AppColors = {
   celebrationRay: 'rgba(255, 255, 255, 0.09)',
   celebrationStar: '#fff4c2',
   celebrationHalo: Palette.gold,
+  // Tutoriel d'accueil : assombrissement autour du trou, bulle d'explication.
+  onboardingScrim: 'rgba(12, 4, 40, 0.84)',
+  onboardingBubble: Palette.violetPanel,
+  onboardingBubbleBorder: Palette.cyan,
   // Panneau « Connexion requise ».
   connectionBackdrop: 'rgba(23, 6, 70, 0.6)',
   connectionCircle: Palette.pinkLight,
@@ -418,5 +422,7 @@ export const AppShadows = {
   submit: `0px 5px 0px ${Palette.ink}`,
   submitPressed: `0px 2px 0px ${Palette.ink}`,
   pressed: '0px 3px 0px rgba(0, 0, 0, 0.35)',
+  // Bulle du tutoriel d'accueil.
+  onboardingBubble: `0px 8px 0px ${Palette.bgBottom}`,
   textColor: 'rgba(0, 0, 0, 0.35)',
 } as const;
