@@ -63,6 +63,10 @@ export const strings = withNbspFr({
       { title: 'Ajuste le reste', text: 'Rapidité, rythme, son de la TV… Quand c’est bon, touche « Terminé ».' },
       { title: 'Tout est prêt', text: 'Touche « Choisir ce quiz » pour ouvrir le salon.' },
     ],
+    showOnTv: {
+      title: 'Affiche sur la TV',
+      text: 'Touche ce bouton et choisis ta télé dans la liste Chromecast. Pas de Chromecast ? Touche « Autres façons d’afficher ».',
+    },
     pickQuiz: {
       title: 'Choisis ton quiz',
       text: 'Choisis un thème pour des questions tirées au sort, ou un quiz tout prêt. Ses points indiquent la difficulté : un point, c’est facile, trois points, c’est costaud.',

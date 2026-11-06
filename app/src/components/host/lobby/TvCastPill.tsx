@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { Platform, Pressable, StyleSheet, View } from 'react-native';
 
 import { ButtonLabel } from '@/components/ui/ButtonLabel';
@@ -11,18 +12,19 @@ import { Spacing } from '@/constants/theme';
 // « TV connectée » (TvConnectedBar) remplace la pilule. onPress : liste des TV, précédée sur iOS de
 // l'explication du réseau local la première fois (HostLobby). iOS : « Recherche des TV… » tant que la liste
 // attend une TV (isSearching), sans nouvel appui possible.
-export function TvCastPill({ onPress, isSearching = false }: { onPress: () => void; isSearching?: boolean }) {
+// Tutoriel d'accueil (réplique, sans Cast) : castIcon remplace l'icône native, isPressedLook montre le bouton enfoncé.
+export function TvCastPill({ onPress, isSearching = false, castIcon, isPressedLook = false }: { onPress: () => void; isSearching?: boolean; castIcon?: ReactNode; isPressedLook?: boolean }) {
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityState={{ busy: isSearching }}
       disabled={isSearching}
       onPress={onPress}
-      style={({ pressed }) => [styles.pill, pressed && styles.pressed, isSearching && styles.searching]}>
-      <TvCastButton />
+      style={({ pressed }) => [styles.pill, (pressed || isPressedLook) && styles.pressed, isSearching && styles.searching]}>
+      {castIcon ?? <TvCastButton />}
       <ButtonLabel inRow style={styles.label}>{isSearching ? strings.cast.searching : strings.cast.showButton}</ButtonLabel>
       {/* Vide de la largeur de l'icône, à droite : le texte reste centré dans la pilule. */}
-      {HAS_CAST_ICON && <View style={styles.iconMirror} />}
+      {(HAS_CAST_ICON || castIcon) && <View style={styles.iconMirror} />}
     </Pressable>
   );
 }

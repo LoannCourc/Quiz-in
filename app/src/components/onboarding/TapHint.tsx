@@ -4,7 +4,7 @@ import { Animated, StyleSheet, View } from 'react-native';
 import { useLoop } from '@/components/ui/motion';
 import { AppColors } from '@/constants/appTheme';
 
-const CYCLE_MS = 4400;
+export const TAP_CYCLE_MS = 4400;
 const SIZE = 44;
 const ICON_SIZE = 26;
 const FALLBACK_DOT = 12;
@@ -12,7 +12,8 @@ const FALLBACK_DOT = 12;
 const ARRIVAL_OFFSET = 26;
 const PRESSED_SCALE = 0.86;
 // Instant où le doigt appuie, depuis son apparition (ce qu'il déclenche à l'écran se cale dessus).
-export const TAP_PRESS_AT_MS = CYCLE_MS * 0.55;
+export const TAP_PRESS_AT_MS = TAP_CYCLE_MS * 0.55;
+export const TAP_RELEASE_AT_MS = TAP_CYCLE_MS * 0.72;
 
 type HandIcon = ComponentType<{ size: number; color: string }>;
 let handIcon: HandIcon | null | undefined;
@@ -43,7 +44,7 @@ interface TapHintProps {
 // disparaît vers 92 %. Sans animation : posé à sa place, immobile.
 export function TapHint({ x, y, isAnimated }: TapHintProps) {
   const [Hand] = useState(loadHandIcon);
-  const value = useLoop({ durationMs: CYCLE_MS, isAnimated });
+  const value = useLoop({ durationMs: TAP_CYCLE_MS, isAnimated });
   const offset = value.interpolate({ inputRange: [0, 0.4, 1], outputRange: [ARRIVAL_OFFSET, 0, 0] });
   const motion = isAnimated
     ? {

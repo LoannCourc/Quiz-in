@@ -18,12 +18,11 @@ import { soundSettingsOf } from '@shared/sound';
 import type { Session, SoundSettings } from '@shared/types';
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { router, useFocusEffect } from 'expo-router';
-import { Linking, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Linking, Platform, StyleSheet, Text, View } from 'react-native';
 
 import { SoundQuickAccess } from '@/components/host/settings/SoundQuickAccess';
 import { BackButton } from '@/components/ui/BackButton';
 import { BigButton } from '@/components/ui/BigButton';
-import { ButtonLabel } from '@/components/ui/ButtonLabel';
 import { Screen } from '@/components/ui/Screen';
 import { textStyles } from '@/components/ui/textStyles';
 import { AppColors, AppFonts, AppSizes } from '@/constants/appTheme';
@@ -43,6 +42,7 @@ import { consumeTvRetry } from '@/lib/tvRetry';
 import { LobbyCodeHero } from './LobbyCodeHero';
 import { LobbyHeader } from './LobbyHeader';
 import { LobbyPlayerGrid } from './LobbyPlayerGrid';
+import { DisplayOptionsLink, LobbyPlayersHeader } from './LobbyPlayersHeader';
 import { LobbySettingsRow, LobbySettingsSheet } from './LobbySettings';
 import { TeamsPage } from './TeamsPage';
 import { DisplayOptionsSheet, type DisplayOption } from './DisplayOptionsSheet';
@@ -298,23 +298,13 @@ export function HostLobby(props: HostLobbyProps) {
           <>
             <LobbyCodeHero code={code} />
             {cast.isAvailable && <TvCastPill onPress={openTvPicker} isSearching={cast.isSearchingTv} />}
-            <Pressable accessibilityRole="button" onPress={() => setIsDisplayOptionsOpen(true)} style={styles.displayOptionsButton}>
-              <Text style={styles.displayOptionsLink}>{strings.hostLobby.displayOptionsLink}</Text>
-            </Pressable>
+            <DisplayOptionsLink onPress={() => setIsDisplayOptionsOpen(true)} />
           </>
         )}
       </View>
 
       <View style={styles.players}>
-        <View style={styles.playersHeader}>
-          <View style={styles.playersTitleRow}>
-            <Text style={styles.playersTitle}>{strings.hostLobby.playersTitle}</Text>
-            <Text style={styles.playersCount}>{strings.hostLobby.connectedCount(connectedCount)}</Text>
-          </View>
-          <Pressable accessibilityRole="button" onPress={() => setIsInviteOpen(true)} style={({ pressed }) => [styles.inviteButton, pressed && styles.pressed]}>
-            <ButtonLabel stretch={false} style={styles.inviteLabel}>{`+ ${strings.hostLobby.inviteButton}`}</ButtonLabel>
-          </Pressable>
-        </View>
+        <LobbyPlayersHeader connectedCount={connectedCount} onInvite={() => setIsInviteOpen(true)} />
         <LobbyPlayerGrid
           players={players}
           hostUid={uid}
@@ -447,18 +437,6 @@ const styles = StyleSheet.create({
   fill: {
     flex: 1,
   },
-  // Lien discret sous « Afficher sur la TV » (zone de toucher de 44 au moins).
-  displayOptionsButton: {
-    minHeight: 44,
-    justifyContent: 'center',
-  },
-  displayOptionsLink: {
-    color: AppColors.textMuted,
-    fontFamily: AppFonts.bold,
-    fontSize: 14,
-    textAlign: 'center',
-    textDecorationLine: 'underline',
-  },
   players: {
     gap: Spacing.two,
   },
@@ -466,46 +444,6 @@ const styles = StyleSheet.create({
     flexGrow: 1,
     justifyContent: 'flex-end',
     gap: Spacing.three,
-  },
-  playersHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    gap: Spacing.two,
-    paddingHorizontal: Spacing.one,
-  },
-  playersTitleRow: {
-    flexShrink: 1,
-    flexDirection: 'row',
-    alignItems: 'baseline',
-    flexWrap: 'wrap',
-    columnGap: Spacing.two,
-  },
-  inviteButton: {
-    minHeight: 44,
-    justifyContent: 'center',
-    paddingHorizontal: Spacing.three,
-    borderRadius: AppSizes.radiusPill,
-    borderWidth: 2,
-    borderColor: AppColors.link,
-  },
-  pressed: {
-    opacity: 0.7,
-  },
-  inviteLabel: {
-    color: AppColors.link,
-    fontFamily: AppFonts.black,
-    fontSize: 15,
-  },
-  playersTitle: {
-    color: AppColors.text,
-    fontFamily: AppFonts.black,
-    fontSize: AppSizes.textBody,
-  },
-  playersCount: {
-    color: AppColors.textMuted,
-    fontFamily: AppFonts.extraBold,
-    fontSize: 15,
   },
   playersPanel: {
     borderRadius: AppSizes.radius,

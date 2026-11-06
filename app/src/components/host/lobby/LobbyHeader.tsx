@@ -49,7 +49,7 @@ export function LobbyQuizTitle({ quiz, settings = DEFAULT_SESSION_SETTINGS }: { 
 
 // Méta et nom du quiz toujours sur une ligne (« environ 6 min » passait à la ligne à 320 de large) : taille
 // réduite pour tenir dans la colonne.
-function LobbyTitle({ title, name, meta }: { title: string; name?: string | null; meta: string }) {
+export function LobbyTitle({ title, name, meta }: { title: string; name?: string | null; meta: string }) {
   return (
     <View>
       <Text style={styles.title} numberOfLines={1}>
