@@ -1,6 +1,7 @@
 import type { HideableBluff } from '@shared/bluff';
 import type { HostControls as AvailableControls } from '@shared/hostEngine';
 import type { SoundSettings } from '@shared/types';
+import { nbspFr } from '@shared/typography';
 import { useState } from 'react';
 import { Animated, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
@@ -124,7 +125,7 @@ function HideBluffSection({ bluffs, onToggle }: { bluffs: HideableBluff[]; onTog
       {isOpen &&
         bluffs.map((bluff) => (
           <View key={bluff.choiceIndex} style={styles.hideBluff}>
-            <Text style={[styles.hideBluffText, bluff.hidden && styles.hideBluffHidden]}>{bluff.text}</Text>
+            <Text style={[styles.hideBluffText, bluff.hidden && styles.hideBluffHidden]}>{nbspFr(bluff.text)}</Text>
             <BigButton
               label={bluff.hidden ? texts.show : texts.hide}
               variant="secondary"

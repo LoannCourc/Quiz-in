@@ -1,5 +1,6 @@
 import type { DisplaySettingSource } from '@shared/displayMode'
 import { drawHintText } from '@shared/drawGame'
+import { withNbspFr } from '@shared/typography'
 import type { SoundEngineState } from './lib/sound/soundEngine'
 import type { EmojiSupport } from './lib/emojiSupport'
 import type { AnswerVerdict, AudioSourceId, BlindTestAsk, Difficulty, DifficultyLevel, GameStatus, TeamId } from '@shared/types'
@@ -7,7 +8,7 @@ import type { AnswerVerdict, AudioSourceId, BlindTestAsk, Difficulty, Difficulty
 const LEVEL_LABELS: Record<DifficultyLevel, string> = { easy: 'Facile', medium: 'Moyen', hard: 'Difficile', impossible: 'Impossible', mixed: 'Tous niveaux' }
 
 // Textes affichés sur la TV, regroupés ici pour faciliter la traduction.
-export const strings = {
+export const strings = withNbspFr({
   appName: "Quiz'in",
   // Pas à pas : révélation et classement restent affichés jusqu'à l'action de l'hôte (bandeau du bas).
   hostWait: {
@@ -386,4 +387,4 @@ export const strings = {
       selfTestError: (id: string, detail: string) => `${id} : ERREUR ${detail}`,
     },
   },
-}
+})

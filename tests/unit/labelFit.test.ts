@@ -3,6 +3,10 @@ import { describe, expect, test } from 'vitest'
 import { breakablePieces, DISPLAY_CHAR_WIDTH, fittedLabelScale, fittedMeasuredSize, LABEL_MIN_SCALE, SINGLE_LINE_MIN_SCALE } from '../../shared/labelFit'
 
 describe('Libellé de bouton ajusté (iOS)', () => {
+  test('une espace insécable ne coupe pas : « C’est parti ! » reste un seul morceau', () => {
+    expect(breakablePieces('Prêt ! Oui').map((piece) => piece.text)).toEqual(['Prêt !', 'Oui'])
+  })
+
   test('un libellé qui tient garde sa taille', () => {
     expect(fittedLabelScale('CONTINUER', 280, 24, 2, DISPLAY_CHAR_WIDTH)).toBe(1)
   })

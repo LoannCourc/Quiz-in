@@ -1,4 +1,5 @@
 import { voteProgress, withHiddenBluffChoices } from '@shared/bluff';
+import { withDisplayTypography } from '@shared/typography';
 import { CORRECT_ANSWER_POINTS, isKnownAnswerMode } from '@shared/constants';
 import { isDrawGuesser } from '@shared/drawGuess';
 import { hasRankingStep, isAwaitingHost, nextQuestionCountdown, upcomingQuestionNumber } from '@shared/gameFlow';
@@ -79,9 +80,10 @@ function speedBonusOf(session: PublicSession, result: PlayerResult | undefined):
 
 // Écran du joueur pendant la partie, en plein écran, choisi d'après l'état de la session.
 // Aucun accès à Firebase : la page parente fournit les données.
-// Bluff : propositions masquées par l'hôte remplacées par « ••• » avant tout affichage.
+// Bluff : propositions masquées par l'hôte remplacées par « ••• » avant tout affichage. Textes de la partie avec
+// leurs espaces insécables (affichage seulement).
 export function PlayerGame(props: PlayerGameProps) {
-  return <PlayerGameScreen {...props} session={withHiddenBluffChoices(props.session)} />;
+  return <PlayerGameScreen {...props} session={withDisplayTypography(withHiddenBluffChoices(props.session))} />;
 }
 
 function PlayerGameScreen(props: PlayerGameProps) {

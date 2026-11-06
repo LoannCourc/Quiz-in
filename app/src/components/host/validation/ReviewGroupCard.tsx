@@ -1,4 +1,5 @@
 import type { Player, PlayerId } from '@shared/types';
+import { nbspFr } from '@shared/typography';
 import type { ReviewBadge, ReviewGroup } from '@shared/validationReview';
 import { StyleSheet, Text, View } from 'react-native';
 
@@ -34,10 +35,10 @@ export function ReviewGroupCard({ group, players, onMain, onArtist, onToggleHidd
         <View style={styles.row}>
           <View style={styles.texts}>
             <Text style={[styles.text, group.hidden && styles.hiddenText]} numberOfLines={2}>
-              {title}
+              {nbspFr(title)}
             </Text>
             <Text style={[styles.text, group.hidden && styles.hiddenText]} numberOfLines={2}>
-              {artist}
+              {nbspFr(artist)}
             </Text>
           </View>
           <View style={styles.partToggles}>
@@ -53,7 +54,7 @@ export function ReviewGroupCard({ group, players, onMain, onArtist, onToggleHidd
     <View style={[styles.card, styles.row, group.hidden && styles.hiddenCard]}>
       <View style={styles.texts}>
         <Text style={[styles.text, group.hidden && styles.hiddenText]} numberOfLines={2}>
-          {group.text}
+          {nbspFr(group.text)}
         </Text>
         {meta}
       </View>

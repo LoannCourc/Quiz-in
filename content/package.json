@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "tsx scripts/buildImport.ts",
+    "check:spacing": "tsx scripts/checkSpacing.ts",
     "music:lookup": "tsx scripts/musicLookup.ts",
     "music:pairs": "tsx scripts/musicPairs.ts",
     "music:verify": "tsx scripts/musicAutoVerify.ts",

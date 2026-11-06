@@ -12,12 +12,14 @@ export const LABEL_MIN_SCALE = 0.7
 // lignes, la police descend plus bas pour que le dernier mot (le code) reste visible.
 export const SINGLE_LINE_MIN_SCALE = 0.5
 const SCALE_STEP = 0.05
+// Espaces où le texte peut passer à la ligne : pas l'espace insécable.
+const BREAKABLE_SPACES = /[^\S\u00A0]+/
 
 // Lignes nécessaires pour ce texte, coupé aux espaces, à cette largeur de caractère (pixels) dans cette largeur.
 function linesNeeded(text: string, charWidth: number, width: number): number {
   let lines = 1
   let used = 0
-  for (const word of text.split(/\s+/).filter(Boolean)) {
+  for (const word of text.split(BREAKABLE_SPACES).filter(Boolean)) {
     const wordWidth = word.length * charWidth
     const withSpace = used === 0 ? wordWidth : used + charWidth + wordWidth
     if (withSpace <= width) {
@@ -91,7 +93,7 @@ export function fittedMeasuredSize(pieces: readonly MeasuredPiece[], space: numb
 // passer à la ligne).
 export function breakablePieces(text: string): { text: string; spaced: boolean }[] {
   return text
-    .split(/\s+/)
+    .split(BREAKABLE_SPACES)
     .filter(Boolean)
     .flatMap((word, wordIndex) => (word.match(/[^-]+-?|-/g) ?? [word]).map((part, partIndex) => ({ text: part, spaced: wordIndex > 0 && partIndex === 0 })))
 }

@@ -10,6 +10,7 @@ import {
   QUIZ_AUDIENCES,
   QUIZ_DESCRIPTION_MAX_LENGTH,
 } from './constants'
+import { nbspFr } from './typography'
 import { isValidQuizId } from './quizCatalog'
 import { extractOf } from './audioPlayback'
 import { questionDurationS } from './gameFlow'
@@ -136,7 +137,7 @@ function catalogDisplayFields(value: Record<string, unknown>): Pick<
   const { description, audience, poster, addedAt, featuredRank, icon, level, genre, decade, levelCounts, featuredTheme, explicitLyrics } = value
   return {
     description:
-      typeof description === 'string' && description.length <= QUIZ_DESCRIPTION_MAX_LENGTH ? description : '',
+      typeof description === 'string' && description.length <= QUIZ_DESCRIPTION_MAX_LENGTH ? nbspFr(description) : '',
     audience: isQuizAudience(audience) ? audience : 'all',
     poster: isPosterPalette(poster) ? poster : 'violet',
     addedAt: isQuizDate(addedAt) ? addedAt : '',
@@ -168,7 +169,7 @@ export function parseQuizSummary(value: unknown): QuizSummary | null {
   if (!isQuizGameType(gameType) || language !== 'fr') return null
   if (!isFiniteNumber(difficulty) || !isFiniteNumber(questionCount) || !isFiniteNumber(estimatedMinutes)) return null
   return {
-    title,
+    title: nbspFr(title),
     theme,
     gameType,
     language,

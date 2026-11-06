@@ -1,5 +1,6 @@
 import type { ValidationDecisions } from '@shared/freeAnswers';
 import type { Question, Session } from '@shared/types';
+import { nbspFr } from '@shared/typography';
 import type { ExpectedAnswer, ReviewGroup } from '@shared/validationReview';
 import { StyleSheet, Text, View } from 'react-native';
 
@@ -48,13 +49,13 @@ export function HostValidation({ session, question, expected, groups, decisions,
       <TransitionSteps active={1} labels={hostValidation.steps} />
       <View style={styles.question}>
         <Text style={styles.subtitle}>{subtitle}</Text>
-        <Text style={styles.questionText}>{question.text}</Text>
+        <Text style={styles.questionText}>{nbspFr(question.text)}</Text>
       </View>
 
       <View style={styles.expected}>
         <Text style={styles.expectedLabel}>{hostValidation.expected}</Text>
-        <Text style={styles.expectedTitle}>{expected.title}</Text>
-        {expected.artist !== undefined && <Text style={styles.expectedArtist}>{expected.artist}</Text>}
+        <Text style={styles.expectedTitle}>{nbspFr(expected.title)}</Text>
+        {expected.artist !== undefined && <Text style={styles.expectedArtist}>{nbspFr(expected.artist)}</Text>}
         {expected.variants.length > 0 && (
           <Text style={styles.variants}>{hostValidation.alsoAccepted(expected.variants.map(capitalized))}</Text>
         )}

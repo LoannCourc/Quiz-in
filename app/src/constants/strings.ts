@@ -1,4 +1,5 @@
 import { drawHintText } from '@shared/drawGame';
+import { withNbspFr } from '@shared/typography';
 import {
   BLUFF_TRAP_POINTS,
   BLUFF_TRUTH_POINTS,
@@ -38,7 +39,7 @@ function seconds(ms: number): string {
   return String(Math.round(ms / 100) / 10).replace('.', ',');
 }
 
-export const strings = {
+export const strings = withNbspFr({
   // Nom de l'app, écrit par le logo (components/ui/Logo.tsx) et lu par les lecteurs d'écran.
   appName: "Quiz'in",
   // Flèche retour en haut à gauche (BackButton), sur tous les écrans qui ont un écran précédent.
@@ -1317,7 +1318,7 @@ export const strings = {
     close: 'Fermer',
     validated: 'Démo : réponses validées (rien n’est écrit dans la base).',
   },
-};
+});
 
 // Nombres à la française : espace fine insécable entre les milliers (1 242).
 function formatNumber(value: number): string {

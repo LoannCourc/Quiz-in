@@ -1,4 +1,5 @@
 import { withHiddenBluffChoices } from '@shared/bluff'
+import { withDisplayTypography } from '@shared/typography'
 import type { PublicSession } from '@shared/types'
 
 import { PlayedQuizNameContext } from '../lib/playedQuizName'
@@ -31,7 +32,7 @@ export function ReceiverScreen({ quizName = null, ...props }: ReceiverScreenProp
 }
 
 function ScreenForStatus({ session: received, roomCode }: ReceiverScreenProps) {
-  const session = withHiddenBluffChoices(received)
+  const session = withDisplayTypography(withHiddenBluffChoices(received))
   switch (session.status) {
     case 'lobby':
       return <LobbyScreen session={session} roomCode={roomCode} />
