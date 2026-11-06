@@ -738,3 +738,17 @@ Badges uniques :
 **Liens.** Android : `market://details?id=com.herocorp.quizin`, puis `storeUrl` en secours ; iOS : `storeUrl`. Si aucun ne s'ouvre : « Ouvre le Play Store et cherche Quiz'in. » (ou l'App Store), jamais d'impasse.
 
 **Données.** Aucune donnée personnelle collectée : seule la date et le nombre des rappels restent sur le téléphone (Data safety et politique de confidentialité inchangées).
+
+## 22. Tutoriel d'accueil (app)
+
+**Principe.** À la première ouverture de l'app, cinq écrans courts et animés montrent comment lancer une partie : choisir le jeu, choisir son quiz, configurer son quiz, afficher sur la TV, faire rejoindre les autres. On peut passer à tout moment. Jamais sur le site des joueurs.
+
+**Quand.** Après l'écran de démarrage, à la place de l'accueil, si la version enregistrée sur le téléphone est absente ou inférieure à `ONBOARDING_VERSION` (`shared/onboarding.ts`). Enregistrée à la fin (« C'est parti ! ») ou par « Passer » ; app fermée au milieu : le tutoriel revient. Monter cette version le réaffiche à tout le monde.
+
+**Utilisateurs d'avant le tutoriel.** Sans indicateur, mais avec des badges, des quiz ou questions joués ou une partie gardée sur le téléphone : considérés comme ayant vu la version 1, indicateur écrit une fois. Une installation sans aucune partie voit le tutoriel.
+
+**Revoir.** « Revoir le tutoriel » dans « À propos et crédits », sans changer l'indicateur.
+
+**Contenu.** Répliques figées des écrans, données fictives : aucun réglage réel changé, aucune donnée de partie, aucun appel réseau, ni Cast ni Firebase pendant le tutoriel (il se suit hors ligne). « Réduire les animations » : tout est statique. Indicateur illisible ou impossible à écrire : l'accès à l'app n'est jamais bloqué.
+
+**Données.** Seule la version vue reste sur le téléphone ; aucune statistique.

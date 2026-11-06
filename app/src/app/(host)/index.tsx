@@ -3,7 +3,7 @@ import { PRIVACY_URL } from '@shared/constants';
 import { HOME_COMPACT_BELOW_HEIGHT, homeBlockGap, homeTileDensity, type HomeTileDensity } from '@shared/homeLayout';
 import { isValidRoomCode } from '@shared/roomCode';
 import { Link, Redirect, router, useLocalSearchParams, type Href } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import { Linking, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 
 import { BADGES_HOME_BUTTON_SIZE, BadgesHomeButton } from '@/components/badges/BadgesHomeButton';
@@ -15,7 +15,7 @@ import { UpdateRequiredScreen } from '@/components/update/UpdateRequiredScreen';
 import { UpdateSheet } from '@/components/update/UpdateSheet';
 import { BigButton } from '@/components/ui/BigButton';
 import { BottomSheet } from '@/components/ui/BottomSheet';
-import { Screen } from '@/components/ui/Screen';
+import { Screen, ScreenBackground } from '@/components/ui/Screen';
 import { textStyles } from '@/components/ui/textStyles';
 import { AppColors } from '@/constants/appTheme';
 import { strings, type GameType } from '@/constants/strings';
@@ -25,11 +25,23 @@ import { useBlindTestEnabled } from '@/hooks/useBlindTestEnabled';
 import { useDrawEnabled } from '@/hooks/useDrawEnabled';
 import { useKeyboardInset } from '@/hooks/useKeyboardInset';
 import { useResumableGame } from '@/hooks/useResumableGame';
+import { getOnboardingStatus, resolveOnboarding, subscribeOnboarding } from '@/lib/onboardingStore';
 import { isPublishedWeb } from '@/lib/platform';
 
 // Accueil de l'hôte (choix du jeu). Sur le site des joueurs (web publié), redirige vers la saisie du code.
 export default function HomeRoute() {
-  return isPublishedWeb ? <Redirect href="/join" /> : <HomeScreen />;
+  return isPublishedWeb ? <Redirect href="/join" /> : <FirstOpenGate />;
+}
+
+// Première ouverture (spec 22) : le tutoriel à la place de l'accueil, qui n'est pas monté (aucune lecture Firebase).
+// Le temps de lire l'indicateur, le fond seul, sous la page de démarrage.
+function FirstOpenGate() {
+  const status = useSyncExternalStore(subscribeOnboarding, getOnboardingStatus, getOnboardingStatus);
+  useEffect(() => {
+    void resolveOnboarding();
+  }, []);
+  if (status === 'unknown') return <ScreenBackground />;
+  return status === 'show' ? <Redirect href="/onboarding" /> : <HomeScreen />;
 }
 
 // room : Changer de jeu, le jeu choisi remplacera celui de cette partie (pas de nouveau salon).

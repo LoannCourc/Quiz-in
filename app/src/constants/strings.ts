@@ -42,6 +42,13 @@ function seconds(ms: number): string {
 export const strings = withNbspFr({
   // Nom de l'app, écrit par le logo (components/ui/Logo.tsx) et lu par les lecteurs d'écran.
   appName: "Quiz'in",
+  // Tutoriel d'accueil (spec 22).
+  onboarding: {
+    provisionalTitle: 'Tutoriel (écran provisoire)',
+    skip: 'Passer',
+    skipLabel: 'Passer le tutoriel',
+    finish: 'C’est parti !',
+  },
   // Flèche retour en haut à gauche (BackButton), sur tous les écrans qui ont un écran précédent.
   back: 'Retour',
   join: {
