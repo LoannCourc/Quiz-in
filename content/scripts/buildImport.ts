@@ -44,7 +44,7 @@ import type {
 import { bluffQuestionErrors, bluffQuestionWarnings, toBluffQuestion } from './bluffContent'
 import { frozenHash } from './frozenHash.mjs'
 import { GAME_TYPE_DIRS, listQuizFiles } from './quizFiles.mjs'
-import { displayedFonts, displayedTexts, fontCodepoints, missingGlyphs } from './fontCoverage'
+import { displayedFonts, displayedTexts, missingGlyphs } from './fontCoverage'
 import { allowsExplicit, contentDir, readMusicCheck, sameQuery, type SourceMusic } from './musicCheck'
 
 // Question du fichier source : un blind test donne l'artiste et le titre, pas l'identifiant du morceau.
@@ -508,11 +508,7 @@ function frozenErrors(): string[] {
 // Caractères du contenu affiché absents d'une police de l'écran (TV, site des joueurs, appli) : ils
 // s'afficheraient dans une police de secours (« Ernő » sur la TV). Polices lues dans receiver/ et app/.
 function fontErrors(): string[] {
-  const fonts = displayedFonts().map((font) => {
-    const codepoints = new Set<number>()
-    for (const file of font.files) for (const code of fontCodepoints(file)) codepoints.add(code)
-    return { label: font.label, codepoints, isMissing: font.files.length === 0 }
-  })
+  const fonts = displayedFonts()
   const missingFonts = fonts.filter((font) => font.isMissing).map((font) => font.label)
   if (missingFonts.length > 0) {
     return [`polices introuvables (npm install dans receiver/ et app/) : ${missingFonts.join(', ')}`]

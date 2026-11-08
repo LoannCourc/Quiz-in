@@ -7,6 +7,19 @@
 @import '@fontsource/nunito/800.css';
 @import '@fontsource/nunito/900.css';
 
+/* Bowlby One complète (receiver/public/fonts, licence OFL) pour les caractères absents du sous-ensemble latin de
+   fontsource, dont « Ÿ » (« QUEENSRŸCHE » en majuscules) : sans elle, ils s'affichaient en Nunito, plus maigre.
+   Plage limitée à ces caractères, sans chevauchement avec le sous-ensemble latin : le fichier n'est téléchargé que
+   si l'un d'eux s'affiche. Calculée d'après les deux fichiers ; contrôlée par content/scripts/fontCoverage.ts. */
+@font-face {
+  font-family: 'Bowlby One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('/fonts/bowlby-one-400-full.ttf') format('truetype');
+  unicode-range: U+0141-0142,U+0160-0161,U+0178,U+017D-017E,U+0192,U+0200-021B,U+02C7,U+02D8-02D9,U+02DB,U+02DD,U+030F,U+0311,U+0326,U+03A9,U+03C0,U+2074,U+2202,U+2206,U+220F,U+2211,U+221A,U+221E,U+222B,U+2248,U+2260,U+2264-2265,U+25CA,U+272E-272F,U+278A-2793,U+FB01-FB02;
+}
+
 :root {
   /* Palette */
   --ink: #1b0a45;

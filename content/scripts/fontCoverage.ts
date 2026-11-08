@@ -129,10 +129,13 @@ export function fontCodepoints(file: string): Set<number> {
   return cmapCodepoints(sfntCmap(data))
 }
 
-// Une police telle qu'un écran l'affiche : l'union de ses fichiers (sous-ensembles latin, latin-ext… de la TV).
+// Une police telle qu'un écran l'affiche : les caractères qu'elle dessine vraiment. uppercased : l'écran met
+// parfois ce texte en majuscules (TV : bonne réponse en saisie libre), la majuscule de chaque caractère compte aussi.
 export interface DisplayedFont {
   label: string
-  files: string[]
+  codepoints: Set<number>
+  isMissing: boolean
+  uppercased?: boolean
 }
 
 const repoDir = join(contentDir, '..')
@@ -141,23 +144,103 @@ function filesIn(dir: string, pattern: RegExp): string[] {
   return existsSync(dir) ? readdirSync(dir).filter((name) => pattern.test(name)).map((name) => join(dir, name)) : []
 }
 
-// Polices des trois affichages : TV (@fontsource, par sous-ensembles), site des joueurs (woff2 servis par le
-// site), appli (TTF de @expo-google-fonts). Un dossier absent (dépendances non installées) est signalé.
+// Plage « unicode-range » d'une déclaration @font-face : U+0041, U+0100-017F (pas de jokers dans nos polices).
+export type CodeRange = [number, number]
+
+export function parseUnicodeRange(value: string): CodeRange[] {
+  return value.split(',').map((part) => {
+    const match = /^\s*U\+([0-9A-F]+)(?:-([0-9A-F]+))?\s*$/i.exec(part)
+    if (!match) throw new Error(`unicode-range illisible : « ${part} »`)
+    const first = parseInt(match[1], 16)
+    return [first, match[2] ? parseInt(match[2], 16) : first]
+  })
+}
+
+// Déclaration @font-face lue dans une feuille de style : famille, graisse, fichier (src, résolu par resolveUrl),
+// plage (toute la table Unicode si absente).
+export interface FontFace {
+  family: string
+  weight: number
+  file: string
+  ranges: CodeRange[]
+}
+
+function descriptor(body: string, name: string): string | undefined {
+  return new RegExp(`${name}\\s*:\\s*([^;]+);`).exec(body)?.[1].trim()
+}
+
+export function parseFontFaces(css: string, resolveUrl: (url: string) => string): FontFace[] {
+  const faces: FontFace[] = []
+  for (const [, body] of css.matchAll(/@font-face\s*\{([^}]*)\}/g)) {
+    const family = descriptor(body, 'font-family')?.replace(/['"]/g, '')
+    const url = /url\(\s*['"]?([^'")]+)['"]?\s*\)/.exec(body)?.[1]
+    if (!family || !url) throw new Error(`@font-face incomplète : ${body.trim()}`)
+    const range = descriptor(body, 'unicode-range')
+    faces.push({ family, weight: Number(descriptor(body, 'font-weight') ?? 400), file: resolveUrl(url), ranges: range ? parseUnicodeRange(range) : [[0, 0x10ffff]] })
+  }
+  return faces
+}
+
+const inRanges = (code: number, ranges: CodeRange[]) => ranges.some(([first, last]) => code >= first && code <= last)
+
+// Caractères dessinés par une famille dans une graisse, comme le navigateur les choisit : pour chaque caractère, la
+// dernière déclaration dont la plage le contient (CSS Fonts 4, « unicode-range » : les déclarations sont essayées de
+// la dernière à la première), et seulement si son fichier a le glyphe. Un caractère dans la plage d'un fichier qui
+// ne l'a pas n'est pas dessiné par cette police, même si un autre fichier l'a.
+export function faceCodepoints(faces: FontFace[], readCodepoints: (file: string) => Set<number>): Set<number> {
+  const covered = new Set<number>()
+  faces.forEach((face, index) => {
+    const later = faces.slice(index + 1)
+    for (const code of readCodepoints(face.file)) {
+      if (inRanges(code, face.ranges) && !later.some((other) => inRanges(code, other.ranges))) covered.add(code)
+    }
+  })
+  return covered
+}
+
+// Polices de la TV : déclarations de fontsource importées par receiver/src/theme.css, puis celles de theme.css
+// lui-même (Bowlby One complète, receiver/public/fonts), dans l'ordre de la feuille de style.
+export function tvFontFaces(): FontFace[] {
+  const receiver = join(repoDir, 'receiver')
+  const theme = readFileSync(join(receiver, 'src/theme.css'), 'utf8')
+  const imported = [...theme.matchAll(/@import\s+'(@fontsource\/[^']+)'/g)].flatMap(([, module]) => {
+    const cssFile = join(receiver, 'node_modules', module)
+    if (!existsSync(cssFile)) return []
+    return parseFontFaces(readFileSync(cssFile, 'utf8'), (url) => join(cssFile, '..', url))
+  })
+  return [...imported, ...parseFontFaces(theme, (url) => join(receiver, 'public', url))]
+}
+
+function unionOf(files: string[]): Set<number> {
+  const codepoints = new Set<number>()
+  for (const file of files) for (const code of fontCodepoints(file)) codepoints.add(code)
+  return codepoints
+}
+
+function fileFont(label: string, files: string[]): DisplayedFont {
+  return { label, codepoints: unionOf(files), isMissing: files.length === 0 }
+}
+
+// Polices des trois affichages : TV (déclarations @font-face réelles, par plage), site des joueurs (woff2 servis
+// par le site), appli (TTF de @expo-google-fonts). Une police introuvable (dépendances non installées) est signalée.
 export function displayedFonts(): DisplayedFont[] {
-  const fontsource = join(repoDir, 'receiver/node_modules/@fontsource')
   const google = join(repoDir, 'app/node_modules/@expo-google-fonts')
   const site = join(repoDir, 'app/public/fonts')
-  const fonts: DisplayedFont[] = [
-    { label: 'TV · Bowlby One', files: filesIn(join(fontsource, 'bowlby-one/files'), /-400-normal\.woff2$/) },
-    ...[700, 800, 900].map((weight) => ({ label: `TV · Nunito ${weight}`, files: filesIn(join(fontsource, 'nunito/files'), new RegExp(`-${weight}-normal\\.woff2$`)) })),
-    { label: 'Site des joueurs · Bowlby One', files: filesIn(site, /^bowlby-one-400\.woff2$/) },
-    ...[700, 800, 900].map((weight) => ({ label: `Site des joueurs · Nunito ${weight}`, files: filesIn(site, new RegExp(`^nunito-${weight}\\.woff2$`)) })),
-    { label: 'Appli · Bowlby One', files: filesIn(join(google, 'bowlby-one/400Regular'), /\.ttf$/) },
-    { label: 'Appli · Nunito 700', files: filesIn(join(google, 'nunito/700Bold'), /\.ttf$/) },
-    { label: 'Appli · Nunito 800', files: filesIn(join(google, 'nunito/800ExtraBold'), /\.ttf$/) },
-    { label: 'Appli · Nunito 900', files: filesIn(join(google, 'nunito/900Black'), /\.ttf$/) },
+  const tvFaces = tvFontFaces()
+  const tvFont = (label: string, family: string, weight: number): DisplayedFont => {
+    const faces = tvFaces.filter((face) => face.family === family && face.weight === weight && existsSync(face.file))
+    return { label, codepoints: faceCodepoints(faces, fontCodepoints), isMissing: faces.length === 0, uppercased: true }
+  }
+  return [
+    tvFont('TV · Bowlby One', 'Bowlby One', 400),
+    ...[700, 800, 900].map((weight) => tvFont(`TV · Nunito ${weight}`, 'Nunito', weight)),
+    fileFont('Site des joueurs · Bowlby One', filesIn(site, /^bowlby-one-400\.woff2$/)),
+    ...[700, 800, 900].map((weight) => fileFont(`Site des joueurs · Nunito ${weight}`, filesIn(site, new RegExp(`^nunito-${weight}\\.woff2$`)))),
+    fileFont('Appli · Bowlby One', filesIn(join(google, 'bowlby-one/400Regular'), /\.ttf$/)),
+    fileFont('Appli · Nunito 700', filesIn(join(google, 'nunito/700Bold'), /\.ttf$/)),
+    fileFont('Appli · Nunito 800', filesIn(join(google, 'nunito/800ExtraBold'), /\.ttf$/)),
+    fileFont('Appli · Nunito 900', filesIn(join(google, 'nunito/900Black'), /\.ttf$/)),
   ]
-  return fonts
 }
 
 // Caractère à ne pas vérifier : blancs (espace, retour à la ligne, espace insécable), jamais dessinés.
@@ -170,16 +253,22 @@ export interface MissingGlyph {
   fonts: string[]
 }
 
+// Caractères à dessiner pour un texte : les siens, plus leurs majuscules si l'écran le met en majuscules (« ÿ » donne
+// « Ÿ », « ß » donne « SS »).
+function charsToDraw(text: string, uppercased: boolean): Set<string> {
+  return new Set([...text, ...(uppercased ? text.toUpperCase() : '')].filter((char) => !isBlank(char)))
+}
+
 // Pour chaque caractère du texte absent d'au moins une police : les polices qui ne l'ont pas.
-export function missingGlyphs(text: string, fonts: { label: string; codepoints: Set<number> }[]): MissingGlyph[] {
-  const missing: MissingGlyph[] = []
-  for (const char of new Set(text)) {
-    if (isBlank(char)) continue
-    const code = char.codePointAt(0)!
-    const lacking = fonts.filter((font) => !font.codepoints.has(code)).map((font) => font.label)
-    if (lacking.length > 0) missing.push({ char, fonts: lacking })
+export function missingGlyphs(text: string, fonts: { label: string; codepoints: Set<number>; uppercased?: boolean }[]): MissingGlyph[] {
+  const lackingByChar = new Map<string, string[]>()
+  for (const font of fonts) {
+    for (const char of charsToDraw(text, font.uppercased ?? false)) {
+      if (font.codepoints.has(char.codePointAt(0)!)) continue
+      lackingByChar.set(char, [...(lackingByChar.get(char) ?? []), font.label])
+    }
   }
-  return missing
+  return [...lackingByChar].map(([char, lacking]) => ({ char, fonts: lacking }))
 }
 
 // Champs d'un quiz affichés à l'écran (TV, téléphones) : titre, thème, description, énoncé, propositions,
