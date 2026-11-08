@@ -19,6 +19,7 @@
         "Elle change d'État américain chaque année.",
         "Elle est construite sur un ancien porte-avions."
       ],
+      "example": "On ne peut y entrer que par bateau, une fois par jour.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "Ses habitants votent à la fois en France et en Espagne.",
         "Elle appartient à Andorre depuis un pari perdu."
       ],
+      "example": "C'est une ville française entièrement entourée par l'Espagne.",
       "difficulty": 2
     },
     {
@@ -46,6 +48,7 @@
         "Dans un port chilien prêté une semaine par an.",
         "En mer, sur des navires loués à l'Argentine."
       ],
+      "example": "Sur la lagune Colorada, à plus de 4 000 mètres d'altitude.",
       "difficulty": 2
     },
     {
@@ -58,6 +61,7 @@
         "Son périmètre, plus long que l'équateur lunaire.",
         "Son plus haut sommet, plus haut que les montagnes lunaires."
       ],
+      "example": "Son désert central : environ 4 000 km de long, contre 3 474 km pour la Lune.",
       "difficulty": 3
     },
     {
@@ -70,6 +74,7 @@
         "Elle a deux drapeaux, un pour le jour et un pour la nuit.",
         "Elle est dirigée par un conseil de dix enfants."
       ],
+      "example": "Elle n'a pas d'aéroport : le gouvernement siège sur un bateau.",
       "difficulty": 2
     },
     {
@@ -82,6 +87,7 @@
         "Leur capitale est la ville la plus haute du pays.",
         "Ils interdisent les voitures le dimanche."
       ],
+      "example": "Ils n'ont jamais eu d'armée : leurs frontières sont gardées par leurs voisins.",
       "difficulty": 3
     },
     {
@@ -97,6 +103,7 @@
         "Un quart, presque tous gelés toute l'année.",
         "Un tiers, partagé avec les États-Unis."
       ],
+      "example": "Environ 35 % : presque la moitié de ceux d'Amérique du Nord.",
       "difficulty": 2
     },
     {
@@ -109,6 +116,7 @@
         "Une source chaude pousse l'eau vers le haut.",
         "Le fond n'est qu'à un mètre de profondeur partout."
       ],
+      "example": "Son eau est mélangée à une huile naturelle, plus légère que l'eau douce.",
       "difficulty": 1
     },
     {
@@ -124,6 +132,7 @@
         "24, un pour chaque heure.",
         "Un seul : tout le pays vit à l'heure de Moscou."
       ],
+      "example": "9, de Saint-Pétersbourg à Vladivostok.",
       "difficulty": 2
     },
     {
@@ -136,6 +145,7 @@
         "Un anneau autour d'un immense lac central.",
         "Un triangle dont chaque côté touche un océan."
       ],
+      "example": "Une presqu'île d'environ 1 500 km de long, entourée de volcans.",
       "difficulty": 1
     }
   ]

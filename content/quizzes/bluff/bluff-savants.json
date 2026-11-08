@@ -19,6 +19,7 @@
         "Il a bu de l'eau de mer pendant une semaine pour en étudier les effets.",
         "Il a plongé dans la Tamise gelée pour en mesurer la température."
       ],
+      "example": "Il a enterré des fruits dans de la glace en plein hiver, puis en a mangé un.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "Il a voulu prouver qu'on pouvait dormir dans une maison de glace.",
         "Il a mangé des champignons qu'il croyait reconnaître."
       ],
+      "example": "La reine lui imposait de lire ses poèmes à voix haute dans un cloître.",
       "difficulty": 2
     },
     {
@@ -43,6 +45,7 @@
         "Il avait parié de ne plus manger avant d'avoir résolu un théorème.",
         "Il n'acceptait que des aliments de forme parfaitement ronde."
       ],
+      "example": "Il a cessé de s'alimenter pour tester une théorie sur le temps.",
       "difficulty": 2
     },
     {
@@ -55,6 +58,7 @@
         "Il est tombé dans un escalier de la Sorbonne avec un microscope.",
         "Il a été écrasé par une armoire de son laboratoire."
       ],
+      "example": "Il a été renversé par une voiture à moteur, rue de Rivoli.",
       "difficulty": 2
     },
     {
@@ -67,6 +71,7 @@
         "Il a été asphyxié en essayant son moteur dans un garage fermé.",
         "Il a perdu toute sa fortune en pariant contre le pétrole."
       ],
+      "example": "Il s'est jeté d'un pont à Paris après avoir fait faillite.",
       "difficulty": 2
     },
     {
@@ -79,6 +84,7 @@
         "Renversé par une diligence en résolvant une équation dans la rue.",
         "Empoisonné par un rival jaloux de ses découvertes."
       ],
+      "example": "Dans un duel à l'épée, la veille de son entrée à l'École normale.",
       "difficulty": 2
     },
     {
@@ -91,6 +97,7 @@
         "Il a été capturé par des pirates qui voulaient sa lunette.",
         "Un tremblement de terre a détruit son observatoire en pleine mesure."
       ],
+      "example": "Il a calculé la distance Terre-Lune depuis la côte, puis est mort de froid.",
       "difficulty": 3
     },
     {
@@ -103,6 +110,7 @@
         "Le chiffre 7, et les escargots qu'il élevait dans son laboratoire.",
         "Les carrés parfaits, et les tortues de mer."
       ],
+      "example": "Les nombres pairs, et les chats : il en laissait un dormir sur son bureau.",
       "difficulty": 2
     },
     {
@@ -115,6 +123,7 @@
         "Du mercure et de l'huile de foie de morue.",
         "De la poudre d'or et de l'extrait de gingembre."
       ],
+      "example": "De l'uranium, dilué dans du jus de fruit et vendu en flacons.",
       "difficulty": 2
     },
     {
@@ -127,6 +136,7 @@
         "Un automate qui servait le vin pendant les banquets.",
         "Un orgue à vapeur offert à un roi d'Égypte."
       ],
+      "example": "Un coffre de bronze qui contenait les plans du phare d'Alexandrie.",
       "difficulty": 2
     }
   ]

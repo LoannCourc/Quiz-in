@@ -99,6 +99,9 @@ export const strings = withNbspFr({
   // Bluff (maquettes B4 et B5) : écriture des fausses réponses, vote, révélation.
   bluff: {
     writeHint: 'Inventez une fausse réponse sur votre téléphone !',
+    // Bandeau sous la consigne (maquette A) : un exemple de fausse réponse, entre guillemets français.
+    exampleLabel: 'EXEMPLE',
+    example: (text: string) => `« ${text} »`,
     voteHint: 'Votez pour la vraie réponse !',
     writtenCount: (count: number, total: number) => `${count}/${total} ont écrit`,
     // Vote sans minuteur : « 7/12 » en gros, « ont voté » dessous, à la place de l'anneau du chrono.

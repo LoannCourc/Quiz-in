@@ -92,6 +92,7 @@
 }
 
 .tv-light .answer-pill.is-correct,
+.tv-light .bluff-example,
 .tv-light .answer-gauge,
 .tv-light .interim-leader,
 .tv-light .interim-bar,
@@ -106,6 +107,7 @@
   }
 
   .answer-pill.is-correct,
+  .bluff-example,
   .answer-gauge,
   .interim-leader,
   .interim-bar,

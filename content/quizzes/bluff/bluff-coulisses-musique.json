@@ -22,6 +22,7 @@
         "« Sad Sunday », un dimanche triste.",
         "« Blue Morning », un matin bleu."
       ],
+      "example": "« Morning Toast », c'est-à-dire « toast du matin ».",
       "difficulty": 2
     },
     {
@@ -34,6 +35,7 @@
         "Le public chante pendant que l'orchestre se tait.",
         "Chaque musicien joue un morceau différent en même temps."
       ],
+      "example": "Le pianiste joue une seule note, répétée pendant 4 minutes 33.",
       "difficulty": 2
     },
     {
@@ -48,6 +50,7 @@
         "Un an, jour pour jour.",
         "Aussi longtemps que vivra l'organiste."
       ],
+      "example": "152 ans : la dernière note est prévue pour l'an 2153.",
       "difficulty": 2
     },
     {
@@ -60,6 +63,7 @@
         "Il réparait des radios dans une boutique.",
         "Il était guide dans un musée de Londres."
       ],
+      "example": "Il conduisait un bus à impériale sur la ligne 73.",
       "difficulty": 2
     },
     {
@@ -72,6 +76,7 @@
         "Un monastère dont les moines s'appelaient « abba ».",
         "Un groupe de jazz norvégien plus ancien."
       ],
+      "example": "Un chanteur d'opéra de Göteborg, qui avait déposé le nom en 1969.",
       "difficulty": 2
     },
     {
@@ -84,6 +89,7 @@
         "Il en a joué avec les pieds pendant tout un morceau.",
         "Il l'a accordée sur scène pendant vingt minutes."
       ],
+      "example": "Il l'a plongée dans un seau d'eau, puis l'a jouée trempée.",
       "difficulty": 2
     },
     {
@@ -96,6 +102,7 @@
         "Sa mélodie appartenait à une marque de gâteaux.",
         "Il fallait payer chaque bougie montrée à l'écran."
       ],
+      "example": "Une chaîne de télé détenait le monopole de la mélodie jusqu'en 1998.",
       "difficulty": 2
     },
     {
@@ -108,6 +115,7 @@
         "Les partitions complètes de Mozart gravées sur métal.",
         "Un haut-parleur qui diffuse des chansons dans l'espace."
       ],
+      "example": "Une capsule de graines et un carnet de poèmes de Victor Hugo.",
       "difficulty": 1
     },
     {
@@ -120,6 +128,7 @@
         "D'un groupe de jazz allemand des années 1920.",
         "Du surnom du batteur, à cause de son poids."
       ],
+      "example": "Du nom d'un ballon publicitaire, vu par le guitariste au-dessus de Londres.",
       "difficulty": 2
     },
     {
@@ -134,6 +143,7 @@
         "« Happy Birthday », à la flûte.",
         "« Twinkle, Twinkle, Little Star », au xylophone."
       ],
+      "example": "« Auld Lang Syne », à l'accordéon, par l'équipage d'Apollo 7.",
       "difficulty": 2
     }
   ]

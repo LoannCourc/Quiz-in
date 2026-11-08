@@ -19,6 +19,7 @@
         "En se coinçant la main dans le couvercle de son clavecin.",
         "Écrasé par un décor de théâtre qui s'est décroché."
       ],
+      "example": "En tombant d'un escabeau, en accrochant une partition au plafond de l'Opéra.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "Il a avalé une lentille de verre en mangeant sa soupe.",
         "Il est tombé de sa tour d'observation en suivant une comète."
       ],
+      "example": "Piqué par un insecte venimeux, pendant une nuit d'observation sur l'île de Ven.",
       "difficulty": 2
     },
     {
@@ -43,6 +45,7 @@
         "Il aurait voulu arrêter à mains nues un cheval emballé.",
         "Il aurait porté un bœuf sur ses épaules pour gagner un pari."
       ],
+      "example": "Il aurait tiré à bout de bras une locomotive hors des rails.",
       "difficulty": 2
     },
     {
@@ -55,6 +58,7 @@
         "Ses propres partitions, si lourdes qu'elles ont fait céder l'étagère.",
         "Un dictionnaire de musique lancé par un élève furieux."
       ],
+      "example": "Son piano à pédalier, qui lui serait tombé dessus en se refermant.",
       "difficulty": 3
     },
     {
@@ -67,6 +71,7 @@
         "Une chute de son balcon en saluant ses admirateurs.",
         "Un plongeon dans une mer glacée après un spectacle."
       ],
+      "example": "Son long voile, pris dans l'hélice d'un hydravion sur la plage de Nice.",
       "difficulty": 1
     },
     {
@@ -79,6 +84,7 @@
         "Une pastille pour la gorge, avant une lecture publique.",
         "Un morceau de crayon qu'il mâchonnait en écrivant."
       ],
+      "example": "Une dent de sa prothèse, qui s'est détachée pendant qu'il riait.",
       "difficulty": 2
     },
     {
@@ -91,6 +97,7 @@
         "Un tonneau a dévalé la colline et lui a écrasé le pied.",
         "Il s'est coupé avec un tesson en débouchant une bouteille."
       ],
+      "example": "Il a reçu un coup de sabot de cheval en visitant la distillerie.",
       "difficulty": 2
     },
     {
@@ -103,6 +110,7 @@
         "Il est tombé dans le puits de la ville en comptant les impôts.",
         "Il s'est étranglé avec la chaîne de sa médaille de maire."
       ],
+      "example": "Il s'est étouffé en mâchant la mèche d'une chandelle, pendant le conseil.",
       "difficulty": 2
     },
     {
@@ -115,6 +123,7 @@
         "Écrasé par la porte d'un réfrigérateur de sa conception.",
         "Asphyxié dans le garage où il essayait un nouveau carburant."
       ],
+      "example": "Noyé dans la baignoire à ressorts qu'il venait d'installer.",
       "difficulty": 3
     },
     {
@@ -127,6 +136,7 @@
         "Il a été renversé par un employé pendant une démonstration.",
         "Il a dévalé l'escalier de son siège social en Segway."
       ],
+      "example": "Il s'est noyé dans un étang en testant un Segway amphibie.",
       "difficulty": 2
     }
   ]

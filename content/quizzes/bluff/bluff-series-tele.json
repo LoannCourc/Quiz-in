@@ -22,6 +22,7 @@
         "« Woohoo », son cri de joie.",
         "« Mmm donuts », écrit en un seul mot."
       ],
+      "example": "« Cowabunga », le cri de Bart, écrit avec un point d'exclamation.",
       "difficulty": 2
     },
     {
@@ -37,6 +38,7 @@
         "Un téléphone portable dans la main d'un garde.",
         "Une paire de baskets aux pieds d'un soldat."
       ],
+      "example": "Une bouteille d'eau en plastique, posée sur la table de Jon Snow.",
       "difficulty": 1
     },
     {
@@ -51,6 +53,7 @@
         "À Miami, trop humide pour les décors du désert.",
         "À Phoenix, la ville natale du créateur."
       ],
+      "example": "À Denver, dans le Colorado : les studios y coûtaient moins cher.",
       "difficulty": 3
     },
     {
@@ -63,6 +66,7 @@
         "Les fans l'avaient réclamé lors d'un vote.",
         "Pour remplacer un épisode annulé pendant une grève."
       ],
+      "example": "L'actrice avait demandé que son personnage soit enceinte pour son contrat.",
       "difficulty": 2
     },
     {
@@ -75,6 +79,7 @@
         "En hommage aux taxis new-yorkais.",
         "La série devait d'abord être sponsorisée par une moutarde."
       ],
+      "example": "Pour s'accorder au jaune du logo de la chaîne qui les diffusait.",
       "difficulty": 2
     },
     {
@@ -87,6 +92,7 @@
         "Les soldats refusaient d'y vivre à cause du mal de mer.",
         "Ses canons avaient été tournés par erreur vers la terre."
       ],
+      "example": "La mer le recouvrait à chaque marée haute, rendant le tir impossible.",
       "difficulty": 2
     },
     {
@@ -99,6 +105,7 @@
         "Il ne savait pas conduire : sa voiture était tirée.",
         "Il était gaucher mais jouait toujours de la main droite."
       ],
+      "example": "Il avait une jambe plus courte, et marchait en boitant dans chaque scène.",
       "difficulty": 2
     },
     {
@@ -111,6 +118,7 @@
         "D'un tour de magie que l'acteur faisait à ses enfants.",
         "D'un salut militaire d'une armée de l'Antiquité."
       ],
+      "example": "D'un geste de salut entre pilotes de l'armée de l'air américaine.",
       "difficulty": 2
     },
     {
@@ -123,6 +131,7 @@
         "Plus long épisode de série : 9 heures d'affilée.",
         "Plus de spectateurs pour une série en noir et blanc."
       ],
+      "example": "Série la plus récompensée de la télévision britannique, avec 98 trophées.",
       "difficulty": 2
     },
     {
@@ -137,6 +146,7 @@
         "1 minute, comme une publicité.",
         "26 minutes, sans aucune coupure."
       ],
+      "example": "6 minutes, diffusées juste avant le journal télévisé de 20 heures.",
       "difficulty": 2
     }
   ]

@@ -19,6 +19,7 @@
         "Sa peau absorbe les rayons du soleil.",
         "Ses graines dégagent un gaz radioactif."
       ],
+      "example": "Elle est cultivée sous des lampes à rayons ultraviolets en serre.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "Une nuit : le Soleil ne s'y lève que tous les cinq ans.",
         "Une éclipse, qui dure plusieurs mois."
       ],
+      "example": "Un hiver : il dure 400 jours, soit presque deux années.",
       "difficulty": 3
     },
     {
@@ -43,6 +45,7 @@
         "Il a des dents sur chaque ventouse.",
         "Il voit dans le noir grâce à ses ventouses."
       ],
+      "example": "Il a deux cœurs et du sang rose, riche en fer.",
       "difficulty": 1
     },
     {
@@ -55,6 +58,7 @@
         "Autant qu'un éléphant, 5 tonnes.",
         "Presque rien : c'est surtout du vide."
       ],
+      "example": "Environ une tonne, comme une voiture compacte.",
       "difficulty": 2
     },
     {
@@ -67,6 +71,7 @@
         "Elle siffle : le vent chante dans ses rivets chauds.",
         "Elle rapetisse : sa peinture se rétracte."
       ],
+      "example": "Elle devient rouge sombre : le métal change de couleur sous la chaleur.",
       "difficulty": 1
     },
     {
@@ -81,6 +86,7 @@
         "Oui, mais seulement la nuit, grâce à ses lampes.",
         "Seulement depuis la Lune, par temps clair."
       ],
+      "example": "Oui, mais seulement au lever du soleil, quand l'ombre la révèle.",
       "difficulty": 1
     },
     {
@@ -93,6 +99,7 @@
         "Environ 1 000 °C, comme de la lave.",
         "Moins de 0 °C : c'est un phénomène froid."
       ],
+      "example": "Environ 3 000 °C, comme la flamme d'un chalumeau.",
       "difficulty": 2
     },
     {
@@ -105,6 +112,7 @@
         "En goûtant un fromage moisi au laboratoire.",
         "En cherchant un remède pour son chien malade."
       ],
+      "example": "En étudiant les microbes d'une plaie de soldat, durant la Première Guerre mondiale.",
       "difficulty": 2
     },
     {
@@ -117,6 +125,7 @@
         "D'une étiquette de médicament qui ne collait pas.",
         "D'un pansement raté inventé par un dentiste."
       ],
+      "example": "D'un ruban adhésif raté, utilisé par un employé pour étiqueter ses dossiers.",
       "difficulty": 2
     },
     {
@@ -129,6 +138,7 @@
         "Un pilote réchauffait son repas sur le moteur de son avion.",
         "Un médecin chauffait du lait avec une machine à rayons X."
       ],
+      "example": "Un technicien a vu un œuf cuire dans sa poche, près d'une antenne.",
       "difficulty": 2
     }
   ]

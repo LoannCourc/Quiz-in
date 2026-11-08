@@ -21,7 +21,7 @@ function isShortText(value: unknown): value is string {
 // Ce que les joueurs verront parmi les choix du vote : vraie réponse et leurres courts, sans mot interdit.
 export function bluffQuestionErrors(question: BluffQuestion): string[] {
   const errors: string[] = []
-  const { id, text, answer, acceptedAnswers, decoys, difficulty, explanation, timeLimit } = question
+  const { id, text, answer, acceptedAnswers, decoys, difficulty, explanation, timeLimit, example } = question
   if (!id) errors.push('id manquant')
   if (!text || text.length > QUESTION_TEXT_MAX_LENGTH) errors.push(`énoncé vide ou > ${QUESTION_TEXT_MAX_LENGTH} caractères`)
   if (!isShortText(answer)) errors.push(`answer vide ou > ${BLUFF_MAX_LENGTH} caractères`)
@@ -33,6 +33,7 @@ export function bluffQuestionErrors(question: BluffQuestion): string[] {
   } else if (!decoys.every(isShortText)) {
     errors.push(`leurre vide ou > ${BLUFF_MAX_LENGTH} caractères`)
   }
+  if (example !== undefined && !isShortText(example)) errors.push(`example vide ou > ${BLUFF_MAX_LENGTH} caractères`)
   if (![1, 2, 3].includes(difficulty)) errors.push('difficulty doit valoir 1, 2 ou 3')
   if (explanation !== undefined && explanation.length > EXPLANATION_MAX_LENGTH) errors.push(`explication > ${EXPLANATION_MAX_LENGTH} caractères`)
   if (timeLimit !== undefined && !(timeLimit > 0 && timeLimit <= QUESTION_TIME_LIMIT_MAX_S)) {
@@ -54,6 +55,19 @@ export function bluffQuestionErrors(question: BluffQuestion): string[] {
     if (isAcceptedLevel(matchAnswer(decoy, truths))) errors.push(`le leurre « ${decoy} » vaut la vraie réponse`)
     if (containsForbiddenWord(decoy)) errors.push(`le leurre « ${decoy} » contient un mot interdit`)
   }
+  if (example !== undefined) errors.push(...exampleErrors(example, truths, decoys))
+  return errors
+}
+
+// Exemple affiché par la TV : ni la vraie réponse (à une faute près), ni un leurre ; sans guillemets autour (la TV
+// les ajoute) ; sans mot interdit.
+export function exampleErrors(example: string, truths: readonly string[], decoys: readonly string[]): string[] {
+  const errors: string[] = []
+  if (isAcceptedLevel(matchAnswer(example, truths))) errors.push(`l'exemple « ${example} » vaut la vraie réponse`)
+  const key = normalizeAnswer(example)
+  if (decoys.some((decoy) => normalizeAnswer(decoy) === key)) errors.push(`l'exemple « ${example} » est aussi un leurre`)
+  if (/^\s*[«"“]/.test(example) && /[»"”]\s*$/.test(example)) errors.push(`l'exemple « ${example} » est entre guillemets : la TV les ajoute`)
+  if (containsForbiddenWord(example)) errors.push(`l'exemple « ${example} » contient un mot interdit`)
   return errors
 }
 
@@ -67,7 +81,7 @@ export function bluffQuestionWarnings(question: BluffQuestion): string[] {
 
 // Question telle qu'importée : seulement les champs connus.
 export function toBluffQuestion(question: BluffQuestion): BluffQuestion {
-  const { id, text, answer, acceptedAnswers, decoys, difficulty, explanation, timeLimit } = question
+  const { id, text, answer, acceptedAnswers, decoys, difficulty, explanation, timeLimit, example } = question
   return {
     id,
     text,
@@ -77,5 +91,6 @@ export function toBluffQuestion(question: BluffQuestion): BluffQuestion {
     difficulty,
     ...(explanation !== undefined && { explanation }),
     ...(timeLimit !== undefined && { timeLimit }),
+    ...(example !== undefined && { example }),
   }
 }

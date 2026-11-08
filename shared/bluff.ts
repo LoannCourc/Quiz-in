@@ -77,11 +77,14 @@ function isTooCloseTo(text: string, answer: string): boolean {
 
 // Verdict de l'hôte sur une proposition. truth : la vraie réponse (ou une autre écriture acceptée), à une faute de
 // frappe près, ou trop proche d'elle (« Toy Story » pour « Toy Story, le premier film… ») : refusée avec « Trop
-// proche de la vraie réponse », sans dire si c'est exactement elle.
+// proche de la vraie réponse », sans dire si c'est exactement elle. example : l'exemple affiché par la TV, recopié
+// (sans casse, accents ni ponctuation).
 export function checkBluff(text: string, question: BluffQuestion): BluffVerdict {
-  if (normalizeAnswer(text) === '') return 'empty'
+  const given = normalizeAnswer(text)
+  if (given === '') return 'empty'
   const answers = [question.answer, ...question.acceptedAnswers]
   if (isAcceptedLevel(matchAnswer(text, answers)) || answers.some((answer) => isTooCloseTo(text, answer))) return 'truth'
+  if (question.example !== undefined && given === normalizeAnswer(question.example)) return 'example'
   return containsForbiddenWord(text) ? 'forbidden' : 'ok'
 }
 

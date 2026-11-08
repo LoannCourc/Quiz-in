@@ -91,6 +91,7 @@ function DemoGame({ params }: { params: URLSearchParams }) {
         choiceCount: choiceParam > 0 ? choiceParam : undefined,
         long: long === '1',
         answeredCount: options.answeredCount,
+        example: params.get('example') ?? undefined,
       })
     : long === '1' || long === 'one'
       ? withLongOptions(baseSession, isBlindTest, long === 'one' ? 'one' : 'all')

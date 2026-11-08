@@ -1811,6 +1811,27 @@ describe('Bluff', () => {
     await assertFails(castVote(OTHER, 1))
   })
 
+  test('exemple de fausse réponse : publié par l’hôte, lu par tous, recopié = verdict « example », 100 caractères au plus', async () => {
+    const withExample = BLUFF_QUESTIONS.map((question) => ({ ...question, example: 'Le Grand Jeu des Rentiers, vendu en kit.' }))
+    await seedSession({ status: 'lobby', phaseEndsAt: 0, settings: BLUFF_SETTINGS, players: bluffPlayers })
+    const hostRef = db(HOST).ref(SESSION)
+    let session = (await readAsAdmin(SESSION)) as Session
+    const launch = launchUpdate(session, withExample, Date.now())
+    await assertSucceeds(hostRef.update(launch.ok ? launch.update : {}))
+    session = (await readAsAdmin(SESSION)) as Session
+    await assertSucceeds(hostRef.update(transitionUpdate(session, withExample, { status: 'starting', currentIndex: 0 }, Date.now()) ?? {}))
+    const example = await db(OTHER).ref(`${SESSION}/currentQuestion/example`).once('value')
+    expect(example.val()).toBe('Le Grand Jeu des Rentiers, vendu en kit.')
+    await assertSucceeds(writeBluff(PLAYER, 'le grand jeu des rentiers vendu en kit'))
+    session = (await readAsAdmin(SESSION)) as Session
+    await assertSucceeds(hostRef.update(bluffChecksUpdate(session, withExample[0]) ?? {}))
+    const check = await db(PLAYER).ref(`${SESSION}/bluffChecks/0/${PLAYER}`).once('value')
+    expect(check.val()).toMatchObject({ verdict: 'example', refusals: 1 })
+    await assertSucceeds(writeBluff(PLAYER, 'Rente Express'))
+    await assertFails(hostRef.child('currentQuestion/example').set('x'.repeat(101)))
+    await assertFails(db(PLAYER).ref(`${SESSION}/currentQuestion/example`).set('Triche'))
+  })
+
   test('moteur : vérification, vote et révélation d’un Bluff acceptés par les règles', async () => {
     await seedSession({ status: 'lobby', phaseEndsAt: 0, settings: BLUFF_SETTINGS, players: bluffPlayers })
     const hostRef = db(HOST).ref(SESSION)

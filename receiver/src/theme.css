@@ -146,4 +146,10 @@
   --card-border: 0.25rem solid var(--color-highlight);
   /* Ombre de texte dure, sans flou (titres sur fond sombre). */
   --text-shadow-hard: 0 0.2rem 0 rgba(0, 0, 0, 0.35);
+  /* Bluff : bandeau « EXEMPLE » sous la consigne (maquette A). */
+  --example-surface: #2b1566;
+  --example-border: #3de8ff;
+  --example-shadow: #12063a;
+  --example-label-surface: #ffd23f;
+  --example-label-text: #1c0b4f;
 }

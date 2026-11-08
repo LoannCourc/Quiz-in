@@ -19,6 +19,7 @@
         "Des boules parfaites, qu'il roule jusqu'à son terrier.",
         "Des triangles, que les kangourous évitent soigneusement."
       ],
+      "example": "Des pyramides, qu'il empile pour fermer l'entrée de son terrier.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "Le paresseux, qui passe sa vie suspendu aux branches.",
         "La loutre de mer, qui tient la patte de ses voisines en dormant."
       ],
+      "example": "Le fennec : ses coussinets dessinent les mêmes spirales que nos doigts.",
       "difficulty": 2
     },
     {
@@ -43,6 +45,7 @@
         "Une fourmi de laboratoire, enfermée dans une boîte de résine.",
         "Un ver de terre, endormi dans une capsule de terre gelée."
       ],
+      "example": "Le rotifère, protégé dans un bloc de glace fixé sous la capsule.",
       "difficulty": 2
     },
     {
@@ -55,6 +58,7 @@
         "Il a parcouru 300 km pour retrouver sa ferme.",
         "Il savait compter jusqu'à cinq en picorant des graines."
       ],
+      "example": "Il a gagné un concours de chant, devant 2 000 spectateurs du Colorado.",
       "difficulty": 2
     },
     {
@@ -67,6 +71,7 @@
         "L'hirondelle rustique, portée par les vents d'Afrique.",
         "Le goéland argenté, qui plane au-dessus des océans."
       ],
+      "example": "La sterne arctique : elle dort en planant, au-dessus des glaces du pôle.",
       "difficulty": 2
     },
     {
@@ -79,6 +84,7 @@
         "Exactement 32, comme un humain adulte.",
         "Une seule, qui repousse chaque semaine."
       ],
+      "example": "Environ 200, grosses, plantées autour de sa bouche comme un râteau.",
       "difficulty": 2
     },
     {
@@ -91,6 +97,7 @@
         "Elle se clone en se coupant elle-même en deux chaque printemps.",
         "Elle ne vit qu'une journée, de l'aube au coucher du soleil."
       ],
+      "example": "Elle change de sexe chaque nuit, et redevient femelle à l'aube.",
       "difficulty": 3
     },
     {
@@ -103,6 +110,7 @@
         "Ils sont apparus à peu près en même temps que les dinosaures.",
         "Ils descendent de dauphins préhistoriques."
       ],
+      "example": "Ils sont apparus après les premiers mammifères, il y a environ 150 millions d'années.",
       "difficulty": 3
     },
     {
@@ -115,6 +123,7 @@
         "Des graines de melon qui ont germé une fois plantées.",
         "Des œufs de crocodile, prêts à éclore."
       ],
+      "example": "Du beurre, encore onctueux : le sable sec l'avait conservé.",
       "difficulty": 2
     },
     {
@@ -127,6 +136,7 @@
         "Des poissons d'eau douce, gelés dans des grêlons.",
         "Une pluie de petites pierres noires venues d'un volcan."
       ],
+      "example": "Des vers de terre, projetés par une tempête venue du Mississippi.",
       "difficulty": 3
     }
   ]

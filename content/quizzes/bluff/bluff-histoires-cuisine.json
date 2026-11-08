@@ -19,6 +19,7 @@
         "Pour nourrir son cheval pendant une course.",
         "Pour déjeuner sur un bateau qui tanguait."
       ],
+      "example": "Pour garder les mains propres pendant qu'il lisait ses lettres.",
       "difficulty": 1
     },
     {
@@ -31,6 +32,7 @@
         "Noires, et on n'en mangeait que les feuilles.",
         "Vertes, car on les récoltait avant maturité."
       ],
+      "example": "Bleues ou grises : on les teignait en orange avant de les vendre.",
       "difficulty": 2
     },
     {
@@ -46,6 +48,7 @@
         "Pour la fille du pizzaïolo, le jour de ses noces.",
         "Pour une chanteuse d'opéra en tournée à Naples."
       ],
+      "example": "Pour une cantatrice milanaise, aux couleurs de son costume de scène.",
       "difficulty": 2
     },
     {
@@ -58,6 +61,7 @@
         "Un sirop de riz contre la toux.",
         "Une pâte de piment pour conserver la viande."
       ],
+      "example": "Une purée de dattes fermentée, vendue sur les marchés de Chine.",
       "difficulty": 2
     },
     {
@@ -72,6 +76,7 @@
         "« Gâteau du dimanche », en dialecte vénitien.",
         "« Café des amoureux »."
       ],
+      "example": "« Gâteau du réveil », parce qu'on le servait avant l'aube aux boulangers.",
       "difficulty": 1
     },
     {
@@ -86,6 +91,7 @@
         "Dans les cuisines de la Maison-Blanche.",
         "Dans une boulangerie française de New York."
       ],
+      "example": "Dans un diner du Vermont, le Maple Leaf Café.",
       "difficulty": 2
     },
     {
@@ -98,6 +104,7 @@
         "Un médecin qui voulait soigner les maux de gorge.",
         "Un explorateur de retour du pôle Nord."
       ],
+      "example": "Un confiseur de Chicago, pour écouler des jus de fruits abîmés.",
       "difficulty": 2
     },
     {
@@ -110,6 +117,7 @@
         "Comme un colorant pour les gâteaux.",
         "Comme une boisson réservée à l'armée."
       ],
+      "example": "Comme un sirop contre la toux, dans une droguerie de Boston.",
       "difficulty": 2
     },
     {
@@ -122,6 +130,7 @@
         "Pour remplacer le beurre, interdit pendant la guerre.",
         "Pour un concours de pâtissiers organisé à Turin."
       ],
+      "example": "Le sucre manquait : on l'a remplacé par des figues, abondantes dans le Piémont.",
       "difficulty": 2
     },
     {
@@ -134,6 +143,7 @@
         "Elle serait née d'un pari entre deux chefs parisiens.",
         "Elle aurait été servie à l'envers à un roi qui mangeait couché."
       ],
+      "example": "Une cliente aurait réclamé une tarte « sens dessus dessous » pour son anniversaire.",
       "difficulty": 2
     }
   ]

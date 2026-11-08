@@ -19,6 +19,7 @@
         "Il change d'orthographe chaque année, par tirage au sort.",
         "Il se lit de la même façon à l'endroit et à l'envers."
       ],
+      "example": "Il compte 112 lettres : on le récite lors d'un concours annuel.",
       "difficulty": 2
     },
     {
@@ -33,6 +34,7 @@
         "La hauteur moyenne des arbres plantés par chaque habitant.",
         "Le temps passé en famille, déclaré chaque mois."
       ],
+      "example": "Le « bonheur forestier brut », qui mesure la part du pays couverte d'arbres.",
       "difficulty": 2
     },
     {
@@ -45,6 +47,7 @@
         "Une île qui apparaît et disparaît au rythme des marées.",
         "L'endroit où le capitaine Cook a perdu son navire."
       ],
+      "example": "L'endroit le plus froid de l'océan, où l'on immerge les stations météo.",
       "difficulty": 2
     },
     {
@@ -57,6 +60,7 @@
         "Il se déplace de plusieurs mètres chaque année.",
         "Il se vide entièrement en une nuit, une fois par siècle."
       ],
+      "example": "Son eau bouillante est si chargée en fer qu'elle teint les flamants en noir.",
       "difficulty": 2
     },
     {
@@ -69,6 +73,7 @@
         "Il est loué à une compagnie pétrolière pour 99 ans.",
         "C'est le seul endroit du Sahara où il neige chaque hiver."
       ],
+      "example": "Il est administré par l'ONU depuis 1956, qui y entretient une base.",
       "difficulty": 2
     },
     {
@@ -81,6 +86,7 @@
         "Elle n'est accessible qu'à marée basse, deux heures par an.",
         "Elle a sa propre monnaie, le faisan d'argent."
       ],
+      "example": "Elle n'existe que six mois par an : la Bidassoa la recouvre en hiver.",
       "difficulty": 2
     },
     {
@@ -93,6 +99,7 @@
         "Ils ont adopté l'heure de Londres sur tout leur territoire.",
         "Ils ont cédé leurs îles les plus à l'est à un pays voisin."
       ],
+      "example": "Ils ont supprimé l'heure d'été et fixé une heure unique pour toutes les îles.",
       "difficulty": 2
     },
     {
@@ -105,6 +112,7 @@
         "Cinq villages y déversent chacun une teinture différente.",
         "Le soleil s'y reflète sur des cristaux de quartz."
       ],
+      "example": "Des poissons aux écailles colorées y remontent la rivière chaque été.",
       "difficulty": 2
     },
     {
@@ -117,6 +125,7 @@
         "C'est le seul endroit sans aucun nuage de toute l'année.",
         "Il sert de piste d'atterrissage d'urgence aux capsules."
       ],
+      "example": "Il est si blanc qu'il sert à calibrer l'éclairage des stations orbitales.",
       "difficulty": 3
     },
     {
@@ -129,6 +138,7 @@
         "La réserve d'or des pays nordiques.",
         "Des carottes de glace vieilles d'un million d'années."
       ],
+      "example": "Des échantillons de sang d'animaux rares, congelés pour sauver leurs espèces.",
       "difficulty": 1
     }
   ]

@@ -3,6 +3,7 @@ import { bluffChoicesLayout } from '@shared/bluffLayout'
 import type { PublicSession } from '@shared/types'
 
 import { AudioStatus } from '../components/AudioStatus'
+import { BluffExample } from '../components/BluffExample'
 import { TrackOptionText } from '../components/TrackOptionText'
 import { Avatar } from '../components/Avatar'
 import { BluffVoteChoices } from '../components/BluffChoices'
@@ -31,7 +32,7 @@ interface QuestionScreenProps {
 export function QuestionScreen({ session, roomCode }: QuestionScreenProps) {
   const question = session.currentQuestion
   // Tout tient à l'écran : la barre des joueurs rétrécit d'abord, puis la consigne ou les propositions.
-  const fitKey = `${session.status}|${question?.text}|${question?.choices?.join('|')}|${question?.options?.join('|')}|${Object.keys(session.players).length}|${session.settings.teams}`
+  const fitKey = `${session.status}|${question?.text}|${question?.example}|${question?.choices?.join('|')}|${question?.options?.join('|')}|${Object.keys(session.players).length}|${session.settings.teams}`
   const screenRef = useFitScale(fitKey, FIT_OPTIONS)
   // Rangée des avatars : toujours une seule ligne, taille calculée d'après la place (1 à 20 joueurs).
   const avatarRow = useAvatarRowFit(Object.keys(session.players).length)
@@ -43,6 +44,8 @@ export function QuestionScreen({ session, roomCode }: QuestionScreenProps) {
   // Bluff (maquette B4) : écriture des fausses réponses, puis vote parmi les choix publiés.
   const isBluff = session.settings.answerMode === 'bluff'
   const isVote = isBluff && session.status === 'vote'
+  // Écriture : exemple de fausse réponse sous la consigne, s'il y en a un (l'hôte le publie ; sinon rien).
+  const example = isBluff && !isVote ? question.example : undefined
   // Beaucoup de choix (petit texte) : question plus basse, sans consigne, pour leur laisser la place.
   const voteLayout = bluffChoicesLayout(question.choices ?? [])
   const isCrowded = isVote && voteLayout.crowded
@@ -57,7 +60,7 @@ export function QuestionScreen({ session, roomCode }: QuestionScreenProps) {
   // Énoncé long ou beaucoup de joueurs : marges et cadre réduits, pour que la barre des joueurs tienne.
   const screenClass = isVote
     ? `screen question question-vote${isCrowded ? ' is-crowded' : ''}`
-    : `screen question${isTightQuestion(question.text, players.length) ? ' is-tight' : ''}${question.options ? '' : ' has-prompt'}`
+    : `screen question${isTightQuestion(question.text, players.length) ? ' is-tight' : ''}${question.options ? '' : ' has-prompt'}${example ? ' has-example' : ''}`
 
   return (
     <main className={screenClass} ref={screenRef}>
@@ -93,8 +96,11 @@ export function QuestionScreen({ session, roomCode }: QuestionScreenProps) {
         </>
       ) : isBluff ? (
         // Écriture : rien des propositions des joueurs n'apparaît avant le vote.
-        <div className="question-options free-prompt">
-          <p className="free-prompt-text">{strings.bluff.writeHint}</p>
+        <div className="bluff-write">
+          <div className="question-options free-prompt">
+            <p className="free-prompt-text">{strings.bluff.writeHint}</p>
+          </div>
+          {example && <BluffExample example={example} />}
         </div>
       ) : question.options ? (
         <ol className={`question-options ${optionsSizeClass(question.options)}`}>

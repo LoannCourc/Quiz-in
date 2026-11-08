@@ -19,6 +19,7 @@
         "La Joconde, à trois collectionneurs différents la même semaine.",
         "Le métro de Paris, à une compagnie de tramways belge."
       ],
+      "example": "Le pont Alexandre III, à un banquier argentin, en se faisant passer pour un ingénieur.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "Il a creusé un tunnel avec une cuillère pendant six ans.",
         "Il s'est fait expédier dehors dans une caisse de livres."
       ],
+      "example": "Il s'est déguisé en infirmière et a quitté l'hôpital sans que personne ne le voie.",
       "difficulty": 3
     },
     {
@@ -43,6 +45,7 @@
         "Il a gagné trois courses le même jour sur trois chevaux aveugles.",
         "Il a gagné après être tombé, en finissant la course à pied."
       ],
+      "example": "Il a gagné en tenant les rênes avec ses dents, après une chute de selle.",
       "difficulty": 2
     },
     {
@@ -55,6 +58,7 @@
         "Dans une baignoire équipée de deux moteurs de tondeuse.",
         "Sous un parapluie géant renforcé avec des bambous."
       ],
+      "example": "Allongé sous un parachute géant relié à 20 ballons de baudruche.",
       "difficulty": 2
     },
     {
@@ -67,6 +71,7 @@
         "Il a été mordu par trois ours différents la même année.",
         "Il est resté coincé onze jours dans un arbre après une tempête."
       ],
+      "example": "Il a été mordu sept fois par des serpents à sonnette, et a survécu.",
       "difficulty": 2
     },
     {
@@ -79,6 +84,7 @@
         "Il a été le seul rescapé de deux accidents de train la même année.",
         "Il a survécu à deux tsunamis en restant accroché au même arbre."
       ],
+      "example": "Il a survécu à deux explosions de gaz dans le même immeuble, à trois mois d'écart.",
       "difficulty": 2
     },
     {
@@ -91,6 +97,7 @@
         "Il a été élu pape sans même être baptisé.",
         "Il a gouverné l'Église depuis un bateau pendant trois ans."
       ],
+      "example": "Il est resté pape 46 ans sans jamais mettre les pieds à Rome.",
       "difficulty": 3
     },
     {
@@ -103,6 +110,7 @@
         "L'empreinte d'un chat, laissée dans la peinture encore fraîche.",
         "Le nom de son médecin, écrit à l'envers dans le ciel."
       ],
+      "example": "Un petit soleil caché sous le ciel rouge, effacé par un restaurateur.",
       "difficulty": 3
     },
     {
@@ -115,6 +123,7 @@
         "Sa machine à écrire, un parapluie et un pot de bonbons.",
         "Une pêche géante en bois, sculptée par son petit-fils."
       ],
+      "example": "Ses plumes, une bouteille de sherry, un chapeau de paille et un marteau de bois.",
       "difficulty": 2
     },
     {
@@ -127,6 +136,7 @@
         "Un médium lui avait fait entendre leur chant pendant une séance.",
         "Il avait trouvé une aile minuscule entre deux pages d'un vieux livre."
       ],
+      "example": "Un spirite américain lui avait montré un film de fées tourné dans une forêt.",
       "difficulty": 2
     }
   ]

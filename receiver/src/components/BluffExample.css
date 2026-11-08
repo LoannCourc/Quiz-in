@@ -1,0 +1,60 @@
+/* Bluff, écriture : bandeau « EXEMPLE » sous la consigne (maquette A, mesures données pour 1280 × 720, où
+   1 rem = 20 px : 1152 × 104 sous le cadre en pointillés, pastille de 68 de haut, texte de 28 px ou 24 px). */
+.bluff-example {
+  --example-text-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  column-gap: 1.3rem;
+  box-sizing: border-box;
+  height: 5.2rem;
+  padding: 0 1.5rem 0 0.9rem;
+  border: 0.2rem solid var(--example-border);
+  border-radius: 1.4rem;
+  background: var(--example-surface);
+  box-shadow: 0 0.35rem 0 var(--example-shadow);
+  animation: bluff-example-in 500ms cubic-bezier(0.2, 0.8, 0.3, 1.2) both;
+}
+
+.bluff-example-label {
+  flex: none;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: 3.4rem;
+  padding: 0 1.1rem;
+  border-radius: 1.7rem;
+  background: var(--example-label-surface);
+  color: var(--example-label-text);
+  font-family: var(--font-text);
+  font-weight: 900;
+  font-size: 1rem;
+  letter-spacing: 0.12em;
+}
+
+/* Deux lignes au plus : 28 px, sinon 24 px (BluffExample mesure ; 100 caractères tiennent en deux lignes à 24 px).
+   Jamais de coupure (overflow) : avec cet interligne, elle rognerait le haut des accents de la première ligne. */
+.bluff-example-text {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--example-text-size);
+  line-height: 1.25;
+  color: var(--white);
+}
+
+.bluff-example-text.is-small {
+  font-size: 1.2rem;
+}
+
+@keyframes bluff-example-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

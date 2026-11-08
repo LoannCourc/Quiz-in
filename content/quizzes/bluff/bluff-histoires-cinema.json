@@ -22,6 +22,7 @@
         "En chocolat recouvert de feuille d'or.",
         "En verre soufflé, trop fragile pour voyager."
       ],
+      "example": "En céramique blanche, moulée dans une usine de porcelaine à Los Angeles.",
       "difficulty": 2
     },
     {
@@ -36,6 +37,7 @@
         "Verts, comme la Cité d'émeraude.",
         "Bleus, la couleur préférée de l'auteur."
       ],
+      "example": "Roses : le film les a faits rouges pour mieux ressortir sur la route jaune.",
       "difficulty": 2
     },
     {
@@ -50,6 +52,7 @@
         "Mouse Junior, tout simplement.",
         "Maxime, en souvenir d'un voyage en France."
       ],
+      "example": "Montgomery : son associé le trouvait trop long pour les génériques.",
       "difficulty": 2
     },
     {
@@ -62,6 +65,7 @@
         "Dans le reflet d'une bouteille de whisky.",
         "En portrait tatoué sur le bras d'un marin."
       ],
+      "example": "En silhouette sur une affiche de théâtre, collée à l'avant du canot.",
       "difficulty": 3
     },
     {
@@ -74,6 +78,7 @@
         "D'une plaque d'immatriculation vue à Los Angeles.",
         "D'un modèle d'aspirateur des années 1970."
       ],
+      "example": "D'un code de caméra : « Rotation 2, Diaphragme 2 », un réglage de tournage.",
       "difficulty": 2
     },
     {
@@ -89,6 +94,7 @@
         "Un cochon, mélangé au moteur d'un camion.",
         "Un aigle, enregistré dans un zoo."
       ],
+      "example": "Un lion de cirque, mélangé à un chien et à un moteur de moto.",
       "difficulty": 2
     },
     {
@@ -103,6 +109,7 @@
         "Des réglisses, collées les unes aux autres.",
         "Des chewing-gums à la fraise."
       ],
+      "example": "Des Smarties : le fabricant des Skittles aurait refusé.",
       "difficulty": 2
     },
     {
@@ -115,6 +122,7 @@
         "Le public aurait réclamé le film trois fois de suite.",
         "Un conducteur de train aurait porté plainte pour son image."
       ],
+      "example": "Des spectateurs auraient applaudi si fort qu'ils ont déchiré la toile.",
       "difficulty": 1
     },
     {
@@ -127,6 +135,7 @@
         "Les animateurs ont tout refait en trois semaines.",
         "Un concurrent en avait volé une copie et l'a rendue."
       ],
+      "example": "Une stagiaire en avait sauvegardé une version sur une disquette, dans son sac.",
       "difficulty": 2
     },
     {
@@ -141,6 +150,7 @@
         "Toy Story, premier film tout en images de synthèse.",
         "Le Voyage de Chihiro, film japonais."
       ],
+      "example": "Chicken Run, face à « Le Voyage de Chihiro ».",
       "difficulty": 1
     }
   ]

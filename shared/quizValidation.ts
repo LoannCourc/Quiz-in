@@ -229,7 +229,7 @@ function isTextList(value: unknown): value is string[] {
 // Question de Bluff (spec 8 et 16), ou null si elle est mal formée.
 export function parseBluffQuestion(value: unknown): BluffQuestion | null {
   if (!isRecord(value)) return null
-  const { id, text, answer, acceptedAnswers, decoys, difficulty, explanation, timeLimit } = value
+  const { id, text, answer, acceptedAnswers, decoys, difficulty, explanation, timeLimit, example } = value
   if (!isNonEmptyString(id) || !isNonEmptyString(text) || !isNonEmptyString(answer) || !isDifficulty(difficulty)) return null
   if (answer.length > BLUFF_MAX_LENGTH) return null
   // La base ne garde pas une liste vide : acceptedAnswers peut manquer.
@@ -242,6 +242,8 @@ export function parseBluffQuestion(value: unknown): BluffQuestion | null {
   const question: BluffQuestion = { id, text, answer, acceptedAnswers: accepted, decoys, difficulty }
   if (explanation !== undefined) question.explanation = explanation
   if (timeLimit !== undefined) question.timeLimit = timeLimit
+  // Exemple mal formé : ignoré, la question reste jouable (rien n'est affiché).
+  if (isNonEmptyString(example) && example.length <= BLUFF_MAX_LENGTH) question.example = example
   return question
 }
 

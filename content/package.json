@@ -9,7 +9,8 @@
     "music:pairs": "tsx scripts/musicPairs.ts",
     "music:verify": "tsx scripts/musicAutoVerify.ts",
     "music:review": "tsx scripts/musicReview.ts",
-    "music:decoys": "tsx scripts/musicDecoys.ts"
+    "music:decoys": "tsx scripts/musicDecoys.ts",
+    "bluff:examples": "tsx scripts/bluffExamples.ts"
   },
   "devDependencies": {
     "tsx": "^4.23.15"

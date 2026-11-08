@@ -32,6 +32,7 @@ function nbspQuestion(question: PublicQuestion): PublicQuestion {
     text: nbspFr(question.text),
     ...(question.options && { options: question.options.map(nbspFr) as ChoiceOptions }),
     ...(question.choices && { choices: question.choices.map(nbspFr) }),
+    ...(question.example !== undefined && { example: nbspFr(question.example) }),
   }
 }
 

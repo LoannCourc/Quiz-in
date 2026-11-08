@@ -274,7 +274,7 @@ export function missingGlyphs(text: string, fonts: { label: string; codepoints: 
 // Champs d'un quiz affichés à l'écran (TV, téléphones) : titre, thème, description, énoncé, propositions,
 // réponse attendue, explication, Bluff (vraie réponse, leurres), orthographe affichée d'un morceau. Les
 // identifiants, alias et champs Deezer (music.artist, music.title) ne sont jamais affichés tels quels.
-const DISPLAYED_KEYS = new Set(['title', 'theme', 'description', 'text', 'options', 'acceptedAnswers', 'explanation', 'answer', 'decoys', 'displayTitle', 'displayArtist'])
+const DISPLAYED_KEYS = new Set(['title', 'theme', 'description', 'text', 'options', 'acceptedAnswers', 'explanation', 'answer', 'decoys', 'example', 'displayTitle', 'displayArtist'])
 
 export interface DisplayedText {
   // « id-de-question » ou « quiz » pour les champs du quiz lui-même.

@@ -19,6 +19,7 @@
         "Il est tombé du balcon de Saint-Pierre en bénissant la foule.",
         "Il a été piétiné par sa mule blanche, effrayée par un chat."
       ],
+      "example": "Il est mort à Rome, d'une chute de cheval pendant une procession.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "Il a été écrasé par une tapisserie décrochée pendant la nuit.",
         "Il s'est noyé dans la Loire en jouant à la paume sur une barque."
       ],
+      "example": "Il a glissé sur l'escalier du château et s'est brisé la nuque.",
       "difficulty": 2
     },
     {
@@ -43,6 +45,7 @@
         "Vingt-quatre douzaines d'huîtres et un pot entier de moutarde.",
         "Un ragoût de renne et onze pots de confiture d'airelles."
       ],
+      "example": "Du saumon fumé, trois pâtés de lièvre, une soupe de pois et du vin du Rhin.",
       "difficulty": 2
     },
     {
@@ -55,6 +58,7 @@
         "Piqué par une guêpe cachée dans son verre de vin.",
         "Par un coup de canon tiré par erreur pour saluer son arrivée."
       ],
+      "example": "Dans un incendie du Louvre, en voulant sauver les bijoux de la reine.",
       "difficulty": 1
     },
     {
@@ -67,6 +71,7 @@
         "Il a avalé une arête de brochet pendant un banquet.",
         "Son cheval l'a désarçonné dans un marais en pleine bataille."
       ],
+      "example": "Il a chuté de cheval dans un fossé, en traversant un gué trop profond.",
       "difficulty": 3
     },
     {
@@ -79,6 +84,7 @@
         "L'eau d'un puits sacré censée guérir la goutte.",
         "Une infusion de gui cueilli par un vieil ermite."
       ],
+      "example": "Du lait de brebis, offert par un berger au cours d'une chasse.",
       "difficulty": 3
     },
     {
@@ -91,6 +97,7 @@
         "Un ours apprivoisé l'a serré trop fort dans ses bras.",
         "Il s'est empoisonné en goûtant les plats destinés à son rival."
       ],
+      "example": "Il a été piétiné par son cheval, devant le château de Pampelune.",
       "difficulty": 3
     },
     {
@@ -103,6 +110,7 @@
         "Dans les écuries, en brossant son cheval préféré.",
         "Au théâtre, en riant trop fort devant une comédie."
       ],
+      "example": "Dans son bain, victime d'un malaise cardiaque.",
       "difficulty": 2
     },
     {
@@ -115,6 +123,7 @@
         "Enfermé dans un cachot rempli de serpents.",
         "Étouffé sous un matelas de plumes."
       ],
+      "example": "Pendu à une poutre de la Tour de Londres, avec sa propre ceinture.",
       "difficulty": 2
     },
     {
@@ -127,6 +136,7 @@
         "Pour lui éviter d'assister au mariage de son fils avec une Américaine.",
         "Pour que la nouvelle ne gâche pas la finale de la Coupe d'Angleterre."
       ],
+      "example": "Pour qu'il ne voie pas le couronnement de son fils, prévu le lendemain.",
       "difficulty": 3
     }
   ]

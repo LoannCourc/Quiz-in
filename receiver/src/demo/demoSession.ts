@@ -372,9 +372,11 @@ export interface DemoBluffOptions {
   choiceCount?: number
   long: boolean
   answeredCount: number
+  // &example= : exemple de fausse réponse affiché pendant l'écriture (absent : pas de bandeau).
+  example?: string
 }
 
-export function withDemoBluff(session: PublicSession, { choiceCount, long, answeredCount }: DemoBluffOptions): PublicSession {
+export function withDemoBluff(session: PublicSession, { choiceCount, long, answeredCount, example }: DemoBluffOptions): PublicSession {
   const playerIds = Object.keys(session.players)
   const count = choiceCount === undefined ? undefined : Math.min(Math.max(2, choiceCount), playerIds.length + 1)
   const choices = count === undefined ? MOCKUP_CHOICES : generatedChoices(count, long, playerIds)
@@ -391,6 +393,7 @@ export function withDemoBluff(session: PublicSession, { choiceCount, long, answe
       difficulty: 3,
       timeLimit: session.currentQuestion.timeLimit,
       ...((session.status === 'vote' || hasReveal) && { choices: choices.map((choice) => choice.text) }),
+      ...(example && { example }),
     },
     reveal: hasReveal
       ? {

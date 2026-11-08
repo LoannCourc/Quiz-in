@@ -21,6 +21,7 @@
         "Un « orgue de salon », sans tuyaux.",
         "Une « harpe couchée », jouée avec des touches."
       ],
+      "example": "Un « clavier qui chante », car il imite la voix humaine.",
       "difficulty": 3
     },
     {
@@ -35,6 +36,7 @@
         "« Frère Jacques », sous le titre « Bruder Jakob ».",
         "« Il était une bergère », un air de Vienne."
       ],
+      "example": "« Les Folies d'Espagne », un air entendu à la cour de Salzbourg.",
       "difficulty": 2
     },
     {
@@ -47,6 +49,7 @@
         "Il a quitté la salle avant la fin, croyant à un échec.",
         "Il a demandé de rejouer l'œuvre entière le soir même."
       ],
+      "example": "Il a fondu en larmes à la dernière note et s'est évanoui sur la scène.",
       "difficulty": 2
     },
     {
@@ -61,6 +64,7 @@
         "À la fille de son éditeur, âgée de six ans.",
         "À une élève anglaise nommée Alice."
       ],
+      "example": "À un violoncelliste ami, dont le prénom aurait été féminisé par erreur.",
       "difficulty": 2
     },
     {
@@ -75,6 +79,7 @@
         "Les premières notes de l'hymne américain.",
         "« Bonne année 1878 ! », pour un ami."
       ],
+      "example": "Un chant de Noël : « Douce nuit », chanté par ses assistants.",
       "difficulty": 2
     },
     {
@@ -87,6 +92,7 @@
         "Il ne joue qu'une seule note, plus ou moins fort.",
         "Il se joue à deux, chacun tenant une poignée."
       ],
+      "example": "Il se joue avec le souffle, en soufflant dans un tuyau relié à des lampes.",
       "difficulty": 2
     },
     {
@@ -102,6 +108,7 @@
         "Jusqu'à ce que le dernier spectateur soit parti.",
         "12 fois, une par mois de l'année."
       ],
+      "example": "1 080 fois : l'interprétation complète a duré plus de 24 heures.",
       "difficulty": 2
     },
     {
@@ -114,6 +121,7 @@
         "Il sonnait les cloches (« ring ») de son église.",
         "Un journaliste l'avait confondu avec un boxeur."
       ],
+      "example": "À cause de son goût pour les rings de boxe, où il allait chaque semaine.",
       "difficulty": 2
     },
     {
@@ -128,6 +136,7 @@
         "Un pourcentage sur chaque t-shirt vendu.",
         "10 000 livres, une fortune pour l'époque."
       ],
+      "example": "2 000 livres, plus un pourcentage sur chaque disque vendu.",
       "difficulty": 2
     },
     {
@@ -140,6 +149,7 @@
         "Il buvait du vin rouge pendant ses concerts.",
         "Il habitait le quartier des teinturiers de Venise."
       ],
+      "example": "Il portait toujours une perruque rousse, par coquetterie.",
       "difficulty": 1
     }
   ]

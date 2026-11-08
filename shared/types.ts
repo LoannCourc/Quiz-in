@@ -114,6 +114,9 @@ export interface BluffQuestion {
   difficulty: Difficulty;
   explanation?: string;
   timeLimit?: number;
+  // Exemple de fausse réponse, écrit dans la forme des leurres, affiché sur la TV pendant l'écriture (jamais
+  // parmi les choix du vote ; une proposition identique est refusée).
+  example?: string;
 }
 
 // Dessine-moi : une manche, un mot à dessiner (lisible par l'hôte ; le dessinateur le reçoit dans
@@ -196,6 +199,8 @@ export interface PublicQuestion {
   // Bluff, pendant VOTE : propositions mélangées (vraie réponse, propositions des joueurs, leurres),
   // sans auteur ni type.
   choices?: string[];
+  // Bluff : exemple de fausse réponse, affiché par la TV pendant l'écriture (absent si la question n'en a pas).
+  example?: string;
 }
 
 // Résultat d'un joueur ou d'un groupe de réponses : juste, à moitié juste (blind test « both »), faux.
@@ -340,7 +345,7 @@ export interface BluffEntry {
 
 // Bluff : verdict de l'hôte sur la dernière proposition (submittedAt l'identifie). truth : trop proche
 // de la vraie réponse ; forbidden : mot interdit ; empty : rien d'écrit. refusals : refus déjà reçus.
-export type BluffVerdict = 'ok' | 'truth' | 'forbidden' | 'empty';
+export type BluffVerdict = 'ok' | 'truth' | 'example' | 'forbidden' | 'empty';
 
 export interface BluffCheck {
   verdict: BluffVerdict;

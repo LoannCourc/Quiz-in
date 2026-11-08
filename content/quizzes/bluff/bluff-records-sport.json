@@ -19,6 +19,7 @@
         "Deux jours entiers, à cause de la pluie.",
         "14 heures, un record battu depuis."
       ],
+      "example": "9 heures et 12 minutes, réparties sur deux jours.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "Un mile a été ajouté par une erreur de mesure.",
         "Le premier vainqueur s'était perdu et avait couru plus."
       ],
+      "example": "En 1896, on a ajouté un tour de piste pour battre le record de Grèce.",
       "difficulty": 2
     },
     {
@@ -45,6 +47,7 @@
         "La « paume volante ».",
         "Le « filet-ball »."
       ],
+      "example": "Le « tennis à mains ».",
       "difficulty": 2
     },
     {
@@ -57,6 +60,7 @@
         "L'architecte qui a dessiné les courts en terre battue.",
         "Le maire de Paris qui a offert le terrain."
       ],
+      "example": "Un architecte du stade, mort à la guerre en 1915.",
       "difficulty": 2
     },
     {
@@ -69,6 +73,7 @@
         "Il a été le premier joueur expulsé d'une Coupe du monde.",
         "Il a dessiné le premier ballon officiel du tournoi."
       ],
+      "example": "Il a été le premier joueur à marquer de la tête en Coupe du monde.",
       "difficulty": 2
     },
     {
@@ -81,6 +86,7 @@
         "Du maillot rouge qu'il portait autrefois.",
         "D'un café parisien où il recevait un repas offert."
       ],
+      "example": "D'un lampion rouge que l'organisateur accrochait à sa voiture-balai.",
       "difficulty": 2
     },
     {
@@ -95,6 +101,7 @@
         "Avec des sandales lestées de plomb.",
         "En armure, pour rappeler la guerre."
       ],
+      "example": "Pieds nus et les yeux bandés pour les épreuves de saut.",
       "difficulty": 1
     },
     {
@@ -107,6 +114,7 @@
         "Pour saluer la mer, d'où venaient les premiers lutteurs.",
         "Pour compter les combats gagnés pendant le tournoi."
       ],
+      "example": "Pour conserver la terre de l'arène, selon une vieille loi du shogun.",
       "difficulty": 1
     },
     {
@@ -119,6 +127,7 @@
         "D'une marque de raquettes japonaise.",
         "D'un mot anglais qui veut dire « aller-retour »."
       ],
+      "example": "Du nom d'une marque de balles, « Pingpon », déposée à Londres.",
       "difficulty": 1
     },
     {
@@ -131,6 +140,7 @@
         "Il fallait 18 balles pour remplir un seau réglementaire.",
         "Un roi d'Écosse avait 18 enfants, un trou chacun."
       ],
+      "example": "En 1850, un tournoi royal a fixé 18 trous pour une partie d'une journée.",
       "difficulty": 2
     }
   ]

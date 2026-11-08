@@ -92,6 +92,11 @@ Quiz : manques comblés par le lot Q1 (octobre 2026) ; chaque thème a au moins 
 - `acceptedAnswers` : autres écritures de la vraie réponse (peut être vide).
 - `decoys` : **2 ou 3** leurres crédibles et faux, même ton et même longueur, 100 caractères au plus ; jamais
   équivalents à la vraie réponse (le build le refuse).
+- `example` (facultatif) : une fausse réponse écrite exprès dans la même forme que les leurres, affichée par la TV
+  pendant l'écriture (bandeau « EXEMPLE ») ; 100 caractères au plus, ni la vraie réponse ni un leurre, sans guillemets
+  autour (la TV les ajoute), sans mot interdit (le build le refuse). Jamais parmi les choix du vote. Source non
+  publique : `content/sources/exemples-bluff.json` (`{ id du quiz: { id de la question: exemple } }`), recopiée dans
+  les fichiers par `npm run bluff:examples` (rapport seul), puis `npm run bluff:examples -- --apply`.
 - L'énoncé ne doit pas trahir la réponse.
 
 ```json

@@ -182,6 +182,7 @@
           "difficulty": { ".validate": "newData.val() == 1 || newData.val() == 2 || newData.val() == 3 || newData.val() == 4" },
           "timeLimit": { ".validate": "newData.isNumber() && newData.val() > 0 && newData.val() <= 300" },
           "ask": { ".validate": "newData.isString() && newData.val().matches(/^(title|artist|both)$/)" },
+          "example": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 100" },
           "choices": {
             ".validate": "newData.hasChildren(['0', '1'])",
             "$choice": { ".validate": "$choice.matches(/^[0-9]{1,2}$/) && newData.isString() && newData.val().length >= 1 && newData.val().length <= 100" }
@@ -424,7 +425,7 @@
             "$uid": {
               ".read": "auth != null && auth.uid == $uid",
               ".validate": "newData.hasChildren(['verdict', 'refusals', 'submittedAt'])",
-              "verdict": { ".validate": "newData.isString() && newData.val().matches(/^(ok|truth|forbidden|empty)$/)" },
+              "verdict": { ".validate": "newData.isString() && newData.val().matches(/^(ok|truth|example|forbidden|empty)$/)" },
               "refusals": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 3" },
               "submittedAt": { ".validate": "newData.isNumber()" },
               "$other": { ".validate": false }

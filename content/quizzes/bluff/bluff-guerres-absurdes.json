@@ -19,6 +19,7 @@
         "Son chapeau, percé d'une balle espagnole.",
         "Sa barbe, rasée de force par des douaniers espagnols."
       ],
+      "example": "Son doigt, tranché par un pirate espagnol et conservé dans l'alcool.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "Les deux pays se disputaient un chien de berger champion.",
         "Un chien de douane avait mordu un ministre en visite."
       ],
+      "example": "Un officier bulgare a tiré sur un chien grec, mascotte d'un régiment.",
       "difficulty": 2
     },
     {
@@ -43,6 +45,7 @@
         "Un chef mexicain avait copié la recette de l'éclair au chocolat.",
         "Un ambassadeur français avait été empoisonné par un gâteau."
       ],
+      "example": "Un pâtissier mexicain avait refusé de vendre ses gâteaux à l'ambassadeur de France.",
       "difficulty": 2
     },
     {
@@ -55,6 +58,7 @@
         "Les deux pays se disputaient un cochon primé à une foire.",
         "Un cochon américain avait mangé un drapeau britannique."
       ],
+      "example": "Un fermier anglais a vendu son cochon à un voisin américain et refusé de le livrer.",
       "difficulty": 2
     },
     {
@@ -67,6 +71,7 @@
         "Un bison sacré, tué par des chasseurs de fourrure.",
         "Un chien de garde, qui avait mordu le fils d'un chef."
       ],
+      "example": "Un mouton égaré, tué par un soldat qui l'avait pris pour un loup.",
       "difficulty": 3
     },
     {
@@ -79,6 +84,7 @@
         "Le pain de la fête du saint patron de la ville.",
         "Une statue de lion, exposée depuis sur une place de Modène."
       ],
+      "example": "Un coffre de pièces d'argent, toujours exposé à Modène comme trophée.",
       "difficulty": 2
     },
     {
@@ -91,6 +97,7 @@
         "Des lapins, qui creusaient sous les voies ferrées.",
         "Des perroquets, qui pillaient les vergers."
       ],
+      "example": "Des milliers de dingos, qui attaquaient les troupeaux de moutons.",
       "difficulty": 1
     },
     {
@@ -103,6 +110,7 @@
         "Une armée entière s'est perdue un mois dans le brouillard.",
         "Un régiment a déserté pour assister à un mariage."
       ],
+      "example": "L'armée turque s'est retirée sans combat, après avoir pris un orage pour un canon.",
       "difficulty": 3
     },
     {
@@ -115,6 +123,7 @@
         "Douze heures exactement, de l'aube au coucher du soleil.",
         "Deux semaines, sans un seul coup de feu tiré."
       ],
+      "example": "Plus de 6 heures : une journée entière de canonnade sur le port.",
       "difficulty": 2
     },
     {
@@ -127,6 +136,7 @@
         "Ils sont rentrés un an après la fin de la guerre, que personne ne leur avait annoncée.",
         "Ils sont revenus à 79 : deux soldats avaient épousé des Italiennes."
       ],
+      "example": "Ils ont défilé en héros, alors qu'aucun n'avait quitté la caserne.",
       "difficulty": 2
     }
   ]

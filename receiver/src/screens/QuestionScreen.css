@@ -104,6 +104,29 @@
   background: var(--color-surface);
 }
 
+/* Bluff, écriture : la consigne, puis le bandeau « EXEMPLE » 0,9 rem dessous (maquette A). Avec un exemple, le cadre
+   de la consigne descend à la hauteur de la maquette (7,3 rem) ; s'il manque encore de la place, useFitScale réduit
+   la barre des joueurs, puis le texte de la consigne. */
+.bluff-write {
+  display: grid;
+  row-gap: 0.9rem;
+}
+
+.question.has-example {
+  row-gap: 0.9rem;
+}
+
+.question.has-example .free-prompt {
+  min-height: calc(7.3rem * var(--text-scale, 1));
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+/* Consigne un peu plus petite avec un exemple (maquette A : 38 px au lieu de 44), pour laisser sa place au bandeau. */
+.question.has-example .free-prompt-text {
+  font-size: calc(1.9rem * var(--text-scale, 1));
+}
+
 /* Validation : message principal et nombre de réponses reçues, l'un sous l'autre. */
 .free-prompt-text {
   margin: 0;

@@ -87,7 +87,7 @@ export function toPublicQuestion(question: GameQuestion, answerMode: AnswerMode,
     difficulty: question.difficulty,
     timeLimit: questionDurationS(answerMode, question.timeLimit),
   }
-  if (isBluffQuestion(question)) return published
+  if (isBluffQuestion(question)) return question.example === undefined ? published : { ...published, example: question.example }
   if (answerMode === 'choice') published.options = [...question.options] as ChoiceOptions
   if (answerMode === 'free' && question.music && question.ask) published.ask = question.ask
   if (question.music && audioUrl) published.audio = { url: audioUrl, ...extractOf(question.music, published.timeLimit) }

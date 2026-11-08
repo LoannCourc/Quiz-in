@@ -19,6 +19,7 @@
         "Premier clip tourné entièrement sous l'eau.",
         "Chanson traduite dans le plus de langues en un an."
       ],
+      "example": "Première chanson à dépasser un milliard d'écoutes sur les plateformes en ligne.",
       "difficulty": 1
     },
     {
@@ -31,6 +32,7 @@
         "Elle a d'abord été vendue en cassette dans les stations-service.",
         "Elle a été choisie pour une publicité de voiture."
       ],
+      "example": "Un directeur de radio de New York l'a diffusée sans coupure chaque soir.",
       "difficulty": 2
     },
     {
@@ -45,6 +47,7 @@
         "« La Rambla », une chanson espagnole sur Barcelone.",
         "« Unter den Linden », une marche allemande."
       ],
+      "example": "« Penny Lane », une chanson anglaise sur un quartier de Liverpool.",
       "difficulty": 3
     },
     {
@@ -57,6 +60,7 @@
         "La fumée d'un barbecue qui a gâché leur premier concert.",
         "L'explosion d'un ferry sur la Tamise."
       ],
+      "example": "L'explosion d'un bateau à vapeur, sur le lac de Genève, un soir de fête.",
       "difficulty": 2
     },
     {
@@ -69,6 +73,7 @@
         "Il avait été tourné entièrement par des enfants.",
         "Il n'est resté visible qu'une seule journée."
       ],
+      "example": "Il comptait 1 000 danseurs, filmés d'un seul plan depuis un hélicoptère.",
       "difficulty": 2
     },
     {
@@ -84,6 +89,7 @@
         "Pour une fan qui lui écrivait chaque semaine.",
         "Pour sa sœur Judith, partie vivre en Australie."
       ],
+      "example": "Pour la fille de George Harrison, qui s'appelait d'abord « Hey Julie ».",
       "difficulty": 2
     },
     {
@@ -96,6 +102,7 @@
         "Il dure exactement une minute, pas plus.",
         "Il change de chef d'orchestre chaque année."
       ],
+      "example": "Il a été écrit à l'origine pour Napoléon, qui l'a refusé.",
       "difficulty": 2
     },
     {
@@ -108,6 +115,7 @@
         "Pendant un concert géant, devant le public.",
         "Le jour de Noël, dans une église de Los Angeles."
       ],
+      "example": "En deux semaines, avec les chanteurs venus un par un.",
       "difficulty": 2
     },
     {
@@ -120,6 +128,7 @@
         "En réparant la guitare de Mick Jagger.",
         "En reprenant l'air d'une publicité pour une lessive."
       ],
+      "example": "En écoutant un bluesman de rue, à Chicago, jouer le même motif toute la nuit.",
       "difficulty": 2
     },
     {
@@ -134,6 +143,7 @@
         "D'un chant de chasseurs inuits.",
         "D'un air de jazz de La Nouvelle-Orléans."
       ],
+      "example": "D'une chanson brésilienne de 1952, reprise ensuite par un chanteur américain.",
       "difficulty": 3
     }
   ]

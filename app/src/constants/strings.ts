@@ -1138,6 +1138,7 @@ export const strings = withNbspFr({
       checking: 'Vérification de ta proposition…',
       refusals: {
         truth: 'Trop proche de la vraie réponse.',
+        example: 'C’est l’exemple de la TV : invente la tienne.',
         forbidden: 'Ce mot n’est pas autorisé.',
         empty: 'Écris une vraie réponse.',
       } satisfies Record<Exclude<BluffVerdict, 'ok'>, string>,

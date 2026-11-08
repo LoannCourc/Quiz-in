@@ -19,6 +19,7 @@
         "Une fillette avait joué avec le ressort d'un vieux matelas.",
         "Un dentiste cherchait un fil pour redresser les dents."
       ],
+      "example": "Un chimiste a fait tomber un tube de verre torsadé dans son laboratoire.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "À prendre l'empreinte des clés dans les commissariats.",
         "À fabriquer des moules pour les dentistes."
       ],
+      "example": "À sceller les joints des radiateurs dans les hôpitaux.",
       "difficulty": 2
     },
     {
@@ -43,6 +45,7 @@
         "Un tapis de jeu pour les enfants trop agités.",
         "Une semelle de chaussure amortissante."
       ],
+      "example": "Un revêtement de plafond, pour isoler les bureaux du bruit.",
       "difficulty": 2
     },
     {
@@ -55,6 +58,7 @@
         "Une dent par employé de l'usine, un trou par année d'ouverture.",
         "24 heures de pétrissage et 52 grammes de beurre par paquet."
       ],
+      "example": "10 dents pour les doigts, 8 trous pour les ouvriers de la première équipe.",
       "difficulty": 2
     },
     {
@@ -67,6 +71,7 @@
         "Il était filateur dans une usine de coton du Tennessee.",
         "Il était pharmacien et vendait du sucre contre la toux."
       ],
+      "example": "Il était horloger à Lyon, et son atelier sentait le caramel.",
       "difficulty": 2
     },
     {
@@ -79,6 +84,7 @@
         "Un pot de beurre de cacahuète.",
         "Une bouteille de Coca-Cola en verre."
       ],
+      "example": "Un paquet de bonbons à la menthe, dans un magasin de Californie.",
       "difficulty": 2
     },
     {
@@ -91,6 +97,7 @@
         "Parce que sa friteuse ne chauffait plus assez.",
         "Pour gagner un concours du snack le plus croustillant de New York."
       ],
+      "example": "Un client lui avait demandé un plat qui se mange avec les doigts, sans fourchette.",
       "difficulty": 1
     },
     {
@@ -103,6 +110,7 @@
         "Contre le mal de mer des marins.",
         "Pour faire repousser les cheveux."
       ],
+      "example": "Contre le rhume, les rhumatismes et les piqûres d'insectes.",
       "difficulty": 2
     },
     {
@@ -115,6 +123,7 @@
         "En tirant les valeurs au hasard dans un chapeau.",
         "En comptant les lettres de la Bible, page après page."
       ],
+      "example": "En demandant à des instituteurs de noter les lettres les plus difficiles à écrire.",
       "difficulty": 2
     },
     {
@@ -127,6 +136,7 @@
         "Une boîte de chocolats et une lettre de remerciement.",
         "Un million de dollars, qu'il a tout perdu au casino."
       ],
+      "example": "250 000 dollars, avec une clause qui lui garantissait une rente à vie.",
       "difficulty": 2
     }
   ]

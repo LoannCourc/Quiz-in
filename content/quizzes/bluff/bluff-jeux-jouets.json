@@ -19,6 +19,7 @@
         "La passion des enfants pour les jeux d'argent.",
         "La lenteur des banques à prêter de l'argent."
       ],
+      "example": "Les fabricants de jouets, qui vendaient leurs jeux trop chers aux familles.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "Des graines de légumes à planter dans la cour du camp.",
         "Des pièces de radio à assembler en secret."
       ],
+      "example": "Des cartes de rationnement, des timbres et des clés de cellule.",
       "difficulty": 2
     },
     {
@@ -43,6 +45,7 @@
         "Du sifflement que fait le disque en fendant l'air.",
         "De son inventeur, un pilote nommé Fred Frisbee."
       ],
+      "example": "Des assiettes en fer-blanc de la Frisbee Plate Company, lancées dans les parcs.",
       "difficulty": 2
     },
     {
@@ -57,6 +60,7 @@
         "Un peu moins d'un milliard.",
         "Exactement 362 880."
       ],
+      "example": "Environ 12 milliards, soit à peu près une par habitant du monde.",
       "difficulty": 2
     },
     {
@@ -69,6 +73,7 @@
         "Une case sur sept, comme les jours de la semaine.",
         "Uniquement aux quatre coins du plateau."
       ],
+      "example": "Sur toutes les cases multiples de cinq : 5, 10, 15, jusqu'à 60.",
       "difficulty": 2
     },
     {
@@ -84,6 +89,7 @@
         "Professeur de mathématiques à la retraite.",
         "Chauffeur de taxi à New York."
       ],
+      "example": "Pompier, dans le Texas : il testait ses cartes à la caserne.",
       "difficulty": 2
     },
     {
@@ -98,6 +104,7 @@
         "Il veut dire « tour qui tremble » en japonais.",
         "C'est le nom d'une montagne d'Afrique de l'Est."
       ],
+      "example": "Il vient du zoulou et veut dire « tenir debout ».",
       "difficulty": 2
     },
     {
@@ -112,6 +119,7 @@
         "Des moules à gaufres en fonte.",
         "Des pièces de rechange pour vélos."
       ],
+      "example": "Des chaussures de cuir pour enfants, vendues dans tout le Danemark.",
       "difficulty": 1
     },
     {
@@ -124,6 +132,7 @@
         "Deux frères l'ont imaginé pendant une panne d'électricité.",
         "Un animateur de jeu télévisé l'a inventé pour s'entraîner."
       ],
+      "example": "Un libraire de Boston voulait des cadeaux originaux pour Noël.",
       "difficulty": 2
     },
     {
@@ -138,6 +147,7 @@
         "Sur le menu d'un restaurant parisien.",
         "Dans le programme d'un théâtre de Londres."
       ],
+      "example": "Dans un magazine de Chicago, le Chicago Tribune.",
       "difficulty": 2
     }
   ]

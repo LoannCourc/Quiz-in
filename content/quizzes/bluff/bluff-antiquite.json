@@ -19,6 +19,7 @@
         "D'une piqûre d'abeille en plein discours sur l'agora.",
         "En tombant de la colonne où il méditait depuis des semaines."
       ],
+      "example": "D'un coup de soleil, en discutant en plein midi sur l'agora.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "Une figue géante tombée d'un arbre sacré.",
         "Une lyre jetée par un spectateur mécontent de sa pièce."
       ],
+      "example": "Une amphore d'huile, tombée d'un balcon pendant une procession.",
       "difficulty": 2
     },
     {
@@ -43,6 +45,7 @@
         "En jeûnant quarante jours ; il est mort au trente-neuvième.",
         "En défiant la foudre au sommet de l'Olympe, une lance à la main."
       ],
+      "example": "En se cachant dix jours dans une grotte ; on l'aurait cru monté au ciel.",
       "difficulty": 2
     },
     {
@@ -55,6 +58,7 @@
         "Écrasé par une fresque qui s'est détachée du mur d'un temple.",
         "De chagrin, quand un élève a peint un tableau plus beau que le sien."
       ],
+      "example": "De fatigue, après avoir peint une fresque entière en une seule nuit.",
       "difficulty": 3
     },
     {
@@ -67,6 +71,7 @@
         "Un boulanger, qui l'a assommé avec une pelle à pain.",
         "Son propre éléphant, affolé par le son des trompettes."
       ],
+      "example": "Un forgeron, qui l'a frappé d'un coup de marteau en pleine rue.",
       "difficulty": 2
     },
     {
@@ -79,6 +84,7 @@
         "Son cuisinier, qui l'a assommé avec une amphore d'huile.",
         "Un lion de sa ménagerie, échappé pendant un banquet."
       ],
+      "example": "Un sénateur romain, qui l'a poignardé pendant une procession.",
       "difficulty": 2
     },
     {
@@ -91,6 +97,7 @@
         "Des œufs de tortue centenaire, crus, chaque matin.",
         "De la rosée recueillie sur des feuilles de jade."
       ],
+      "example": "Des champignons des montagnes de l'Ouest, séchés et infusés chaque soir.",
       "difficulty": 2
     },
     {
@@ -103,6 +110,7 @@
         "En voulant traverser un lac gelé pour rejoindre une danseuse.",
         "En pêchant une carpe géante qui l'a entraîné au fond."
       ],
+      "example": "De fièvre, sur le toit d'une auberge, en récitant un poème à la lune.",
       "difficulty": 2
     },
     {
@@ -115,6 +123,7 @@
         "Il l'a fait enterrer debout pour qu'il ne repose jamais en paix.",
         "Il l'a vendu à des pèlerins comme relique, morceau par morceau."
       ],
+      "example": "Il l'a fait déplacer dans un autre tombeau, sous un faux nom gravé.",
       "difficulty": 3
     },
     {
@@ -127,6 +136,7 @@
         "Les chiens de garde du temple de Junon, qui ont aboyé.",
         "Une vestale qui veillait le feu sacré et a sonné l'alarme."
       ],
+      "example": "Un jeune tambour, qui a battu l'alarme depuis la muraille du Capitole.",
       "difficulty": 1
     }
   ]

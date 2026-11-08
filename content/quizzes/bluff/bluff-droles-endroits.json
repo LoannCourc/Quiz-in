@@ -19,6 +19,7 @@
         "Toutes ses maisons ont été construites sans aucun clou.",
         "Elle a été entièrement recouverte par un lac artificiel."
       ],
+      "example": "Un puits de gaz brûle sous la place principale depuis 1946.",
       "difficulty": 2
     },
     {
@@ -31,6 +32,7 @@
         "Une grotte où la température dépasse 80 °C.",
         "Une porte de forteresse que personne n'a jamais pu ouvrir."
       ],
+      "example": "Une mine de sel en feu, qui rougeoie la nuit depuis les années 1950.",
       "difficulty": 2
     },
     {
@@ -43,6 +45,7 @@
         "On y roule à gauche dans une rue sur deux.",
         "Le village change de pays tous les cinquante ans."
       ],
+      "example": "Un canal creusé en 1850 sépare chaque maison de sa voisine.",
       "difficulty": 2
     },
     {
@@ -55,6 +58,7 @@
         "Il est interdit d'y construire une maison de plus de trois mètres.",
         "Tous ses habitants y portent le même prénom."
       ],
+      "example": "Il n'a que trois habitants, tous maires à tour de rôle.",
       "difficulty": 2
     },
     {
@@ -67,6 +71,7 @@
         "Les ours polaires déterraient les cercueils chaque printemps.",
         "Une loi réserve toute la terre aux cultures sous serre."
       ],
+      "example": "Le sol est trop rocheux : il faudrait dynamiter chaque tombe, ce qui est interdit.",
       "difficulty": 3
     },
     {
@@ -79,6 +84,7 @@
         "Un quartier interdit aux hommes pendant deux siècles.",
         "Une ville souterraine creusée sous le port."
       ],
+      "example": "Un fort anglais abandonné, devenu un quartier de pêcheurs sans électricité.",
       "difficulty": 2
     },
     {
@@ -91,6 +97,7 @@
         "Un cimetière de pirogues vieilles de 500 ans.",
         "Une colonie de flamants roses qui ne vit nulle part ailleurs."
       ],
+      "example": "Des centaines de masques de bois, cloués aux arbres par un pêcheur.",
       "difficulty": 2
     },
     {
@@ -103,6 +110,7 @@
         "Le dernier tronçon s'est effondré pendant une tempête.",
         "Les travaux ont été arrêtés pour protéger une colonie de phoques."
       ],
+      "example": "Il se termine sur une île où les deux pays organisent une fête chaque été.",
       "difficulty": 2
     },
     {
@@ -115,6 +123,7 @@
         "Le gagnant d'un concours de lancer de lapins en peluche.",
         "Un enfant tiré au sort parmi les élèves de l'école."
       ],
+      "example": "Un cheval : la tradition date de 1950, avec un vote tous les deux ans.",
       "difficulty": 2
     },
     {
@@ -127,6 +136,7 @@
         "Il ne doit jamais être hissé un jour de pluie.",
         "Sa taille officielle dépend du nombre d'habitants."
       ],
+      "example": "Il doit être brodé à la main, chaque année, par les habitants de Manille.",
       "difficulty": 2
     }
   ]
