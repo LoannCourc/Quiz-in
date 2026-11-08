@@ -57,3 +57,23 @@ export function coachMarkPointerLeft(hole: Rect, bubbleLeft: number, bubbleWidth
   const center = hole.x + hole.width / 2 - bubbleLeft
   return Math.min(bubbleWidth - cornerMargin, Math.max(cornerMargin, center))
 }
+
+// Plus grand écart, en points, entre deux rectangles (bords et taille).
+export function rectGap(a: Rect, b: Rect): number {
+  return Math.max(Math.abs(a.x - b.x), Math.abs(a.y - b.y), Math.abs(a.width - b.width), Math.abs(a.height - b.height))
+}
+
+// Mesure stable : les mêmes éléments, chacun au même endroit à l'image précédente (à un demi-point près, arrondis).
+export const RECT_STABLE_TOLERANCE = 0.5
+
+export function sameRects<Key extends string>(previous: Partial<Record<Key, Rect>>, next: Partial<Record<Key, Rect>>, keys: readonly Key[], tolerance = RECT_STABLE_TOLERANCE): boolean {
+  return keys.every((key) => {
+    const a = previous[key]
+    const b = next[key]
+    if (!a || !b) return a === b
+    return rectGap(a, b) <= tolerance
+  })
+}
+
+// Contrôle de développement : écart toléré entre le trou affiché et l'élément réel.
+export const HOLE_CHECK_TOLERANCE = 2

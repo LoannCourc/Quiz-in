@@ -16,7 +16,7 @@ import { ONBOARDING_SPOTLIGHT_QUIZ } from './catalogData';
 import { SpotlightStep } from './SpotlightStep';
 import { TAP_PRESS_AT_MS } from './TapHint';
 import type { OnboardingStepProps } from './steps';
-import { useSpotlightTargets } from './useSpotlightTarget';
+import { useHoleCheck, useSpotlightTargets } from './useSpotlightTarget';
 
 const SHEET_SLIDE_MS = 350;
 const SELECTION_FADE_MS = 200;
@@ -60,7 +60,10 @@ export function ConfigureQuizStep(props: OnboardingStepProps) {
   // 0 : feuille à sa place ; 1 : sortie par le bas.
   const [sheetSlide] = useState(() => new Animated.Value(0));
   const [selectionOpacity] = useState(() => new Animated.Value(1));
-  const { measured } = targets;
+  const { measured, sample } = targets;
+  // Contrôle de développement du premier temps (trou figé dans rects).
+  const firstTarget = BEATS[0].target;
+  useHoleCheck(rects?.[firstTarget] ?? null, (onRect) => sample((next) => onRect(next[firstTarget]?.rect ?? null)));
 
   useEffect(() => {
     if (rects || !TARGET_KEYS.every((key) => measured[key])) return;
@@ -113,7 +116,7 @@ export function ConfigureQuizStep(props: OnboardingStepProps) {
   return (
     <SpotlightStep
       {...props}
-      target={{ rect, rootHeight: targets.rootHeight, rootProps: targets.rootProps }}
+      target={{ rect, rootHeight: targets.rootHeight, rootProps: targets.rootProps, measure: targets.measure }}
       beat={beat}
       radius={current.radius}
       preferred={current.side}

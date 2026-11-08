@@ -5,4 +5,6 @@ import type { View } from 'react-native';
 export interface MeasureTarget {
   ref: Ref<View>;
   onLayout: () => void;
+  // Jamais aplatie par Android : sinon la vue n'existe pas à l'écran et sa mesure est fausse.
+  collapsable: false;
 }

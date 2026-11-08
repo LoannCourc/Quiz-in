@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest'
 
-import { coachMarkLayout, coachMarkPointerLeft, holeAround, shiftToFitBelow } from '../../shared/coachMarkLayout'
+import { coachMarkLayout, coachMarkPointerLeft, holeAround, rectGap, sameRects, shiftToFitBelow } from '../../shared/coachMarkLayout'
 
 const base = { bubbleHeight: 220, screenHeight: 640, safeTop: 24, safeBottom: 0, gap: 16 }
 const holeAt = (y: number, height = 100) => ({ x: 20, y, width: 150, height })
@@ -44,5 +44,30 @@ describe('Bulle du tutoriel', () => {
     expect(coachMarkPointerLeft(holeAt(100), 20, 320, 40)).toBe(75)
     expect(coachMarkPointerLeft({ x: 0, y: 0, width: 20, height: 20 }, 20, 320, 40)).toBe(40)
     expect(coachMarkPointerLeft({ x: 340, y: 0, width: 20, height: 20 }, 20, 320, 40)).toBe(280)
+  })
+})
+
+describe('Mesure stable du trou', () => {
+  const rect = { x: 20, y: 300, width: 320, height: 56 }
+
+  test('écart entre deux rectangles', () => {
+    expect(rectGap(rect, rect)).toBe(0)
+    expect(rectGap(rect, { ...rect, y: 250 })).toBe(50)
+    expect(rectGap(rect, { ...rect, width: 321.5 })).toBe(1.5)
+  })
+
+  test('stable : même rectangle à un demi-point près', () => {
+    expect(sameRects({ main: rect }, { main: { ...rect, y: 300.4 } }, ['main'])).toBe(true)
+    expect(sameRects({ main: rect }, { main: { ...rect, y: 324 } }, ['main'])).toBe(false)
+  })
+
+  test('un élément qui apparaît ou disparaît n’est pas stable', () => {
+    expect(sameRects({}, { main: rect }, ['main'])).toBe(false)
+    expect(sameRects({ main: rect }, {}, ['main'])).toBe(false)
+    expect(sameRects({}, {}, ['main'])).toBe(true)
+  })
+
+  test('tous les éléments comptent', () => {
+    expect(sameRects({ a: rect, b: rect }, { a: rect, b: { ...rect, x: 30 } }, ['a', 'b'])).toBe(false)
   })
 })

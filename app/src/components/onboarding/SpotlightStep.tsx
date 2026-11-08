@@ -34,7 +34,7 @@ export function SpotlightStep({ target, radius, preferred, title, text, hand, be
   const hole = target.rect && holeAround(target.rect, HOLE_PADDING, width);
   return (
     <View {...target.rootProps} style={styles.root}>
-      <View pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={styles.replica}>
+      <View onLayout={target.measure} collapsable={false} pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={styles.replica}>
         {children}
       </View>
       <BeatSpotlight hole={hole} radius={radius + HOLE_PADDING} beat={beat} isAnimated={isAnimated} />
