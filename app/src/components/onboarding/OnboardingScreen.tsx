@@ -2,6 +2,7 @@ import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Animated, BackHandler, StyleSheet } from 'react-native';
 
+import { goBackOrHome } from '@/components/ui/BackButton';
 import { useEntrance, useReduceMotion } from '@/components/ui/motion';
 import { completeOnboarding } from '@/lib/onboardingStore';
 
@@ -10,13 +11,13 @@ import { ONBOARDING_STEPS } from './steps';
 const STEP_FADE_MS = 200;
 
 // Tutoriel d'accueil (spec 22) : étape en cours, fondu entre les étapes, fin (« Passer » ou dernière étape) et bouton
-// retour d'Android. Revu depuis « À propos » : l'indicateur ne change pas.
+// retour d'Android. Revu depuis « À propos » : l'indicateur ne change pas, et chaque sortie ramène à l'écran précédent.
 export function OnboardingScreen({ isReplay }: { isReplay: boolean }) {
   const [stepIndex, setStepIndex] = useState(0);
   const isAnimated = !useReduceMotion();
 
   useEffect(() => {
-    // Étape précédente ; à la première étape, rien à la première ouverture, retour normal si le tutoriel est revu.
+    // Étape précédente ; à la première étape, rien à la première ouverture, retour à l'écran précédent si le tutoriel est revu.
     const subscription = BackHandler.addEventListener('hardwareBackPress', () => {
       if (stepIndex > 0) {
         setStepIndex(stepIndex - 1);
@@ -29,7 +30,7 @@ export function OnboardingScreen({ isReplay }: { isReplay: boolean }) {
 
   function finish() {
     if (isReplay) {
-      router.dismissTo('/');
+      goBackOrHome();
       return;
     }
     void completeOnboarding();

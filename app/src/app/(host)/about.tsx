@@ -7,6 +7,7 @@ import { Linking, StyleSheet, Text, View } from 'react-native';
 
 import { BadgeNotice } from '@/components/badges/LazyBadges';
 import { ShareAppRow } from '@/components/badges/ShareAppRow';
+import { ReplayTutorialRow } from '@/components/onboarding/ReplayTutorialRow';
 import { BigButton } from '@/components/ui/BigButton';
 import { BackButton, goBackOrHome } from '@/components/ui/BackButton';
 import { Logo } from '@/components/ui/Logo';
@@ -35,6 +36,7 @@ function AboutScreen() {
         <Logo size="large" />
         <Text style={textStyles.title}>{strings.about.title}</Text>
         <ShareAppRow onUnlocked={setUnlocked} />
+        <ReplayTutorialRow />
         <View style={styles.section}>
           <Text style={textStyles.label}>{strings.about.version(APP_VERSION)}</Text>
           <Text style={textStyles.muted}>{strings.about.tagline}</Text>

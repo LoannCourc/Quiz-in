@@ -747,7 +747,7 @@ Badges uniques :
 
 **Utilisateurs d'avant le tutoriel.** Sans indicateur, mais avec des badges, des quiz ou questions joués ou une partie gardée sur le téléphone : considérés comme ayant vu la version 1, indicateur écrit une fois. Une installation sans aucune partie voit le tutoriel.
 
-**Revoir.** « Revoir le tutoriel » dans « À propos et crédits », sans changer l'indicateur.
+**Revoir.** « Revoir le tutoriel » dans « À propos et crédits », sous « Partager Quiz'in », sans changer l'indicateur. « C'est parti ! », « Passer » ou le retour d'Android depuis la première étape ramènent à cet écran, pas à l'accueil.
 
 **Contenu.** Répliques figées des écrans, données fictives : aucun réglage réel changé, aucune donnée de partie, aucun appel réseau, ni Cast ni Firebase pendant le tutoriel (il se suit hors ligne). Étape 3 en quatre temps qui s'enchaînent en boucle (fiche, feuille des réglages, « Terminé », « Choisir ce quiz »), avec « Suivant » actif à tout moment ; la bascule sur « Réponse libre » reste dans cet écran. « Réduire les animations » : tout est statique, et le premier temps seul à l'étape 3. Indicateur illisible ou impossible à écrire : l'accès à l'app n'est jamais bloqué.
 

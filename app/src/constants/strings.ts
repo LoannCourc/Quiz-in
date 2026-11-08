@@ -45,6 +45,7 @@ export const strings = withNbspFr({
   appName: "Quiz'in",
   // Tutoriel d'accueil (spec 22).
   onboarding: {
+    replay: 'Revoir le tutoriel',
     stepLabel: (step: number) => `Étape ${step} sur ${ONBOARDING_STEP_COUNT}`,
     skip: 'Passer',
     skipLabel: 'Passer le tutoriel',
