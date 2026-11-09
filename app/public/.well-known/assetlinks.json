@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.herocorp.quizin",
+      "sha256_cert_fingerprints": ["D5:8A:DE:39:B5:93:6F:BD:27:AE:26:75:22:91:85:23:2E:F1:50:FB:54:CA:0A:D4:3A:6B:92:BF:CB:4A:2D:B3", "6F:D0:82:DD:18:94:58:A8:F0:89:12:9B:A6:9F:CC:04:92:82:36:65:C2:5A:0C:19:AA:99:6D:96:3C:73:DC:42"]
+    }
+  }
+]

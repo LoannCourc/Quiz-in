@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["F4R4K254ZR.com.herocorp.quizin"],
+        "components": [{ "/": "/join" }, { "/": "/join/*" }]
+      }
+    ]
+  }
+}
