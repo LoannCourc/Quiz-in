@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest'
 
 import { DEFAULT_SESSION_SETTINGS } from '../../shared/constants'
-import { playedQuizName } from '../../shared/quizCatalog'
+import { playedQuizName, titleMentionsLevel } from '../../shared/quizCatalog'
 import type { QuizSummary } from '../../shared/types'
 
 const SUMMARY: QuizSummary = {
@@ -32,5 +32,20 @@ describe('playedQuizName (nom du quiz joué : salon, TV, fin)', () => {
     expect(playedQuizName(SUMMARY, { ...DEFAULT_SESSION_SETTINGS, themes: ['Histoire'] })).toBeNull()
     expect(playedQuizName(SUMMARY, { ...DEFAULT_SESSION_SETTINGS, quizIds: ['bluff-a', 'bluff-b'] })).toBeNull()
     expect(playedQuizName(null, DEFAULT_SESSION_SETTINGS)).toBeNull()
+  })
+})
+
+describe('titleMentionsLevel (niveau déjà dans le titre : étiquette pas répétée)', () => {
+  test('doublon : sans casse, accents ni ponctuation, espace insécable compris', () => {
+    expect(titleMentionsLevel('Années 2010 : tous niveaux', 'Tous niveaux')).toBe(true)
+    expect(titleMentionsLevel('Années 2010 : Tous Niveaux', 'Tous niveaux')).toBe(true)
+    expect(titleMentionsLevel('Cinéma facile', 'Facile')).toBe(true)
+    expect(titleMentionsLevel('Rock DIFFICILE !', 'Difficile')).toBe(true)
+  })
+  test('pas de doublon : autre niveau, mot seulement en partie, titre sans niveau', () => {
+    expect(titleMentionsLevel('Années 2010 : tous niveaux', 'Moyen')).toBe(false)
+    expect(titleMentionsLevel('Électro des années 80', 'Moyen')).toBe(false)
+    expect(titleMentionsLevel('Les difficultés du français', 'Difficile')).toBe(false)
+    expect(titleMentionsLevel('Le cinéma des experts', 'Difficile')).toBe(false)
   })
 })

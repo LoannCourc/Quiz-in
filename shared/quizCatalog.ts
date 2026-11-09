@@ -9,6 +9,7 @@ import {
   STARTING_DURATION_S,
   VALIDATION_ESTIMATE_S,
 } from './constants'
+import { normalizeAnswer } from './answerMatching'
 import { hasValidationPhase, revealDurationS } from './gameFlow'
 import { poolOf } from './questionPool'
 import type { AnswerMode, Difficulty, DifficultyLevel, QuizGameType, QuizSummary, SessionSettings } from './types'
@@ -157,4 +158,11 @@ export function playedQuizName(summary: QuizSummary | null, settings: SessionSet
   if (!summary || poolOf(settings)) return null
   if (summary.gameType !== 'quiz' && summary.gameType !== 'blindTest') return null
   return { title: summary.title, level: quizLevel(summary) }
+}
+
+// Le titre dit-il déjà le niveau (« Années 2010 : tous niveaux ») ? Mots entiers, sans casse, accents ni
+// ponctuation : l'étiquette du niveau n'est alors pas répétée après le titre.
+export function titleMentionsLevel(title: string, levelLabel: string): boolean {
+  const label = normalizeAnswer(levelLabel)
+  return label !== '' && ` ${normalizeAnswer(title)} `.includes(` ${label} `)
 }

@@ -1,5 +1,6 @@
 import type { DisplaySettingSource } from '@shared/displayMode'
 import { drawHintText } from '@shared/drawGame'
+import { titleMentionsLevel } from '@shared/quizCatalog'
 import { withNbspFr } from '@shared/typography'
 import type { SoundEngineState } from './lib/sound/soundEngine'
 import type { EmojiSupport } from './lib/emojiSupport'
@@ -79,7 +80,9 @@ export const strings = withNbspFr({
     4: 'Impossible',
   } satisfies Record<Difficulty, string>,
   // Quiz fixe ou blind test joué (salon, bandeau en jeu, fin) : « Électro des années 80 · Moyen ».
-  playedQuiz: (title: string, level: DifficultyLevel) => `${title} · ${LEVEL_LABELS[level]}`,
+  // Titre seul quand il dit déjà le niveau (« Années 2010 : tous niveaux »).
+  playedQuiz: (title: string, level: DifficultyLevel) =>
+    titleMentionsLevel(title, LEVEL_LABELS[level]) ? title : `${title} · ${LEVEL_LABELS[level]}`,
   choiceLetters: ['A', 'B', 'C', 'D'],
   // Contrôle : l'hôte valide les réponses (aucun texte de joueur avant la révélation).
   validation: {
