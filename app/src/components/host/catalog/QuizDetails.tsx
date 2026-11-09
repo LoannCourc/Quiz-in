@@ -1,7 +1,7 @@
 import { QUESTIONS_PER_GAME } from '@shared/constants';
 import { drawCategoriesOf } from '@shared/drawWords';
 import { gameQuestionCount, poolOf } from '@shared/questionPool';
-import { estimateGameMinutes, quizLevel } from '@shared/quizCatalog';
+import { estimateGameMinutes, quizLevel, titleMentionsLevel } from '@shared/quizCatalog';
 import type { QuizSummary, SessionSettings, SoundSettings } from '@shared/types';
 import { useState } from 'react';
 import { StyleSheet, Text, useWindowDimensions, View } from 'react-native';
@@ -60,7 +60,7 @@ export function QuizDetails(props: QuizDetailsProps) {
   const { height } = useWindowDimensions();
   const [isSettingsOpen, setIsSettingsOpen] = useState(initialSettingsOpen);
   const [isRulesOpen, setIsRulesOpen] = useState(false);
-  const level = quizLevel(quiz);
+  const levelLabel = strings.catalog.difficultyLevels[quizLevel(quiz)];
   const questionCount = poolOf(settings) ? gameQuestionCount(settings) : Math.min(quiz.questionCount, QUESTIONS_PER_GAME);
 
   const footer = (
@@ -95,7 +95,8 @@ export function QuizDetails(props: QuizDetailsProps) {
         </Text>
         <Text style={styles.meta}>{strings.quizSetup.meta(questionCount, estimateGameMinutes(questionCount, settings), quiz.gameType === 'draw')}</Text>
         <View style={styles.tags}>
-          <Tag label={strings.catalog.difficultyLevels[level]} color={AppColors.tags.difficulty} />
+          {/* Pas répété quand le titre le dit déjà (« Années 2010 : tous niveaux »). */}
+          {!titleMentionsLevel(quiz.title, levelLabel) && <Tag label={levelLabel} color={AppColors.tags.difficulty} />}
           <Tag label={strings.quizSetup.audiences[quiz.audience]} color={AppColors.tags.audience} />
           <Tag label={strings.catalog.gameTypes[quiz.gameType]} color={AppColors.tags.gameType} />
           {quiz.explicitLyrics && <Tag label={strings.catalog.explicitLyrics} color={AppColors.tags.explicit} />}
