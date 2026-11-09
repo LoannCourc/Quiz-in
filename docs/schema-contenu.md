@@ -185,6 +185,24 @@ Quiz : manques comblés par le lot Q1 (octobre 2026) ; chaque thème a au moins 
   morceau). Les propositions écrivent le morceau avec cette orthographe. Les majuscules des titres anglais
   (« The Rhythm Of The Night ») ne sont pas des fautes.
 - `startS` : début de l'extrait (0 à 10 avec le minuteur de 20 s).
+- **Blind test à œuvres** (Disney, films et séries : `disney-facile`, `disney-mixte`, `films-series-mixte`,
+  `musiques-films-series-facile`) : on demande l'œuvre, pas le morceau. Toutes ses questions ont :
+  - `music.work` : l'œuvre du morceau (« La Reine des Neiges »), la saga plutôt que l'épisode (« Star Wars ») ;
+    jamais importé ;
+  - `text` « De quel Disney ? » ou « De quel film ou de quelle série ? », `ask` `title` ;
+  - des propositions « Œuvre – Auteur ou interprète » (« La Reine des Neiges – Anaïs Delva ») ;
+  - `acceptedAnswers` : l'œuvre d'abord, puis ses autres noms (titre anglais, titre complet, épisode courant) ;
+    le titre du morceau reste accepté par `music.title` et `music.titleAliases` ;
+  - `decoyTracks` : le vrai morceau « Titre – Artiste » de chaque mauvaise proposition, la clé étant la proposition
+    affichée (« Tarzan – Frédérique Tirmont » → « Toujours Dans Mon Coeur – Frédérique Tirmont ») ; même artiste que
+    la proposition ; jamais importé. `npm run music:decoys` vérifie ces morceaux-là chez Deezer.
+
+  Le build y contrôle aussi : la bonne proposition affiche `music.work` ; jamais deux fois la même œuvre dans une
+  question (pas non plus deux films d'une même saga : on les écarte à la rédaction) ; une œuvre dans 2 questions au
+  plus du blind test ; les règles de variété (titres et artistes uniques, mauvaise proposition jamais bonne réponse
+  d'un autre blind test) portent sur le vrai morceau, pas sur l'œuvre affichée. Une mauvaise proposition ne doit
+  jamais pouvoir être vraie : le morceau entendu ne doit appartenir à aucune œuvre proposée (chanson reprise dans
+  une suite ou une série : « Never Ending Story » est aussi dans Stranger Things).
 - Alias (`titleAliases`, `artistAliases`) pour la Réponse libre : titre sans « feat. » ni parenthèses,
   autres noms de l'artiste (« Puff Daddy » pour « Diddy »). Casse, accents, article et petites fautes sont
   déjà tolérés.

@@ -15,241 +15,281 @@
   "questions": [
     {
       "id": "dsn-01",
-      "text": "Quel est ce titre ?",
+      "text": "De quel Disney ?",
       "ask": "title",
       "options": [
-        "L'Amour Brille Sous Les Étoiles – Maïdi Roth",
-        "Où est la vraie vie? – Maéva Méline",
-        "Libérée, délivrée – Anaïs Delva",
-        "Je Voudrais un Bonhomme de Neige – Coralie Thuilier"
+        "Le Roi Lion – Maïdi Roth",
+        "Raiponce – Maéva Méline",
+        "La Reine des Neiges – Anaïs Delva",
+        "Toy Story – CharlElie Couture"
       ],
       "correctIndex": 2,
       "acceptedAnswers": [
-        "Libérée, délivrée"
+        "La Reine des Neiges",
+        "Frozen"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Anaïs Delva",
         "title": "Libérée, Délivrée",
         "displayTitle": "Libérée, délivrée",
-        "artistAliases": [
-          "La Reine des Neiges"
-        ]
+        "work": "La Reine des Neiges"
+      },
+      "decoyTracks": {
+        "Le Roi Lion – Maïdi Roth": "L'Amour Brille Sous Les Étoiles – Maïdi Roth",
+        "Raiponce – Maéva Méline": "Où est la vraie vie? – Maéva Méline",
+        "Toy Story – CharlElie Couture": "Je Suis Ton Ami – CharlElie Couture"
       }
     },
     {
       "id": "dsn-02",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel Disney ?",
+      "ask": "title",
       "options": [
-        "L’Amour Est un Cadeau – Guillaume Beaujolais",
-        "Hakuna Matata – Dimitri Rougeul",
-        "Comme un homme – Patrick Fiori",
-        "Le Renouveau – Emmylou Homs"
+        "Tarzan – Frédérique Tirmont",
+        "Le Roi Lion – Dimitri Rougeul",
+        "Mulan – Patrick Fiori",
+        "La Reine des Neiges – Emmylou Homs"
       ],
       "correctIndex": 1,
       "acceptedAnswers": [
-        "Dimitri Rougeul"
+        "Le Roi Lion",
+        "The Lion King"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Dimitri Rougeul",
         "title": "Hakuna Matata",
-        "artistAliases": [
-          "Le Roi Lion"
-        ]
+        "work": "Le Roi Lion"
+      },
+      "decoyTracks": {
+        "Tarzan – Frédérique Tirmont": "Toujours Dans Mon Coeur – Frédérique Tirmont",
+        "Mulan – Patrick Fiori": "Comme un homme – Patrick Fiori",
+        "La Reine des Neiges – Emmylou Homs": "Le Renouveau – Emmylou Homs"
       }
     },
     {
       "id": "dsn-03",
-      "text": "Quel est ce titre ?",
+      "text": "De quel Disney ?",
       "ask": "title",
       "options": [
-        "Nous Sommes Un – Kelly Marot",
-        "De Zéro En Héros – Mimi Félixine",
-        "Dans un autre monde – Charlotte Hervieux",
-        "Ce rêve bleu – Karine Costa"
+        "Le Roi Lion 2 – Kelly Marot",
+        "Hercule – Mimi Félixine",
+        "La Reine des Neiges 2 – Charlotte Hervieux",
+        "Aladdin – Karine Costa"
       ],
       "correctIndex": 3,
       "acceptedAnswers": [
-        "Ce rêve bleu"
+        "Aladdin"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Karine Costa",
         "title": "Ce rêve bleu",
-        "artistAliases": [
-          "Aladdin"
-        ]
+        "work": "Aladdin"
+      },
+      "decoyTracks": {
+        "Le Roi Lion 2 – Kelly Marot": "Nous Sommes Un – Kelly Marot",
+        "Hercule – Mimi Félixine": "De Zéro En Héros – Mimi Félixine",
+        "La Reine des Neiges 2 – Charlotte Hervieux": "Dans un autre monde – Charlotte Hervieux"
       }
     },
     {
       "id": "dsn-04",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel Disney ?",
+      "ask": "title",
       "options": [
-        "Histoire éternelle – Lucie Dolène",
-        "Partir là-bas – Claire Guyot",
-        "Soyez Prêtes – Jean Piat",
-        "En Été – Emmanuel Curtil"
+        "La Belle et la Bête – Lucie Dolène",
+        "La Petite Sirène – Claire Guyot",
+        "Frère des ours – Phil Collins",
+        "Vaiana – Adrien Antoine"
       ],
       "correctIndex": 0,
       "acceptedAnswers": [
-        "Lucie Dolène"
+        "La Belle et la Bête",
+        "Beauty and the Beast"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Lucie Dolène",
         "title": "Histoire éternelle",
-        "artistAliases": [
-          "La Belle et la Bête"
-        ]
+        "work": "La Belle et la Bête"
+      },
+      "decoyTracks": {
+        "La Petite Sirène – Claire Guyot": "Partir là-bas – Claire Guyot",
+        "Frère des ours – Phil Collins": "En Chemin – Phil Collins",
+        "Vaiana – Adrien Antoine": "Bling-bling – Adrien Antoine"
       }
     },
     {
       "id": "dsn-05",
-      "text": "Quel est ce titre ?",
+      "text": "De quel Disney ?",
       "ask": "title",
       "options": [
-        "Honneur à tous – Marie-Thérèse Orain",
-        "La patrouille des éléphants – Pierre Marret",
-        "J'ai perdu le nord – Donald Reignoux",
-        "Sous l'océan – Henri Salvador"
+        "Mulan – Marie-Thérèse Orain",
+        "Le Livre de la jungle – Pierre Marret",
+        "La Reine des Neiges 2 – Donald Reignoux",
+        "La Petite Sirène – Henri Salvador"
       ],
       "correctIndex": 3,
       "acceptedAnswers": [
-        "Sous l'océan"
+        "La Petite Sirène",
+        "The Little Mermaid"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Henri Salvador",
         "title": "Sous l'océan",
-        "artistAliases": [
-          "La Petite Sirène"
-        ]
+        "work": "La Petite Sirène"
+      },
+      "decoyTracks": {
+        "Mulan – Marie-Thérèse Orain": "Honneur à tous – Marie-Thérèse Orain",
+        "Le Livre de la jungle – Pierre Marret": "La patrouille des éléphants – Pierre Marret",
+        "La Reine des Neiges 2 – Donald Reignoux": "J'ai perdu le nord – Donald Reignoux"
       }
     },
     {
       "id": "dsn-06",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel Disney ?",
+      "ask": "title",
       "options": [
-        "Nuits d'Arabie – Bernard Alane",
-        "Il en faut peu pour être heureux – Jean Stout",
-        "N’écoute que moi – Sophie Delmas",
-        "Réflexion – Marie Galey"
+        "Aladdin – Bernard Alane",
+        "Le Livre de la jungle – Jean Stout",
+        "Raiponce – Sophie Delmas",
+        "Mary Poppins – Eliane Thibault"
       ],
       "correctIndex": 1,
       "acceptedAnswers": [
-        "Jean Stout"
+        "Le Livre de la jungle",
+        "The Jungle Book"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Jean Stout",
         "title": "Il En Faut Peu Pour Être Heureux",
         "displayTitle": "Il en faut peu pour être heureux",
-        "artistAliases": [
-          "Le Livre de la jungle"
-        ]
+        "work": "Le Livre de la jungle"
+      },
+      "decoyTracks": {
+        "Aladdin – Bernard Alane": "Nuits d'Arabie – Bernard Alane",
+        "Raiponce – Sophie Delmas": "N’écoute que moi – Sophie Delmas",
+        "Mary Poppins – Eliane Thibault": "Supercalifragilistic – Eliane Thibault"
       }
     },
     {
       "id": "dsn-07",
-      "text": "Quel est ce titre ?",
+      "text": "De quel Disney ?",
       "ask": "title",
       "options": [
-        "Sifflez en travaillant – Rachel Pignot",
-        "Gaston – Jean-Claude Corbel",
-        "Le bleu lumière – Cerise Calixte",
+        "Blanche-Neige et les Sept Nains – Rachel Pignot",
+        "Pinocchio – Christiane Legrand",
+        "Vaiana – Cerise Calixte",
         "Les Aristochats – Maurice Chevalier"
       ],
       "correctIndex": 2,
       "acceptedAnswers": [
-        "Le bleu lumière"
+        "Vaiana",
+        "Moana",
+        "Vaiana, la légende du bout du monde"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Cerise Calixte",
         "title": "Le bleu lumière",
-        "artistAliases": [
-          "Vaiana"
-        ]
+        "work": "Vaiana"
+      },
+      "decoyTracks": {
+        "Blanche-Neige et les Sept Nains – Rachel Pignot": "Sifflez en travaillant – Rachel Pignot",
+        "Pinocchio – Christiane Legrand": "Quand on prie la bonne étoile – Christiane Legrand",
+        "Les Aristochats – Maurice Chevalier": "Les Aristochats – Maurice Chevalier"
       }
     },
     {
       "id": "dsn-08",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel Disney ?",
+      "ask": "title",
       "options": [
-        "Ne parlons pas de Bruno – Sharon Laloum",
-        "Heigh-Ho! – Jean-Claude Donda",
-        "Prince Ali – Richard Darbois",
-        "Au Bout du Rêve – China Moses"
+        "Encanto – Sharon Laloum",
+        "Blanche-Neige et les Sept Nains – Jean-Claude Donda",
+        "Coco – Damien Ferrette",
+        "La Princesse et la Grenouille – China Moses"
       ],
       "correctIndex": 0,
       "acceptedAnswers": [
-        "Sharon Laloum"
+        "Encanto",
+        "Encanto, la fantastique famille Madrigal"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Sharon Laloum",
         "title": "Ne parlons pas de Bruno",
-        "artistAliases": [
-          "Encanto"
-        ],
         "titleAliases": [
           "On ne parle pas de Bruno"
-        ]
+        ],
+        "work": "Encanto"
+      },
+      "decoyTracks": {
+        "Blanche-Neige et les Sept Nains – Jean-Claude Donda": "Heigh-Ho! – Jean-Claude Donda",
+        "Coco – Damien Ferrette": "Ne m'oublie pas – Damien Ferrette",
+        "La Princesse et la Grenouille – China Moses": "Au Bout du Rêve – China Moses"
       }
     },
     {
       "id": "dsn-09",
-      "text": "Quel est ce titre ?",
+      "text": "De quel Disney ?",
       "ask": "title",
       "options": [
-        "L'air du vent – Laura Mayne",
-        "Le Festin – Camille",
-        "Rien qu'un Jour – Francis Lalanne",
-        "Le Monde Qui Est Le Mien – Emmanuel Dahl"
+        "Pocahontas – Laura Mayne",
+        "Ratatouille – Camille",
+        "Le Bossu de Notre-Dame – Francis Lalanne",
+        "Hercule – Emmanuel Dahl"
       ],
       "correctIndex": 0,
       "acceptedAnswers": [
-        "L'air du vent"
+        "Pocahontas",
+        "Pocahontas, une légende indienne"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Laura Mayne",
         "title": "L' air Du Vent",
         "displayTitle": "L'air du vent",
-        "artistAliases": [
-          "Pocahontas"
-        ],
         "titleAliases": [
           "Les couleurs du vent"
-        ]
+        ],
+        "work": "Pocahontas"
+      },
+      "decoyTracks": {
+        "Ratatouille – Camille": "Le Festin – Camille",
+        "Le Bossu de Notre-Dame – Francis Lalanne": "Rien qu'un Jour – Francis Lalanne",
+        "Hercule – Emmanuel Dahl": "Le Monde Qui Est Le Mien – Emmanuel Dahl"
       }
     },
     {
       "id": "dsn-10",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel Disney ?",
+      "ask": "title",
       "options": [
-        "Chem-chem Cheminée – Michel Roux",
-        "Je ne savais pas – Bénédicte Lecroard",
-        "Tout le monde veut devenir un cat – José Germain",
-        "L'histoire de la vie – Debbie Davis"
+        "Mary Poppins – Michel Roux",
+        "La Belle et la Bête – Bénédicte Lecroard",
+        "Les Aristochats – José Germain",
+        "Zootopie – Shakira"
       ],
       "correctIndex": 2,
       "acceptedAnswers": [
-        "José Germain"
+        "Les Aristochats",
+        "The Aristocats"
       ],
       "difficulty": 1,
       "music": {
         "artist": "José Germain",
         "title": "Tout le monde veut devenir un cat",
-        "artistAliases": [
-          "Les Aristochats"
-        ]
+        "work": "Les Aristochats"
+      },
+      "decoyTracks": {
+        "Mary Poppins – Michel Roux": "Chem-chem Cheminée – Michel Roux",
+        "La Belle et la Bête – Bénédicte Lecroard": "Je ne savais pas – Bénédicte Lecroard",
+        "Zootopie – Shakira": "Try Everything – Shakira"
       }
     }
   ]

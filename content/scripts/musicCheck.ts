@@ -32,6 +32,31 @@ export interface SourceMusic {
   // une fois normalisé (le build le vérifie) : jamais un autre morceau.
   displayTitle?: string
   displayArtist?: string
+  // Blind test « De quel film ? » (Disney, films et séries) : l'œuvre du morceau, affichée à sa place dans la
+  // proposition (« La Reine des Neiges – Anaïs Delva ») et demandée en Réponse libre. Absent : le titre du morceau.
+  work?: string
+}
+
+// Question source vue par les contrôles des morceaux : propositions, bonne réponse, morceau, et pour un blind test
+// à œuvres, le vrai morceau de chaque mauvaise proposition (clé : la proposition affichée).
+export interface TrackQuestion {
+  options: string[]
+  correctIndex: number
+  music?: SourceMusic
+  decoyTracks?: Record<string, string>
+}
+
+// Morceau réel de chaque proposition (« Titre – Artiste ») : la proposition elle-même, sauf dans un blind test à
+// œuvres, où elle affiche l'œuvre (« La Reine des Neiges – Anaïs Delva ») : le morceau de la bonne réponse vient
+// alors de music, celui des mauvaises de decoyTracks. Sert aux contrôles de variété et à npm run music:decoys.
+export function realTracks(question: TrackQuestion): string[] {
+  if (!question.music?.work) return question.options
+  const { music } = question
+  return question.options.map((option, index) =>
+    index === question.correctIndex
+      ? `${music.displayTitle ?? music.title} – ${music.displayArtist ?? music.artist}`
+      : (question.decoyTracks?.[option] ?? option),
+  )
 }
 
 export interface FoundTrack {

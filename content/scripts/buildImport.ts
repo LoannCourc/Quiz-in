@@ -45,10 +45,11 @@ import { bluffQuestionErrors, bluffQuestionWarnings, toBluffQuestion } from './b
 import { frozenHash } from './frozenHash.mjs'
 import { GAME_TYPE_DIRS, listQuizFiles } from './quizFiles.mjs'
 import { displayedFonts, displayedTexts, missingGlyphs } from './fontCoverage'
-import { allowsExplicit, contentDir, readMusicCheck, sameQuery, type SourceMusic } from './musicCheck'
+import { allowsExplicit, contentDir, readMusicCheck, realTracks, sameQuery, type SourceMusic } from './musicCheck'
 
 // Question du fichier source : un blind test donne l'artiste et le titre, pas l'identifiant du morceau.
-type SourceQuestion = Omit<Question, 'music'> & { music?: SourceMusic }
+// Blind test à œuvres : decoyTracks donne le vrai morceau (« Titre – Artiste ») de chaque mauvaise proposition, jamais importé.
+type SourceQuestion = Omit<Question, 'music'> & { music?: SourceMusic; decoyTracks?: Record<string, string> }
 
 // Fichier source d'un quiz (spec 8). reviewStatus n'est pas importé dans la base.
 interface QuizFileBase {
@@ -164,7 +165,9 @@ function quizErrors(quiz: QuizFile, fileName: string): string[] {
       displayErrors(question.music).forEach((error) => errors.push(prefix + error))
       freeAnswerTargetErrors(question).forEach((error) => errors.push(prefix + error))
     }
+    workErrors(question).forEach((error) => errors.push(prefix + error))
   })
+  errors.push(...workRepeatErrors(quiz))
   if (quiz.gameType === 'blindTest') errors.push(...musicErrors(quiz))
   return errors
 }
@@ -192,14 +195,67 @@ function aliasErrors(aliases: unknown, field: string): string[] {
   return isValid ? [] : [`${field} : liste de textes de 1 à ${FREE_ANSWER_MAX_LENGTH} caractères`]
 }
 
+// Blind test à œuvres (music.work) : on demande l'œuvre, jamais le titre du morceau ni l'artiste.
+const WORK_PROMPTS = ['De quel Disney ?', 'De quel film ou de quelle série ?']
+
 // Énoncé, ask et alias d'une question de blind test.
 function askErrors(question: SourceQuestion): string[] {
   if (!isBlindTestAsk(question.ask)) return [`ask obligatoire pour un blind test : ${Object.keys(ASK_PROMPTS).join(', ')}`]
   const errors: string[] = []
-  const prompt = ASK_PROMPTS[question.ask]
-  if (question.text !== prompt) errors.push(`ask « ${question.ask} » : l'énoncé doit être « ${prompt} »`)
+  if (question.music?.work !== undefined) {
+    if (question.ask !== 'title') errors.push('music.work : ask « title » attendu (on demande l’œuvre)')
+    if (!WORK_PROMPTS.includes(question.text)) errors.push(`music.work : l'énoncé doit être ${WORK_PROMPTS.map((prompt) => `« ${prompt} »`).join(' ou ')}`)
+  } else if (question.text !== ASK_PROMPTS[question.ask]) {
+    errors.push(`ask « ${question.ask} » : l'énoncé doit être « ${ASK_PROMPTS[question.ask]} »`)
+  }
   errors.push(...aliasErrors(question.music?.titleAliases, 'music.titleAliases'))
   errors.push(...aliasErrors(question.music?.artistAliases, 'music.artistAliases'))
+  return errors
+}
+
+// Blind test à œuvres, par question : la bonne proposition affiche l'œuvre, acceptée en Réponse libre ; chaque mauvaise
+// proposition a son vrai morceau dans decoyTracks (« Titre – Artiste », même artiste que la proposition), et rien d'autre.
+function workErrors(question: SourceQuestion): string[] {
+  const work = question.music?.work
+  if (work === undefined) return question.decoyTracks === undefined ? [] : ['decoyTracks : réservé aux blind tests à œuvres (music.work)']
+  if (typeof work !== 'string' || work.trim() === '') return ['music.work : texte non vide attendu']
+  const errors: string[] = []
+  const correct = trackOptionParts(question.options[question.correctIndex] ?? '').title
+  if (compact(correct) !== compact(work)) errors.push(`la bonne proposition doit afficher l'œuvre « ${work} »`)
+  if (!question.acceptedAnswers.some((answer) => compact(answer) === compact(work))) errors.push(`acceptedAnswers doit contenir l'œuvre « ${work} »`)
+  const decoys = question.options.filter((_, index) => index !== question.correctIndex)
+  const keys = Object.keys(question.decoyTracks ?? {})
+  for (const key of keys.filter((key) => !decoys.includes(key))) errors.push(`decoyTracks : « ${key} » n'est pas une mauvaise proposition`)
+  for (const option of decoys) {
+    const track = question.decoyTracks?.[option]
+    const artist = trackOptionParts(option).artist ?? ''
+    if (track === undefined) errors.push(`decoyTracks : morceau de « ${option} » manquant`)
+    else if (compact(trackOptionParts(track).artist ?? '') !== compact(artist)) errors.push(`decoyTracks : « ${track} » n'est pas de ${artist}`)
+  }
+  return errors
+}
+
+// Blind test à œuvres, sur tout le test : jamais deux fois la même œuvre dans une question (deux propositions qui
+// s'éliminent ensemble, ou dont l'une serait vraie aussi), et une œuvre dans 2 questions au plus.
+const MAX_QUESTIONS_PER_WORK = 2
+
+function workRepeatErrors(quiz: QuizFile): string[] {
+  if (quiz.gameType !== 'blindTest' || !quiz.questions.some((question) => question.music?.work !== undefined)) return []
+  const errors: string[] = []
+  // Par œuvre (sans casse, accents ni ponctuation) : son nom affiché et les questions où elle apparaît.
+  const questionsOf = new Map<string, { work: string; ids: Set<string> }>()
+  for (const question of quiz.questions) {
+    if (question.music?.work === undefined) errors.push(`${question.id} : music.work manquant (toutes les questions d'un blind test à œuvres)`)
+    const works = question.options.map((option) => trackOptionParts(option).title)
+    for (const key of repeated(works.map(compact))) errors.push(`${question.id} : œuvre « ${works.find((work) => compact(work) === key)} » dans deux propositions`)
+    for (const work of works) {
+      const entry = questionsOf.get(compact(work)) ?? { work, ids: new Set<string>() }
+      questionsOf.set(compact(work), { ...entry, ids: entry.ids.add(question.id) })
+    }
+  }
+  for (const { work, ids } of questionsOf.values()) {
+    if (ids.size > MAX_QUESTIONS_PER_WORK) errors.push(`œuvre « ${work} » dans ${ids.size} questions (${[...ids].join(', ')}), ${MAX_QUESTIONS_PER_WORK} au plus`)
+  }
   return errors
 }
 
@@ -278,8 +334,9 @@ function freeAnswerWarnings(quiz: QuizFile): string[] {
 function checkTrack(quizId: string, question: SourceQuestion, genre?: unknown): TrackCheck {
   if (!question.music) return { kind: 'error', reason: 'champ music (artist, title) manquant' }
   const { title, artist, startS, titleAliases, artistAliases } = shownMusic(question.music)
-  // La bonne proposition doit citer le titre (ou l'artiste) du morceau : évite d'associer le mauvais extrait.
-  const cited = question.ask === 'artist' ? artist : title
+  // La bonne proposition doit citer le titre (ou l'artiste) du morceau : évite d'associer le mauvais extrait. Blind
+  // test à œuvres : l'œuvre (le titre du morceau, lui, est vérifié chez Deezer par music-check).
+  const cited = question.music.work ?? (question.ask === 'artist' ? artist : title)
   const correct = normalizeAnswer(question.options[question.correctIndex] ?? '')
   if (!correct.includes(normalizeAnswer(cited))) {
     return { kind: 'error', reason: `la bonne proposition ne cite pas « ${cited} »` }
@@ -313,7 +370,8 @@ function musicErrors(quiz: QuizFile): string[] {
 // Questions telles qu'importées : pour un blind test, le morceau vérifié (avec son identifiant).
 function toQuestions(quiz: QuizFile): (Question | BluffQuestion)[] {
   if (quiz.gameType === 'bluff') return quiz.questions.map(toBluffQuestion)
-  return quiz.questions.map(({ music, ...question }) => {
+  // decoyTracks ne sert qu'aux contrôles : jamais importé.
+  return quiz.questions.map(({ music, decoyTracks: _decoyTracks, ...question }) => {
     if (quiz.gameType !== 'blindTest') return question
     const check = checkTrack(quiz.id, { ...question, music }, quiz.genre)
     if (check.kind !== 'track') throw new Error(`${quiz.id} : morceau non vérifié importé`)
@@ -423,11 +481,14 @@ function repeated(keys: readonly string[]): string[] {
 
 function blindTestVarietyErrors(): string[] {
   const blindTests = quizzes.map(({ quiz }) => quiz).filter((quiz) => quiz.gameType === 'blindTest')
-  const correctOf = (quiz: QuizFile) => quiz.questions.map((question) => question.options[question.correctIndex])
+  // Morceaux réels (realTracks) : dans un blind test à œuvres, la proposition affiche l'œuvre, qui revient d'une
+  // question à l'autre ; l'unicité porte sur le morceau.
+  const tracksOf = (question: QuizFile['questions'][number]) => realTracks(question as SourceQuestion)
+  const correctOf = (quiz: QuizFile) => quiz.questions.map((question) => tracksOf(question)[question.correctIndex])
   const correctTracks = new Map(blindTests.flatMap((quiz) => correctOf(quiz).map((option) => [optionKey(option), quiz.id] as const)))
   const errors: string[] = []
   for (const quiz of blindTests) {
-    const options = quiz.questions.flatMap((question) => question.options)
+    const options = quiz.questions.flatMap(tracksOf)
     // Même titre sous deux noms d'artiste (« Jimi Hendrix », « The Jimi Hendrix Experience ») : refusé aussi.
     for (const key of repeated(options.map(optionTitleKey))) errors.push(`${quiz.id} : titre répété « ${options.find((option) => optionTitleKey(option) === key)} »`)
     for (const key of repeated(options.map(optionArtistKey))) {
@@ -436,7 +497,7 @@ function blindTestVarietyErrors(): string[] {
       errors.push(`${quiz.id} : artiste « ${trackOptionParts(options.find((option) => optionArtistKey(option) === key) ?? '').artist} » dans ${count} propositions`)
     }
     for (const question of quiz.questions) {
-      question.options.forEach((option, index) => {
+      tracksOf(question).forEach((option, index) => {
         const owner = correctTracks.get(optionKey(option))
         if (index !== question.correctIndex && owner && owner !== quiz.id) errors.push(`${quiz.id}/${question.id} : « ${option} » est la bonne réponse de ${owner}`)
       })
@@ -563,7 +624,7 @@ function sameTitleWarnings(): string[] {
   const byTitle = new Map<string, string[]>()
   for (const { quiz } of quizzes.filter(({ quiz }) => quiz.gameType === 'blindTest')) {
     for (const question of quiz.questions) {
-      const option = question.options[question.correctIndex]
+      const option = realTracks(question as SourceQuestion)[question.correctIndex]
       const owners = byTitle.get(optionTitleKey(option)) ?? []
       byTitle.set(optionTitleKey(option), [...owners, `${quiz.id}/${question.id} « ${option} »`])
     }

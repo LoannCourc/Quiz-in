@@ -15,234 +15,274 @@
   "questions": [
     {
       "id": "dsm-01",
-      "text": "Quel est ce titre ?",
+      "text": "De quel Disney ?",
       "ask": "title",
       "options": [
-        "Notre terre – Jean-Luc Guizonne",
-        "Le Cœur de Glace – Cast of Frozen",
-        "Le vaurien – Alan Menken",
-        "Je Voudrais Déjà être Roi – Dimitri Rougeul"
+        "Vaiana – Jean-Luc Guizonne",
+        "La Reine des Neiges – Cast of Frozen",
+        "Aladdin – Alan Menken",
+        "Le Roi Lion – Dimitri Rougeul"
       ],
       "correctIndex": 3,
       "acceptedAnswers": [
-        "Je Voudrais Déjà être Roi"
+        "Le Roi Lion",
+        "The Lion King"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Dimitri Rougeul",
         "title": "Je Voudrais Déjà Être Roi",
         "displayTitle": "Je Voudrais Déjà être Roi",
-        "artistAliases": [
-          "Le Roi Lion"
-        ]
+        "work": "Le Roi Lion"
+      },
+      "decoyTracks": {
+        "Vaiana – Jean-Luc Guizonne": "Notre terre – Jean-Luc Guizonne",
+        "La Reine des Neiges – Cast of Frozen": "Le Cœur de Glace – Cast of Frozen",
+        "Aladdin – Alan Menken": "Le vaurien – Alan Menken"
       }
     },
     {
       "id": "dsm-02",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel Disney ?",
+      "ask": "title",
       "options": [
-        "Je veux y croire – Maéva Méline",
-        "Point d'avenir sans nous – Emmylou Homs",
-        "Dans un autre monde – Charlotte Hervieux",
-        "Toujours Dans Mon Coeur – Frédérique Tirmont"
+        "Raiponce – Maéva Méline",
+        "Zootopie – Shakira",
+        "La Reine des Neiges 2 – Charlotte Hervieux",
+        "Tarzan – Frédérique Tirmont"
       ],
       "correctIndex": 0,
       "acceptedAnswers": [
-        "Maéva Méline"
+        "Raiponce",
+        "Tangled"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Maéva Méline",
         "title": "Je veux y croire",
-        "artistAliases": [
-          "Raiponce"
-        ]
+        "work": "Raiponce"
+      },
+      "decoyTracks": {
+        "Zootopie – Shakira": "Try Everything – Shakira",
+        "La Reine des Neiges 2 – Charlotte Hervieux": "Dans un autre monde – Charlotte Hervieux",
+        "Tarzan – Frédérique Tirmont": "Toujours Dans Mon Coeur – Frédérique Tirmont"
       }
     },
     {
       "id": "dsm-03",
-      "text": "Quel est ce titre ?",
+      "text": "De quel Disney ?",
       "ask": "title",
       "options": [
-        "Pour les hommes – Anthony Kavanagh",
-        "Un jour, mon prince viendra – Rachel Pignot",
-        "Embrasse-la – Henri Salvador",
-        "Le Gospel Pur II – Assitan Dembele"
+        "Vaiana – Anthony Kavanagh",
+        "Blanche-Neige et les Sept Nains – Rachel Pignot",
+        "La Petite Sirène – Henri Salvador",
+        "Hercule – Assitan Dembele"
       ],
       "correctIndex": 0,
       "acceptedAnswers": [
-        "Pour les hommes"
+        "Vaiana",
+        "Moana",
+        "Vaiana, la légende du bout du monde"
       ],
       "difficulty": 2,
       "music": {
         "artist": "Anthony Kavanagh",
         "title": "Pour les hommes",
-        "artistAliases": [
-          "Vaiana"
-        ]
+        "work": "Vaiana"
+      },
+      "decoyTracks": {
+        "Blanche-Neige et les Sept Nains – Rachel Pignot": "Un jour, mon prince viendra – Rachel Pignot",
+        "La Petite Sirène – Henri Salvador": "Embrasse-la – Henri Salvador",
+        "Hercule – Assitan Dembele": "Le Gospel Pur II – Assitan Dembele"
       }
     },
     {
       "id": "dsm-04",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel Disney ?",
+      "ask": "title",
       "options": [
-        "Gaston – Jean-Claude Corbel",
-        "Je suis ton meilleur ami – Richard Darbois",
+        "La Belle et la Bête – Jean-Claude Corbel",
+        "Aladdin – Richard Darbois",
         "Les Aristochats – Maurice Chevalier",
-        "Heigh-Ho! – Jean-Claude Donda"
+        "Blanche-Neige et les Sept Nains – Jean-Claude Donda"
       ],
       "correctIndex": 1,
       "acceptedAnswers": [
-        "Richard Darbois"
+        "Aladdin"
       ],
       "difficulty": 2,
       "music": {
         "artist": "Richard Darbois",
         "title": "Je suis ton meilleur ami",
-        "artistAliases": [
-          "Aladdin"
-        ]
+        "work": "Aladdin"
+      },
+      "decoyTracks": {
+        "La Belle et la Bête – Jean-Claude Corbel": "Gaston – Jean-Claude Corbel",
+        "Les Aristochats – Maurice Chevalier": "Les Aristochats – Maurice Chevalier",
+        "Blanche-Neige et les Sept Nains – Jean-Claude Donda": "Heigh-Ho! – Jean-Claude Donda"
       }
     },
     {
       "id": "dsm-05",
-      "text": "Quel est ce titre ?",
+      "text": "De quel Disney ?",
       "ask": "title",
       "options": [
-        "Être un homme comme vous – Jean Stout",
-        "J'ai perdu le nord – Donald Reignoux",
-        "La patrouille des éléphants – Pierre Marret",
-        "N’écoute que moi – Sophie Delmas"
+        "Le Livre de la jungle – Jean Stout",
+        "La Reine des Neiges 2 – Donald Reignoux",
+        "Coco – Damien Ferrette",
+        "Raiponce – Sophie Delmas"
       ],
       "correctIndex": 0,
       "acceptedAnswers": [
-        "Être un homme comme vous"
+        "Le Livre de la jungle",
+        "The Jungle Book"
       ],
       "difficulty": 2,
       "music": {
         "artist": "Jean Stout",
         "title": "Être un homme comme vous",
-        "artistAliases": [
-          "Le Livre de la jungle"
-        ]
+        "work": "Le Livre de la jungle"
+      },
+      "decoyTracks": {
+        "La Reine des Neiges 2 – Donald Reignoux": "J'ai perdu le nord – Donald Reignoux",
+        "Coco – Damien Ferrette": "Ne m'oublie pas – Damien Ferrette",
+        "Raiponce – Sophie Delmas": "N’écoute que moi – Sophie Delmas"
       }
     },
     {
       "id": "dsm-06",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel Disney ?",
+      "ask": "title",
       "options": [
-        "Partir là-bas – Claire Guyot",
-        "Nous Sommes Un – Kelly Marot",
-        "Jamais Je N'avouerai – Mimi Félixine",
-        "Soyez Prêtes – Jean Piat"
+        "La Petite Sirène – Claire Guyot",
+        "La Princesse et la Grenouille – Liane Foly",
+        "Hercule – Mimi Félixine",
+        "Le Roi Lion – Jean Piat"
       ],
       "correctIndex": 2,
       "acceptedAnswers": [
-        "Mimi Félixine"
+        "Hercule",
+        "Hercules"
       ],
       "difficulty": 3,
       "music": {
         "artist": "Mimi Félixine",
         "title": "Jamais Je N'avouerai",
-        "artistAliases": [
-          "Hercule"
-        ]
+        "work": "Hercule"
+      },
+      "decoyTracks": {
+        "La Petite Sirène – Claire Guyot": "Partir là-bas – Claire Guyot",
+        "La Princesse et la Grenouille – Liane Foly": "Creuse encore et encore – Liane Foly",
+        "Le Roi Lion – Jean Piat": "Soyez Prêtes – Jean Piat"
       }
     },
     {
       "id": "dsm-07",
-      "text": "Quel est ce titre ?",
+      "text": "De quel Disney ?",
       "ask": "title",
       "options": [
-        "Rien qu'un Jour – Francis Lalanne",
-        "Le Monde Qui Est Le Mien – Emmanuel Dahl",
-        "Une belle fille à aimer – Marie Galey",
-        "Chem-chem Cheminée – Michel Roux"
+        "Le Bossu de Notre-Dame – Francis Lalanne",
+        "Cendrillon – Claude Chantal",
+        "Mulan – Marie Galey",
+        "Mary Poppins – Michel Roux"
       ],
       "correctIndex": 2,
       "acceptedAnswers": [
-        "Une belle fille à aimer"
+        "Mulan"
       ],
       "difficulty": 3,
       "music": {
         "artist": "Marie Galey",
         "title": "Une belle fille à aimer",
-        "artistAliases": [
-          "Mulan"
-        ]
+        "work": "Mulan"
+      },
+      "decoyTracks": {
+        "Le Bossu de Notre-Dame – Francis Lalanne": "Rien qu'un Jour – Francis Lalanne",
+        "Cendrillon – Claude Chantal": "Chanson Magique – Claude Chantal",
+        "Mary Poppins – Michel Roux": "Chem-chem Cheminée – Michel Roux"
       }
     },
     {
       "id": "dsm-08",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel Disney ?",
+      "ask": "title",
       "options": [
-        "Au Bout du Rêve – China Moses",
-        "Les Cloches de Notre-Dame – Bernard Alane",
-        "Le Festin – Camille",
-        "En Été – Emmanuel Curtil"
+        "La Princesse et la Grenouille – China Moses",
+        "Le Bossu de Notre-Dame – Bernard Alane",
+        "Ratatouille – Camille",
+        "Encanto – Ana Ka"
       ],
       "correctIndex": 1,
       "acceptedAnswers": [
-        "Bernard Alane"
+        "Le Bossu de Notre-Dame",
+        "The Hunchback of Notre Dame"
       ],
       "difficulty": 3,
       "music": {
         "artist": "Bernard Alane",
         "title": "Les Cloches de Notre-Dame",
-        "artistAliases": [
-          "Le Bossu de Notre-Dame"
-        ]
+        "work": "Le Bossu de Notre-Dame"
+      },
+      "decoyTracks": {
+        "La Princesse et la Grenouille – China Moses": "Au Bout du Rêve – China Moses",
+        "Ratatouille – Camille": "Le Festin – Camille",
+        "Encanto – Ana Ka": "Sous les apparences – Ana Ka"
       }
     },
     {
       "id": "dsm-09",
-      "text": "Quel est ce titre ?",
+      "text": "De quel Disney ?",
       "ask": "title",
       "options": [
-        "Je ne savais pas – Bénédicte Lecroard",
-        "L'histoire de la vie – Debbie Davis",
-        "Comme un homme – Patrick Fiori",
-        "Jungle Jazz – Phil Collins"
+        "La Belle et la Bête – Bénédicte Lecroard",
+        "Pinocchio – Christiane Legrand",
+        "Mulan – Patrick Fiori",
+        "Tarzan – Phil Collins"
       ],
       "correctIndex": 3,
       "acceptedAnswers": [
-        "Jungle Jazz"
+        "Tarzan"
       ],
       "difficulty": 4,
       "music": {
         "artist": "Phil Collins",
         "title": "Jungle Jazz",
-        "artistAliases": [
-          "Tarzan"
-        ]
+        "work": "Tarzan"
+      },
+      "decoyTracks": {
+        "La Belle et la Bête – Bénédicte Lecroard": "Je ne savais pas – Bénédicte Lecroard",
+        "Pinocchio – Christiane Legrand": "Quand on prie la bonne étoile – Christiane Legrand",
+        "Mulan – Patrick Fiori": "Comme un homme – Patrick Fiori"
       }
     },
     {
       "id": "dsm-10",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel Disney ?",
+      "ask": "title",
       "options": [
-        "L’Amour Est un Cadeau – Guillaume Beaujolais",
-        "Á Upendi – MARCEL BOUNGOU",
-        "Je Suis Ton Ami – CharlElie Couture",
-        "Je Voudrais un Bonhomme de Neige – Coralie Thuilier"
+        "La Reine des Neiges – Guillaume Beaujolais",
+        "Le Roi Lion 2 – Marcel Boungou",
+        "Toy Story – CharlElie Couture",
+        "Le Livre de la jungle – Pierre Marret"
       ],
       "correctIndex": 1,
       "acceptedAnswers": [
-        "MARCEL BOUNGOU"
+        "Le Roi Lion 2",
+        "Le Roi Lion 2 : L'Honneur de la tribu",
+        "The Lion King 2",
+        "Simba's Pride"
       ],
       "difficulty": 4,
       "music": {
         "artist": "MARCEL BOUNGOU",
         "title": "Á Upendi",
-        "artistAliases": [
-          "Le Roi Lion 2",
-          "Le Roi Lion"
-        ]
+        "displayArtist": "Marcel Boungou",
+        "work": "Le Roi Lion 2"
+      },
+      "decoyTracks": {
+        "La Reine des Neiges – Guillaume Beaujolais": "L’Amour Est un Cadeau – Guillaume Beaujolais",
+        "Toy Story – CharlElie Couture": "Je Suis Ton Ami – CharlElie Couture",
+        "Le Livre de la jungle – Pierre Marret": "La patrouille des éléphants – Pierre Marret"
       }
     }
   ]

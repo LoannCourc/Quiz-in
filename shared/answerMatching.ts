@@ -73,13 +73,21 @@ function containsWords(text: string, part: string): boolean {
   return countLetters(part) >= CLOSE_ANSWER_MIN_LETTERS && ` ${text} `.includes(` ${part} `)
 }
 
+// Nombres d'une réponse, dans l'ordre (« reine des neiges 2 » → « 2 »).
+function numbersOf(normalized: string): string {
+  return (normalized.match(/\d+/g) ?? []).join(' ')
+}
+
 function matchOne(normalizedAnswer: string, acceptedAnswer: string): MatchLevel {
   const accepted = normalizeAnswer(acceptedAnswer)
   if (accepted === '') return 'wrong'
   if (normalizedAnswer === accepted) return 'exact'
   const typos = allowedTypos(accepted)
   const distance = editDistance(normalizedAnswer, accepted)
-  if (distance <= typos) return 'typo'
+  // Un nombre en plus, en moins ou différent n'est jamais une faute de frappe : « La Reine des Neiges 2 » n'est pas
+  // « La Reine des Neiges », « Apollo 13 » n'est pas « Apollo 11 ». Au mieux proche (l'hôte tranche en Contrôle).
+  const sameNumbers = numbersOf(normalizedAnswer) === numbersOf(accepted)
+  if (distance <= typos && sameNumbers) return 'typo'
   const isLongEnough = countLetters(accepted) >= CLOSE_ANSWER_MIN_LETTERS
   if (isLongEnough && distance <= typos + 1) return 'close'
   if (containsWords(accepted, normalizedAnswer) || containsWords(normalizedAnswer, accepted)) return 'close'

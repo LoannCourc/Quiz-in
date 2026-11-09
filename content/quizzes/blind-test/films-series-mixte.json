@@ -15,259 +15,277 @@
   "questions": [
     {
       "id": "fsm-01",
-      "text": "Quel est ce titre ?",
+      "text": "De quel film ou de quelle série ?",
       "ask": "title",
       "options": [
-        "Cornfield Chase – Hans Zimmer",
-        "Lily's Theme – Alexandre Desplat",
-        "Test Drive – John Powell",
-        "For The Love Of A Princess – James Horner"
+        "Interstellar – Hans Zimmer",
+        "Harry Potter – Alexandre Desplat",
+        "Dragons – John Powell",
+        "Braveheart – James Horner"
       ],
       "correctIndex": 0,
       "acceptedAnswers": [
-        "Cornfield Chase"
+        "Interstellar"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Hans Zimmer",
         "title": "Cornfield Chase",
-        "artistAliases": [
-          "Interstellar"
-        ],
-        "titleAliases": [
-          "Interstellar"
-        ]
+        "work": "Interstellar"
+      },
+      "decoyTracks": {
+        "Harry Potter – Alexandre Desplat": "Lily's Theme – Alexandre Desplat",
+        "Dragons – John Powell": "Test Drive – John Powell",
+        "Braveheart – James Horner": "For The Love Of A Princess – James Horner"
       }
     },
     {
       "id": "fsm-02",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel film ou de quelle série ?",
+      "ask": "title",
       "options": [
-        "Let's Hear It for the Boy – Deniece Williams",
-        "Arrival to Earth – Steve Jablonsky",
-        "Top Gun Anthem – Harold Faltermeyer",
-        "The Good, The Bad And The Ugly – Ennio Morricone"
+        "Footloose – Deniece Williams",
+        "Transformers – Steve Jablonsky",
+        "Top Gun – Harold Faltermeyer",
+        "Le Bon, la Brute et le Truand – Ennio Morricone"
       ],
       "correctIndex": 3,
       "acceptedAnswers": [
-        "Ennio Morricone"
+        "Le Bon, la Brute et le Truand",
+        "The Good, the Bad and the Ugly"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Ennio Morricone",
         "title": "The Good, The Bad And The Ugly",
-        "artistAliases": [
-          "Le Bon, la Brute et le Truand"
-        ],
-        "titleAliases": [
-          "Le Bon, la Brute et le Truand"
-        ]
+        "work": "Le Bon, la Brute et le Truand"
+      },
+      "decoyTracks": {
+        "Footloose – Deniece Williams": "Let's Hear It for the Boy – Deniece Williams",
+        "Transformers – Steve Jablonsky": "Arrival to Earth – Steve Jablonsky",
+        "Top Gun – Harold Faltermeyer": "Top Gun Anthem – Harold Faltermeyer"
       }
     },
     {
       "id": "fsm-03",
-      "text": "Quel est ce titre ?",
+      "text": "De quel film ou de quelle série ?",
       "ask": "title",
       "options": [
-        "The Breaking of the Fellowship – Howard Shore",
-        "Married Life – Michael Giacchino",
-        "Any Other Name – Thomas Newman",
-        "Light of the Seven – Ramin Djawadi"
+        "Le Seigneur des anneaux – Howard Shore",
+        "Là-haut – Michael Giacchino",
+        "American Beauty – Thomas Newman",
+        "Game of Thrones – Ramin Djawadi"
       ],
       "correctIndex": 3,
       "acceptedAnswers": [
-        "Light of the Seven"
+        "Game of Thrones",
+        "Le Trône de fer"
       ],
       "difficulty": 2,
       "music": {
         "artist": "Ramin Djawadi",
         "title": "Light of the Seven",
-        "artistAliases": [
-          "Game of Thrones"
-        ],
-        "titleAliases": [
-          "Game of Thrones"
-        ]
+        "work": "Game of Thrones"
+      },
+      "decoyTracks": {
+        "Le Seigneur des anneaux – Howard Shore": "The Breaking of the Fellowship – Howard Shore",
+        "Là-haut – Michael Giacchino": "Married Life – Michael Giacchino",
+        "American Beauty – Thomas Newman": "Any Other Name – Thomas Newman"
       }
     },
     {
       "id": "fsm-04",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel film ou de quelle série ?",
+      "ask": "title",
       "options": [
-        "The Avengers – Alan Silvestri",
-        "Lux Aeterna – Clint Mansell",
-        "Duel of the Fates – John Williams",
-        "Can You Hear The Music – Ludwig Goransson"
+        "Avengers – Alan Silvestri",
+        "Requiem for a Dream – Clint Mansell",
+        "Star Wars – John Williams",
+        "Oppenheimer – Ludwig Goransson"
       ],
       "correctIndex": 2,
       "acceptedAnswers": [
-        "John Williams"
+        "Star Wars",
+        "La Guerre des étoiles",
+        "La Menace fantôme",
+        "Star Wars : La Menace fantôme",
+        "Star Wars, épisode I"
       ],
       "difficulty": 2,
       "music": {
         "artist": "John Williams",
         "title": "Duel of the Fates",
-        "artistAliases": [
-          "Star Wars"
-        ],
-        "titleAliases": [
-          "Star Wars"
-        ]
+        "work": "Star Wars"
+      },
+      "decoyTracks": {
+        "Avengers – Alan Silvestri": "The Avengers – Alan Silvestri",
+        "Requiem for a Dream – Clint Mansell": "Lux Aeterna – Clint Mansell",
+        "Oppenheimer – Ludwig Goransson": "Can You Hear The Music – Ludwig Goransson"
       }
     },
     {
       "id": "fsm-05",
-      "text": "Quel est ce titre ?",
+      "text": "De quel film ou de quelle série ?",
       "ask": "title",
       "options": [
-        "Bathroom Dance – Hildur Guðnadóttir",
-        "One Summer's Day – Joe Hisaishi",
-        "This is Halloween – Danny Elfman",
-        "St Elmo's Fire – John Parr"
+        "Joker – Hildur Guðnadóttir",
+        "Le Voyage de Chihiro – Joe Hisaishi",
+        "L'Étrange Noël de monsieur Jack – Danny Elfman",
+        "St. Elmo's Fire – John Parr"
       ],
       "correctIndex": 2,
       "acceptedAnswers": [
-        "This is Halloween"
+        "L'Étrange Noël de monsieur Jack",
+        "The Nightmare Before Christmas",
+        "Nightmare Before Christmas"
       ],
       "difficulty": 2,
       "music": {
         "artist": "Danny Elfman",
         "title": "This is Halloween",
-        "artistAliases": [
-          "L'Étrange Noël de monsieur Jack"
-        ],
-        "titleAliases": [
-          "L'Étrange Noël de monsieur Jack"
-        ]
+        "work": "L'Étrange Noël de monsieur Jack"
+      },
+      "decoyTracks": {
+        "Joker – Hildur Guðnadóttir": "Bathroom Dance – Hildur Guðnadóttir",
+        "Le Voyage de Chihiro – Joe Hisaishi": "One Summer's Day – Joe Hisaishi",
+        "St. Elmo's Fire – John Parr": "St Elmo's Fire – John Parr"
       }
     },
     {
       "id": "fsm-06",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel film ou de quelle série ?",
+      "ask": "title",
       "options": [
-        "Chase – Giorgio Moroder",
-        "Chariots of Fire – Vangelis",
-        "Glory of Love – Peter Cetera",
-        "We Don't Need Another Hero (Thunderdome) – Tina Turner"
+        "Midnight Express – Giorgio Moroder",
+        "Les Chariots de feu – Vangelis",
+        "Karaté Kid 2 – Peter Cetera",
+        "Mad Max 3 – Tina Turner"
       ],
       "correctIndex": 1,
       "acceptedAnswers": [
-        "Vangelis"
+        "Les Chariots de feu",
+        "Chariots of Fire"
       ],
       "difficulty": 3,
       "music": {
         "artist": "Vangelis",
         "title": "Chariots Of Fire",
         "displayTitle": "Chariots of Fire",
-        "artistAliases": [
-          "Les Chariots de feu"
-        ],
-        "titleAliases": [
-          "Les Chariots de feu"
-        ]
+        "work": "Les Chariots de feu"
+      },
+      "decoyTracks": {
+        "Midnight Express – Giorgio Moroder": "Chase – Giorgio Moroder",
+        "Karaté Kid 2 – Peter Cetera": "Glory of Love – Peter Cetera",
+        "Mad Max 3 – Tina Turner": "We Don't Need Another Hero (Thunderdome) – Tina Turner"
       }
     },
     {
       "id": "fsm-07",
-      "text": "Quel est ce titre ?",
+      "text": "De quel film ou de quelle série ?",
       "ask": "title",
       "options": [
-        "The Heat Is On – Glenn Frey",
-        "Now We Are Free – Lisa Gerrard",
-        "Flashdance...What a Feeling – Irene Cara",
-        "Maniac – Michael Sembello"
+        "Le Flic de Beverly Hills – Glenn Frey",
+        "Gladiator – Lisa Gerrard",
+        "Flashdance – Irene Cara",
+        "Titanic – Céline Dion"
       ],
       "correctIndex": 0,
       "acceptedAnswers": [
-        "The Heat Is On"
+        "Le Flic de Beverly Hills",
+        "Beverly Hills Cop"
       ],
       "difficulty": 3,
       "music": {
         "artist": "Glenn Frey",
         "title": "The Heat Is On",
-        "artistAliases": [
-          "Le Flic de Beverly Hills"
-        ]
+        "work": "Le Flic de Beverly Hills"
+      },
+      "decoyTracks": {
+        "Gladiator – Lisa Gerrard": "Now We Are Free – Lisa Gerrard",
+        "Flashdance – Irene Cara": "Flashdance...What a Feeling – Irene Cara",
+        "Titanic – Céline Dion": "My Heart Will Go On – Céline Dion"
       }
     },
     {
       "id": "fsm-08",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel film ou de quelle série ?",
+      "ask": "title",
       "options": [
         "Das Boot – Klaus Doldinger",
-        "Never Ending Story – Limahl",
-        "Fly – Ludovico Einaudi",
-        "Stranger Things – Kyle Dixon & Michael Stein"
+        "L'Histoire sans fin – Limahl",
+        "Intouchables – Ludovico Einaudi",
+        "Robin des Bois, prince des voleurs – Bryan Adams"
       ],
       "correctIndex": 1,
       "acceptedAnswers": [
-        "Limahl"
+        "L'Histoire sans fin",
+        "The NeverEnding Story"
       ],
       "difficulty": 3,
       "music": {
         "artist": "Limahl",
         "title": "Never Ending Story",
-        "artistAliases": [
-          "L'Histoire sans fin"
-        ],
-        "titleAliases": [
-          "L'Histoire sans fin"
-        ]
+        "work": "L'Histoire sans fin"
+      },
+      "decoyTracks": {
+        "Das Boot – Klaus Doldinger": "Das Boot – Klaus Doldinger",
+        "Intouchables – Ludovico Einaudi": "Fly – Ludovico Einaudi",
+        "Robin des Bois, prince des voleurs – Bryan Adams": "(Everything I Do) I Do It For You – Bryan Adams"
       }
     },
     {
       "id": "fsm-09",
-      "text": "Quel est ce titre ?",
+      "text": "De quel film ou de quelle série ?",
       "ask": "title",
       "options": [
-        "Tubular Bells – Mike Oldfield",
-        "The Pink Panther Theme – Henry Mancini",
-        "Don't You (Forget About Me) – Simple Minds",
-        "Dare – Stan Bush"
+        "L'Exorciste – Mike Oldfield",
+        "La Panthère rose – Henry Mancini",
+        "The Breakfast Club – Simple Minds",
+        "Transformers, le film – Stan Bush"
       ],
       "correctIndex": 3,
       "acceptedAnswers": [
-        "Dare"
+        "Transformers, le film",
+        "Transformers",
+        "Transformers: The Movie"
       ],
       "difficulty": 4,
       "music": {
         "artist": "Stan Bush",
         "title": "Dare",
-        "artistAliases": [
-          "Transformers",
-          "Transformers, le film"
-        ]
+        "work": "Transformers, le film"
+      },
+      "decoyTracks": {
+        "L'Exorciste – Mike Oldfield": "Tubular Bells – Mike Oldfield",
+        "La Panthère rose – Henry Mancini": "The Pink Panther Theme – Henry Mancini",
+        "The Breakfast Club – Simple Minds": "Don't You (Forget About Me) – Simple Minds"
       }
     },
     {
       "id": "fsm-10",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel film ou de quelle série ?",
+      "ask": "title",
       "options": [
-        "May It Be – Enya",
-        "Crockett's Theme – Jan Hammer",
-        "Mia & Sebastian’s Theme – Justin Hurwitz",
-        "Halloween Theme – John Carpenter"
+        "Le Seigneur des anneaux – Enya",
+        "Deux flics à Miami – Jan Hammer",
+        "La La Land – Justin Hurwitz",
+        "Halloween – John Carpenter"
       ],
       "correctIndex": 1,
       "acceptedAnswers": [
-        "Jan Hammer"
+        "Deux flics à Miami",
+        "Miami Vice"
       ],
       "difficulty": 4,
       "music": {
         "artist": "Jan Hammer",
         "title": "Crockett's Theme",
-        "artistAliases": [
-          "Miami Vice",
-          "Deux flics à Miami"
-        ],
-        "titleAliases": [
-          "Miami Vice"
-        ]
+        "work": "Deux flics à Miami"
+      },
+      "decoyTracks": {
+        "Le Seigneur des anneaux – Enya": "May It Be – Enya",
+        "La La Land – Justin Hurwitz": "Mia & Sebastian’s Theme – Justin Hurwitz",
+        "Halloween – John Carpenter": "Halloween Theme – John Carpenter"
       }
     }
   ]

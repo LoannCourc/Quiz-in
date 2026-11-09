@@ -8,7 +8,7 @@ import { join } from 'node:path'
 
 import { normalizeAnswer } from '../../shared/answerMatching'
 import { trackOptionParts } from '../../shared/trackOption'
-import { allowsExplicit, musicCheckDir } from './musicCheck'
+import { allowsExplicit, musicCheckDir, realTracks, type TrackQuestion } from './musicCheck'
 import { listQuizFiles } from './quizFiles.mjs'
 
 interface DecoyCheck {
@@ -87,11 +87,12 @@ async function main() {
       id: string
       gameType?: string
       genre?: string
-      questions: { id: string; options: string[]; correctIndex: number }[]
+      questions: (TrackQuestion & { id: string })[]
     }
     if (quiz.gameType !== 'blindTest' || (wanted.length > 0 && !wanted.includes(quiz.id))) continue
     for (const question of quiz.questions) {
-      for (const [index, option] of question.options.entries()) {
+      // Blind test à œuvres : on cherche le vrai morceau (decoyTracks), pas « Œuvre – Auteur ».
+      for (const [index, option] of realTracks(question).entries()) {
         if (index === question.correctIndex) continue
         // Entrée sans le champ explicit et introuvable : peut-être une version explicite seulement, à rechercher pour le rap.
         const stale = cache[option] && !cache[option].id && allowsExplicit(quiz.genre)

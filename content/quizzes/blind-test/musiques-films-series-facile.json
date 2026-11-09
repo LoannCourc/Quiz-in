@@ -15,261 +15,284 @@
   "questions": [
     {
       "id": "bof-01",
-      "text": "Quel est ce titre ?",
+      "text": "De quel film ou de quelle série ?",
       "ask": "title",
       "options": [
-        "Concerning Hobbits – Howard Shore",
-        "The Avengers – Alan Silvestri",
-        "Time – Hans Zimmer",
-        "Star Wars: Main Title – John Williams"
+        "Le Seigneur des anneaux – Howard Shore",
+        "Avengers – Alan Silvestri",
+        "Inception – Hans Zimmer",
+        "Star Wars – John Williams"
       ],
       "correctIndex": 3,
       "acceptedAnswers": [
-        "Star Wars: Main Title"
+        "Star Wars",
+        "La Guerre des étoiles",
+        "Un nouvel espoir",
+        "Star Wars : Un nouvel espoir",
+        "Star Wars, épisode IV"
       ],
       "difficulty": 1,
       "music": {
         "artist": "John Williams",
         "title": "Star Wars: Main Title",
-        "artistAliases": [
-          "Star Wars"
-        ],
-        "titleAliases": [
-          "Star Wars"
-        ]
+        "work": "Star Wars"
+      },
+      "decoyTracks": {
+        "Le Seigneur des anneaux – Howard Shore": "Concerning Hobbits – Howard Shore",
+        "Avengers – Alan Silvestri": "The Avengers – Alan Silvestri",
+        "Inception – Hans Zimmer": "Time – Hans Zimmer"
       }
     },
     {
       "id": "bof-02",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel film ou de quelle série ?",
+      "ask": "title",
       "options": [
-        "He's a Pirate – Klaus Badelt",
-        "The Hanging Tree – James Newton Howard",
-        "Mad World – Michael Andrews",
-        "Fly – Ludovico Einaudi"
+        "Pirates des Caraïbes – Klaus Badelt",
+        "Hunger Games – James Newton Howard",
+        "Donnie Darko – Michael Andrews",
+        "Intouchables – Ludovico Einaudi"
       ],
       "correctIndex": 0,
       "acceptedAnswers": [
-        "Klaus Badelt"
+        "Pirates des Caraïbes",
+        "Pirates of the Caribbean",
+        "Pirates des Caraïbes : La Malédiction du Black Pearl",
+        "La Malédiction du Black Pearl"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Klaus Badelt",
         "title": "He's a Pirate",
-        "artistAliases": [
-          "Pirates des Caraïbes"
-        ],
-        "titleAliases": [
-          "Pirates des Caraïbes"
-        ]
+        "work": "Pirates des Caraïbes"
+      },
+      "decoyTracks": {
+        "Hunger Games – James Newton Howard": "The Hanging Tree – James Newton Howard",
+        "Donnie Darko – Michael Andrews": "Mad World – Michael Andrews",
+        "Intouchables – Ludovico Einaudi": "Fly – Ludovico Einaudi"
       }
     },
     {
       "id": "bof-03",
-      "text": "Quel est ce titre ?",
+      "text": "De quel film ou de quelle série ?",
       "ask": "title",
       "options": [
-        "Tubular Bells – Mike Oldfield",
-        "Conquest of Paradise – Vangelis",
+        "L'Exorciste – Mike Oldfield",
+        "1492 : Christophe Colomb – Vangelis",
         "Game of Thrones – Ramin Djawadi",
-        "The Pink Panther Theme – Henry Mancini"
+        "La Panthère rose – Henry Mancini"
       ],
       "correctIndex": 2,
       "acceptedAnswers": [
-        "Game of Thrones"
+        "Game of Thrones",
+        "Le Trône de fer"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Ramin Djawadi",
         "title": "Game Of Thrones",
         "displayTitle": "Game of Thrones",
-        "artistAliases": [
-          "Game of Thrones"
-        ]
+        "work": "Game of Thrones"
+      },
+      "decoyTracks": {
+        "L'Exorciste – Mike Oldfield": "Tubular Bells – Mike Oldfield",
+        "1492 : Christophe Colomb – Vangelis": "Conquest of Paradise – Vangelis",
+        "La Panthère rose – Henry Mancini": "The Pink Panther Theme – Henry Mancini"
       }
     },
     {
       "id": "bof-04",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel film ou de quelle série ?",
+      "ask": "title",
       "options": [
-        "Miami Vice Theme – Jan Hammer",
-        "Mission: Impossible – Lalo Schifrin",
-        "Axel F – Harold Faltermeyer",
-        "Don't You (Forget About Me) – Simple Minds"
+        "Deux flics à Miami – Jan Hammer",
+        "Mission impossible – Lalo Schifrin",
+        "Le Flic de Beverly Hills – Harold Faltermeyer",
+        "The Breakfast Club – Simple Minds"
       ],
       "correctIndex": 1,
       "acceptedAnswers": [
-        "Lalo Schifrin"
+        "Mission impossible"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Lalo Schifrin",
         "title": "Mission: Impossible",
-        "artistAliases": [
-          "Mission: Impossible"
-        ]
+        "work": "Mission impossible"
+      },
+      "decoyTracks": {
+        "Deux flics à Miami – Jan Hammer": "Miami Vice Theme – Jan Hammer",
+        "Le Flic de Beverly Hills – Harold Faltermeyer": "Axel F – Harold Faltermeyer",
+        "The Breakfast Club – Simple Minds": "Don't You (Forget About Me) – Simple Minds"
       }
     },
     {
       "id": "bof-05",
-      "text": "Quel est ce titre ?",
+      "text": "De quel film ou de quelle série ?",
       "ask": "title",
       "options": [
-        "May It Be – Enya",
-        "Mia & Sebastian’s Theme – Justin Hurwitz",
-        "James Bond Theme – Monty Norman",
-        "Men In Black – Will Smith"
+        "Le Seigneur des anneaux – Enya",
+        "La La Land – Justin Hurwitz",
+        "James Bond – Monty Norman",
+        "Men in Black – Will Smith"
       ],
       "correctIndex": 2,
       "acceptedAnswers": [
-        "James Bond Theme"
+        "James Bond",
+        "007",
+        "James Bond 007 contre Dr No",
+        "Dr No"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Monty Norman",
         "title": "James Bond Theme",
-        "artistAliases": [
-          "James Bond"
-        ],
-        "titleAliases": [
-          "James Bond"
-        ]
+        "work": "James Bond"
+      },
+      "decoyTracks": {
+        "Le Seigneur des anneaux – Enya": "May It Be – Enya",
+        "La La Land – Justin Hurwitz": "Mia & Sebastian’s Theme – Justin Hurwitz",
+        "Men in Black – Will Smith": "Men In Black – Will Smith"
       }
     },
     {
       "id": "bof-06",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel film ou de quelle série ?",
+      "ask": "title",
       "options": [
-        "Stuck In The Middle With You – Stealers Wheel",
+        "Reservoir Dogs – Stealers Wheel",
         "Stranger Things – Kyle Dixon & Michael Stein",
-        "All Star – Smash Mouth",
-        "Gonna Fly Now – Bill Conti"
+        "Shrek – Smash Mouth",
+        "Rocky – Bill Conti"
       ],
       "correctIndex": 3,
       "acceptedAnswers": [
-        "Bill Conti"
+        "Rocky"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Bill Conti",
         "title": "Gonna Fly Now",
-        "artistAliases": [
-          "Rocky"
-        ],
-        "titleAliases": [
-          "Rocky"
-        ]
+        "work": "Rocky"
+      },
+      "decoyTracks": {
+        "Reservoir Dogs – Stealers Wheel": "Stuck In The Middle With You – Stealers Wheel",
+        "Stranger Things – Kyle Dixon & Michael Stein": "Stranger Things – Kyle Dixon & Michael Stein",
+        "Shrek – Smash Mouth": "All Star – Smash Mouth"
       }
     },
     {
       "id": "bof-07",
-      "text": "Quel est ce titre ?",
+      "text": "De quel film ou de quelle série ?",
       "ask": "title",
       "options": [
-        "Ghostbusters – Ray Parker Jr.",
-        "Young And Beautiful – Lana Del Rey",
-        "Take My Breath Away – Berlin",
-        "Halloween Theme – John Carpenter"
+        "SOS Fantômes – Ray Parker Jr.",
+        "Gatsby le Magnifique – Lana Del Rey",
+        "Top Gun – Berlin",
+        "Halloween – John Carpenter"
       ],
       "correctIndex": 0,
       "acceptedAnswers": [
+        "SOS Fantômes",
         "Ghostbusters"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Ray Parker Jr.",
         "title": "Ghostbusters",
-        "artistAliases": [
-          "SOS Fantômes"
-        ],
-        "titleAliases": [
-          "SOS Fantômes"
-        ]
+        "work": "SOS Fantômes"
+      },
+      "decoyTracks": {
+        "Gatsby le Magnifique – Lana Del Rey": "Young And Beautiful – Lana Del Rey",
+        "Top Gun – Berlin": "Take My Breath Away – Berlin",
+        "Halloween – John Carpenter": "Halloween Theme – John Carpenter"
       }
     },
     {
       "id": "bof-08",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel film ou de quelle série ?",
+      "ask": "title",
       "options": [
-        "Je Suis Ton Ami – CharlElie Couture",
-        "Alabina – Alabina",
-        "Chi Mai – Ennio Morricone",
-        "Comptine d'un autre été, l'après-midi – Yann Tiersen"
+        "Toy Story – CharlElie Couture",
+        "Out of Africa – John Barry",
+        "Le Professionnel – Ennio Morricone",
+        "Le Fabuleux Destin d'Amélie Poulain – Yann Tiersen"
       ],
       "correctIndex": 3,
       "acceptedAnswers": [
-        "Yann Tiersen"
+        "Le Fabuleux Destin d'Amélie Poulain",
+        "Amélie Poulain",
+        "Amélie"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Yann Tiersen",
         "title": "Comptine d'un autre été, l'après-midi",
-        "artistAliases": [
-          "Amélie Poulain",
-          "Le Fabuleux Destin d'Amélie Poulain"
-        ],
         "titleAliases": [
-          "Amélie Poulain",
           "Comptine d'un autre été"
-        ]
+        ],
+        "work": "Le Fabuleux Destin d'Amélie Poulain"
+      },
+      "decoyTracks": {
+        "Toy Story – CharlElie Couture": "Je Suis Ton Ami – CharlElie Couture",
+        "Out of Africa – John Barry": "Main Title (I Had A Farm In Africa) – John Barry",
+        "Le Professionnel – Ennio Morricone": "Chi Mai – Ennio Morricone"
       }
     },
     {
       "id": "bof-09",
-      "text": "Quel est ce titre ?",
+      "text": "De quel film ou de quelle série ?",
       "ask": "title",
       "options": [
-        "Le grand blond – Vladimir Cosma",
-        "Vois sur ton chemin – Bruno Coulais",
-        "Un Homme Et Une Femme – Francis Lai",
-        "L'histoire de la vie – Debbie Davis"
+        "Le Grand Blond avec une chaussure noire – Vladimir Cosma",
+        "Les Choristes – Bruno Coulais",
+        "Un homme et une femme – Francis Lai",
+        "Le Roi Lion – Debbie Davis"
       ],
       "correctIndex": 1,
       "acceptedAnswers": [
-        "Vois sur ton chemin"
+        "Les Choristes"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Bruno Coulais",
         "title": "Vois sur ton chemin",
-        "artistAliases": [
-          "Les Choristes"
-        ],
-        "titleAliases": [
-          "Les Choristes"
-        ]
+        "work": "Les Choristes"
+      },
+      "decoyTracks": {
+        "Le Grand Blond avec une chaussure noire – Vladimir Cosma": "Le grand blond – Vladimir Cosma",
+        "Un homme et une femme – Francis Lai": "Un Homme Et Une Femme – Francis Lai",
+        "Le Roi Lion – Debbie Davis": "L'histoire de la vie – Debbie Davis"
       }
     },
     {
       "id": "bof-10",
-      "text": "Quel artiste ?",
-      "ask": "artist",
+      "text": "De quel film ou de quelle série ?",
+      "ask": "title",
       "options": [
-        "Love Theme From \"The Godfather\" – Nino Rota",
-        "Night Fever – Bee Gees",
-        "Bang Bang – Nancy Sinatra",
+        "Le Parrain – Nino Rota",
+        "La Fièvre du samedi soir – Bee Gees",
+        "Kill Bill – Nancy Sinatra",
         "Footloose – Kenny Loggins"
       ],
       "correctIndex": 0,
       "acceptedAnswers": [
-        "Nino Rota"
+        "Le Parrain",
+        "The Godfather"
       ],
       "difficulty": 1,
       "music": {
         "artist": "Nino Rota",
         "title": "Love Theme From \"The Godfather\"",
-        "artistAliases": [
-          "Le Parrain"
-        ],
         "titleAliases": [
-          "Le Parrain",
-          "Parle plus bas",
-          "The Godfather"
-        ]
+          "Parle plus bas"
+        ],
+        "work": "Le Parrain"
+      },
+      "decoyTracks": {
+        "La Fièvre du samedi soir – Bee Gees": "Night Fever – Bee Gees",
+        "Kill Bill – Nancy Sinatra": "Bang Bang – Nancy Sinatra",
+        "Footloose – Kenny Loggins": "Footloose – Kenny Loggins"
       }
     }
   ]
