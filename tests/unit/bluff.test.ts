@@ -1,7 +1,6 @@
 import { describe, expect, test } from 'vitest'
 
 import {
-  bluffAttemptsLeft,
   bluffChecksUpdate,
   bluffPlayerOutcome,
   bluffRevealTimeline,
@@ -171,6 +170,23 @@ describe('Bluff : vérification des propositions', () => {
     // Plus d'essai : jamais rejugée (seule l'heure, si elle change, est recopiée).
     session = apply(session, { 'bluffs/0/p0': { text: 'Monopolis', submittedAt: NOW + 30_000 } })
     expect(bluffChecksUpdate(session, QUESTION)).toEqual({ 'bluffChecks/0/p0/submittedAt': NOW + 30_000 })
+  })
+
+  test('vraie réponse refusée à chaque essai, troisième compris ; l’exemple aussi : jamais retenue', () => {
+    const question = makeBluffQuestion(0, { example: 'Le Jeu du Banquier' })
+    for (const text of ["The Landlord's Game", 'Le Jeu du Banquier']) {
+      let session = writing({}, 2)
+      for (let attempt = 1; attempt <= 3; attempt++) {
+        session = apply(session, { 'bluffs/0/p0': { text, submittedAt: NOW + attempt * 5_000 } })
+        session = apply(session, bluffChecksUpdate(session, question))
+        expect(session.bluffChecks?.[0].p0).toEqual({
+          verdict: text === 'Le Jeu du Banquier' ? 'example' : 'truth',
+          refusals: attempt,
+          submittedAt: NOW + attempt * 5_000,
+        })
+        expect(session.bluffedBy?.[0]?.p0).toBeUndefined()
+      }
+    }
   })
 
   test('hors de l’écriture d’un Bluff : aucune vérification', () => {
@@ -490,8 +506,6 @@ describe('Bluff : téléphone du joueur', () => {
     expect(bluffWriteStatus({ ...entry, submittedAt: 20 }, { verdict: 'truth', refusals: 1, submittedAt: 10 })).toBe('checking')
     expect(bluffWriteStatus(entry, { verdict: 'ok', refusals: 1, submittedAt: 10 })).toBe('accepted')
     expect(bluffWriteStatus(entry, { verdict: 'forbidden', refusals: 3, submittedAt: 10 })).toBe('exhausted')
-    expect(bluffAttemptsLeft({ verdict: 'truth', refusals: 1, submittedAt: 10 })).toBe(2)
-    expect(bluffAttemptsLeft(null)).toBe(3)
   })
 
   test('résultat : choix voté, propre proposition et points', () => {

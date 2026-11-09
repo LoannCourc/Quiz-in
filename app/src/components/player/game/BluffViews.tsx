@@ -1,4 +1,4 @@
-import { bluffAttemptsLeft, bluffPlayerOutcome, bluffWriteStatus } from '@shared/bluff';
+import { bluffPlayerOutcome, bluffWriteStatus } from '@shared/bluff';
 import { BLUFF_MAX_LENGTH } from '@shared/constants';
 import type { Player, PlayerId, PlayerResult, PublicQuestion, RevealedBluffChoice } from '@shared/types';
 import { useState } from 'react';
@@ -94,7 +94,7 @@ export function BluffWriteView(props: PhaseProps) {
       {verdict !== undefined && verdict !== 'ok' && (
         <View style={styles.refusal}>
           <Text style={styles.refusalTitle}>{texts.refusals[verdict]}</Text>
-          <Text style={styles.refusalText}>{texts.retry(bluffAttemptsLeft(bluff.check))}</Text>
+          {texts.retryHints[verdict] !== null && <Text style={styles.refusalText}>{texts.retryHints[verdict]}</Text>}
         </View>
       )}
       <View style={styles.footer}>

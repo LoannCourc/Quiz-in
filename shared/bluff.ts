@@ -295,10 +295,6 @@ export function bluffWriteStatus(entry: BluffEntry | null, check: BluffCheck | n
   return check ? 'refused' : 'writing'
 }
 
-export function bluffAttemptsLeft(check: BluffCheck | null): number {
-  return Math.max(0, BLUFF_MAX_ATTEMPTS - (check?.refusals ?? 0))
-}
-
 // Résultat du joueur à la révélation, d'après les choix publiés : le choix pour lequel il a voté,
 // sa propre proposition (avec ceux qu'elle a piégés), et ses points.
 export interface BluffPlayerOutcome {

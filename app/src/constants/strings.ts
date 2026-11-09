@@ -1142,7 +1142,14 @@ export const strings = withNbspFr({
         forbidden: 'Ce mot n’est pas autorisé.',
         empty: 'Écris une vraie réponse.',
       } satisfies Record<Exclude<BluffVerdict, 'ok'>, string>,
-      retry: (left: number) => `Invente-en une fausse à la place. Il te reste ${left} essai${left > 1 ? 's' : ''}.`,
+      // Ligne sous le motif du refus, sans compteur d'essais (la limite de 3 reste, spec 16) ; rien pour
+      // l'exemple, dont le motif dit déjà quoi faire.
+      retryHints: {
+        truth: 'Invente-en une fausse à la place.',
+        example: null,
+        forbidden: 'Invente-en une fausse à la place.',
+        empty: 'Invente-en une fausse à la place.',
+      } satisfies Record<Exclude<BluffVerdict, 'ok'>, string | null>,
       sendFailed: 'Envoi impossible. Vérifie ta connexion, puis réessaie.',
       tooLate: 'Trop tard : le temps d’écriture est écoulé.',
       sentTitle: 'Proposition envoyée',
