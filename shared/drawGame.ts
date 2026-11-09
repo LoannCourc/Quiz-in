@@ -101,7 +101,7 @@ function pickDrawQuestions(random: () => number, count: number, categories: read
   return order.map((entry, index) => ({ id: `draw-${index}`, word: entry.word, category: entry.category, difficulty: entry.difficulty }))
 }
 
-// Secours pour une partie déjà lancée sans tirage mémorisé (commencée avant la 1.2.3) : mots reproductibles,
+// Secours pour une partie déjà lancée sans tirage mémorisé (commencée avant la 1.3.0) : mots reproductibles,
 // déduits du code. Jamais pour une nouvelle partie : « Changer de jeu » garde le code, les mots seraient les mêmes.
 export function drawGameQuestions(roomCode: string, count = DRAW_ROUNDS_DEFAULT, categories: readonly string[] = []): DrawQuestion[] {
   return pickDrawQuestions(seededRandom(roomCode), count, categories, new Map())

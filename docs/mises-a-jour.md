@@ -6,9 +6,9 @@ Procédure pour Loann. Règles du jeu : spec, section 21.
 sa lecture (vérifié sur la production : 401 sans connexion, 200 avec la connexion anonyme de l'app). Aucune règle
 à déployer. Seule la console Firebase peut écrire ce nœud.
 
-**Seules les versions à partir de la 1.2.3 lisent ce nœud.** Les 1.2.2 et plus anciennes ne verront jamais ni la
-feuille ni l'écran, quelles que soient les valeurs. La feuille ne servira donc vraiment qu'à la sortie de la 1.2.4,
-pour les téléphones en 1.2.3.
+**Seules les versions à partir de la 1.3.0 lisent ce nœud** (la 1.2.3 n'a jamais été publiée : son contenu sort
+dans la 1.3.0). Les 1.2.2 et plus anciennes ne verront jamais ni la feuille ni l'écran, quelles que soient les
+valeurs. La feuille ne servira donc vraiment qu'à la sortie de la 1.3.1, pour les téléphones en 1.3.0.
 
 ## Ce que fait l'app
 
@@ -32,22 +32,22 @@ Realtime Database → nœud `config` → ajouter ou modifier **l'enfant** `appVe
 - **Jamais d'import JSON sur `/config`, ni à la racine** : l'import remplace tout le nœud. Il effacerait
   `blindTestV2Enabled`, `blindTestEnabled`, `drawEnabled` et `statsEnabled`. Un import n'est acceptable que sur le
   chemin exact `/config/appVersion`, et remplace alors les deux plateformes.
-- Versions en texte (`"1.2.3"`), `enabled` en booléen (`true`, sans guillemets).
+- Versions en texte (`"1.3.0"`), `enabled` en booléen (`true`, sans guillemets).
 
-## Première fois, après la publication de la 1.2.3
+## Première fois, après la publication de la 1.3.0
 
-Attendre que la 1.2.3 soit **en ligne et proposée** sur le store concerné, puis, pour chaque plateforme publiée :
+Attendre que la 1.3.0 soit **en ligne et proposée** sur le store concerné, puis, pour chaque plateforme publiée :
 
 ```json
 {
   "android": {
-    "latest": "1.2.3",
+    "latest": "1.3.0",
     "minimum": "1.0.0",
     "storeUrl": "https://play.google.com/store/apps/details?id=com.herocorp.quizin",
     "enabled": true
   },
   "ios": {
-    "latest": "1.2.3",
+    "latest": "1.3.0",
     "minimum": "1.0.0",
     "storeUrl": "https://apps.apple.com/app/id6820975402",
     "enabled": true
@@ -55,16 +55,16 @@ Attendre que la 1.2.3 soit **en ligne et proposée** sur le store concerné, pui
 }
 ```
 
-Effet attendu : **aucun message pour personne**, les 1.2.3 étant à jour. Les deux plateformes sont indépendantes :
+Effet attendu : **aucun message pour personne**, les 1.3.0 étant à jour. Les deux plateformes sont indépendantes :
 tant qu'iOS attend l'examen d'Apple, ne créer que `android` (ou laisser `ios` à `enabled: false`).
 
-## Nouvelle version (exemple : 1.2.4)
+## Nouvelle version (exemple : 1.3.1)
 
 1. Changer `version` dans `app/app.json`, construire et publier. **Toute version publiée a un nouveau numéro**,
    même un correctif. Le numéro de build (versionCode, build iOS) ne compte pas, EAS le gère seul.
 2. Attendre que le store la propose **à tous** : déploiement progressif Android terminé (100 %), iOS en vente et non
    plus en cours d'examen.
-3. **Seulement ensuite**, dans la console : `android/latest` → `"1.2.4"`. Les plateformes se traitent séparément.
+3. **Seulement ensuite**, dans la console : `android/latest` → `"1.3.1"`. Les plateformes se traitent séparément.
 
 Monter `latest` trop tôt envoie les joueurs sur une fiche qui ne propose rien, et consomme leurs trois rappels pour
 cette version.
@@ -95,15 +95,15 @@ créer ni rejoindre depuis l'app ; les joueurs sur le site web ne sont pas conce
 
 ## Tester
 
-**Jamais sur la production une fois une 1.2.3 publiée** : `latest` ou `minimum` au-dessus de 1.2.3 toucheraient les
+**Jamais sur la production une fois une 1.3.0 publiée** : `latest` ou `minimum` au-dessus de 1.3.0 toucheraient les
 vrais joueurs dès leur lancement suivant. Deux possibilités :
 
 - `/debug/update` (build de développement) : les écrans seuls, sans base.
 - Le projet Firebase de test (`docs/test-hors-production.md`), avec le build de développement relié à Metro :
-  1. `android` avec `latest: "1.2.4"`, `minimum: "1.0.0"`, `storeUrl` ci-dessus, `enabled: true`.
+  1. `android` avec `latest: "1.3.1"`, `minimum: "1.0.0"`, `storeUrl` ci-dessus, `enabled: true`.
   2. Fermer complètement l'app, la rouvrir : la feuille apparaît.
-  3. « Plus tard », fermer, rouvrir : plus rien ce jour-là. Pour la revoir : `latest` à `"1.2.5"` (nouvelle valeur,
+  3. « Plus tard », fermer, rouvrir : plus rien ce jour-là. Pour la revoir : `latest` à `"1.3.2"` (nouvelle valeur,
      compte remis à zéro).
-  4. `minimum: "1.2.4"` : l'écran bloquant ; « Mettre à jour » ouvre le Play Store.
+  4. `minimum: "1.3.1"` : l'écran bloquant ; « Mettre à jour » ouvre le Play Store.
   5. `enabled: false`, fermer, rouvrir : l'accueil revient.
   6. Mode avion, rouvrir : l'accueil normal.

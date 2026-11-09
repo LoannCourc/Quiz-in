@@ -3,7 +3,37 @@
 500 caractères au plus (Google Play). Jamais de mention du blind test. Nombre de caractères : texte tel qu'il
 est collé dans la console, retours à la ligne compris.
 
-## 1.2.3 : nouveautés (mise à jour depuis la 1.2.2, 458 caractères)
+## 1.3.0 : nouveautés (mise à jour depuis la 1.2.2, 494 caractères)
+
+La 1.2.3 n’a jamais été publiée : la 1.3.0 la remplace et reprend ses nouveautés, car les joueurs passent de la 1.2.2
+à la 1.3.0. À publier une fois les règles, la TV et le site des joueurs déployés (le site sert les fichiers qui font
+ouvrir l’app par le QR code). Jamais de mention du blind test : l’œuvre affichée en premier dans les blind tests Disney,
+films et séries et le niveau en double au salon (qui ne touchait que des blind tests) restent dans « Corrections
+diverses ».
+
+Nouveautés de la 1.3 :
+• Un tutoriel au premier lancement.
+• QR code : il ouvre l’app si elle est installée.
+• Bluff : un exemple de fausse réponse sur la TV, plus de temps pour écrire, nouveaux points et un refus plus clair.
+• Gribouille : 360 nouveaux mots, nouveaux points et plus d’essais.
+• Réponse libre : « La Reine des Neiges 2 » n’est plus pris pour « La Reine des Neiges ».
+• Nouveaux écrans de réponse et de classement.
+• Message clair quand le réseau manque.
+• Corrections diverses.
+
+English (402 characters), si la fiche a une version anglaise :
+
+What’s new in 1.3:
+• A tutorial on first launch.
+• QR code: it opens the app when it is installed.
+• Bluff: an example fake answer on the TV, more time to write, new scoring and a clearer refusal.
+• Doodle: 360 new words, new scoring and more guesses.
+• Free answer: “Frozen 2” is no longer mistaken for “Frozen”.
+• New answer and ranking screens.
+• Clear message when there is no network.
+• Bug fixes.
+
+## 1.2.3 : jamais publiée (remplacée par la 1.3.0, 458 caractères)
 
 À publier une fois la TV déployée (`firebase deploy --only hosting:tv`) : les écrans de réponse et de classement sont ceux de la TV.
 

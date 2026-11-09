@@ -76,7 +76,7 @@ interface LoadInput {
 interface DrawInput {
   rounds: number;
   categories: string[];
-  // Partie déjà lancée sans tirage mémorisé (commencée avant la 1.2.3) : mots déduits du code, rien à écrire.
+  // Partie déjà lancée sans tirage mémorisé (commencée avant la 1.3.0) : mots déduits du code, rien à écrire.
   startedWithoutDraw: boolean;
 }
 
