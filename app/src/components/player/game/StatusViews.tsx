@@ -9,6 +9,7 @@ import { Spacing } from '@/constants/theme';
 import type { RankedPlayer } from '@/lib/playerGame';
 
 import { Countdown } from './Countdown';
+import { DownloadAppCard } from './DownloadAppCard';
 import { useStartingStep, type PhaseTiming } from './phaseTiming';
 import { Ranking } from './RankingList';
 
@@ -56,6 +57,7 @@ export function EndView({ players, uid }: { players: RankedPlayer[]; uid: Player
         </View>
       )}
       <Ranking players={players} uid={uid} />
+      <DownloadAppCard />
     </View>
   );
 }

@@ -1247,6 +1247,13 @@ export const strings = withNbspFr({
       // Suspense : pendant le roulement de tambour de la TV, avant le classement final.
       suspense: 'Et le grand gagnant est…',
       suspenseTeams: 'Et l’équipe gagnante est…',
+      // Site des joueurs : carte sous le classement final, un bouton par store.
+      downloadCard: {
+        title: 'Ça t’a plu ?',
+        subtitle: 'Installe l’application et débloque les badges',
+        googlePlay: 'Télécharger sur Google Play',
+        appStore: 'Télécharger sur l’App Store',
+      },
       suspenseHint: 'Regarde la TV !',
     },
     // Contrôle : pendant que l'hôte valide les réponses.

@@ -12,6 +12,7 @@ import { Spacing } from '@/constants/theme';
 import type { RankedPlayer } from '@/lib/playerGame';
 import { PlayerName } from '@/components/ui/PlayerName';
 
+import { DownloadAppCard } from './DownloadAppCard';
 import { PlaceBand } from './PlaceBand';
 import { EndView } from './StatusViews';
 
@@ -119,6 +120,7 @@ export function TeamEndView({ info, me, playerCount, isBestOfTeam, onShowPlayers
       <View style={styles.endButton}>
         <BigButton label={game.showPlayers} onPress={onShowPlayers} />
       </View>
+      <DownloadAppCard />
     </View>
   );
 }
