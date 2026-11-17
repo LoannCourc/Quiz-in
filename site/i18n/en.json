@@ -15,7 +15,7 @@
     "ogImageAlt": "Quiz'in: the TV shows the game code, players join with their phones.",
     "home": {
       "title": "Quiz'in: quiz, bluff and drawing games on your TV",
-      "description": "Turn your TV into the game show of the night: the question shows up on the TV, everyone answers on their phone. Free, no ads, no account, 2 to 20 players."
+      "description": "Turn your TV into the game show of the night: the question shows up on the TV, everyone answers on their phone. Free, no account, 2 to 20 players."
     },
     "help": {
       "title": "Help · Quiz'in",
@@ -60,7 +60,7 @@
   },
   "home": {
     "heroTitle": "Turn your TV into the game show of the night.",
-    "heroSub": "Quiz, bluff, drawing games: the question shows up on the TV, everyone answers on their phone. Free, no ads, no account, and guests have nothing to install.",
+    "heroSub": "Quiz, bluff, drawing games: the question shows up on the TV, everyone answers on their phone. Free, no account, and guests have nothing to install.",
     "heroMeta": "2 to 20 players · for family and friends",
     "illustrationAlt": "A TV shows the game code FM57 and a QR code; next to it, a phone joins the game.",
     "tvGame": "QUIZ",
@@ -89,7 +89,7 @@
     "soonText": "New games are in the works.",
     "band": [
       {
-        "badge": "0 €",
+        "badge": "",
         "title": "Free"
       },
       {
@@ -113,7 +113,7 @@
       },
       {
         "q": "How much does it cost?",
-        "a": "Nothing: the app is free, with no ads and no in-app purchases."
+        "a": "Nothing: the app is free."
       },
       {
         "q": "Do I need an account?",

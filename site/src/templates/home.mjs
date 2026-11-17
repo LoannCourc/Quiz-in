@@ -82,8 +82,10 @@ ${visibleGames(config, games).map((game) => html`<li class="game-card game-card-
 
 const PERSON_ICON = html`<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg>`
 const GROUP_ICON = html`<svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="8" cy="8.5" r="3.3"/><circle cx="16.5" cy="9.5" r="2.8"/><path d="M1.5 20c0-3.6 2.8-5.8 6.5-5.8s6.5 2.2 6.5 5.8zM15 14.6c3.6-.4 7.5 1 7.5 5.4H16c0-2.2-.4-3.9-1-5.4z"/></svg>`
+// Étoile : « Gratuit », sans montant (des achats pourront être ajoutés).
+const STAR_ICON = html`<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5-4.9-4.5 6.6-.8z"/></svg>`
 const BAND_STYLES = [
-  { color: 'yellow', icon: null },
+  { color: 'yellow', icon: STAR_ICON },
   { color: 'cyan', icon: PERSON_ICON },
   { color: 'pink', icon: GROUP_ICON },
 ]
