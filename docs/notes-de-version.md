@@ -1,15 +1,14 @@
 # Notes de version (stores)
 
-500 caractères au plus (Google Play). Jamais de mention du blind test. Nombre de caractères : texte tel qu'il
+500 caractères au plus (Google Play). Le blind test peut être cité (validé et ouvert, novembre 2026). Nombre de caractères : texte tel qu'il
 est collé dans la console, retours à la ligne compris.
 
 ## 1.3.0 : nouveautés (mise à jour depuis la 1.2.2, 494 caractères)
 
 La 1.2.3 n’a jamais été publiée : la 1.3.0 la remplace et reprend ses nouveautés, car les joueurs passent de la 1.2.2
 à la 1.3.0. À publier une fois les règles, la TV et le site des joueurs déployés (le site sert les fichiers qui font
-ouvrir l’app par le QR code). Jamais de mention du blind test : l’œuvre affichée en premier dans les blind tests Disney,
-films et séries et le niveau en double au salon (qui ne touchait que des blind tests) restent dans « Corrections
-diverses ».
+ouvrir l’app par le QR code). Rédigées quand le blind test ne devait pas être cité : les nouveaux blind tests Disney,
+films et séries et le niveau en double au salon sont dans « Corrections diverses ».
 
 Nouveautés de la 1.3 :
 • Un tutoriel au premier lancement.

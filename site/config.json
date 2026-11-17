@@ -6,7 +6,7 @@
   "defaultLanguage": "fr",
   "fallbackLanguage": "en",
   "contactEmail": "quizinsupport@gmail.com",
-  "showBlindTest": false,
+  "showBlindTest": true,
   "storeLinks": {
     "googlePlay": "https://play.google.com/store/apps/details?id=com.herocorp.quizin",
     "appStore": "https://apps.apple.com/fr/app/id6820975402"
