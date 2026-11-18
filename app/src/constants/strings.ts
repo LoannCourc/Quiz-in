@@ -849,6 +849,8 @@ export const strings = withNbspFr({
     retry: 'Réessayer',
     stillOffline: 'Toujours pas de réseau',
     openSettings: 'Ouvrir les réglages',
+    // Pendant une partie : bandeau en haut, à la place du panneau.
+    banner: 'Connexion perdue · reconnexion…',
   },
   // Partie impossible à ouvrir (« Reprendre la partie », lien, code) : hôte et joueurs.
   gameUnavailable: {

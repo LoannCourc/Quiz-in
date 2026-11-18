@@ -1,6 +1,6 @@
-import { createConnectivityMonitor } from '@shared/connectivity';
+import { createConnectivityMonitor, type ProbeOutcome } from '@shared/connectivity';
 import { getApp } from 'firebase/app';
-import { onValue, ref } from 'firebase/database';
+import { get, onValue, ref } from 'firebase/database';
 import { AppState, Linking, Platform } from 'react-native';
 
 import { db } from './firebase';
@@ -9,8 +9,14 @@ import { db } from './firebase';
 // Toute réponse HTTP, même un refus (la racine n'est pas lisible), prouve que l'internet passe ; une erreur ou un délai
 // dépassé, non : un Wi-Fi sans internet ou un portail captif échoue (adresse https de Firebase).
 const PROBE_TIMEOUT_MS = 6_000;
+// Lecture par le canal de la base (celui de la partie) : un nœud jamais écouté ailleurs, sinon la base répondrait depuis
+// sa copie locale sans rien demander au serveur. Il n'existe pas : la réponse est vide, seule compte son arrivée.
+const DB_PROBE_PATH = 'config/connectivityProbe';
+const DB_PROBE_TIMEOUT_MS = 5_000;
 
-async function probeServer(): Promise<boolean> {
+const errorReason = (error: unknown): string => (error instanceof Error ? `${error.name} : ${error.message}` : String(error));
+
+async function probeServer(): Promise<ProbeOutcome> {
   const url = getApp().options.databaseURL;
   if (!url) return true;
   const controller = new AbortController();
@@ -19,11 +25,32 @@ async function probeServer(): Promise<boolean> {
     // Web : no-cors, la réponse n'a pas besoin d'être lue, seule compte son arrivée.
     await fetch(`${url}/.json?shallow=true`, { cache: 'no-store', signal: controller.signal, ...(Platform.OS === 'web' ? { mode: 'no-cors' as const } : null) });
     return true;
-  } catch {
-    return false;
+  } catch (error) {
+    return controller.signal.aborted ? `appel : délai de ${PROBE_TIMEOUT_MS / 1000} s` : `appel : ${errorReason(error)}`;
   } finally {
     clearTimeout(timer);
   }
+}
+
+// Une seule lecture à la fois : sans réponse, une lecture reste en attente dans la base jusqu'à la reconnexion ; après
+// le délai, la vérification suivante attend la même au lieu d'en empiler une autre.
+let pendingRead: Promise<ProbeOutcome> | null = null;
+
+function probeDatabase(): Promise<ProbeOutcome> {
+  pendingRead ??= get(ref(db, DB_PROBE_PATH))
+    .then(
+      (): ProbeOutcome => true,
+      // Un refus des règles (avant la connexion anonyme) prouve aussi que le serveur répond.
+      (error: unknown): ProbeOutcome => (errorReason(error).includes('permission_denied') ? true : `base : ${errorReason(error)}`),
+    )
+    .finally(() => {
+      pendingRead = null;
+    });
+  const read = pendingRead;
+  return new Promise<ProbeOutcome>((resolve) => {
+    const timer = setTimeout(() => resolve(`base : délai de ${DB_PROBE_TIMEOUT_MS / 1000} s`), DB_PROBE_TIMEOUT_MS);
+    void read.then(resolve).finally(() => clearTimeout(timer));
+  });
 }
 
 let isOnline = true;
@@ -31,9 +58,11 @@ let listeners: (() => void)[] = [];
 
 const monitor = createConnectivityMonitor({
   probe: probeServer,
+  dbProbe: probeDatabase,
+  // Lignes [réseau] : console Metro, et `adb logcat -s ReactNativeJS` sur un build publié.
+  log: (message) => console.info(`[réseau] ${message}`),
   onChange: (value) => {
     isOnline = value;
-    console.info(`[réseau] ${value ? 'en ligne' : 'hors ligne'}`);
     listeners.forEach((listener) => listener());
   },
 });
