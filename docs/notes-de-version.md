@@ -3,6 +3,26 @@
 500 caractères au plus (Google Play). Le blind test peut être cité (validé et ouvert, novembre 2026). Nombre de caractères : texte tel qu'il
 est collé dans la console, retours à la ligne compris.
 
+## 1.3.1 : nouveautés (mise à jour depuis la 1.3.0, 383 caractères)
+
+Android et iOS. Les trois blind tests sont du contenu : ils arrivent pour tout le monde dès l’import de `/quizzes` et
+`/questions`, même sur la 1.3.0 (icône de note à la place de la télé sur les versions plus anciennes que la 1.3.1).
+La langue iOS n’est pas dans cette version.
+
+Nouveautés de la 1.3.1 :
+• 3 nouveaux blind tests : Charles Aznavour, musiques de jeux vidéo et génériques TV.
+• Réseau : fini les fausses alertes « Connexion requise » lors d'une coupure brève ou d'un changement de Wi-Fi. Pendant une partie, un simple bandeau s'affiche et les boutons restent utilisables.
+• Pause : un message plus clair au retour de l'hôte.
+• Corrections diverses.
+
+English (318 characters), si la fiche a une version anglaise :
+
+What's new in 1.3.1:
+• 3 new music quizzes: Charles Aznavour, video game music and TV themes.
+• Network: no more false "Connection required" alerts after a short drop or a Wi-Fi switch. During a game, a small banner appears and the buttons stay usable.
+• Pause: a clearer message when the host comes back.
+• Bug fixes.
+
 ## 1.3.0 : nouveautés (mise à jour depuis la 1.2.2, 494 caractères)
 
 La 1.2.3 n’a jamais été publiée : la 1.3.0 la remplace et reprend ses nouveautés, car les joueurs passent de la 1.2.2
