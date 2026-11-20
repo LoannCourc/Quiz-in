@@ -1,0 +1,6 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Quiz'in",
+    "NSLocalNetworkUsageDescription": "Quiz'in utilise ton réseau local pour trouver ton Chromecast et afficher le jeu sur la TV."
+  }
+}

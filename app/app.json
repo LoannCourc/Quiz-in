@@ -7,12 +7,17 @@
     "icon": "./assets/images/icon.png",
     "scheme": "quizin",
     "userInterfaceStyle": "automatic",
+    "locales": {
+      "fr": "./languages/fr.json"
+    },
     "ios": {
       "bundleIdentifier": "com.herocorp.quizin",
       "supportsTablet": false,
       "associatedDomains": ["applinks:quizin-play.web.app"],
       "icon": "./assets/images/icon-ios.png",
       "infoPlist": {
+        "CFBundleDevelopmentRegion": "fr",
+        "CFBundleAllowMixedLocalizations": true,
         "NSLocalNetworkUsageDescription": "Quiz'in utilise ton réseau local pour trouver ton Chromecast et afficher le jeu sur la TV.",
         "ITSAppUsesNonExemptEncryption": false
       }

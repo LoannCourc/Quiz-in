@@ -7,7 +7,7 @@ est collé dans la console, retours à la ligne compris.
 
 Android et iOS. Les trois blind tests sont du contenu : ils arrivent pour tout le monde dès l’import de `/quizzes` et
 `/questions`, même sur la 1.3.0 (icône de note à la place de la télé sur les versions plus anciennes que la 1.3.1).
-La langue iOS n’est pas dans cette version.
+Langue iOS déclarée en français (fiche App Store), sans texte à ajouter aux notes.
 
 Nouveautés de la 1.3.1 :
 • 3 nouveaux blind tests : Charles Aznavour, musiques de jeux vidéo et génériques TV.
