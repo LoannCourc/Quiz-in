@@ -45,9 +45,9 @@
       "ask": "title",
       "options": [
         "Koh-Lanta",
-        "Intervilles – Topa",
-        "Vikings – Fever Ray",
-        "Yellowstone – Brian Tyler"
+        "Intervilles",
+        "Vikings",
+        "Yellowstone"
       ],
       "correctIndex": 0,
       "acceptedAnswers": [
@@ -61,9 +61,9 @@
         "work": "Koh-Lanta"
       },
       "decoyTracks": {
-        "Intervilles – Topa": "Intervilles 2025 Générique – Topa",
-        "Vikings – Fever Ray": "If I Had a Heart – Fever Ray",
-        "Yellowstone – Brian Tyler": "Yellowstone Theme – Brian Tyler"
+        "Intervilles": "Intervilles 2025 Générique – Topa",
+        "Vikings": "If I Had a Heart – Fever Ray",
+        "Yellowstone": "Yellowstone Theme – Brian Tyler"
       }
     },
     {
