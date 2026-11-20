@@ -1,0 +1,217 @@
+{
+  "quizId": "jeux-video-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-11-20",
+  "tracks": [
+    {
+      "questionId": "jvm-01",
+      "query": {
+        "artist": "C418",
+        "title": "Sweden"
+      },
+      "found": {
+        "id": "3765726752",
+        "title": "Sweden",
+        "artist": "C418",
+        "album": "Minecraft - Volume Alpha",
+        "durationS": 215,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3765726752",
+        "explicit": false,
+        "rank": 647708
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "jvm-02",
+      "query": {
+        "artist": "Ari Pulkkinen",
+        "title": "Angry Birds Theme"
+      },
+      "found": {
+        "id": "1899511177",
+        "title": "Angry Birds Theme",
+        "artist": "Ari Pulkkinen",
+        "album": "Angry Birds (Original Game Soundtrack) [Extended Edition]",
+        "durationS": 68,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1899511177",
+        "explicit": false,
+        "rank": 290528
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "jvm-03",
+      "query": {
+        "artist": "Masato Nakamura",
+        "title": "Sth1 Green Hill Zone Mega Drive Version"
+      },
+      "found": {
+        "id": "1402032692",
+        "title": "Sth1 Green Hill Zone Mega Drive Version",
+        "artist": "Masato Nakamura",
+        "album": "Sonic The Hedgehog 1&2 Soundtrack",
+        "durationS": 157,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1402032692",
+        "explicit": false,
+        "rank": 327263
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "jvm-04",
+      "query": {
+        "artist": "Toby Fox",
+        "title": "MEGALOVANIA"
+      },
+      "found": {
+        "id": "413935242",
+        "title": "MEGALOVANIA",
+        "artist": "Toby Fox",
+        "album": "UNDERTALE Soundtrack",
+        "durationS": 156,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/413935242",
+        "explicit": false,
+        "rank": 664872
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "jvm-05",
+      "query": {
+        "artist": "Jeremy Soule",
+        "title": "Dragonborn"
+      },
+      "found": {
+        "id": "3627500332",
+        "title": "Dragonborn",
+        "artist": "Jeremy Soule",
+        "album": "The Elder Scrolls V: Skyrim (Original Game Soundtrack)",
+        "durationS": 235,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3627500332",
+        "explicit": false,
+        "rank": 563021
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "jvm-06",
+      "query": {
+        "artist": "Jesper Kyd",
+        "title": "Ezio's Family"
+      },
+      "found": {
+        "id": "4602681",
+        "title": "Ezio's Family",
+        "artist": "Jesper Kyd",
+        "album": "Assassin's Creed 2 (Original Game Soundtrack)",
+        "durationS": 237,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4602681",
+        "explicit": false,
+        "rank": 600652
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "jvm-07",
+      "query": {
+        "artist": "Jonathan Coulton",
+        "title": "Still Alive"
+      },
+      "found": {
+        "id": "3947067451",
+        "title": "Still Alive",
+        "artist": "Jonathan Coulton",
+        "album": "The Orange Box (Original Soundtrack)",
+        "durationS": 177,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3947067451",
+        "explicit": false,
+        "rank": 144656
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "jvm-08",
+      "query": {
+        "artist": "Nobuo Uematsu",
+        "title": "One-Winged Angel"
+      },
+      "found": {
+        "id": "2192152267",
+        "title": "One-Winged Angel",
+        "artist": "Nobuo Uematsu",
+        "album": "FINAL FANTASY VII Original Soundtrack",
+        "durationS": 439,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2192152267",
+        "explicit": false,
+        "rank": 302951
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "jvm-09",
+      "query": {
+        "artist": "Halo",
+        "title": "Opening Suite"
+      },
+      "found": {
+        "id": "2239367207",
+        "title": "Opening Suite",
+        "artist": "Halo",
+        "album": "Halo: Combat Evolved (Original Soundtrack)",
+        "durationS": 213,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2239367207",
+        "explicit": false,
+        "rank": 251533
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "jvm-10",
+      "query": {
+        "artist": "Christopher Larkin",
+        "title": "Hollow Knight"
+      },
+      "found": {
+        "id": "3495446801",
+        "title": "Hollow Knight",
+        "artist": "Christopher Larkin",
+        "album": "Hollow Knight (Original Soundtrack)",
+        "durationS": 96,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3495446801",
+        "explicit": false,
+        "rank": 444860
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    }
+  ]
+}

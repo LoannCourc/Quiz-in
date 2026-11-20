@@ -1,0 +1,286 @@
+{
+  "id": "jeux-video-mixte",
+  "gameType": "blindTest",
+  "title": "Musiques de jeux vidéo",
+  "theme": "Musique",
+  "description": "Dix thèmes de jeux vidéo, des plus célèbres aux plus pointus : à vous de retrouver le jeu.",
+  "audience": "all",
+  "poster": "green",
+  "icon": "gamepad",
+  "genre": "pop",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-11-20",
+  "reviewStatus": "provisoire, morceaux écoutés par Loann (jeux vidéo, novembre 2026)",
+  "questions": [
+    {
+      "id": "jvm-01",
+      "text": "De quel jeu vidéo ?",
+      "ask": "title",
+      "options": [
+        "Stardew Valley – ConcernedApe",
+        "Plants vs. Zombies – Laura Shigihara",
+        "Minecraft – C418",
+        "Grand Theft Auto IV – Michael Hunter"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Minecraft"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "C418",
+        "title": "Sweden",
+        "work": "Minecraft"
+      },
+      "decoyTracks": {
+        "Stardew Valley – ConcernedApe": "Stardew Valley Overture – ConcernedApe",
+        "Plants vs. Zombies – Laura Shigihara": "Zombies on Your Lawn – Laura Shigihara",
+        "Grand Theft Auto IV – Michael Hunter": "Soviet Connection – Michael Hunter"
+      }
+    },
+    {
+      "id": "jvm-02",
+      "text": "De quel jeu vidéo ?",
+      "ask": "title",
+      "options": [
+        "Angry Birds – Ari Pulkkinen",
+        "Cuphead – Kristofer Maddigan",
+        "Super Meat Boy – Danny Baranowsky",
+        "Fez – Disasterpeace"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Angry Birds"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Ari Pulkkinen",
+        "title": "Angry Birds Theme",
+        "work": "Angry Birds"
+      },
+      "decoyTracks": {
+        "Cuphead – Kristofer Maddigan": "Floral Fury – Kristofer Maddigan",
+        "Super Meat Boy – Danny Baranowsky": "Forest Funk – Danny Baranowsky",
+        "Fez – Disasterpeace": "Reflection – Disasterpeace"
+      }
+    },
+    {
+      "id": "jvm-03",
+      "text": "De quel jeu vidéo ?",
+      "ask": "title",
+      "options": [
+        "Chrono Trigger – Yasunori Mitsuda",
+        "Kingdom Hearts – Yoko Shimomura",
+        "Silent Hill 2 – Akira Yamaoka",
+        "Sonic the Hedgehog – Masato Nakamura"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Sonic the Hedgehog",
+        "Sonic"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Masato Nakamura",
+        "title": "Sth1 Green Hill Zone Mega Drive Version",
+        "work": "Sonic the Hedgehog"
+      },
+      "decoyTracks": {
+        "Chrono Trigger – Yasunori Mitsuda": "Chrono Trigger – Yasunori Mitsuda",
+        "Kingdom Hearts – Yoko Shimomura": "Dearly Beloved – Yoko Shimomura",
+        "Silent Hill 2 – Akira Yamaoka": "Theme of Laura – Akira Yamaoka"
+      }
+    },
+    {
+      "id": "jvm-04",
+      "text": "De quel jeu vidéo ?",
+      "ask": "title",
+      "options": [
+        "Hotline Miami – M.O.O.N.",
+        "Undertale – Toby Fox",
+        "Gris – Berlinist",
+        "Outer Wilds – Andrew Prahlow"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Undertale"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Toby Fox",
+        "title": "MEGALOVANIA",
+        "work": "Undertale"
+      },
+      "decoyTracks": {
+        "Hotline Miami – M.O.O.N.": "Hydrogen – M.O.O.N.",
+        "Gris – Berlinist": "Gris, Pt. 1 – Berlinist",
+        "Outer Wilds – Andrew Prahlow": "Travelers – Andrew Prahlow"
+      }
+    },
+    {
+      "id": "jvm-05",
+      "text": "De quel jeu vidéo ?",
+      "ask": "title",
+      "options": [
+        "Dark Souls – Motoi Sakuraba",
+        "Skyrim – Jeremy Soule",
+        "Diablo – Matt Uelmen",
+        "Fallout 76 – Inon Zur"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Skyrim",
+        "The Elder Scrolls V : Skyrim",
+        "The Elder Scrolls V"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Jeremy Soule",
+        "title": "Dragonborn",
+        "work": "Skyrim"
+      },
+      "decoyTracks": {
+        "Dark Souls – Motoi Sakuraba": "Gwyn, Lord of Cinder – Motoi Sakuraba",
+        "Diablo – Matt Uelmen": "Tristram – Matt Uelmen",
+        "Fallout 76 – Inon Zur": "Atlas – Inon Zur"
+      }
+    },
+    {
+      "id": "jvm-06",
+      "text": "De quel jeu vidéo ?",
+      "ask": "title",
+      "options": [
+        "Uncharted – Greg Edmonson",
+        "God of War – Bear McCreary",
+        "Horizon Zero Dawn – Joris de Man",
+        "Assassin's Creed II – Jesper Kyd"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Assassin's Creed II",
+        "Assassin's Creed 2",
+        "Assassin's Creed"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Jesper Kyd",
+        "title": "Ezio's Family",
+        "work": "Assassin's Creed II"
+      },
+      "decoyTracks": {
+        "Uncharted – Greg Edmonson": "Nate's Theme – Greg Edmonson",
+        "God of War – Bear McCreary": "God of War – Bear McCreary",
+        "Horizon Zero Dawn – Joris de Man": "Aloy's Theme – Joris de Man"
+      }
+    },
+    {
+      "id": "jvm-07",
+      "text": "De quel jeu vidéo ?",
+      "ask": "title",
+      "options": [
+        "Portal – Jonathan Coulton",
+        "Journey – Austin Wintory",
+        "Hades – Darren Korb",
+        "Ori and the Blind Forest – Gareth Coker"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Portal"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Jonathan Coulton",
+        "title": "Still Alive",
+        "work": "Portal"
+      },
+      "decoyTracks": {
+        "Journey – Austin Wintory": "Apotheosis – Austin Wintory",
+        "Hades – Darren Korb": "Good Riddance – Darren Korb",
+        "Ori and the Blind Forest – Gareth Coker": "Light of Nibel – Gareth Coker"
+      }
+    },
+    {
+      "id": "jvm-08",
+      "text": "De quel jeu vidéo ?",
+      "ask": "title",
+      "options": [
+        "NieR:Automata – Keiichi Okabe",
+        "Clair Obscur : Expedition 33 – Lorien Testard",
+        "Final Fantasy VII – Nobuo Uematsu",
+        "Death Stranding – Ludvig Forssell"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Final Fantasy VII",
+        "Final Fantasy 7",
+        "FF7",
+        "Final Fantasy"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Nobuo Uematsu",
+        "title": "One-Winged Angel",
+        "work": "Final Fantasy VII"
+      },
+      "decoyTracks": {
+        "NieR:Automata – Keiichi Okabe": "Song of the Ancients – Keiichi Okabe",
+        "Clair Obscur : Expedition 33 – Lorien Testard": "Lumière – Lorien Testard",
+        "Death Stranding – Ludvig Forssell": "BB's Theme – Ludvig Forssell"
+      }
+    },
+    {
+      "id": "jvm-09",
+      "text": "De quel jeu vidéo ?",
+      "ask": "title",
+      "options": [
+        "Mass Effect – Jack Wall",
+        "DOOM – Mick Gordon",
+        "Marvel's Spider-Man – John Paesano",
+        "Halo – Martin O'Donnell et Michael Salvatori"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Halo",
+        "Halo : Combat Evolved"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Halo",
+        "title": "Opening Suite",
+        "work": "Halo"
+      },
+      "decoyTracks": {
+        "Mass Effect – Jack Wall": "Mass Effect Theme – Jack Wall",
+        "DOOM – Mick Gordon": "BFG Division – Mick Gordon",
+        "Marvel's Spider-Man – John Paesano": "Spider-Man – John Paesano"
+      }
+    },
+    {
+      "id": "jvm-10",
+      "text": "De quel jeu vidéo ?",
+      "ask": "title",
+      "options": [
+        "Hollow Knight – Christopher Larkin",
+        "Celeste – Lena Raine",
+        "The Last of Us – Gustavo Santaolalla",
+        "Red Dead Redemption 2 – Woody Jackson"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Hollow Knight"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Christopher Larkin",
+        "title": "Hollow Knight",
+        "work": "Hollow Knight"
+      },
+      "decoyTracks": {
+        "Celeste – Lena Raine": "Resurrections – Lena Raine",
+        "The Last of Us – Gustavo Santaolalla": "The Last of Us – Gustavo Santaolalla",
+        "Red Dead Redemption 2 – Woody Jackson": "American Venom – Woody Jackson"
+      }
+    }
+  ]
+}
