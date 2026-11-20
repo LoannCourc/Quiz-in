@@ -1,0 +1,217 @@
+{
+  "quizId": "generiques-tv-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-11-20",
+  "tracks": [
+    {
+      "questionId": "gtv-01",
+      "query": {
+        "artist": "The Rembrandts",
+        "title": "I'll Be There for You (Theme from Friends) (Single Version)"
+      },
+      "found": {
+        "id": "769477",
+        "title": "I'll Be There for You (Theme from Friends) (Single Version)",
+        "artist": "The Rembrandts",
+        "album": "Greatest Hits",
+        "durationS": 189,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/769477",
+        "explicit": false,
+        "rank": 720949
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "gtv-02",
+      "query": {
+        "artist": "Koh Lanta",
+        "title": "Koh Lanta Aventuri (Le Générique Original)"
+      },
+      "found": {
+        "id": "2271234",
+        "title": "Koh Lanta Aventuri (Le Générique Original)",
+        "artist": "Koh Lanta",
+        "album": "Koh Lanta Aventuri",
+        "durationS": 70,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2271234",
+        "explicit": false,
+        "rank": 505305
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "gtv-03",
+      "query": {
+        "artist": "Alain Wisniak",
+        "title": "Questions pour un Champion (Générique début)"
+      },
+      "found": {
+        "id": "71380369",
+        "title": "Questions pour un Champion (Générique début)",
+        "artist": "Alain Wisniak",
+        "album": "Questions pour un Champion (Musiques originales du jeu TV 1987)",
+        "durationS": 36,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/71380369",
+        "explicit": false,
+        "rank": 240071
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "gtv-04",
+      "query": {
+        "artist": "Keith Strachan",
+        "title": "Opening Theme"
+      },
+      "found": {
+        "id": "1133049102",
+        "title": "Opening Theme",
+        "artist": "Keith Strachan",
+        "album": "Who Wants to Be a Millionaire? (Original Television Series Soundtrack)",
+        "durationS": 40,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1133049102",
+        "explicit": false,
+        "rank": 318139
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "gtv-05",
+      "query": {
+        "artist": "Manu Pilas",
+        "title": "Bella Ciao (Música Original de la Serie la Casa de Papel/ Money Heist)"
+      },
+      "found": {
+        "id": "3220819551",
+        "title": "Bella Ciao (Música Original de la Serie la Casa de Papel/ Money Heist)",
+        "artist": "Manu Pilas",
+        "album": "Bella Ciao (Música Original de la Serie la Casa de Papel/ Money Heist)",
+        "durationS": 139,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3220819551",
+        "explicit": false,
+        "rank": 755610
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "gtv-06",
+      "query": {
+        "artist": "Danny Elfman",
+        "title": "Wednesday Main Titles"
+      },
+      "found": {
+        "id": "2355750635",
+        "title": "Wednesday Main Titles",
+        "artist": "Danny Elfman",
+        "album": "Wednesday (Original Soundtrack from the Netflix Series)",
+        "durationS": 69,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2355750635",
+        "explicit": false,
+        "rank": 412249
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "gtv-07",
+      "query": {
+        "artist": "Rodrigo Amarante",
+        "title": "Tuyo (Narcos Theme) (A Netflix Original Series Soundtrack)"
+      },
+      "found": {
+        "id": "573659482",
+        "title": "Tuyo (Narcos Theme) (A Netflix Original Series Soundtrack)",
+        "artist": "Rodrigo Amarante",
+        "album": "Tuyo (Narcos Theme) (A Netflix Original Series Soundtrack)",
+        "durationS": 89,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/573659482",
+        "explicit": false,
+        "rank": 607631
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "gtv-08",
+      "query": {
+        "artist": "The Solids",
+        "title": "Hey Beautiful (From \"How I Met Your Mother\"/Theme)"
+      },
+      "found": {
+        "id": "923204312",
+        "title": "Hey Beautiful (From \"How I Met Your Mother\"/Theme)",
+        "artist": "The Solids",
+        "album": "How I Met Your Music (Original Songs from the Hit Series \"How I Met Your Mother\")",
+        "durationS": 224,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/923204312",
+        "explicit": false,
+        "rank": 300602
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "gtv-09",
+      "query": {
+        "artist": "Dave Porter",
+        "title": "Breaking Bad Main Title Theme (Extended)"
+      },
+      "found": {
+        "id": "69838319",
+        "title": "Breaking Bad Main Title Theme (Extended)",
+        "artist": "Dave Porter",
+        "album": "Breaking Bad: Original Score from the Television Series",
+        "durationS": 75,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/69838319",
+        "explicit": false,
+        "rank": 384398
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "gtv-10",
+      "query": {
+        "artist": "Angelo Badalamenti",
+        "title": "Twin Peaks Theme (Instrumental)"
+      },
+      "found": {
+        "id": "7337260",
+        "title": "Twin Peaks Theme (Instrumental)",
+        "artist": "Angelo Badalamenti",
+        "album": "Soundtrack From Twin Peaks",
+        "durationS": 310,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/7337260",
+        "explicit": false,
+        "rank": 572595
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    }
+  ]
+}

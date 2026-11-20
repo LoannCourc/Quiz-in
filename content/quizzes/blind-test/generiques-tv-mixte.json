@@ -1,0 +1,284 @@
+{
+  "id": "generiques-tv-mixte",
+  "gameType": "blindTest",
+  "title": "Génériques TV",
+  "theme": "Musique",
+  "description": "Émissions cultes et séries à succès : dix génériques à reconnaître dès les premières notes.",
+  "audience": "all",
+  "poster": "blue",
+  "icon": "tv",
+  "genre": "pop",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-11-20",
+  "reviewStatus": "provisoire, morceaux écoutés par Loann (génériques TV, novembre 2026)",
+  "questions": [
+    {
+      "id": "gtv-01",
+      "text": "De quelle émission ou de quelle série ?",
+      "ask": "title",
+      "options": [
+        "The Big Bang Theory – Barenaked Ladies",
+        "Scrubs – Lazlo Bane",
+        "Friends – The Rembrandts",
+        "Ted Lasso – Marcus Mumford"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Friends"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "The Rembrandts",
+        "title": "I'll Be There for You (Theme from Friends) (Single Version)",
+        "work": "Friends"
+      },
+      "decoyTracks": {
+        "The Big Bang Theory – Barenaked Ladies": "Big Bang Theory Theme – Barenaked Ladies",
+        "Scrubs – Lazlo Bane": "Superman – Lazlo Bane",
+        "Ted Lasso – Marcus Mumford": "Ted Lasso Theme – Marcus Mumford"
+      }
+    },
+    {
+      "id": "gtv-02",
+      "text": "De quelle émission ou de quelle série ?",
+      "ask": "title",
+      "options": [
+        "Koh-Lanta",
+        "Intervilles – Topa",
+        "Vikings – Fever Ray",
+        "Yellowstone – Brian Tyler"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Koh-Lanta",
+        "Koh Lanta"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Koh Lanta",
+        "title": "Koh Lanta Aventuri (Le Générique Original)",
+        "work": "Koh-Lanta"
+      },
+      "decoyTracks": {
+        "Intervilles – Topa": "Intervilles 2025 Générique – Topa",
+        "Vikings – Fever Ray": "If I Had a Heart – Fever Ray",
+        "Yellowstone – Brian Tyler": "Yellowstone Theme – Brian Tyler"
+      }
+    },
+    {
+      "id": "gtv-03",
+      "text": "De quelle émission ou de quelle série ?",
+      "ask": "title",
+      "options": [
+        "Les 12 coups de midi – Jean-Michel Bernard",
+        "Doctor Who – Murray Gold",
+        "Downton Abbey – John Lunn",
+        "Questions pour un champion – Alain Wisniak"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Questions pour un champion"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Alain Wisniak",
+        "title": "Questions pour un Champion (Générique début)",
+        "work": "Questions pour un champion"
+      },
+      "decoyTracks": {
+        "Les 12 coups de midi – Jean-Michel Bernard": "Les 12 coups de midi (Générique de fin) – Jean-Michel Bernard",
+        "Doctor Who – Murray Gold": "Doctor Who Theme – Murray Gold",
+        "Downton Abbey – John Lunn": "Downton Abbey - The Suite – John Lunn"
+      }
+    },
+    {
+      "id": "gtv-04",
+      "text": "De quelle émission ou de quelle série ?",
+      "ask": "title",
+      "options": [
+        "N'oubliez pas les paroles – Gérard Pullicino",
+        "Qui veut gagner des millions ? – Keith Strachan",
+        "Sherlock – David Arnold",
+        "Squid Game – Jung Jae Il"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Qui veut gagner des millions ?",
+        "Qui veut gagner des millions",
+        "Who Wants to Be a Millionaire"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Keith Strachan",
+        "title": "Opening Theme",
+        "work": "Qui veut gagner des millions ?"
+      },
+      "decoyTracks": {
+        "N'oubliez pas les paroles – Gérard Pullicino": "N'oubliez pas le générique 2017 – Gérard Pullicino",
+        "Sherlock – David Arnold": "Opening Titles – David Arnold",
+        "Squid Game – Jung Jae Il": "Way Back Then – Jung Jae Il"
+      }
+    },
+    {
+      "id": "gtv-05",
+      "text": "De quelle émission ou de quelle série ?",
+      "ask": "title",
+      "options": [
+        "Lupin – Mathieu Lamboley",
+        "La Casa de Papel – Manu Pilas",
+        "Peaky Blinders – Nick Cave & The Bad Seeds",
+        "Arcane – Imagine Dragons"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "La Casa de Papel",
+        "Money Heist",
+        "La Casa de Papel"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Manu Pilas",
+        "title": "Bella Ciao (Música Original de la Serie la Casa de Papel/ Money Heist)",
+        "work": "La Casa de Papel"
+      },
+      "decoyTracks": {
+        "Lupin – Mathieu Lamboley": "Lupin – Mathieu Lamboley",
+        "Peaky Blinders – Nick Cave & The Bad Seeds": "Red Right Hand – Nick Cave & The Bad Seeds",
+        "Arcane – Imagine Dragons": "Enemy – Imagine Dragons"
+      }
+    },
+    {
+      "id": "gtv-06",
+      "text": "De quelle émission ou de quelle série ?",
+      "ask": "title",
+      "options": [
+        "Stranger Things – Kyle Dixon & Michael Stein",
+        "The Witcher – Sonya Belousova",
+        "Gravity Falls – Brad Breeck",
+        "Mercredi – Danny Elfman"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Mercredi",
+        "Wednesday"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Danny Elfman",
+        "title": "Wednesday Main Titles",
+        "work": "Mercredi"
+      },
+      "decoyTracks": {
+        "Stranger Things – Kyle Dixon & Michael Stein": "Stranger Things – Kyle Dixon & Michael Stein",
+        "The Witcher – Sonya Belousova": "Toss A Coin To Your Witcher – Sonya Belousova",
+        "Gravity Falls – Brad Breeck": "Gravity Falls Main Title Theme – Brad Breeck"
+      }
+    },
+    {
+      "id": "gtv-07",
+      "text": "De quelle émission ou de quelle série ?",
+      "ask": "title",
+      "options": [
+        "Narcos – Rodrigo Amarante",
+        "Dark – Apparat",
+        "Euphoria – Labrinth",
+        "The White Lotus – Cristobal Tapia de Veer"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Narcos"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Rodrigo Amarante",
+        "title": "Tuyo (Narcos Theme) (A Netflix Original Series Soundtrack)",
+        "work": "Narcos"
+      },
+      "decoyTracks": {
+        "Dark – Apparat": "Goodbye – Apparat",
+        "Euphoria – Labrinth": "All For Us – Labrinth",
+        "The White Lotus – Cristobal Tapia de Veer": "Aloha! – Cristobal Tapia de Veer"
+      }
+    },
+    {
+      "id": "gtv-08",
+      "text": "De quelle émission ou de quelle série ?",
+      "ask": "title",
+      "options": [
+        "Dr House – Massive Attack",
+        "Les Soprano – Alabama 3",
+        "How I Met Your Mother – The Solids",
+        "Mad Men – RJD2"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "How I Met Your Mother",
+        "HIMYM"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "The Solids",
+        "title": "Hey Beautiful (From \"How I Met Your Mother\"/Theme)",
+        "work": "How I Met Your Mother"
+      },
+      "decoyTracks": {
+        "Dr House – Massive Attack": "Teardrop – Massive Attack",
+        "Les Soprano – Alabama 3": "Woke Up This Morning – Alabama 3",
+        "Mad Men – RJD2": "A Beautiful Mine – RJD2"
+      }
+    },
+    {
+      "id": "gtv-09",
+      "text": "De quelle émission ou de quelle série ?",
+      "ask": "title",
+      "options": [
+        "Dexter – Rolfe Kent",
+        "Succession – Nicholas Britell",
+        "House of Cards – Jeff Beal",
+        "Breaking Bad – Dave Porter"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Breaking Bad"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Dave Porter",
+        "title": "Breaking Bad Main Title Theme (Extended)",
+        "work": "Breaking Bad"
+      },
+      "decoyTracks": {
+        "Dexter – Rolfe Kent": "Dexter Main Title – Rolfe Kent",
+        "Succession – Nicholas Britell": "Succession (Main Title Theme) – Nicholas Britell",
+        "House of Cards – Jeff Beal": "Main Title – Jeff Beal"
+      }
+    },
+    {
+      "id": "gtv-10",
+      "text": "De quelle émission ou de quelle série ?",
+      "ask": "title",
+      "options": [
+        "Twin Peaks – Angelo Badalamenti",
+        "True Detective – The Handsome Family",
+        "The Leftovers – Max Richter",
+        "Les Revenants – Mogwai"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Twin Peaks"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Angelo Badalamenti",
+        "title": "Twin Peaks Theme (Instrumental)",
+        "work": "Twin Peaks"
+      },
+      "decoyTracks": {
+        "True Detective – The Handsome Family": "Far from Any Road – The Handsome Family",
+        "The Leftovers – Max Richter": "The Departure – Max Richter",
+        "Les Revenants – Mogwai": "Portugal – Mogwai"
+      }
+    }
+  ]
+}
