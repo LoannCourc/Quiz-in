@@ -1,7 +1,7 @@
 import { bluffHideUpdate, hideableBluffs, voteProgress } from '@shared/bluff';
 import type { ValidationDecisions } from '@shared/freeAnswers';
 import { isClassicQuestion } from '@shared/gameQuestions';
-import { hostLeaveOf } from '@shared/hostAbsence';
+import { hostLeaveOf, hostNoticeOf } from '@shared/hostAbsence';
 import {
   endUpdate,
   hostControls,
@@ -353,7 +353,7 @@ function HostInGame({ code, session, serverOffsetMs, isRegistered, question, onS
     <HostFooter
       status={session.status}
       error={actionError}
-      notice={hostNotice(connection, cast, isWriteRefused)}
+      notice={hostNotice(session.status, connection, cast, isWriteRefused)}
       showCastButton={cast.isAvailable}
       isDrawing={session.status === 'question' && session.drawTurn?.drawer === session.hostUid}
       onOpenPanel={() => setIsPanelOpen(true)}
@@ -440,11 +440,10 @@ function HostInGame({ code, session, serverOffsetMs, isRegistered, question, onS
 }
 
 // Message au-dessus des contrôles quand la partie est en pause pour une raison extérieure.
-function hostNotice(connection: HostConnection, cast: CastGame, isWriteRefused: boolean): string | null {
-  if (isWriteRefused) return strings.hostGame.writeRefused;
-  if (cast.castInterrupted) return strings.hostGame.castInterrupted;
-  if (connection.returnedFromAbsence) return strings.hostGame.returnedFromAbsence;
-  return null;
+// Pause manuelle ou après absence : même « Partie en pause » ; « Te revoilà ! » seulement quelques secondes au retour.
+function hostNotice(status: Session['status'], connection: HostConnection, cast: CastGame, isWriteRefused: boolean): string | null {
+  const notice = hostNoticeOf({ status, isWriteRefused, castInterrupted: cast.castInterrupted, isWelcomeBack: connection.isWelcomeBack });
+  return notice === null ? null : strings.hostGame.notices[notice];
 }
 
 function ConnectionLostNotice() {

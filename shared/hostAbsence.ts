@@ -85,3 +85,24 @@ export function isPhaseStale(session: PhaseFields, nowServer: number): boolean {
   const staleAt = stalePhaseAt(session)
   return staleAt !== null && nowServer >= staleAt
 }
+
+// Message du pied d'écran de l'hôte. Une pause manuelle et une pause après absence s'écrivent pareil dans la base :
+// seul le téléphone de l'hôte sait qu'il revient d'une absence, et ne l'annonce que quelques secondes.
+export const WELCOME_BACK_NOTICE_MS = 4_000
+
+export type HostNotice = 'writeRefused' | 'castInterrupted' | 'welcomeBack' | 'paused'
+
+export interface HostNoticeInput {
+  status: GameStatus
+  isWriteRefused: boolean
+  castInterrupted: boolean
+  // L'hôte vient de revenir d'une absence (vrai pendant WELCOME_BACK_NOTICE_MS).
+  isWelcomeBack: boolean
+}
+
+export function hostNoticeOf({ status, isWriteRefused, castInterrupted, isWelcomeBack }: HostNoticeInput): HostNotice | null {
+  if (isWriteRefused) return 'writeRefused'
+  if (castInterrupted) return 'castInterrupted'
+  if (status !== 'paused') return null
+  return isWelcomeBack ? 'welcomeBack' : 'paused'
+}

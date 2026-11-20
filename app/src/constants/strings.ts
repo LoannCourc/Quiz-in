@@ -877,12 +877,17 @@ export const strings = withNbspFr({
   hostGame: {
     inProgressTitle: 'Partie en cours',
     spectatorHint: 'Tu ne joues pas cette partie : suis-la sur la TV.',
-    returnedFromAbsence: 'Tu étais absent : la partie est en pause. Reprends quand tout le monde est prêt.',
     gameDeleted: 'La partie a été supprimée : tu as été absent trop longtemps.',
     connectionLost: 'Connexion perdue… la partie est en attente',
-    castInterrupted: 'Cast interrompu : reconnecte la TV, puis reprends',
-    // Règles de la base plus anciennes que l'app (déploiement oublié) : la partie ne peut plus avancer.
-    writeRefused: 'La base a refusé une écriture de la partie : ses règles de sécurité ne sont peut-être pas à jour.',
+    // Message au-dessus des contrôles (hostNoticeOf, shared/hostAbsence.ts).
+    notices: {
+      // Règles de la base plus anciennes que l'app (déploiement oublié) : la partie ne peut plus avancer.
+      writeRefused: 'La base a refusé une écriture de la partie : ses règles de sécurité ne sont peut-être pas à jour.',
+      castInterrupted: 'Cast interrompu : reconnecte la TV, puis reprends',
+      // Retour après une absence : quelques secondes, puis « Partie en pause ».
+      welcomeBack: 'Te revoilà ! La partie t’a attendu.',
+      paused: 'Partie en pause',
+    },
     connectionLostHint: 'Elle sera mise en pause dès le retour du réseau.',
     backToCatalog: 'Retour au catalogue',
   },

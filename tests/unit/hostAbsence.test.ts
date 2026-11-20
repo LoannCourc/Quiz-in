@@ -7,6 +7,7 @@ import {
   connectionLostPauseUpdate,
   formatMinutesSeconds,
   hostLeaveOf,
+  hostNoticeOf,
   hostReturnUpdate,
   isHostAway,
   isPhaseStale,
@@ -151,5 +152,30 @@ describe('phase périmée (joueurs et TV)', () => {
 
   test('marge plus grande que celle de la révélation (1,2 s) : pas de fausse alerte', () => {
     expect(STALE_PHASE_MARGIN_MS).toBeGreaterThan(REVEAL_GRACE_MS)
+  })
+})
+
+describe('Message du pied d’écran de l’hôte', () => {
+  const base = { status: 'paused' as const, isWriteRefused: false, castInterrupted: false, isWelcomeBack: false }
+
+  test('pause manuelle : « Partie en pause », jamais le retour d’absence', () => {
+    expect(hostNoticeOf(base)).toBe('paused')
+  })
+
+  test('retour d’absence : message de bienvenue tant qu’il dure, puis la même pause que la pause manuelle', () => {
+    expect(hostNoticeOf({ ...base, isWelcomeBack: true })).toBe('welcomeBack')
+    expect(hostNoticeOf({ ...base, isWelcomeBack: false })).toBe('paused')
+  })
+
+  test('partie sortie de la pause : aucun message, même juste après un retour', () => {
+    for (const status of ['question', 'reveal', 'scores', 'lobby', 'ended'] as const) {
+      expect(hostNoticeOf({ ...base, status, isWelcomeBack: true })).toBeNull()
+    }
+  })
+
+  test('les problèmes passent avant la pause : écriture refusée, puis Cast interrompu', () => {
+    expect(hostNoticeOf({ ...base, castInterrupted: true, isWelcomeBack: true })).toBe('castInterrupted')
+    expect(hostNoticeOf({ ...base, isWriteRefused: true, castInterrupted: true })).toBe('writeRefused')
+    expect(hostNoticeOf({ ...base, status: 'question', isWriteRefused: true })).toBe('writeRefused')
   })
 })

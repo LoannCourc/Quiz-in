@@ -1,4 +1,4 @@
-import { connectionLostPauseUpdate, hostReturnUpdate } from '@shared/hostAbsence';
+import { connectionLostPauseUpdate, hostReturnUpdate, WELCOME_BACK_NOTICE_MS } from '@shared/hostAbsence';
 import { pauseUpdate } from '@shared/hostEngine';
 import type { Session } from '@shared/types';
 import { onValue, ref } from 'firebase/database';
@@ -14,8 +14,9 @@ export interface HostConnection {
   canWrite: boolean;
   // Connexion perdue (ou reconnexion pas encore traitée) : « Connexion perdue… ».
   isOffline: boolean;
-  // L'hôte vient de revenir d'une coupure et la partie est en pause (message sur l'écran de pause).
-  returnedFromAbsence: boolean;
+  // L'hôte vient de revenir d'une coupure : vrai pendant WELCOME_BACK_NOTICE_MS (« Te revoilà ! »), jamais au-delà
+  // ni une fois la partie sortie de la pause.
+  isWelcomeBack: boolean;
   // Départ volontaire (spec 6.6) : heure de départ notée par l'app, jamais prise pour un retour tant que
   // l'écran est encore affiché.
   leave: () => Promise<void>;
@@ -32,11 +33,14 @@ export function useHostAbsence(code: string, session: Session, serverOffsetMs: n
   const [isConnected, setIsConnected] = useState(false);
   // Heure serveur estimée de la perte de connexion ; null si aucune coupure à traiter.
   const [lostAt, setLostAt] = useState<number | null>(null);
-  const [returnedFromAbsence, setReturnedFromAbsence] = useState(false);
+  // Heure (locale) du dernier retour enregistré, ou null : la note d'absence.
+  const [returnedAt, setReturnedAt] = useState<number | null>(null);
   const isConnectedRef = useRef(false);
   const offsetRef = useRef(serverOffsetMs);
   const isReturning = useRef(false);
   const isLeaving = useRef(false);
+  // La partie a été vue en pause depuis le dernier retour.
+  const sawPauseRef = useRef(false);
   const hasLeftMarker = session.hostLeftAt !== undefined;
   const needsReturn = hasLeftMarker || lostAt !== null;
 
@@ -70,7 +74,9 @@ export function useHostAbsence(code: string, session: Session, serverOffsetMs: n
       hostReturnUpdate(current) ?? (lostAt === null ? null : connectionLostPauseUpdate(current, lostAt));
     applyHostAction(code, buildReturn, Date.now() + serverOffsetMs)
       .then((applied) => {
-        if (applied) setReturnedFromAbsence(true);
+        if (!applied) return;
+        sawPauseRef.current = false;
+        setReturnedAt(Date.now());
       })
       .catch((error: unknown) => console.error('[absence] Retour de l’hôte non enregistré', error))
       .finally(() => {
@@ -79,6 +85,21 @@ export function useHostAbsence(code: string, session: Session, serverOffsetMs: n
         if (isConnectedRef.current) setLostAt(null);
       });
   }, [code, isConnected, needsReturn, lostAt, serverOffsetMs]);
+
+  // Note d'absence effacée au bout de WELCOME_BACK_NOTICE_MS, ou dès que la partie sort de la pause : une pause
+  // suivante (bouton Pause, arrière-plan) n'en hérite jamais.
+  // La pause écrite au retour arrive de la base un peu après la note : on n'efface qu'à la sortie d'une pause vue.
+  const isPaused = session.status === 'paused';
+  useEffect(() => {
+    if (returnedAt === null) return;
+    if (isPaused) sawPauseRef.current = true;
+    else if (sawPauseRef.current) {
+      setReturnedAt(null);
+      return;
+    }
+    const timer = setTimeout(() => setReturnedAt(null), Math.max(0, returnedAt + WELCOME_BACK_NOTICE_MS - Date.now()));
+    return () => clearTimeout(timer);
+  }, [returnedAt, isPaused]);
 
   // Arrière-plan : pause tout de suite (rien si hors ligne, si la partie n'est pas en cours ou déjà en pause).
   useEffect(() => {
@@ -94,7 +115,7 @@ export function useHostAbsence(code: string, session: Session, serverOffsetMs: n
   return {
     canWrite: isConnected && !needsReturn,
     isOffline: lostAt !== null,
-    returnedFromAbsence: returnedFromAbsence && session.status === 'paused',
+    isWelcomeBack: returnedAt !== null && isPaused,
     leave: () => {
       isLeaving.current = true;
       return markHostLeft(code);
