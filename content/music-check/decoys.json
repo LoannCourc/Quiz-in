@@ -304,6 +304,12 @@
   "title": "A Lover's Holiday (Single Version)",
   "checkedAt": "2026-10-15"
  },
+ "À ma fille – Charles Aznavour": {
+  "id": "3148128",
+  "artist": "Charles Aznavour",
+  "title": "A Ma Fille",
+  "checkedAt": "2026-11-20"
+ },
  "A Matter Of Time – Berlin": {
   "id": "4271100802",
   "artist": "Berlin",
@@ -1242,6 +1248,18 @@
   "title": "Aux arbres citoyens",
   "checkedAt": "2026-10-15"
  },
+ "Ave Maria – Charles Aznavour": {
+  "id": "89311333",
+  "artist": "Charles Aznavour",
+  "title": "Ave Maria",
+  "checkedAt": "2026-11-20"
+ },
+ "Avec – Charles Aznavour": {
+  "id": "72089072",
+  "artist": "Charles Aznavour",
+  "title": "Avec",
+  "checkedAt": "2026-11-20"
+ },
  "Avec classe – Corneille": {
   "id": "138782811",
   "artist": "Corneille",
@@ -1993,6 +2011,12 @@
  "Bois d'ébène – Les Sages Poètes de la Rue": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "Bon anniversaire – Charles Aznavour": {
+  "id": "72089049",
+  "artist": "Charles Aznavour",
+  "title": "Bon anniversaire",
+  "checkedAt": "2026-11-20"
  },
  "Bonbon – Jok'Air": {
   "id": null,
@@ -3583,6 +3607,12 @@
   "explicit": true,
   "checkedAt": "2026-11-01"
  },
+ "De t'avoir aimée – Charles Aznavour": {
+  "id": "89572403",
+  "artist": "Charles Aznavour",
+  "title": "De t'avoir aimée (Remastered 2014)",
+  "checkedAt": "2026-11-20"
+ },
  "De Zéro En Héros – Mimi Félixine": {
   "id": "3118334",
   "artist": "Mimi Félixine",
@@ -3714,6 +3744,12 @@
   "title": "Desire",
   "explicit": true,
   "checkedAt": "2026-11-02"
+ },
+ "Désormais – Charles Aznavour": {
+  "id": "2767644871",
+  "artist": "Charles Aznavour",
+  "title": "Désormais",
+  "checkedAt": "2026-11-20"
  },
  "Destination Calabria – Alex Gaudino": {
   "id": "5406699",
@@ -4609,11 +4645,23 @@
   "title": "Et maintenant",
   "checkedAt": "2026-10-15"
  },
+ "Et moi dans mon coin – Charles Aznavour": {
+  "id": "70094918",
+  "artist": "Charles Aznavour",
+  "title": "Et moi dans mon coin (Remastered 2014)",
+  "checkedAt": "2026-11-20"
+ },
  "Et mon père – Nicolas Peyrac": {
   "id": "365914881",
   "artist": "Nicolas Peyrac",
   "title": "Et mon père",
   "checkedAt": "2026-11-01"
+ },
+ "Et pourtant – Charles Aznavour": {
+  "id": "3148150",
+  "artist": "Charles Aznavour",
+  "title": "Et Pourtant",
+  "checkedAt": "2026-11-20"
  },
  "Et si ... ? – Lady Laistee": {
   "id": "2185646",
@@ -7007,6 +7055,12 @@
   "title": "Il était une fois...l'espace",
   "checkedAt": "2026-11-02"
  },
+ "Il faut savoir – Charles Aznavour": {
+  "id": "625721052",
+  "artist": "Charles Aznavour",
+  "title": "Il faut savoir",
+  "checkedAt": "2026-11-20"
+ },
  "Il n'y a rien que les lâches qui freinent – Les Wampas": {
   "id": "121593532",
   "artist": "Les Wampas",
@@ -7030,6 +7084,12 @@
   "artist": "Philippe Lavil",
   "title": "Il tape sur des bambous",
   "checkedAt": "2026-11-01"
+ },
+ "Il te suffisait que je t'aime – Charles Aznavour": {
+  "id": "3562776181",
+  "artist": "Charles Aznavour",
+  "title": "Il te suffisait que je t'aime",
+  "checkedAt": "2026-11-20"
  },
  "Il venait d'avoir 18 ans – Dalida": {
   "id": "1165845",
@@ -7065,6 +7125,12 @@
   "title": "Ils m'appellent",
   "explicit": true,
   "checkedAt": "2026-11-02"
+ },
+ "Ils sont tombés – Charles Aznavour": {
+  "id": "89311307",
+  "artist": "Charles Aznavour",
+  "title": "Ils sont tombés (Remastered 2014)",
+  "checkedAt": "2026-11-20"
  },
  "Imagination – Shawn Mendes": {
   "id": "208766981",
@@ -7257,6 +7323,12 @@
   "title": "Is This Love (87 Evolutions Version)",
   "checkedAt": "2026-11-01"
  },
+ "Isabelle – Charles Aznavour": {
+  "id": "89572355",
+  "artist": "Charles Aznavour",
+  "title": "Isabelle (Remastered 2014)",
+  "checkedAt": "2026-11-20"
+ },
  "Isn't It Strange – Samantha Mumba": {
   "id": "2303107",
   "artist": "Samantha Mumba",
@@ -7430,6 +7502,12 @@
   "title": "J'Aime La Pluie",
   "checkedAt": "2026-11-01"
  },
+ "J'aime Paris au mois de mai – Charles Aznavour": {
+  "id": "1130266872",
+  "artist": "Charles Aznavour",
+  "title": "J'aime Paris au mois de mai",
+  "checkedAt": "2026-11-20"
+ },
  "J'attaque du mic – X-Men": {
   "id": "87397725",
   "artist": "X-Men",
@@ -7460,6 +7538,12 @@
   "artist": "Les Tit' Nassels",
   "title": "J'écris",
   "checkedAt": "2026-10-15"
+ },
+ "J'en déduis que je t'aime – Charles Aznavour": {
+  "id": "72089059",
+  "artist": "Charles Aznavour",
+  "title": "J'en déduis que je t'aime (Réenregistrement 1964)",
+  "checkedAt": "2026-11-20"
  },
  "J'en Place une – ATK": {
   "id": "67327825",
@@ -7620,6 +7704,12 @@
   "artist": "Claire Rosinkranz",
   "title": "Jayden",
   "checkedAt": "2026-11-02"
+ },
+ "Je bois – Charles Aznavour": {
+  "id": "89311433",
+  "artist": "Charles Aznavour",
+  "title": "Je bois",
+  "checkedAt": "2026-11-20"
  },
  "Je chante la France – Rocé": {
   "id": "5107595",
@@ -9535,6 +9625,12 @@
   "id": null,
   "checkedAt": "2026-10-15"
  },
+ "Le temps – Charles Aznavour": {
+  "id": "70094630",
+  "artist": "Charles Aznavour",
+  "title": "Le temps (Remasterisé En 2001)",
+  "checkedAt": "2026-11-20"
+ },
  "Le temps – Tayc": {
   "id": "1252158952",
   "artist": "Tayc",
@@ -9593,6 +9689,12 @@
   "artist": "Krisy",
   "title": "Le toast",
   "checkedAt": "2026-11-01"
+ },
+ "Le toréador – Charles Aznavour": {
+  "id": "89572347",
+  "artist": "Charles Aznavour",
+  "title": "Le toréador (Remastered 2014)",
+  "checkedAt": "2026-11-20"
  },
  "Le Tourbillon – Jeanne Moreau": {
   "id": "2145176507",
@@ -9706,6 +9808,12 @@
   "title": "Les Blancs Ne Savent Pas Danser",
   "checkedAt": "2026-10-15"
  },
+ "Les bons moments – Charles Aznavour": {
+  "id": "89311453",
+  "artist": "Charles Aznavour",
+  "title": "Les bons moments",
+  "checkedAt": "2026-11-20"
+ },
  "Les choses simples – Jenifer": {
   "id": "2109785417",
   "artist": "Jenifer",
@@ -9780,6 +9888,12 @@
   "artist": "Sanseverino",
   "title": "Les embouteillages",
   "checkedAt": "2026-10-15"
+ },
+ "Les enfants de la guerre – Charles Aznavour": {
+  "id": "625721452",
+  "artist": "Charles Aznavour",
+  "title": "Les enfants de la guerre (Remastered 2014)",
+  "checkedAt": "2026-11-20"
  },
  "Les enfants mentent – Coelho": {
   "id": "3171839671",
@@ -9927,6 +10041,12 @@
   "title": "les photos du frigo",
   "explicit": true,
   "checkedAt": "2026-11-01"
+ },
+ "Les plaisirs démodés – Charles Aznavour": {
+  "id": "625721602",
+  "artist": "Charles Aznavour",
+  "title": "Les plaisirs démodés",
+  "checkedAt": "2026-11-20"
  },
  "Les Playboys – Jacques Dutronc": {
   "id": "540425",
@@ -11418,6 +11538,12 @@
   "title": "Mon amant de Saint-Jean",
   "checkedAt": "2026-10-15"
  },
+ "Mon ami, mon Judas – Charles Aznavour": {
+  "id": "89311357",
+  "artist": "Charles Aznavour",
+  "title": "Mon ami, mon Judas",
+  "checkedAt": "2026-11-20"
+ },
  "Mon amie la rose – Françoise Hardy": {
   "id": "7956107",
   "artist": "Françoise Hardy",
@@ -11595,6 +11721,12 @@
   "artist": "Yelle",
   "title": "Moteur action",
   "checkedAt": "2026-10-15"
+ },
+ "Mourir d'aimer – Charles Aznavour": {
+  "id": "3148161",
+  "artist": "Charles Aznavour",
+  "title": "Mourir d'aimer",
+  "checkedAt": "2026-11-20"
  },
  "Mourir pour des idées – Georges Brassens": {
   "id": "2305241",
@@ -12745,6 +12877,12 @@
   "title": "Parents Just Don't Understand (Single Edit)",
   "checkedAt": "2026-10-15"
  },
+ "Paris au mois d'août – Charles Aznavour": {
+  "id": "3413193",
+  "artist": "Charles Aznavour",
+  "title": "Paris au mois d'août",
+  "checkedAt": "2026-11-20"
+ },
  "Paris mais ... – Abd Al Malik": {
   "id": "585646762",
   "artist": "Abd Al Malik",
@@ -13513,6 +13651,12 @@
   "title": "Quand un soldat",
   "checkedAt": "2026-11-01"
  },
+ "Que c'est triste Venise – Charles Aznavour": {
+  "id": "72089062",
+  "artist": "Charles Aznavour",
+  "title": "Que c'est triste Venise",
+  "checkedAt": "2026-11-20"
+ },
  "Que serais-je sans toi – Jean Ferrat": {
   "id": "95961176",
   "artist": "Jean Ferrat",
@@ -13566,6 +13710,12 @@
   "artist": "Lefa",
   "title": "Quelques minutes",
   "checkedAt": "2026-10-15"
+ },
+ "Qui ? – Charles Aznavour": {
+  "id": "70094625",
+  "artist": "Charles Aznavour",
+  "title": "Qui (Remasterisé En 2001)",
+  "checkedAt": "2026-11-20"
  },
  "Qui c'est celui-là ? – Pierre Vassiliu": {
   "id": "5660631",
@@ -13846,6 +13996,12 @@
   "artist": "Mickey 3D",
   "title": "Respire",
   "checkedAt": "2026-10-15"
+ },
+ "Reste – Charles Aznavour": {
+  "id": "89572351",
+  "artist": "Charles Aznavour",
+  "title": "Reste (Remastered 2014)",
+  "checkedAt": "2026-11-20"
  },
  "Reste avec moi – Féloche": {
   "id": "43355921",
@@ -17056,6 +17212,12 @@
   "title": "Tous les cris les S.O.S.",
   "checkedAt": "2026-11-01"
  },
+ "Tous les visages de l'amour – Charles Aznavour": {
+  "id": "625721672",
+  "artist": "Charles Aznavour",
+  "title": "Tous les visages de l'amour",
+  "checkedAt": "2026-11-20"
+ },
  "Tout – Lara Fabian": {
   "id": "80921586",
   "artist": "Lara Fabian",
@@ -17195,6 +17357,12 @@
   "artist": "Larusso",
   "title": "Tu m'oublieras",
   "checkedAt": "2026-11-02"
+ },
+ "Tu t'laisses aller – Charles Aznavour": {
+  "id": "3148142",
+  "artist": "Charles Aznavour",
+  "title": "Tu T'laisses Aller",
+  "checkedAt": "2026-11-20"
  },
  "Tu trouveras – Natasha St-Pier": {
   "id": "860085",
@@ -17421,6 +17589,12 @@
   "artist": "Angèle",
   "title": "Une seule vie",
   "checkedAt": "2026-11-02"
+ },
+ "Une vie d'amour – Charles Aznavour": {
+  "id": "625721842",
+  "artist": "Charles Aznavour",
+  "title": "Une vie d'amour (Bande originale du film \"Téhéran 43\")",
+  "checkedAt": "2026-11-20"
  },
  "Unfinished Sympathy – Massive Attack": {
   "id": "3157624",

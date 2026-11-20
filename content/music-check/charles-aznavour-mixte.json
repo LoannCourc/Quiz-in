@@ -1,0 +1,217 @@
+{
+  "quizId": "charles-aznavour-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-11-20",
+  "tracks": [
+    {
+      "questionId": "caz-01",
+      "query": {
+        "artist": "Charles Aznavour",
+        "title": "Emmenez-moi"
+      },
+      "found": {
+        "id": "89572411",
+        "title": "Emmenez-moi",
+        "artist": "Charles Aznavour",
+        "album": "Entre deux rêves (Remastered 2014)",
+        "durationS": 211,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/89572411",
+        "explicit": false,
+        "rank": 942714
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "caz-02",
+      "query": {
+        "artist": "Charles Aznavour",
+        "title": "Hier encore"
+      },
+      "found": {
+        "id": "3148151",
+        "title": "Hier encore",
+        "artist": "Charles Aznavour",
+        "album": "40 Chansons D'or",
+        "durationS": 142,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3148151",
+        "explicit": false,
+        "rank": 929152
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "caz-03",
+      "query": {
+        "artist": "Charles Aznavour",
+        "title": "For Me... Formidable"
+      },
+      "found": {
+        "id": "89572149",
+        "title": "For Me... Formidable",
+        "artist": "Charles Aznavour",
+        "album": "Qui ?",
+        "durationS": 138,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/89572149",
+        "explicit": false,
+        "rank": 787931
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "caz-04",
+      "query": {
+        "artist": "Charles Aznavour",
+        "title": "Les comédiens"
+      },
+      "found": {
+        "id": "77875626",
+        "title": "Les comédiens",
+        "artist": "Charles Aznavour",
+        "album": "Vol. 7 - 1962/63 Discographie studio originale",
+        "durationS": 143,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/77875626",
+        "explicit": false,
+        "rank": 49452
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "caz-05",
+      "query": {
+        "artist": "Charles Aznavour",
+        "title": "La Mamma"
+      },
+      "found": {
+        "id": "625721022",
+        "title": "La Mamma (French Version)",
+        "artist": "Charles Aznavour",
+        "album": "L'album de sa vie 100 titres",
+        "durationS": 226,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/625721022",
+        "explicit": false,
+        "rank": 537297
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "caz-06",
+      "query": {
+        "artist": "Charles Aznavour",
+        "title": "Comme Ils Disent"
+      },
+      "found": {
+        "id": "3148132",
+        "title": "Comme Ils Disent",
+        "artist": "Charles Aznavour",
+        "album": "40 Chansons D'or",
+        "durationS": 293,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3148132",
+        "explicit": false,
+        "rank": 867000
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "caz-07",
+      "query": {
+        "artist": "Charles Aznavour",
+        "title": "Je m'voyais déjà"
+      },
+      "found": {
+        "id": "89559581",
+        "title": "Je m'voyais déjà",
+        "artist": "Charles Aznavour",
+        "album": "Je m'voyais déjà",
+        "durationS": 202,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/89559581",
+        "explicit": false,
+        "rank": 705845
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "caz-08",
+      "query": {
+        "artist": "Charles Aznavour",
+        "title": "Non, je n'ai rien oublié"
+      },
+      "found": {
+        "id": "625721632",
+        "title": "Non, je n'ai rien oublié",
+        "artist": "Charles Aznavour",
+        "album": "L'album de sa vie 100 titres",
+        "durationS": 385,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/625721632",
+        "explicit": false,
+        "rank": 681309
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "caz-09",
+      "query": {
+        "artist": "Charles Aznavour",
+        "title": "Sur ma vie"
+      },
+      "found": {
+        "id": "625721292",
+        "title": "Sur ma vie",
+        "artist": "Charles Aznavour",
+        "album": "L'album de sa vie 100 titres",
+        "durationS": 150,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/625721292",
+        "explicit": false,
+        "rank": 542433
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    },
+    {
+      "questionId": "caz-10",
+      "query": {
+        "artist": "Charles Aznavour",
+        "title": "Trop tard"
+      },
+      "found": {
+        "id": "89572159",
+        "title": "Trop tard",
+        "artist": "Charles Aznavour",
+        "album": "Qui ?",
+        "durationS": 149,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/89572159",
+        "explicit": false,
+        "rank": 122543
+      },
+      "alternatives": [],
+      "verified": true,
+      "verifiedBy": "listened"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": "charles-aznavour-mixte",
+  "gameType": "blindTest",
+  "title": "Charles Aznavour",
+  "theme": "Musique",
+  "description": "Dix chansons de Charles Aznavour, des refrains que tout le monde fredonne aux perles moins connues.",
+  "audience": "all",
+  "poster": "red",
+  "icon": "microphone",
+  "genre": "chanson",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-11-20",
+  "reviewStatus": "provisoire, morceaux écoutés par Loann (blind test d'un seul artiste, novembre 2026)",
+  "questions": [
+    {
+      "id": "caz-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Il te suffisait que je t'aime – Charles Aznavour",
+        "Et pourtant – Charles Aznavour",
+        "Emmenez-moi – Charles Aznavour",
+        "Mourir d'aimer – Charles Aznavour"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Emmenez-moi"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Charles Aznavour",
+        "title": "Emmenez-moi"
+      }
+    },
+    {
+      "id": "caz-02",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Hier encore – Charles Aznavour",
+        "Les deux guitares – Charles Aznavour",
+        "Les plaisirs démodés – Charles Aznavour",
+        "À ma fille – Charles Aznavour"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Hier encore"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Charles Aznavour",
+        "title": "Hier encore"
+      }
+    },
+    {
+      "id": "caz-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Que c'est triste Venise – Charles Aznavour",
+        "Il faut savoir – Charles Aznavour",
+        "Je bois – Charles Aznavour",
+        "For me formidable – Charles Aznavour"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "For me formidable"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Charles Aznavour",
+        "title": "For Me... Formidable",
+        "displayTitle": "For me formidable"
+      }
+    },
+    {
+      "id": "caz-04",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Et moi dans mon coin – Charles Aznavour",
+        "Les Comédiens – Charles Aznavour",
+        "Désormais – Charles Aznavour",
+        "Le temps – Charles Aznavour"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Les Comédiens"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Charles Aznavour",
+        "title": "Les comédiens",
+        "displayTitle": "Les Comédiens"
+      }
+    },
+    {
+      "id": "caz-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Paris au mois d'août – Charles Aznavour",
+        "La Mamma – Charles Aznavour",
+        "Reste – Charles Aznavour",
+        "Bon anniversaire – Charles Aznavour"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "La Mamma"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Charles Aznavour",
+        "title": "La Mamma"
+      }
+    },
+    {
+      "id": "caz-06",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Tu t'laisses aller – Charles Aznavour",
+        "Tous les visages de l'amour – Charles Aznavour",
+        "Ave Maria – Charles Aznavour",
+        "Comme ils disent – Charles Aznavour"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Comme ils disent"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Charles Aznavour",
+        "title": "Comme Ils Disent",
+        "displayTitle": "Comme ils disent"
+      }
+    },
+    {
+      "id": "caz-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Je m'voyais déjà – Charles Aznavour",
+        "Ils sont tombés – Charles Aznavour",
+        "Une vie d'amour – Charles Aznavour",
+        "Avec – Charles Aznavour"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Je m'voyais déjà",
+        "Je me voyais déjà"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Charles Aznavour",
+        "title": "Je m'voyais déjà"
+      }
+    },
+    {
+      "id": "caz-08",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Qui ? – Charles Aznavour",
+        "Les enfants de la guerre – Charles Aznavour",
+        "Non, je n'ai rien oublié – Charles Aznavour",
+        "J'aime Paris au mois de mai – Charles Aznavour"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Non, je n'ai rien oublié"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Charles Aznavour",
+        "title": "Non, je n'ai rien oublié"
+      }
+    },
+    {
+      "id": "caz-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Les bons moments – Charles Aznavour",
+        "Le toréador – Charles Aznavour",
+        "J'en déduis que je t'aime – Charles Aznavour",
+        "Sur ma vie – Charles Aznavour"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Sur ma vie"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Charles Aznavour",
+        "title": "Sur ma vie"
+      }
+    },
+    {
+      "id": "caz-10",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Trop tard – Charles Aznavour",
+        "Mon ami, mon Judas – Charles Aznavour",
+        "De t'avoir aimée – Charles Aznavour",
+        "Isabelle – Charles Aznavour"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Trop tard"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Charles Aznavour",
+        "title": "Trop tard"
+      }
+    }
+  ]
+}
