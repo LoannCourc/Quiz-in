@@ -162,6 +162,15 @@ function pencil(pen: Pen): ReactNode[] {
   ];
 }
 
+// Télé (Génériques TV) : écran arrondi et deux antennes en V.
+function tv(pen: Pen): ReactNode[] {
+  return [
+    line(pen, 'antennaL', 12, 7.5, 7.5, 2.5),
+    line(pen, 'antennaR', 12, 7.5, 16.5, 2.5),
+    box(pen, 'screen', 2, 7.5, 20, 14, 3.5),
+  ];
+}
+
 export const GENRE_DRAWINGS: Record<GenreIconName, (pen: Pen) => ReactNode[]> = {
   cassette,
   cd,
@@ -174,5 +183,6 @@ export const GENRE_DRAWINGS: Record<GenreIconName, (pen: Pen) => ReactNode[]> = 
   microphone,
   guitar,
   speechBubble,
+  tv,
   pencil,
 };

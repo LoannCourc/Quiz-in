@@ -148,6 +148,9 @@ Quiz : manques comblés par le lot Q1 (octobre 2026) ; chaque thème a au moins 
   mauvaise proposition n'est jamais la bonne réponse d'un autre blind test. « Impossible » : un artiste n'est
   bonne réponse qu'une fois sur l'ensemble des « Impossible », et jamais s'il est bonne réponse d'un autre
   blind test des lots BT-1 à BT-6.
+- **Blind test d'un seul artiste** (novembre 2026, `SINGLE_ARTIST_BLIND_TESTS` de `content/scripts/blindTestRules.ts` :
+  `charles-aznavour-mixte`) : toutes les propositions sont des titres de cet artiste (le build le vérifie), qui peut
+  donc revenir dans les 40 ; les titres restent tous différents.
 - Mauvaises propositions : même genre et même époque que le blind test, notoriété comparable, présentes
   chez Deezer en version d'origine (ni live, ni remix, ni reprise), non explicites, titre convenable.
   `npm run music:decoys [-- <quizId> …]` cherche chaque proposition chez Deezer (cache
@@ -189,8 +192,11 @@ Quiz : manques comblés par le lot Q1 (octobre 2026) ; chaque thème a au moins 
   `musiques-films-series-facile`) : on demande l'œuvre, pas le morceau. Toutes ses questions ont :
   - `music.work` : l'œuvre du morceau (« La Reine des Neiges »), la saga plutôt que l'épisode (« Star Wars ») ;
     jamais importé ;
-  - `text` « De quel Disney ? » ou « De quel film ou de quelle série ? », `ask` `title` ;
-  - des propositions « Œuvre – Auteur ou interprète » (« La Reine des Neiges – Anaïs Delva ») ;
+  - `text` « De quel Disney ? », « De quel film ou de quelle série ? », « De quel jeu vidéo ? » ou « De quelle
+    émission ou de quelle série ? » (`WORK_PROMPTS`), `ask` `title` ;
+  - des propositions « Œuvre – Auteur ou interprète » (« La Reine des Neiges – Anaïs Delva ») ; l'auteur seulement
+    s'il est connu et vérifié, sinon l'œuvre seule (« Koh-Lanta ») : le vrai morceau d'une mauvaise proposition sans
+    auteur n'est alors comparé à aucun artiste ;
   - `acceptedAnswers` : l'œuvre d'abord, puis ses autres noms (titre anglais, titre complet, épisode courant) ;
     le titre du morceau reste accepté par `music.title` et `music.titleAliases` ;
   - `decoyTracks` : le vrai morceau « Titre – Artiste » de chaque mauvaise proposition, la clé étant la proposition

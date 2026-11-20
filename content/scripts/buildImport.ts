@@ -6,7 +6,8 @@
 // Bluff : questions sans propositions (vraie réponse et leurres), contrôlées par bluffContent.ts.
 import { BLIND_TEST_DECADES, BLIND_TEST_GENRES, isBlindTestDecade, isBlindTestGenre } from '../../shared/blindTestCatalog'
 import { isValidQuestionId } from '../../shared/questionPool'
-import { TRACK_OPTION_SEPARATOR, trackOptionAnswer, trackOptionParts } from '../../shared/trackOption'
+import { trackOptionAnswer, trackOptionParts } from '../../shared/trackOption'
+import { artistRepeatLimit, decoyTrackArtistError, singleArtistErrors, trackOptionErrors, WORK_PROMPTS } from './blindTestRules'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
@@ -195,9 +196,6 @@ function aliasErrors(aliases: unknown, field: string): string[] {
   return isValid ? [] : [`${field} : liste de textes de 1 à ${FREE_ANSWER_MAX_LENGTH} caractères`]
 }
 
-// Blind test à œuvres (music.work) : on demande l'œuvre, jamais le titre du morceau ni l'artiste.
-const WORK_PROMPTS = ['De quel Disney ?', 'De quel film ou de quelle série ?']
-
 // Énoncé, ask et alias d'une question de blind test.
 function askErrors(question: SourceQuestion): string[] {
   if (!isBlindTestAsk(question.ask)) return [`ask obligatoire pour un blind test : ${Object.keys(ASK_PROMPTS).join(', ')}`]
@@ -228,9 +226,12 @@ function workErrors(question: SourceQuestion): string[] {
   for (const key of keys.filter((key) => !decoys.includes(key))) errors.push(`decoyTracks : « ${key} » n'est pas une mauvaise proposition`)
   for (const option of decoys) {
     const track = question.decoyTracks?.[option]
-    const artist = trackOptionParts(option).artist ?? ''
-    if (track === undefined) errors.push(`decoyTracks : morceau de « ${option} » manquant`)
-    else if (compact(trackOptionParts(track).artist ?? '') !== compact(artist)) errors.push(`decoyTracks : « ${track} » n'est pas de ${artist}`)
+    if (track === undefined) {
+      errors.push(`decoyTracks : morceau de « ${option} » manquant`)
+      continue
+    }
+    const artistError = decoyTrackArtistError(option, track)
+    if (artistError) errors.push(artistError)
   }
   return errors
 }
@@ -257,17 +258,6 @@ function workRepeatErrors(quiz: QuizFile): string[] {
     if (ids.size > MAX_QUESTIONS_PER_WORK) errors.push(`œuvre « ${work} » dans ${ids.size} questions (${[...ids].join(', ')}), ${MAX_QUESTIONS_PER_WORK} au plus`)
   }
   return errors
-}
-
-// Choix multiples : un blind test propose « Titre – Artiste » (affichés sur deux lignes) ; ailleurs, le séparateur
-// est interdit (il serait coupé à l'affichage).
-function trackOptionErrors(question: SourceQuestion, isBlindTest: boolean): string[] {
-  return question.options.flatMap((option) => {
-    const hasArtist = trackOptionParts(option).artist !== null
-    if (isBlindTest && !hasArtist) return [`« ${option} » : proposition « Titre – Artiste » attendue`]
-    if (!isBlindTest && option.includes(TRACK_OPTION_SEPARATOR)) return [`« ${option} » : le séparateur « – » est réservé aux blind tests`]
-    return []
-  })
 }
 
 // Morceau tel qu'il s'affiche et se corrige : l'orthographe d'affichage (displayTitle, displayArtist) remplace
@@ -452,15 +442,11 @@ function featuredThemeErrors(): string[] {
 
 // Variété des blind tests (octobre 2026) :
 // - dans un blind test, les 40 propositions ont toutes un titre différent et chaque artiste n'y apparaît qu'une fois
-//   (sauf ARTIST_REPEATS_ALLOWED ; donc 10 artistes différents pour les bonnes réponses, et une bonne réponse ne ressert jamais de leurre) ;
+//   (sauf artistRepeatLimit, blindTestRules.ts ; donc 10 artistes différents pour les bonnes réponses, et une bonne réponse ne ressert jamais de leurre) ;
 // - une mauvaise proposition n'est jamais la bonne réponse d'un autre blind test ;
 // - « Impossible » : un artiste de bonne réponse au plus une fois sur l'ensemble des « Impossible », et jamais
 //   bonne réponse d'un autre blind test des lots BT-1 à BT-6.
 const NEW_BLIND_TEST_LOT = /\(lot BT-\d+\)/
-
-// Seule exception (décision du 2 novembre 2026) : les génériques, où un même chanteur a interprété plusieurs génériques
-// cultes (Bernard Minet, Jacques Cardona) ; 2 propositions au plus par artiste dans ce test.
-const ARTIST_REPEATS_ALLOWED: Record<string, number> = { 'generiques-dessins-animes-facile': 2 }
 
 function optionArtistKey(option: string): string {
   return compact(trackOptionParts(option).artist ?? '')
@@ -489,11 +475,12 @@ function blindTestVarietyErrors(): string[] {
   const errors: string[] = []
   for (const quiz of blindTests) {
     const options = quiz.questions.flatMap(tracksOf)
+    errors.push(...singleArtistErrors(quiz.id, options))
     // Même titre sous deux noms d'artiste (« Jimi Hendrix », « The Jimi Hendrix Experience ») : refusé aussi.
     for (const key of repeated(options.map(optionTitleKey))) errors.push(`${quiz.id} : titre répété « ${options.find((option) => optionTitleKey(option) === key)} »`)
     for (const key of repeated(options.map(optionArtistKey))) {
       const count = options.filter((option) => optionArtistKey(option) === key).length
-      if (count <= (ARTIST_REPEATS_ALLOWED[quiz.id] ?? 1)) continue
+      if (count <= artistRepeatLimit(quiz.id)) continue
       errors.push(`${quiz.id} : artiste « ${trackOptionParts(options.find((option) => optionArtistKey(option) === key) ?? '').artist} » dans ${count} propositions`)
     }
     for (const question of quiz.questions) {

@@ -18,6 +18,8 @@ export type GenreIconName =
   | 'microphone'
   | 'guitar'
   | 'speechBubble'
+  // Génériques TV.
+  | 'tv'
   // Dessine-moi (affiche du jeu, comme sa tuile d'accueil).
   | 'pencil'
 
@@ -46,6 +48,7 @@ export const GENRE_ICONS: readonly GenreIconName[] = [
   'microphone',
   'guitar',
   'speechBubble',
+  'tv',
   'pencil',
 ]
 
