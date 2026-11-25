@@ -23,7 +23,7 @@ const WORD_FULL_LETTERS = 6
 const WORD_FIT = { variables: ['--word-scale'], boxes: '.draw-reveal-word', texts: '.draw-reveal-word', includeRoot: true }
 
 function wordBaseStyle(word: string): CSSProperties {
-  const longest = Math.max(1, ...word.split(/s+/).map((part) => [...part].length))
+  const longest = Math.max(1, ...word.split(/\s+/).map((part) => [...part].length))
   const rem = Math.min(WORD_MAX_REM, (WORD_MAX_REM * WORD_FULL_LETTERS) / longest)
   return { '--word-base': `${rem.toFixed(2)}rem` } as CSSProperties
 }

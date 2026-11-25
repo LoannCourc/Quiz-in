@@ -3,7 +3,7 @@ import { DRAW_HEIGHT, DRAW_WIDTH, TV_DRAW_SCALE } from '@shared/drawing/palette'
 import { DRAW_PLAYBACK_DELAY_MS, DrawingPlayback } from '@shared/drawing/playback'
 import { DrawingRenderer, paintPenTip, type DrawingView } from '@shared/drawing/render'
 import type { PublicSession } from '@shared/types'
-import { useEffect, useLayoutEffect, useRef } from 'react'
+import { useLayoutEffect, useRef } from 'react'
 
 import { perfMonitor } from '../lib/perf/perfMonitor'
 import './LiveDrawing.css'
@@ -68,14 +68,21 @@ export function LiveDrawing({ drawing, className }: { drawing: PublicSession['dr
     if (current.frameId === null) current.frameId = requestAnimationFrame(() => paintFrame(current))
   }, [drawing])
 
-  useEffect(
-    () => () => {
+  // Écran quitté : canvas remis à 0 × 0, leur mémoire (environ 5,5 Mo) est rendue tout de suite. Le peintre est
+  // oublié avec eux : remonté (mode strict), le dessin est repeint en entier.
+  useLayoutEffect(() => {
+    const canvases = [canvasRef.current, penRef.current].filter((canvas) => canvas !== null)
+    return () => {
       const frameId = painter.current?.frameId
       if (frameId !== null && frameId !== undefined) cancelAnimationFrame(frameId)
+      painter.current = null
+      for (const canvas of canvases) {
+        canvas.width = 0
+        canvas.height = 0
+      }
       perfMonitor.noteDrawing(null)
-    },
-    [],
-  )
+    }
+  }, [])
 
   const classes = className ? `live-drawing ${className}` : 'live-drawing'
   return (
