@@ -21,6 +21,8 @@
 }
 
 :root {
+  /* Compteur ?debug=1 : ligne d'un blocage. */
+  --debug-alert: #d4001a;
   /* Palette */
   --ink: #1b0a45;
   --white: #ffffff;

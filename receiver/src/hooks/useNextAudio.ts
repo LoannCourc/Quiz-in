@@ -1,9 +1,10 @@
 import { TV_SESSION_FIELDS } from '@shared/publicFields'
 import type { PublicAudio } from '@shared/types'
-import { onValue, ref } from 'firebase/database'
+import { ref } from 'firebase/database'
 import { useEffect, useState } from 'react'
 
 import { getFirebase } from '../lib/firebase'
+import { watchValue } from '../lib/subscriptions'
 
 // Blind test : extrait de la question suivante (sessions/{code}/nextAudio), publié par l'hôte dès la
 // révélation, lisible par la TV présente seulement. Écouté une fois la présence écrite (isPresent) ; un
@@ -24,7 +25,7 @@ export function useNextAudio(roomCode: string, isPresent: boolean): PublicAudio 
   useEffect(() => {
     if (!isPresent) return
     const { db } = getFirebase()
-    return onValue(
+    return watchValue(
       ref(db, `sessions/${roomCode}/${FIELD}`),
       (snapshot) => {
         const value: unknown = snapshot.val()

@@ -3,6 +3,7 @@ import { drawHintText } from '@shared/drawGame'
 import { titleMentionsLevel } from '@shared/quizCatalog'
 import { withNbspFr } from '@shared/typography'
 import type { SoundEngineState } from './lib/sound/soundEngine'
+import { debugAlertMs, type DebugEntry } from '@shared/tvDebug'
 import type { EmojiSupport } from './lib/emojiSupport'
 import type { AnswerVerdict, AudioSourceId, BlindTestAsk, Difficulty, DifficultyLevel, GameStatus, TeamId } from '@shared/types'
 
@@ -284,6 +285,38 @@ export const strings = withNbspFr({
   streakExtra: {
     label: 'Aussi en série :',
     more: (count: number) => `+${count}`,
+  },
+  // Compteur de ressources (?debug=1) : une ligne par étape, à l'écran et dans la console.
+  debug: {
+    title:
+      'Compteur [debug] · réseau = de l’action de l’hôte au 1er champ reçu · champs = du 1er au dernier · affichage = du dernier à l’image · bloqué = fil principal arrêté (avant / après le 1er champ) · CPU = boucle fixe, du plus court au plus long de 3 passages · écouteurs et minuteurs comptés depuis l’allumage',
+    alerts: (entries: readonly { id: number; ms: number }[]) =>
+      `BLOCAGES > 1 s · ${entries.map(({ id, ms }) => `#${id} ${(ms / 1000).toFixed(1)} s`).join(' · ')}`,
+    line: (entry: DebugEntry) => {
+      const { id, from, to, change, networkMs, fieldsMs, displayMs, renders, isSkipped, counts } = entry
+      const { blockedBetween, blockedBefore, blockedAfter, longTasks, workerLate, cpu, workerCpu, decoding, musicLoads, downloads } = entry
+      const alertMs = debugAlertMs(entry)
+      const cpuText = (value: DebugEntry['cpu']) => (value === null ? '–' : `${value.minMs} à ${value.maxMs}`)
+      return [
+        `[debug] ${alertMs === null ? '' : `BLOCAGE ${(alertMs / 1000).toFixed(1)} s · `}#${id}${change === null ? '' : ` JEU ${change}`} ${from} > ${to}${isSkipped ? ' (jamais affichée)' : ''}`,
+        `CPU ${cpuText(cpu)} ms, Worker ${cpuText(workerCpu)} ms, retards Worker ${workerLate === null ? '–' : `${workerLate.totalMs} (max ${workerLate.maxMs})`} ms`,
+        `réseau ${networkMs ?? '–'} champs ${fieldsMs} affichage ${displayMs ?? '–'} ms (${renders} rendus)`,
+        `bloqué ${blockedBetween.totalMs > 0 ? `hors étape ${blockedBetween.totalMs} (max ${blockedBetween.maxMs}) ` : ''}avant ${blockedBefore.totalMs} (max ${blockedBefore.maxMs}) après ${blockedAfter.totalMs} (max ${blockedAfter.maxMs}), tâches ${longTasks === null ? '–' : `${longTasks.totalMs} (max ${longTasks.maxMs})`} ms`,
+        ...musicLoads.map(
+          ({ track, fileKb, decodedMb, fetchMs, decodeMs, seamMs }) =>
+            `musique ${track} ${fileKb ?? '–'} Ko > ${decodedMb?.toFixed(1) ?? '–'} Mo : fichier ${fetchMs ?? '–'} décodage ${decodeMs ?? 'en cours'} raccord ${seamMs ?? '–'} ms`,
+        ),
+        ...downloads.map(({ name, ms }) => `téléch. ${name} ${ms} ms`),
+        `abos ${counts.subscriptions}${counts.duplicates > 0 ? ` DOUBLONS ${counts.duplicates}` : ''}`,
+        `écouteurs ${counts.listeners}`,
+        `minuteurs ${counts.timeouts}+${counts.intervals}, images ${counts.frames}, anim. ${counts.animations}`,
+        `DOM ${counts.domNodes}`,
+        `canvas ${counts.canvases} (${counts.canvasMb.toFixed(1)} Mo, tenus ${counts.heldCanvases})`,
+        `mémoire ${counts.memoryMb === null ? '–' : counts.memoryMb.toFixed(1)} Mo`,
+        `pistes ${counts.tracks} (${counts.tracksMb.toFixed(1)} Mo), libérées pas récupérées ${counts.released === null ? '–' : `${counts.released.count} (${counts.released.mb.toFixed(1)} Mo)`}`,
+        `décodages ${decoding.now} (max ${decoding.max})`,
+      ].join(' · ')
+    },
   },
   // Panneau de mesures (?perf=1, plan de fiabilité) : outil de diagnostic, affiché par-dessus la partie.
   perf: {

@@ -1,8 +1,9 @@
 import { BLIND_TEST_ENABLED_PATH } from '@shared/constants'
-import { onValue, ref, type Unsubscribe } from 'firebase/database'
+import { ref, type Unsubscribe } from 'firebase/database'
 import { useEffect, useState } from 'react'
 
 import { ensureSignedIn, getFirebase } from '../lib/firebase'
+import { watchValue } from '../lib/subscriptions'
 
 export interface BlindTestInfo {
   // Interrupteur à distance (BLIND_TEST_ENABLED_PATH) : absent ou false = aucun son joué.
@@ -24,9 +25,9 @@ export function useBlindTestInfo(quizId: string | undefined): BlindTestInfo {
         if (!isActive) return
         const { db } = getFirebase()
         unsubscribers = [
-          onValue(ref(db, BLIND_TEST_ENABLED_PATH), (snapshot) => setIsEnabled(snapshot.val() === true)),
+          watchValue(ref(db, BLIND_TEST_ENABLED_PATH), (snapshot) => setIsEnabled(snapshot.val() === true)),
           ...(quizId
-            ? [onValue(ref(db, `quizzes/${quizId}/gameType`), (snapshot) => setIsBlindTest(snapshot.val() === 'blindTest'))]
+            ? [watchValue(ref(db, `quizzes/${quizId}/gameType`), (snapshot) => setIsBlindTest(snapshot.val() === 'blindTest'))]
             : []),
         ]
       })

@@ -1,8 +1,9 @@
-import { CAST_NAMESPACE, readCastAudioTest, readCastDrawBench, readCastPerf, readCastPerfMusic, readCastRoomCode, readCastSoundTest } from '@shared/cast'
+import { CAST_NAMESPACE, readCastAudioTest, readCastDebug, readCastDrawBench, readCastPerf, readCastPerfMusic, readCastRoomCode, readCastSoundTest } from '@shared/cast'
 
 import { readCastLight } from '@shared/displayMode'
 
 import { applyCastLight } from './displayMode'
+import { setDebugEnabled } from './debug/debugFlag'
 import { setPerfEnabled, setPerfMusicForcedOff } from './perf/perfFlag'
 
 // SDK Web Receiver de Google : toujours chargé depuis gstatic (Google interdit de l'héberger
@@ -68,6 +69,12 @@ function receiveMessage(event: CustomMessageEvent): void {
   const perf = readCastPerf(event.data)
   if (perf !== null) {
     setPerfEnabled(perf)
+    return
+  }
+  // Compteur de ressources (cast-sender.html), même en pleine partie.
+  const debug = readCastDebug(event.data)
+  if (debug !== null) {
+    setDebugEnabled(debug)
     return
   }
   // Mode allégé (cast-sender.html), même en pleine partie.

@@ -2,6 +2,7 @@ import {
   CAST_NAMESPACE,
   CAST_RECEIVER_APP_ID,
   type CastAudioTestMessage,
+  type CastDebugMessage,
   type CastDrawBenchMessage,
   type CastPerfMessage,
   type CastPerfMusicMessage,
@@ -64,7 +65,7 @@ globals.__onGCastApiAvailable = (isAvailable) => {
 }
 
 function send(
-  message: CastShowGameMessage | CastAudioTestMessage | CastSoundTestMessage | CastPerfMessage | CastPerfMusicMessage | CastDrawBenchMessage | CastLightMessage,
+  message: CastShowGameMessage | CastAudioTestMessage | CastSoundTestMessage | CastPerfMessage | CastDebugMessage | CastPerfMusicMessage | CastDrawBenchMessage | CastLightMessage,
 ): void {
   const session = context()?.getCurrentSession()
   if (!session) {
@@ -83,6 +84,8 @@ document.getElementById('sound-effects')!.addEventListener('click', () => send({
 document.getElementById('sound-music')!.addEventListener('click', () => send({ soundTest: musicFileInput.value.trim() }))
 document.getElementById('perf-on')!.addEventListener('click', () => send({ perf: true }))
 document.getElementById('perf-off')!.addEventListener('click', () => send({ perf: false }))
+document.getElementById('debug-on')!.addEventListener('click', () => send({ debug: true }))
+document.getElementById('debug-off')!.addEventListener('click', () => send({ debug: false }))
 document.getElementById('perf-music-off')!.addEventListener('click', () => send({ perfMusic: false }))
 document.getElementById('perf-music-on')!.addEventListener('click', () => send({ perfMusic: true }))
 for (const setting of ['on', 'auto', 'off'] as const) {

@@ -4,11 +4,13 @@ import { useLayoutEffect, type ReactNode } from 'react'
 
 import { AudioUnlockBanner } from './components/AudioUnlockBanner'
 import { ConnectionLostBanner } from './components/ConnectionLostBanner'
+import { DebugPanel } from './components/DebugPanel'
 import { PerfPanel } from './components/PerfPanel'
 import { HostAwayStatus } from './components/HostAwayStatus'
 import { useAbandonedGameCleanup } from './hooks/useAbandonedGameCleanup'
 import { useBlindTestInfo } from './hooks/useBlindTestInfo'
 import { GameAudioStateContext, useGameAudio } from './hooks/useGameAudio'
+import { useDebugDisplayed, useDebugEnabled } from './hooks/useDebug'
 import { useKeepAwake } from './hooks/useKeepAwake'
 import { useLiveSession } from './hooks/useLiveSession'
 import { useNextAudio } from './hooks/useNextAudio'
@@ -35,6 +37,7 @@ export function LiveReceiver({ roomCode, isCastMode = false }: LiveReceiverProps
   const { state, hasConnectedOnce, isConnected, serverTimeOffsetMs } = useLiveSession(roomCode)
   const isConnectionLost = hasConnectedOnce && !isConnected
   const isPerfEnabled = usePerfEnabled()
+  const isDebugEnabled = useDebugEnabled()
   useAbandonedGameCleanup(roomCode, state.kind === 'ready' ? state.session : null, serverTimeOffsetMs)
   const isTvPresent = useTvPresence(roomCode, state.kind === 'ready' && isConnected)
   // Pas de veille de la box du salon à la fin de partie, ni pendant 15 min sur l'écran de fin (podium,
@@ -66,6 +69,7 @@ export function LiveReceiver({ roomCode, isCastMode = false }: LiveReceiverProps
           </GameAudio>
           {isConnectionLost && <ConnectionLostBanner />}
           {isPerfEnabled && <PerfPanel serverOffsetMs={serverTimeOffsetMs} />}
+          {isDebugEnabled && <DebugPanel serverOffsetMs={serverTimeOffsetMs} />}
         </ServerTimeOffsetContext>
       )
   }
@@ -107,6 +111,7 @@ function LiveSessionScreen({ session, roomCode }: { session: PublicSession; room
   const isStale = usePhaseStale(session)
   const quizName = usePlayedQuizName(session)
   usePerfDisplayed(session.phaseStartedAt)
+  useDebugDisplayed()
   perfMonitor.noteRender()
   if (isHostAway(session)) return <HostAwayStatus session={session} />
   if (isStale) return <StatusScreen title={strings.waitingHost.title} hint={strings.waitingHost.message} />

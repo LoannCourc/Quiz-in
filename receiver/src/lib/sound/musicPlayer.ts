@@ -56,7 +56,24 @@ export interface MusicStats {
   decodingCount: number
   lastDecode: { track: MusicTrackId; ms: number; at: number } | null
   decodeCount: number
+  // Derniers chargements, pour le compteur ?debug=1.
+  loads: readonly MusicLoad[]
 }
+
+// Étapes d'un chargement (horloge de la page, ms) ; null : pas encore atteinte.
+export interface MusicLoad {
+  track: MusicTrackId
+  startedAt: number
+  // Fichier en mémoire, décodage lancé.
+  decodeStartedAt: number | null
+  decodedAt: number | null
+  // Raccord de boucle fini : prête à jouer (ou échec).
+  endedAt: number | null
+  fileBytes: number | null
+  decodedBytes: number | null
+}
+
+const MAX_LOGGED_LOADS = 20
 
 interface Playing {
   key: string
@@ -90,6 +107,9 @@ class MusicPlayer {
   private readonly loopRegions = new Map<MusicTrackId, LoopRegion>()
   private lastDecode: MusicStats['lastDecode'] = null
   private decodeCount = 0
+  private loads: MusicLoad[] = []
+  // Toutes les pistes décodées, sans les retenir (compteur ?debug=1).
+  private decodedRefs: { ref: WeakRef<AudioBuffer>; bytes: number }[] = []
   private current: Playing | null = null
   // Pause : musique de la phase retenue et sa position, reprise au même endroit.
   private held: { track: MusicTrackId; offsetS: number } | null = null
@@ -281,6 +301,8 @@ class MusicPlayer {
   }
 
   private async load(track: MusicTrackId): Promise<AudioBuffer | null> {
+    const log: MusicLoad = { track, startedAt: performance.now(), decodeStartedAt: null, decodedAt: null, endedAt: null, fileBytes: null, decodedBytes: null }
+    this.loads = [...this.loads, log].slice(-MAX_LOGGED_LOADS)
     try {
       let file = this.files.get(track)
       if (!file) {
@@ -291,7 +313,12 @@ class MusicPlayer {
       }
       // decodeAudioData consomme le tampon : on décode une copie, le fichier reste disponible.
       const decodeStartedAt = performance.now()
+      log.fileBytes = file.byteLength
+      log.decodeStartedAt = decodeStartedAt
       const buffer = await decodeMusic(file.slice(0))
+      log.decodedAt = performance.now()
+      log.decodedBytes = decodedBytes(buffer)
+      if (typeof WeakRef !== 'undefined') this.decodedRefs.push({ ref: new WeakRef(buffer), bytes: log.decodedBytes })
       const { loopEndS } = MUSIC_TRACKS[track]
       if (loopEndS !== undefined) this.loopRegions.set(track, bakeLoopSeam(buffer.getChannelData(0), buffer.sampleRate, loopEndS, LOOP_SEAM_FADE_S))
       this.lastDecode = { track, ms: Math.round(performance.now() - decodeStartedAt), at: Date.now() }
@@ -302,6 +329,8 @@ class MusicPlayer {
       warnInDev(`${MUSIC_TRACKS[track].file} indisponible`, error)
       this.missing.add(track)
       return this.placeholder()
+    } finally {
+      log.endedAt = performance.now()
     }
   }
 
@@ -335,6 +364,19 @@ class MusicPlayer {
     return [...this.decoded.values()].reduce((sum, entry) => sum + decodedBytes(entry.buffer), 0)
   }
 
+  // Pistes décodées qui ne sont plus retenues ici, mais que le navigateur n'a pas encore récupérées ; null : pas
+  // mesurable. Compteur ?debug=1 seulement, une fois par relevé.
+  get uncollected(): { count: number; bytes: number } | null {
+    if (typeof WeakRef === 'undefined') return null
+    const held = new Set([...this.decoded.values()].map((entry) => entry.buffer))
+    this.decodedRefs = this.decodedRefs.filter(({ ref }) => ref.deref() !== undefined)
+    const released = this.decodedRefs.filter(({ ref }) => {
+      const buffer = ref.deref()
+      return buffer !== undefined && !held.has(buffer)
+    })
+    return { count: released.length, bytes: released.reduce((sum, { bytes }) => sum + bytes, 0) }
+  }
+
   get stats(): MusicStats {
     return {
       isEnabled: this.isEnabled,
@@ -344,6 +386,7 @@ class MusicPlayer {
       decodingCount: this.loading.size,
       lastDecode: this.lastDecode,
       decodeCount: this.decodeCount,
+      loads: this.loads,
     }
   }
 }

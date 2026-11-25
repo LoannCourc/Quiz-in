@@ -1,0 +1,33 @@
+/* Compteur de ressources (?debug=1) : outil de diagnostic en bas de l'écran, par-dessus la partie. */
+.debug-panel {
+  position: fixed;
+  left: 0.4rem;
+  right: 0.4rem;
+  bottom: 0.4rem;
+  z-index: 101;
+  padding: 0.35rem 0.5rem;
+  border-radius: 0.3rem;
+  background: var(--color-background);
+  opacity: 0.92;
+  color: var(--color-text);
+  font: 700 0.6rem/1.35 var(--font-text);
+  pointer-events: none;
+}
+
+.debug-title {
+  color: var(--color-accent);
+  font-weight: 900;
+}
+
+.debug-line.is-pinned {
+  color: var(--color-correct);
+}
+
+/* Blocage de plus d'une seconde. */
+.debug-line.is-alert {
+  margin: 0.1rem 0;
+  padding: 0.1rem 0.3rem;
+  background: var(--debug-alert);
+  color: var(--color-text);
+  font-weight: 900;
+}

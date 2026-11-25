@@ -1,3 +1,5 @@
+// En premier : le compteur ?debug=1 voit tout ce qui suit.
+import './lib/debug/debugFlag'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'

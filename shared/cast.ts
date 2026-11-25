@@ -65,6 +65,17 @@ export function readCastPerf(data: unknown): boolean | null {
   return typeof perf === 'boolean' ? perf : null
 }
 
+// Compteur de ressources de la TV (?debug=1, outil cast-sender.html) : allumé ou éteint.
+export interface CastDebugMessage {
+  debug: boolean
+}
+
+export function readCastDebug(data: unknown): boolean | null {
+  if (typeof data !== 'object' || data === null || !('debug' in data)) return null
+  const { debug } = data
+  return typeof debug === 'boolean' ? debug : null
+}
+
 // Panneau de mesures : musique coupée sur la TV (false) ou rendue au réglage de l'hôte (true).
 export interface CastPerfMusicMessage {
   perfMusic: boolean

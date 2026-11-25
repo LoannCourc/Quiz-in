@@ -1,10 +1,12 @@
 import { PUBLIC_SESSION_FIELDS, toPublicSession, type PublicField } from '@shared/publicFields'
 import type { PublicSession } from '@shared/types'
-import { onValue, ref, type Database, type Unsubscribe } from 'firebase/database'
+import { ref, type Database, type Unsubscribe } from 'firebase/database'
 import { useEffect, useState } from 'react'
 
 import { ensureSignedIn, getFirebase, MissingConfigError } from '../lib/firebase'
+import { debugMonitor } from '../lib/debug/debugMonitor'
 import { perfMonitor } from '../lib/perf/perfMonitor'
+import { watchValue } from '../lib/subscriptions'
 
 export type LoadErrorKind = 'missingConfig' | 'permissionDenied' | 'other'
 
@@ -52,7 +54,7 @@ function subscribeToFields(
   let hasSeenGame = false
 
   return PUBLIC_FIELDS.map((field) =>
-    onValue(
+    watchValue(
       ref(db, `sessions/${roomCode}/${field}`),
       (snapshot) => {
         values[field] = snapshot.val() ?? undefined
@@ -64,6 +66,7 @@ function subscribeToFields(
           hasSeenGame = true
           // Heure de réception d'une nouvelle phase (panneau ?perf=1 ; sans effet s'il est éteint).
           perfMonitor.noteSession(state.session)
+          debugMonitor.noteSession(state.session)
         }
         onChange(state.kind === 'notFound' ? { ...state, wasRemoved: hasSeenGame } : state)
       },
@@ -89,12 +92,12 @@ export function useLiveSession(roomCode: string): LiveSession {
         const { db } = getFirebase()
         unsubscribers = [
           ...subscribeToFields(db, roomCode, setState),
-          onValue(ref(db, '.info/connected'), (snapshot) => {
+          watchValue(ref(db, '.info/connected'), (snapshot) => {
             const connected = snapshot.val() === true
             setIsConnected(connected)
             if (connected) setHasConnectedOnce(true)
           }),
-          onValue(ref(db, '.info/serverTimeOffset'), (snapshot) => setServerTimeOffsetMs(snapshot.val() ?? 0)),
+          watchValue(ref(db, '.info/serverTimeOffset'), (snapshot) => setServerTimeOffsetMs(snapshot.val() ?? 0)),
         ]
       })
       .catch((error: unknown) => {

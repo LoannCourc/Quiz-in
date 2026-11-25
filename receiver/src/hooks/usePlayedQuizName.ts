@@ -1,10 +1,11 @@
 import { playedQuizName } from '@shared/quizCatalog'
 import { parseQuizSummary } from '@shared/quizValidation'
 import type { PublicSession, QuizSummary } from '@shared/types'
-import { onValue, ref, type Unsubscribe } from 'firebase/database'
+import { ref, type Unsubscribe } from 'firebase/database'
 import { useEffect, useState } from 'react'
 
 import { ensureSignedIn, getFirebase } from '../lib/firebase'
+import { watchValue } from '../lib/subscriptions'
 import { strings } from '../strings'
 
 // Fiche du quiz joué (quizzes/{quizId}, lisible par la TV connectée), puis son nom : quiz fixe ou blind test
@@ -20,7 +21,7 @@ export function usePlayedQuizName(session: PublicSession): string | null {
       .then(() => {
         if (!isActive) return
         const { db } = getFirebase()
-        unsubscribe = onValue(ref(db, `quizzes/${quizId}`), (snapshot) => setSummary({ quizId, value: parseQuizSummary(snapshot.val()) }))
+        unsubscribe = watchValue(ref(db, `quizzes/${quizId}`), (snapshot) => setSummary({ quizId, value: parseQuizSummary(snapshot.val()) }))
       })
       .catch((error: unknown) => console.warn('[quiz] Fiche du quiz joué illisible', error))
     return () => {

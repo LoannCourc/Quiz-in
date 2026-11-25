@@ -5,6 +5,7 @@ import { DrawingRenderer, paintPenTip, type DrawingView } from '@shared/drawing/
 import type { PublicSession } from '@shared/types'
 import { useLayoutEffect, useRef } from 'react'
 
+import { noteHeldCanvases } from '../lib/debug/debugMonitor'
 import { perfMonitor } from '../lib/perf/perfMonitor'
 import './LiveDrawing.css'
 
@@ -72,6 +73,7 @@ export function LiveDrawing({ drawing, className }: { drawing: PublicSession['dr
   // oublié avec eux : remonté (mode strict), le dessin est repeint en entier.
   useLayoutEffect(() => {
     const canvases = [canvasRef.current, penRef.current].filter((canvas) => canvas !== null)
+    noteHeldCanvases(canvases.length)
     return () => {
       const frameId = painter.current?.frameId
       if (frameId !== null && frameId !== undefined) cancelAnimationFrame(frameId)
@@ -80,6 +82,7 @@ export function LiveDrawing({ drawing, className }: { drawing: PublicSession['dr
         canvas.width = 0
         canvas.height = 0
       }
+      noteHeldCanvases(-canvases.length)
       perfMonitor.noteDrawing(null)
     }
   }, [])
