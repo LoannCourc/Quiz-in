@@ -1,4 +1,4 @@
-import { musicPlan, musicTracksToPrepare } from '@shared/music'
+import { musicPlan, musicTracksToPrefetch, musicTracksToPrepare } from '@shared/music'
 import type { MusicTrackId } from '@shared/musicTracks'
 import { soundSettingsOf } from '@shared/sound'
 import type { PublicSession } from '@shared/types'
@@ -32,6 +32,12 @@ export function useTvMusic(session: PublicSession, isBlindTestGame: boolean, ser
   useEffect(() => {
     if (isMusicOn) musicPlayer.prepare(tracksKey.split(',') as MusicTrackId[])
   }, [tracksKey, isMusicOn])
+
+  // Salon : fichiers du jeu téléchargés d'avance, après la musique du salon ; décodés au lancement.
+  const prefetchKey = musicTracksToPrefetch(session, answerMode, isBlindTestGame).join(',')
+  useEffect(() => {
+    if (isMusicOn) musicPlayer.prefetch(prefetchKey === '' ? [] : (prefetchKey.split(',') as MusicTrackId[]))
+  }, [prefetchKey, isMusicOn])
 
   useEffect(() => {
     musicPlayer.apply({ track, startAt, stopBy, fastStop, isPaused, heldTrack, fadeInMs }, estimateServerNow(serverOffsetMs))

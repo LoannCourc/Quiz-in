@@ -1,6 +1,6 @@
-import type { DebugDownload, DebugMusicLoad, DebugSpan } from '@shared/tvDebug'
+import type { DebugDownload, DebugMusicLoad, DebugPrefetch, DebugSpan } from '@shared/tvDebug'
 
-import type { MusicLoad } from '../sound/musicPlayer'
+import type { MusicLoad, MusicPrefetch } from '../sound/musicPlayer'
 
 const MEGABYTE = 1024 * 1024
 const KILOBYTE = 1024
@@ -30,6 +30,17 @@ export function decodeSpans(loads: readonly MusicLoad[]): DebugSpan[] {
   return loads.flatMap(({ decodeStartedAt, decodedAt, endedAt }) =>
     decodeStartedAt === null ? [] : [{ from: decodeStartedAt, to: decodedAt ?? endedAt ?? Infinity }],
   )
+}
+
+// Durée donnée par le navigateur si connue (hors du fil principal), sinon vue du fil principal.
+export function debugPrefetch({ track, url, ms, fileBytes }: MusicPrefetch): DebugPrefetch {
+  const entry = performance.getEntriesByName(new URL(url, location.href).href, 'resource').pop() as PerformanceResourceTiming | undefined
+  return {
+    track,
+    fileKb: fileBytes === null ? null : Math.round(fileBytes / KILOBYTE),
+    ms: entry ? Math.round(entry.duration) : ms,
+    isCached: entry ? entry.transferSize === 0 : null,
+  }
 }
 
 // Téléchargements finis (polices, images, musiques…) entre from et to, mesurés par le navigateur hors du

@@ -3,7 +3,7 @@ import { drawHintText } from '@shared/drawGame'
 import { titleMentionsLevel } from '@shared/quizCatalog'
 import { withNbspFr } from '@shared/typography'
 import type { SoundEngineState } from './lib/sound/soundEngine'
-import { debugAlertMs, type DebugEntry } from '@shared/tvDebug'
+import { debugAlertMs, type DebugEntry, type DebugPrefetch } from '@shared/tvDebug'
 import type { EmojiSupport } from './lib/emojiSupport'
 import type { AnswerVerdict, AudioSourceId, BlindTestAsk, Difficulty, DifficultyLevel, GameStatus, TeamId } from '@shared/types'
 
@@ -290,6 +290,13 @@ export const strings = withNbspFr({
   debug: {
     title:
       'Compteur [debug] · réseau = de l’action de l’hôte au 1er champ reçu · champs = du 1er au dernier · affichage = du dernier à l’image · bloqué = fil principal arrêté (avant / après le 1er champ) · CPU = boucle fixe, du plus court au plus long de 3 passages · écouteurs et minuteurs comptés depuis l’allumage',
+    prefetch: (files: readonly DebugPrefetch[]) =>
+      [
+        '[debug] salon · musiques téléchargées d’avance',
+        ...files.map(({ track, fileKb, ms, isCached }) =>
+          fileKb === null ? `${track} échec (${ms} ms)` : `${track} ${fileKb} Ko en ${ms} ms${isCached === null ? '' : isCached ? ' (cache)' : ' (réseau)'}`,
+        ),
+      ].join(' · '),
     alerts: (entries: readonly { id: number; ms: number }[]) =>
       `BLOCAGES > 1 s · ${entries.map(({ id, ms }) => `#${id} ${(ms / 1000).toFixed(1)} s`).join(' · ')}`,
     line: (entry: DebugEntry) => {

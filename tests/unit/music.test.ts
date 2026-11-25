@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest'
 
 import { AUDIO_TAIL_MUSIC_FADE_IN_MS } from '../../shared/constants'
-import { musicPlan, musicTracksFor, musicTracksToPrepare } from '../../shared/music'
+import { musicPlan, musicTracksFor, musicTracksToPrefetch, musicTracksToPrepare } from '../../shared/music'
 import { MUSIC_TRACK_IDS, MUSIC_TRACKS } from '../../shared/musicTracks'
 import { SUSPENSE_DRUMROLL_MS } from '../../shared/sound'
 import type { AnswerMode, Session } from '../../shared/types'
@@ -124,6 +124,14 @@ describe('Musique de la TV selon la phase (spec 17)', () => {
     expect(musicTracksToPrepare(inPhase('starting'), 'choice', false)).toEqual(['waiting', 'game', 'final'])
     expect(musicTracksToPrepare(inPhase('question'), 'bluff', false)).toEqual(['waiting', 'writing', 'vote', 'final'])
     expect(musicTracksToPrepare(inPhase('ended'), 'free', true)).toEqual(['waiting', 'game', 'final'])
+  })
+
+  test('téléchargées d’avance au salon seulement, sans la musique du salon', () => {
+    expect(musicTracksToPrefetch(inPhase('lobby'), 'choice', false)).toEqual(['game', 'final'])
+    expect(musicTracksToPrefetch(inPhase('lobby'), 'free', true)).toEqual(['game', 'final'])
+    expect(musicTracksToPrefetch(inPhase('lobby'), 'bluff', false)).toEqual(['writing', 'vote', 'final'])
+    expect(musicTracksToPrefetch(inPhase('starting'), 'choice', false)).toEqual([])
+    expect(musicTracksToPrefetch(inPhase('question'), 'choice', false)).toEqual([])
   })
 
   test('pistes à préparer selon le mode, dans l’ordre d’utilisation', () => {

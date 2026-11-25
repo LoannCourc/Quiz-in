@@ -116,3 +116,8 @@ export function musicTracksToPrepare(
   const isWelcoming = session.status === 'lobby' || (session.status === 'ended' && session.nextGameAt != null)
   return isWelcoming ? ['waiting'] : musicTracksFor(mode, isBlindTestGame)
 }
+
+// Salon : fichiers du jeu à télécharger d'avance, sans les décoder (le décodage reste au lancement).
+export function musicTracksToPrefetch(session: Pick<PublicSession, 'status'>, mode: AnswerMode, isBlindTestGame: boolean): MusicTrackId[] {
+  return session.status === 'lobby' ? musicTracksFor(mode, isBlindTestGame).filter((track) => track !== 'waiting') : []
+}

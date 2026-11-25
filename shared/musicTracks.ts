@@ -1,6 +1,8 @@
 // Musiques de la TV (spec 17) : manifeste des fichiers fournis par le développeur, déposés dans
 // receiver/public/music/ (jamais versionnés : dépôt public, licences de tiers). Sans import : lu aussi
 // par vite.config.ts (avertissements du build).
+// Fichiers gardés un an par les TV, sans revalidation (firebase.json) : jamais remplacer un fichier sous le
+// même nom. Nouveau contenu = nouveau nom (_v3), mis à jour ici.
 
 export type MusicTrackId = 'waiting' | 'game' | 'writing' | 'vote' | 'final'
 

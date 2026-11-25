@@ -137,6 +137,14 @@ export interface DebugMusicLoad {
   seamMs: number | null
 }
 
+// Fichier de musique téléchargé d'avance au salon ; isCached : lu dans le cache du navigateur (null : inconnu).
+export interface DebugPrefetch {
+  track: string
+  fileKb: number | null
+  ms: number
+  isCached: boolean | null
+}
+
 export interface DebugDownload {
   name: string
   ms: number

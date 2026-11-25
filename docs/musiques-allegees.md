@@ -43,7 +43,7 @@ Gains attendus :
 
 Code à changer le jour où on applique (petit, à faire avec les fichiers) :
 - `MUSIC_SAMPLE_RATE` passe de 32 000 à 24 000. Sans cela, un fichier à 24 kHz serait remonté à 32 kHz et le gain de mémoire gardée serait perdu ; le gain sur le pic et le mixage mono resterait.
-- Nouveaux noms de fichiers (par exemple `Salon_music_v2.ogg`) dans `shared/musicTracks.ts` : le cache de `/music/**` dure un jour, un nouveau nom évite d'attendre.
+- Nouveaux noms de fichiers (par exemple `Salon_music_v2.ogg`) dans `shared/musicTracks.ts` : les TV gardent `/music/**` un an sans revalider (`immutable`). Ne jamais remplacer un fichier sous le même nom : nouveau contenu = nouveau nom (`_v3`) et mise à jour de `shared/musicTracks.ts`.
 
 Les boucles raccourcies sont **facultatives**. Il faut couper à la fin d'une phrase musicale pour que le retour au début ne s'entende pas. C'est un travail d'oreille : à ne garder que si la boucle est parfaite.
 

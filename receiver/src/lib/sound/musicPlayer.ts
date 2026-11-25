@@ -75,6 +75,14 @@ export interface MusicLoad {
 
 const MAX_LOGGED_LOADS = 20
 
+// Téléchargement d'avance d'un fichier (salon), pour le compteur ?debug=1. fileBytes null : échec.
+export interface MusicPrefetch {
+  track: MusicTrackId
+  url: string
+  ms: number
+  fileBytes: number | null
+}
+
 interface Playing {
   key: string
   track: MusicTrackId
@@ -110,6 +118,12 @@ class MusicPlayer {
   private loads: MusicLoad[] = []
   // Toutes les pistes décodées, sans les retenir (compteur ?debug=1).
   private decodedRefs: { ref: WeakRef<AudioBuffer>; bytes: number }[] = []
+  // Téléchargements en cours : le préchargement et le décodage ne demandent jamais deux fois le même fichier.
+  private readonly fetching = new Map<MusicTrackId, Promise<ArrayBuffer>>()
+  private prefetchLog: readonly MusicPrefetch[] = []
+  private readonly prefetchListeners = new Set<() => void>()
+  // Pistes à précharger au dernier ordre : les suivantes d'un ordre dépassé ne sont plus demandées.
+  private prefetchTracks: readonly MusicTrackId[] = []
   private current: Playing | null = null
   // Pause : musique de la phase retenue et sa position, reprise au même endroit.
   private held: { track: MusicTrackId; offsetS: number } | null = null
@@ -131,6 +145,52 @@ class MusicPlayer {
     this.preparing = this.preparing.then(async () => {
       for (const track of tracks) if (this.wanted.has(track)) await this.buffer(track)
     })
+  }
+
+  // Télécharge d'avance les fichiers, un par un et sans décoder, après les pistes du moment. N'est jamais
+  // attendu par le décodage. Échec : rien n'est retenu, le lancement réessaiera.
+  prefetch(tracks: readonly MusicTrackId[]): void {
+    this.prefetchTracks = tracks
+    void this.preparing.then(async () => {
+      for (const track of tracks) {
+        if (this.prefetchTracks !== tracks || !this.isEnabled) return
+        if (this.files.has(track) || this.missing.has(track)) continue
+        const startedAt = performance.now()
+        const file = await this.file(track).catch(() => null)
+        const log: MusicPrefetch = { track, url: musicUrl(track), ms: Math.round(performance.now() - startedAt), fileBytes: file?.byteLength ?? null }
+        this.prefetchLog = [...this.prefetchLog, log].slice(-MAX_LOGGED_LOADS)
+        this.prefetchListeners.forEach((listener) => listener())
+      }
+    })
+  }
+
+  // Lus par le compteur (tableau remplacé à chaque ajout).
+  get prefetches(): readonly MusicPrefetch[] {
+    return this.prefetchLog
+  }
+
+  onPrefetch(listener: () => void): () => void {
+    this.prefetchListeners.add(listener)
+    return () => this.prefetchListeners.delete(listener)
+  }
+
+  // Fichier compressé, gardé en mémoire ; téléchargé une seule fois.
+  private file(track: MusicTrackId): Promise<ArrayBuffer> {
+    const ready = this.files.get(track)
+    if (ready) return Promise.resolve(ready)
+    const pending = this.fetching.get(track)
+    if (pending) return pending
+    const fetching = this.download(track).finally(() => this.fetching.delete(track))
+    this.fetching.set(track, fetching)
+    return fetching
+  }
+
+  private async download(track: MusicTrackId): Promise<ArrayBuffer> {
+    const response = await fetch(musicUrl(track))
+    if (!response.ok) throw new Error(`HTTP ${response.status}`)
+    const file = await response.arrayBuffer()
+    this.files.set(track, file)
+    return file
   }
 
   private releaseUnwanted(): void {
@@ -304,13 +364,7 @@ class MusicPlayer {
     const log: MusicLoad = { track, startedAt: performance.now(), decodeStartedAt: null, decodedAt: null, endedAt: null, fileBytes: null, decodedBytes: null }
     this.loads = [...this.loads, log].slice(-MAX_LOGGED_LOADS)
     try {
-      let file = this.files.get(track)
-      if (!file) {
-        const response = await fetch(musicUrl(track))
-        if (!response.ok) throw new Error(`HTTP ${response.status}`)
-        file = await response.arrayBuffer()
-        this.files.set(track, file)
-      }
+      const file = await this.file(track)
       // decodeAudioData consomme le tampon : on décode une copie, le fichier reste disponible.
       const decodeStartedAt = performance.now()
       log.fileBytes = file.byteLength

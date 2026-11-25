@@ -14,12 +14,6 @@
       "public": "receiver/dist",
       "predeploy": ["npm --prefix receiver run build"],
       "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
-      "rewrites": [
-        {
-          "source": "**",
-          "destination": "/index.html"
-        }
-      ],
       "headers": [
         {
           "regex": "^/[^.]*$",
@@ -35,7 +29,7 @@
         },
         {
           "source": "/music/**",
-          "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }]
+          "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
         }
       ]
     },
