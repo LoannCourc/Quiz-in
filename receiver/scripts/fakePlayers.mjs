@@ -20,6 +20,10 @@ import { readFileSync } from 'node:fs'
 
 const MAX_PLAYERS = 20
 const AVATARS = ['🤖', '👾', '🦾', '🛸', '🚀', '🧠', '🎛️', '📡', '🔋', '💾', '🕹️', '🎲', '🧩', '🔧', '⚙️', '🛰️', '🔭', '💡', '🧲', '📟']
+const FIRST_NAMES = [
+  'Léa', 'Théo', 'Emma', 'Lucas', 'Chloé', 'Hugo', 'Manon', 'Louis', 'Camille', 'Nathan', 'Inès', 'Jules',
+  'Sarah', 'Maxime', 'Clara', 'Tom', 'Zoé', 'Enzo', 'Lina', 'Noah', 'Julie', 'Antoine', 'Océane', 'Paul',
+]
 const FREE_ANSWERS = ['Paris', 'Je ne sais pas', 'Victor Hugo', 'Les Beatles', 'Madonna', '1789', 'Napoléon']
 // Moment de la réponse : entre 1 s et 70 % du temps restant.
 const MIN_DELAY_MS = 1_000
@@ -67,7 +71,27 @@ setLogLevel('error')
 
 const randomInt = (max) => Math.floor(Math.random() * max)
 const pick = (list) => list[randomInt(list.length)]
-const label = (index) => `Robot ${String(index + 1).padStart(2, '0')}`
+
+function shuffle(list) {
+  const shuffled = [...list]
+  for (let index = shuffled.length - 1; index > 0; index--) {
+    const other = randomInt(index + 1)
+    ;[shuffled[index], shuffled[other]] = [shuffled[other], shuffled[index]]
+  }
+  return shuffled
+}
+
+// Prénoms au hasard, sans doublon entre eux ni avec les joueurs déjà dans la partie (casse et accents ignorés). Liste épuisée : « Léa2 »…
+function drawNames(total, takenNames) {
+  const nameKey = (name) => name.trim().normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+  const taken = new Set(takenNames.map(nameKey))
+  const names = []
+  for (let round = 1; names.length < total; round++) {
+    const candidates = shuffle(FIRST_NAMES).map((name) => (round === 1 ? name : `${name}${round}`))
+    names.push(...candidates.filter((name) => !taken.has(nameKey(name))))
+  }
+  return names.slice(0, total)
+}
 
 async function createPlayer(index) {
   const app = initializeApp(config, `fake-${index}`)
@@ -78,7 +102,7 @@ async function createPlayer(index) {
     connectDatabaseEmulator(db, '127.0.0.1', 9000)
   }
   const { user } = await signInAnonymously(auth)
-  return { index, uid: user.uid, db, name: label(index) }
+  return { index, uid: user.uid, db }
 }
 
 async function join(player, settings) {
@@ -219,6 +243,9 @@ async function main() {
     process.exit(1)
   }
   const settings = (await get(sessionRef('settings'))).val()
+  const present = Object.values((await get(sessionRef('players'))).val() ?? {})
+  const names = drawNames(count, present.map((player) => player.name ?? ''))
+  for (const player of players) player.name = names[player.index]
   const joined = await Promise.allSettled(players.map((player) => join(player, settings)))
   const refused = joined.filter((result) => result.status === 'rejected').length
   console.log(`${count - refused} faux joueurs dans le salon${refused > 0 ? ` (${refused} refusés)` : ''}. Ctrl+C pour arrêter.`)
