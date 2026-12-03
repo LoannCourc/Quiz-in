@@ -1,13 +1,17 @@
 import type { BadgeId } from '@shared/badges';
+import { INSTAGRAM_URL, TIKTOK_URL } from '@shared/constants';
 import { useState } from 'react';
 import { Modal, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { FittedLine } from '@/components/ui/FittedLine';
+import { gradientStyle } from '@/components/ui/gradient';
+import { IllustratedIcon } from '@/components/ui/IllustratedIcon';
 import { MarkIcon } from '@/components/ui/MarkIcon';
 import { AppColors, AppFonts, AppShadows, AppSizes, DISPLAY_LINE_HEIGHT, TEXT_FIT_SAFETY } from '@/constants/appTheme';
 import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
 import { rateApp, shareApp } from '@/lib/badgeActions';
+import { openFirstUrl } from '@/lib/storeLinks';
 
 import type { EmblemName } from './badgeSvgSources';
 import { BadgeEmblem } from './LazyBadges';
@@ -20,6 +24,11 @@ const TITLE_MIN_SIZE = 16;
 const CLOSE_SIZE = 32;
 const DISC_SIZE = 44;
 const ICON_SIZE = 22;
+// Bloc « Suis-nous » : pastilles de 64, logo de 40, 26 entre elles ; 14 au-dessus de « Plus tard ».
+const FOLLOW_DISC = 64;
+const FOLLOW_LOGO = 40;
+const FOLLOW_GAP = 26;
+const LATER_GAP = 14;
 
 interface SupportAppDialogProps {
   isOpen: boolean;
@@ -29,7 +38,7 @@ interface SupportAppDialogProps {
 }
 
 // Fenêtre « Quiz'in te plaît ? » de l'accueil : Partager et Noter, mêmes actions (et mêmes badges) que
-// « Mes badges ». La fenêtre se ferme une fois l'action faite : sur iOS, la feuille de partage s'ouvre par-dessus
+// « Mes badges », puis « Suis-nous » (TikTok, Instagram : liens sans badge, la fenêtre reste ouverte). La fenêtre se ferme une fois l'action faite : sur iOS, la feuille de partage s'ouvre par-dessus
 // elle et disparaîtrait avec elle. Fond, croix, « Plus tard » ou bouton retour d'Android : fermeture.
 export function SupportAppDialog({ isOpen, onClose, onUnlocked }: SupportAppDialogProps) {
   const [isBusy, setIsBusy] = useState(false);
@@ -71,6 +80,7 @@ export function SupportAppDialog({ isOpen, onClose, onUnlocked }: SupportAppDial
             filled
             onPress={() => void run(rateApp)}
           />
+          <FollowUs />
           <Text accessibilityRole="button" onPress={onClose} style={styles.later}>
             {texts.later}
           </Text>
@@ -104,6 +114,48 @@ function SupportAction({ label, color, emblem, iconColor, filled, onPress }: Sup
         <Text style={styles.actionLabel}>{label}</Text>
         <Text style={styles.actionHint}>{texts.unlocksBadge}</Text>
       </View>
+    </Pressable>
+  );
+}
+
+// « Suis-nous » : séparateur, puis les pastilles TikTok et Instagram. Simples liens (aucun badge) ; la fenêtre
+// reste ouverte. Ouverture impossible : rien ne se passe (openFirstUrl ne lève jamais d'erreur).
+function FollowUs() {
+  return (
+    <View style={styles.follow}>
+      <View style={styles.followDivider}>
+        <View style={styles.followLine} />
+        <Text style={styles.followTitle}>{texts.followUs}</Text>
+        <View style={styles.followLine} />
+      </View>
+      <View style={styles.followRow}>
+        <FollowLink id="tiktok" label={texts.tiktok} accessibilityLabel={texts.openTikTok} gradient={AppColors.supportTikTok} url={TIKTOK_URL} />
+        <FollowLink id="instagram" label={texts.instagram} accessibilityLabel={texts.openInstagram} gradient={AppColors.supportInstagram} url={INSTAGRAM_URL} />
+      </View>
+    </View>
+  );
+}
+
+interface FollowLinkProps {
+  id: 'tiktok' | 'instagram';
+  label: string;
+  accessibilityLabel: string;
+  gradient: readonly [string, string];
+  url: string;
+}
+
+// Pastille ronde en dégradé, bordure blanche, logo bleu nuit (assets/icons/reseaux), nom du réseau dessous.
+function FollowLink({ id, label, accessibilityLabel, gradient, url }: FollowLinkProps) {
+  return (
+    <Pressable accessibilityRole="link" accessibilityLabel={accessibilityLabel} onPress={() => void openFirstUrl([url])} style={styles.followLink}>
+      {({ pressed }) => (
+        <>
+          <View style={[styles.followDisc, gradientStyle(`linear-gradient(180deg, ${gradient[0]} 0%, ${gradient[1]} 100%)`), pressed && styles.actionPressed]}>
+            <IllustratedIcon set="reseaux" id={id} size={FOLLOW_LOGO} fallback={null} />
+          </View>
+          <Text style={styles.followLabel}>{label}</Text>
+        </>
+      )}
     </Pressable>
   );
 }
@@ -206,7 +258,54 @@ const styles = StyleSheet.create({
     fontSize: 13,
     ...TEXT_FIT_SAFETY,
   },
+  follow: {
+    gap: Spacing.three,
+  },
+  followDivider: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: Spacing.two,
+  },
+  followLine: {
+    flex: 1,
+    height: 1,
+    backgroundColor: AppColors.supportFollowLine,
+  },
+  followTitle: {
+    color: AppColors.supportFollowText,
+    fontFamily: AppFonts.black,
+    fontSize: 14,
+    ...TEXT_FIT_SAFETY,
+  },
+  followRow: {
+    flexDirection: 'row',
+    justifyContent: 'center',
+    gap: FOLLOW_GAP,
+  },
+  // Zone de toucher : pastille et nom (64 de large, plus de 48 de haut).
+  followLink: {
+    alignItems: 'center',
+    gap: Spacing.one + Spacing.half,
+  },
+  followDisc: {
+    width: FOLLOW_DISC,
+    height: FOLLOW_DISC,
+    borderRadius: FOLLOW_DISC / 2,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderWidth: 3,
+    borderColor: AppColors.supportBorder,
+    boxShadow: AppShadows.submit,
+  },
+  followLabel: {
+    color: AppColors.text,
+    fontFamily: AppFonts.black,
+    fontSize: 13,
+    ...TEXT_FIT_SAFETY,
+  },
   later: {
+    // 14 au-dessus de « Plus tard » (l'écart commun de la carte est de 16).
+    marginTop: LATER_GAP - Spacing.three,
     alignSelf: 'center',
     paddingVertical: Spacing.one,
     paddingHorizontal: Spacing.three,

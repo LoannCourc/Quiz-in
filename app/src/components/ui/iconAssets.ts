@@ -1,7 +1,7 @@
 // Généré par scripts/iconAssets.mjs depuis assets/icons/ : ne pas modifier à la main.
 import type { ImageSourcePropType } from 'react-native';
 
-export type IconSet = 'jeux' | 'themes' | 'blind-test' | 'genres' | 'gribouille';
+export type IconSet = 'jeux' | 'themes' | 'blind-test' | 'genres' | 'gribouille' | 'reseaux';
 
 export const ICON_ASSETS: Readonly<Record<IconSet, Readonly<Record<string, ImageSourcePropType>>>> = {
   "jeux": {
@@ -57,5 +57,9 @@ export const ICON_ASSETS: Readonly<Record<IconSet, Readonly<Record<string, Image
     "sport": require('../../../assets/icons/gribouille/sport.png'),
     "transport": require('../../../assets/icons/gribouille/transport.png'),
     "vetement": require('../../../assets/icons/gribouille/vetement.png'),
+  },
+  "reseaux": {
+    "instagram": require('../../../assets/icons/reseaux/instagram.png'),
+    "tiktok": require('../../../assets/icons/reseaux/tiktok.png'),
   },
 };

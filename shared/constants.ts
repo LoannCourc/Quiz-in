@@ -154,6 +154,10 @@ export const PRIVACY_URL = `${PLAYERS_SITE_URL}/confidentialite`;
 
 // Site vitrine (cible « site ») : lien partagé par « Partager l’app » (badge Partager).
 export const SHOWCASE_SITE_URL = 'https://quizin-site.web.app';
+// Comptes de Quiz'in sur les réseaux (fenêtre « Quiz'in te plaît ? ») : adresses https, ouvertes dans l'app du
+// réseau si elle est installée (lien universel), sinon dans le navigateur.
+export const TIKTOK_URL = 'https://www.tiktok.com/@quizin.officiel';
+export const INSTAGRAM_URL = 'https://www.instagram.com/quizin.officiel/';
 // Fiches des stores (badge Noter) : identifiant App Store de l’app et paquet Android.
 export const IOS_APP_STORE_ID = '6820975402';
 export const ANDROID_PACKAGE = 'com.herocorp.quizin';

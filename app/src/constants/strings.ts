@@ -268,6 +268,12 @@ export const strings = withNbspFr({
       unlocksBadge: 'Débloque un badge',
       later: 'Plus tard',
       close: 'Fermer',
+      // Bloc « Suis-nous » : simples liens, sans badge.
+      followUs: 'Suis-nous',
+      tiktok: 'TikTok',
+      instagram: 'Instagram',
+      openTikTok: 'Ouvrir notre compte TikTok',
+      openInstagram: 'Ouvrir notre compte Instagram',
     },
     // Notification de fin de partie (maquette G2).
     newBadge: 'Nouveau badge',

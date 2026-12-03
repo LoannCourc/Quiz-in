@@ -304,6 +304,11 @@ export const AppColors = {
   supportRate: BadgeHues.yellow,
   supportIconDisc: Palette.ink,
   onSupport: Palette.ink,
+  // Bloc « Suis-nous » de la même fenêtre : séparateur lavande, pastilles en dégradé vertical [haut, bas].
+  supportFollowText: '#cdbdff',
+  supportFollowLine: 'rgba(205, 189, 255, 0.3)',
+  supportTikTok: ['#3fe9ff', '#1f84e6'] as const,
+  supportInstagram: ['#ffa63d', '#ff4f8a'] as const,
 } as const;
 
 export const BADGE_LOCKED_OPACITY = 0.45;
