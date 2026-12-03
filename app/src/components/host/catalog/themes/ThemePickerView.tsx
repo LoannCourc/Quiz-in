@@ -129,7 +129,7 @@ export function ThemePickerView({ themes, entries, initial, onValidate, onCancel
                   onPress={() => toggleTheme(theme.theme)}
                   style={[styles.tile, { width: tileWidth }, isChecked && styles.tileChecked, isDisabled && styles.disabled]}>
                   <View style={[styles.tileIcon, { backgroundColor: AppColors.themeChips[icon] }]}>
-                    <ThemeIcon name={icon} size={22} />
+                    <ThemeIcon name={icon} theme={theme.theme} size={22} />
                   </View>
                   <Text style={styles.tileName} numberOfLines={2}>
                     {texts.shortNames[theme.theme] ?? theme.theme}

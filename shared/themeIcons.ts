@@ -74,3 +74,47 @@ export function quizIconOf(quiz: { theme: string; icon?: QuizIconName }): QuizIc
 
 // Thèmes qui ont leur propre icône (démo, tests).
 export const ICON_THEMES: readonly string[] = Object.keys(THEME_ICONS)
+
+// Identifiant technique de chaque thème (minuscules, sans accents) : nom des illustrations
+// app/assets/icons/themes/<id>.png. Associé à l'icône du thème, donc complet par le typage.
+export type ThemeId =
+  | 'culture-generale'
+  | 'cinema-et-series'
+  | 'geographie'
+  | 'histoire'
+  | 'loisirs'
+  | 'musique'
+  | 'sciences-et-nature'
+  | 'sport'
+
+const THEME_IDS: Readonly<Record<ThemeIconName, ThemeId>> = {
+  question: 'culture-generale',
+  clapper: 'cinema-et-series',
+  globe: 'geographie',
+  columns: 'histoire',
+  gamepad: 'loisirs',
+  note: 'musique',
+  flask: 'sciences-et-nature',
+  ball: 'sport',
+}
+
+// Identifiant d'un thème du catalogue ; thème inconnu : aucun.
+export function themeIdOf(theme: string): ThemeId | undefined {
+  return hasThemeIcon(theme) ? THEME_IDS[THEME_ICONS[theme]] : undefined
+}
+
+// Illustration d'une icône de quiz : ensemble « themes » pour une icône de thème (note, clap, manette… aussi
+// quand un blind test la choisit), « blind-test » pour une icône de genre. Le « ? » est l'icône de Culture
+// générale et celle d'un thème inconnu : sans thème connu (theme donné mais inconnu), aucune illustration, le
+// « ? » dessiné reste.
+export type QuizIllustration = { set: 'themes'; id: ThemeId } | { set: 'blind-test'; id: GenreIconName }
+
+export function quizIllustrationOf(icon: QuizIconName, theme?: string): QuizIllustration | undefined {
+  if (isGenreIconName(icon)) return { set: 'blind-test', id: icon }
+  if (icon === 'question' && theme !== undefined && !hasThemeIcon(theme)) return undefined
+  return { set: 'themes', id: THEME_IDS[icon] }
+}
+
+function isGenreIconName(icon: QuizIconName): icon is GenreIconName {
+  return GENRE_ICONS.includes(icon as GenreIconName)
+}

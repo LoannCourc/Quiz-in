@@ -51,7 +51,7 @@ function ThemeDisc({ theme }: { theme: string }) {
   const name = themeIconOf(theme);
   return (
     <View style={[styles.disc, { backgroundColor: AppColors.themeChips[name] }]}>
-      <ThemeIcon name={name} size={ICON_SIZE} />
+      <ThemeIcon name={name} theme={theme} size={ICON_SIZE} />
     </View>
   );
 }

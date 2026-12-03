@@ -30,7 +30,7 @@ export function ThemeHeroCard({ theme, count, onCountChange, onPlay }: ThemeHero
   return (
     <View style={[styles.card, gradientStyle(themeHeroGradient([icon]))]}>
       <View style={styles.watermark} importantForAccessibility="no-hide-descendants">
-        <ThemeIcon name={icon} size={WATERMARK_SIZE} />
+        <ThemeIcon name={icon} theme={theme.theme} size={WATERMARK_SIZE} />
       </View>
       <View style={[styles.scrim, gradientStyle(`linear-gradient(180deg, transparent 35%, ${AppColors.themeHeroScrim} 100%)`)]} />
       <View style={styles.badge}>

@@ -1,4 +1,4 @@
-import type { QuizIconName } from '@shared/themeIcons';
+import { quizIllustrationOf, type QuizIconName } from '@shared/themeIcons';
 import type { ReactNode } from 'react';
 import { StyleSheet, View } from 'react-native';
 
@@ -6,11 +6,12 @@ import { AppColors } from '@/constants/appTheme';
 
 import { GENRE_DRAWINGS } from './genreIcons';
 import { box, clipped, dot, GRID, line, ring, roof, STROKE, type Pen } from './iconShapes';
+import { IllustratedIcon } from './IllustratedIcon';
 import { QuestionMarkIcon } from './QuestionMarkIcon';
 
-// Icônes des quiz : thèmes (maquette I2) et genres de blind test (I3, genreIcons), dessinées avec des
-// View comme SettingsIcon : aucune image ni bibliothèque, même rendu sur Android et le web. Traits
-// blancs arrondis, ombre dure bleu nuit. Grille de 24 unités, mise à l'échelle (18 à 64 px).
+// Icônes des quiz : thèmes (maquette I2) et genres de blind test (I3, genreIcons). Illustrations en couleurs
+// fixes (IllustratedIcon) ; à défaut, dessins avec des View (traits blancs arrondis, ombre dure bleu nuit,
+// grille de 24 unités mise à l'échelle).
 
 function clapper(pen: Pen): ReactNode[] {
   return [
@@ -102,11 +103,21 @@ const DRAWINGS: Record<Exclude<QuizIconName, 'question'>, (pen: Pen) => ReactNod
 
 interface ThemeIconProps {
   name: QuizIconName;
-  // Côté de l'icône en pixels (18 dans les puces, jusqu'à 64 sur les affiches).
+  // Côté de l'icône en pixels (18 dans les puces, jusqu'à 64 sur les affiches, 150 en filigrane).
   size: number;
+  // Thème du quiz : un thème inconnu garde le « ? » dessiné (le « ? » est aussi l'icône de Culture générale).
+  theme?: string;
 }
 
-export function ThemeIcon({ name, size }: ThemeIconProps) {
+// Illustration du thème ou du genre (assets/icons/themes et blind-test) ; dessin actuel si elle manque.
+export function ThemeIcon({ name, size, theme }: ThemeIconProps) {
+  const illustration = quizIllustrationOf(name, theme);
+  const drawing = <ThemeDrawing name={name} size={size} />;
+  if (!illustration) return drawing;
+  return <IllustratedIcon set={illustration.set} id={illustration.id} size={size} fallback={drawing} />;
+}
+
+function ThemeDrawing({ name, size }: { name: QuizIconName; size: number }) {
   // Ombre dure bleu nuit, décalée vers le bas comme celle des badges.
   const shadowOffset = Math.max(1, Math.round(size * 0.05));
   // « ? » (Culture générale, thème inconnu) : composant commun, courbe en SVG.

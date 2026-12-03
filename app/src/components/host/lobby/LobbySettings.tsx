@@ -77,7 +77,8 @@ export function LobbySettingsSheet(props: LobbySettingsSheetProps) {
     <BottomSheet isOpen={isOpen} onClose={onClose} title={texts.title} aside={texts.playerCount(connectedPlayerIds(session.players).length)}>
       {isDraw && (
         <SettingRow
-          icon={<GameIcon game="draw" size={ICON_SIZE} color={AppColors.accent} />}
+          icon={<GameIcon game="draw" size={ICON_DISC} color={AppColors.accent} />}
+          isIllustration
           title={texts.roundsTitle}
           hint={texts.roundsHint}
           right={<RoundsPicker value={drawRoundsOf(session.settings)} onChange={onRounds} />}
@@ -97,8 +98,6 @@ export function LobbySettingsSheet(props: LobbySettingsSheetProps) {
   );
 }
 
-const ICON_SIZE = 22;
-
 interface SettingRowProps {
   icon: ReactNode;
   title: string;
@@ -109,14 +108,16 @@ interface SettingRowProps {
   // (4 / 6 / 8 avec une grande police) passe dessous tout seul.
   children?: ReactNode;
   isDisabled?: boolean;
+  // Illustration en couleurs (jeu) : posée sur la carte, à la taille du disque, sans le disque encre.
+  isIllustration?: boolean;
 }
 
 // Ligne de réglage homogène (maquette R4) : icône ronde, titre, phrase, et l'interrupteur ou le contrôle.
-function SettingRow({ icon, title, hint, right, children, isDisabled = false }: SettingRowProps) {
+function SettingRow({ icon, title, hint, right, children, isDisabled = false, isIllustration = false }: SettingRowProps) {
   return (
     <View style={styles.card}>
       <View style={[styles.row, isDisabled && styles.disabled]}>
-        <View style={styles.iconDisc}>{icon}</View>
+        {isIllustration ? icon : <View style={styles.iconDisc}>{icon}</View>}
         <View style={styles.texts}>
           <Text style={styles.rowTitle}>{title}</Text>
           <Text style={styles.hint}>{hint}</Text>

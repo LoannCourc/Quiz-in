@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { View } from 'react-native';
 
 import { GENRE_DRAWINGS } from '@/components/ui/genreIcons';
+import { IllustratedIcon } from '@/components/ui/IllustratedIcon';
 import { box, dot, GRID, line, type Pen } from '@/components/ui/iconShapes';
 import { QuestionMarkIcon } from '@/components/ui/QuestionMarkIcon';
 import { note } from '@/components/ui/ThemeIcon';
@@ -29,7 +30,13 @@ const DRAWINGS: Record<Exclude<GameType, 'quiz'>, (pen: Pen) => ReactNode[]> = {
   draw: GENRE_DRAWINGS.pencil,
 };
 
+// Illustration du jeu (assets/icons/jeux/<GameType>.png, couleurs fixes) ; color ne sert qu'au dessin de
+// secours, si l'illustration manque.
 export function GameIcon({ game, size, color }: { game: GameType; size: number; color: string }) {
+  return <IllustratedIcon set="jeux" id={game} size={size} fallback={<GameDrawing game={game} size={size} color={color} />} />;
+}
+
+function GameDrawing({ game, size, color }: { game: GameType; size: number; color: string }) {
   if (game === 'quiz') return <QuestionMarkIcon size={size} color={color} />;
   return <View style={{ width: size, height: size }}>{DRAWINGS[game]({ k: size / GRID, color })}</View>;
 }

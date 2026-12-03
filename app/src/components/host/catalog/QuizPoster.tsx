@@ -138,7 +138,7 @@ export function QuizPoster({ title, poster, theme, icon: ownIcon, width, accessi
       {level && <LevelPill level={level} width={width} />}
       <View style={[styles.icon, level && styles.iconBelowLevel]}>
         <View>
-          <ThemeIcon name={icon} size={iconSize} />
+          <ThemeIcon name={icon} theme={theme} size={iconSize} />
           {isPlayed && (
             <View style={styles.playedBadge}>
               <MarkIcon kind="check" size={PLAYED_MARK_SIZE} color={AppColors.onCorrect} />

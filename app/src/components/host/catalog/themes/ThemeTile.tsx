@@ -30,7 +30,7 @@ export function ThemeTile({ theme, width, onPress }: ThemeTileProps) {
       onPress={onPress}
       style={({ pressed }) => [styles.tile, { width }, pressed && styles.pressed]}>
       <View style={[styles.iconBox, { backgroundColor: AppColors.themeChips[icon] }]}>
-        <ThemeIcon name={icon} size={ICON_SIZE} />
+        <ThemeIcon name={icon} theme={theme.theme} size={ICON_SIZE} />
       </View>
       <View style={styles.nameBox}>
         <Text style={styles.name} numberOfLines={2}>

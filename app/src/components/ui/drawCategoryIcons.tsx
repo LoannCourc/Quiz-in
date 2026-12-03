@@ -1,8 +1,9 @@
-import type { DrawCategory } from '@shared/drawWords';
+import { drawCategoryId, type DrawCategory } from '@shared/drawWords';
 import type { ReactNode } from 'react';
 import { View } from 'react-native';
 
 import { box, dot, GRID, line, ring, roof, type Pen } from './iconShapes';
+import { IllustratedIcon } from './IllustratedIcon';
 import { ball, gamepad } from './ThemeIcon';
 
 // Icônes des catégories de Dessine-moi (maquette D1), en traits, sur la grille de 24 unités des autres
@@ -126,7 +127,14 @@ const DRAWINGS: Record<DrawCategory, (pen: Pen) => ReactNode[]> = {
   Corps: hand,
 };
 
+// Illustration de la catégorie (assets/icons/gribouille/<drawCategoryId>.png, « mix » pour Mélange, couleurs
+// fixes) ; color ne sert qu'au dessin de secours, si l'illustration manque.
 export function DrawCategoryIcon({ category, size, color }: { category: DrawCategory | 'mix'; size: number; color: string }) {
+  const id = category === 'mix' ? 'mix' : drawCategoryId(category);
+  return <IllustratedIcon set="gribouille" id={id} size={size} fallback={<CategoryDrawing category={category} size={size} color={color} />} />;
+}
+
+function CategoryDrawing({ category, size, color }: { category: DrawCategory | 'mix'; size: number; color: string }) {
   const draw = category === 'mix' ? shuffle : DRAWINGS[category];
   return (
     <View style={{ width: size, height: size }} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">

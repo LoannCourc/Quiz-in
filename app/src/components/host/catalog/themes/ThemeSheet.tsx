@@ -53,7 +53,7 @@ function ThemeSheetBody({ theme, themes, onClose, onContinue }: ThemeSheetBodyPr
   const header = (
     <View style={styles.header}>
       <View style={[styles.iconBox, { backgroundColor: AppColors.themeChips[icon] }]}>
-        <ThemeIcon name={icon} size={30} />
+        <ThemeIcon name={icon} theme={theme} size={30} />
       </View>
       <View style={styles.headerText}>
         <Text style={styles.name}>{chosen.join(' + ')}</Text>

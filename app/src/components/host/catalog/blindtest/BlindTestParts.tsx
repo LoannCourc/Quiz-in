@@ -102,7 +102,7 @@ export function BlindTestRow({ quiz, isPlayed, onPress }: { quiz: QuizEntry; isP
       onPress={onPress}
       style={({ pressed }) => [styles.row, isPlayed && styles.rowPlayed, pressed && styles.pressed]}>
       <View style={[styles.rowIcon, isPlayed && styles.rowIconPlayed, { backgroundColor: quiz.genre ? AppColors.blindTestGenres[quiz.genre] : AppColors.surface }]}>
-        <ThemeIcon name={quiz.icon ?? themeIconOf(quiz.theme)} size={32} />
+        <ThemeIcon name={quiz.icon ?? themeIconOf(quiz.theme)} theme={quiz.theme} size={32} />
       </View>
       <View style={styles.rowTexts}>
         <Text style={styles.rowTitle} numberOfLines={1}>

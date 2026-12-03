@@ -1,9 +1,19 @@
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, test } from 'vitest'
 
 import { catalogThemes } from '../../shared/catalogRows'
+import { DRAW_CATEGORIES, drawCategoryId } from '../../shared/drawWords'
 import type { QuizEntry } from '../../shared/quizValidation'
-import { GENRE_ICONS, hasThemeIcon, isQuizIconName, quizIconOf, themeIconOf } from '../../shared/themeIcons'
+import {
+  GENRE_ICONS,
+  hasThemeIcon,
+  ICON_THEMES,
+  isQuizIconName,
+  quizIconOf,
+  quizIllustrationOf,
+  themeIconOf,
+  themeIdOf,
+} from '../../shared/themeIcons'
 
 // Un dossier par type de jeu (content/scripts/quizFiles.mjs).
 const QUIZ_DIRS = ['quiz', 'bluff', 'blind-test'].map((folder) => new URL(`../../content/quizzes/${folder}/`, import.meta.url))
@@ -43,5 +53,54 @@ describe('Icônes de thème', () => {
     expect(isQuizIconName('licorne')).toBe(false)
     expect(GENRE_ICONS).toHaveLength(13)
     expect(isQuizIconName('tv')).toBe(true)
+  })
+})
+
+// Identifiant technique attendu : libellé en minuscules, sans accents, mots séparés par des tirets.
+function slugOf(label: string): string {
+  return label
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+}
+
+const ICONS_DIR = new URL('../../app/assets/icons/', import.meta.url)
+
+function hasIllustration(set: string, id: string): boolean {
+  return existsSync(new URL(`${set}/${id}.png`, ICONS_DIR))
+}
+
+describe('Illustrations', () => {
+  test('identifiant de chaque thème : libellé sans accents ; thème inconnu : aucun', () => {
+    for (const theme of ICON_THEMES) expect(themeIdOf(theme)).toBe(slugOf(theme))
+    expect(themeIdOf('Thème inconnu')).toBeUndefined()
+    expect(themeIdOf('toString')).toBeUndefined()
+  })
+
+  test('icône de thème → ensemble themes, icône de genre → ensemble blind-test', () => {
+    expect(quizIllustrationOf('flask')).toEqual({ set: 'themes', id: 'sciences-et-nature' })
+    // Un blind test qui choisit la note, le clap ou la manette prend l'illustration du thème.
+    expect(quizIllustrationOf('note', 'Musique')).toEqual({ set: 'themes', id: 'musique' })
+    expect(quizIllustrationOf('clapper', 'Musique')).toEqual({ set: 'themes', id: 'cinema-et-series' })
+    expect(quizIllustrationOf('discoBall', 'Musique')).toEqual({ set: 'blind-test', id: 'discoBall' })
+  })
+
+  test('« ? » : Culture générale a son illustration, un thème inconnu garde le dessin', () => {
+    expect(quizIllustrationOf('question', 'Culture générale')).toEqual({ set: 'themes', id: 'culture-generale' })
+    expect(quizIllustrationOf(themeIconOf('Thème inconnu'), 'Thème inconnu')).toBeUndefined()
+  })
+
+  test('chaque icône de quiz, de jeu et de catégorie de Gribouille a son fichier (avec @2x et @3x)', () => {
+    const wanted = [
+      ...ICON_THEMES.map((theme) => quizIllustrationOf(themeIconOf(theme), theme)),
+      ...GENRE_ICONS.map((icon) => quizIllustrationOf(icon)),
+      ...['quiz', 'blindTest', 'bluff', 'draw'].map((id) => ({ set: 'jeux', id })),
+      ...[...DRAW_CATEGORIES.map(drawCategoryId), 'mix'].map((id) => ({ set: 'gribouille', id })),
+    ]
+    const missing = wanted.flatMap((entry) =>
+      entry === undefined ? ['?'] : ['', '@2x', '@3x'].filter((scale) => !hasIllustration(entry.set, `${entry.id}${scale}`)).map((scale) => `${entry.set}/${entry.id}${scale}`),
+    )
+    expect(missing).toEqual([])
   })
 })

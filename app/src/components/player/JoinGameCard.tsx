@@ -8,8 +8,8 @@ import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
 import { useJoinGameType } from '@/hooks/useJoinGameType';
 
-const DISC_SIZE = 48;
-const ICON_SIZE = 26;
+// Illustration du jeu posée sur la couleur de la carte (son cerne bleu nuit la détache).
+const ICON_SIZE = 48;
 
 interface JoinGameCardProps {
   code: string;
@@ -27,9 +27,7 @@ export function JoinGameCard({ code, session }: JoinGameCardProps) {
   const details = host ? `${texts.host(host.name)} · ${texts.players(count)}` : texts.players(count);
   return (
     <View style={[styles.card, { backgroundColor: AppColors.gameTiles[game] }]}>
-      <View style={styles.disc}>
-        <GameIcon game={game} size={ICON_SIZE} color={AppColors.gameTiles[game]} />
-      </View>
+      <GameIcon game={game} size={ICON_SIZE} color={AppColors.onGameTile} />
       <View style={styles.texts}>
         <Text style={styles.room}>{texts.room(code)}</Text>
         <Text style={styles.name}>{strings.home.games[game].name}</Text>
@@ -49,14 +47,6 @@ const styles = StyleSheet.create({
     borderWidth: 3,
     borderColor: AppColors.gameTileBorder,
     boxShadow: AppShadows.hardInk,
-  },
-  disc: {
-    width: DISC_SIZE,
-    height: DISC_SIZE,
-    borderRadius: DISC_SIZE / 2,
-    alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: AppColors.inkSurface,
   },
   texts: {
     flex: 1,

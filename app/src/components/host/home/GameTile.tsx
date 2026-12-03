@@ -27,12 +27,13 @@ interface GameTileProps {
 }
 
 // Tuile d'un jeu de l'accueil (maquette H1) : fond de la couleur du jeu, bord blanc, ombre dure encre,
-// disque encre avec l'icône dans la couleur de la tuile, nom et phrase en encre (ButtonLabel : jamais
-// coupés). Une tuile « Bientôt » (jeu coupé à distance) reste visible mais ne s'ouvre pas.
+// illustration du jeu posée sur la couleur de la tuile (son cerne bleu nuit la détache), nom et phrase en
+// encre (ButtonLabel : jamais coupés). Une tuile « Bientôt » (jeu coupé à distance) reste visible mais ne
+// s'ouvre pas.
 export function GameTile({ game, onPress, state = 'open', density = 'normal', fill = false, target }: GameTileProps) {
   const color = AppColors.gameTiles[game];
   const isOff = state !== 'open';
-  const { disc, icon, padding, gap } = HOME_TILE_METRICS[density];
+  const { icon, padding, gap } = HOME_TILE_METRICS[density];
   const { name, hint } = strings.home.games[game];
   return (
     <Pressable
@@ -54,9 +55,7 @@ export function GameTile({ game, onPress, state = 'open', density = 'normal', fi
           <Text style={styles.badgeText}>{strings.home.soonBadge}</Text>
         </View>
       )}
-      <View style={[styles.disc, { width: disc, height: disc, borderRadius: disc / 2 }]}>
-        <GameIcon game={game} size={icon} color={color} />
-      </View>
+      <GameIcon game={game} size={icon} color={AppColors.onGameTile} />
       <ButtonLabel style={styles.name}>{name}</ButtonLabel>
       {showsTileHint(density) && <ButtonLabel style={styles.hint}>{hint}</ButtonLabel>}
     </Pressable>
@@ -85,11 +84,6 @@ const styles = StyleSheet.create({
   },
   soon: {
     opacity: 0.5,
-  },
-  disc: {
-    justifyContent: 'center',
-    alignItems: 'center',
-    backgroundColor: AppColors.inkSurface,
   },
   name: {
     color: AppColors.onGameTile,

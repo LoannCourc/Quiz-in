@@ -111,7 +111,7 @@ function ThemeVisual({ themes }: { themes: string[] }) {
     <View style={[styles.visual, gradientStyle(themeHeroGradient(icons))]}>
       {icons.map((icon, index) => (
         <View key={`${icon}-${index}`} style={[styles.watermark, watermarkPosition(index, icons.length)]} importantForAccessibility="no-hide-descendants">
-          <ThemeIcon name={icon} size={WATERMARK_SIZE} />
+          <ThemeIcon name={icon} theme={themes[index]} size={WATERMARK_SIZE} />
         </View>
       ))}
       <View style={[StyleSheet.absoluteFill, gradientStyle(`linear-gradient(180deg, transparent 55%, ${AppColors.themeVisualFade} 100%)`)]} />

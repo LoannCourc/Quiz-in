@@ -186,7 +186,7 @@ function BluffRow({ quiz, isChosen, onPress }: { quiz: QuizEntry; isChosen: bool
       onPress={onPress}
       style={({ pressed }) => [styles.row, isChosen && styles.rowChosen, pressed && styles.pressed]}>
       <View style={[styles.rowIcon, { backgroundColor: AppColors.themeChips[themeIconOf(quiz.theme)] }]}>
-        <ThemeIcon name={icon} size={26} />
+        <ThemeIcon name={icon} theme={quiz.theme} size={26} />
       </View>
       <View style={styles.fill}>
         <Text style={styles.rowTitle} numberOfLines={1}>

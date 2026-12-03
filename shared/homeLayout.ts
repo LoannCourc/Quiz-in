@@ -6,17 +6,17 @@
 export type HomeTileDensity = 'normal' | 'medium' | 'tight' | 'minimal'
 
 export interface HomeTileMetrics {
-  disc: number
+  // Côté de l'illustration du jeu, posée directement sur la couleur de la tuile.
   icon: number
   padding: number
   gap: number
 }
 
 export const HOME_TILE_METRICS: Record<HomeTileDensity, HomeTileMetrics> = {
-  normal: { disc: 64, icon: 34, padding: 24, gap: 8 },
-  medium: { disc: 52, icon: 28, padding: 14, gap: 6 },
-  tight: { disc: 36, icon: 20, padding: 6, gap: 3 },
-  minimal: { disc: 28, icon: 16, padding: 4, gap: 2 },
+  normal: { icon: 64, padding: 24, gap: 8 },
+  medium: { icon: 52, padding: 14, gap: 6 },
+  tight: { icon: 36, padding: 6, gap: 3 },
+  minimal: { icon: 28, padding: 4, gap: 2 },
 }
 
 // Tuiles minimales : le nom seul, sans la phrase d'explication.
@@ -38,10 +38,10 @@ export const HOME_ROWS_GAP = 16
 export const HOME_TILE_MAX_HEIGHT = 230
 
 export function homeTileHeightNeeded(density: HomeTileDensity, fontScale: number): number {
-  const { disc, padding, gap } = HOME_TILE_METRICS[density]
+  const { icon, padding, gap } = HOME_TILE_METRICS[density]
   const scale = Math.min(Math.max(fontScale, 1), MAX_FONT_SCALE)
   const hintLines = showsTileHint(density) ? HINT_LINES : 0
-  return 2 * padding + disc + 2 * gap + (NAME_LINE + hintLines * HINT_LINE) * scale + BORDERS
+  return 2 * padding + icon + 2 * gap + (NAME_LINE + hintLines * HINT_LINE) * scale + BORDERS
 }
 
 // Densité la plus confortable qui tient dans la zone des tuiles (deux rangées) ; minimale si rien ne tient.
