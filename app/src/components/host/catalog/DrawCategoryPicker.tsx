@@ -7,6 +7,7 @@ import { SettingsIcon } from '@/components/host/settings/SettingsIcon';
 import { BackButton } from '@/components/ui/BackButton';
 import { ButtonLabel } from '@/components/ui/ButtonLabel';
 import { DrawCategoryIcon } from '@/components/ui/drawCategoryIcons';
+import { gradientStyle } from '@/components/ui/gradient';
 import { Screen } from '@/components/ui/Screen';
 import { AppColors, AppFonts, AppShadows, AppSizes, DISPLAY_LINE_HEIGHT, TEXT_FIT_SAFETY } from '@/constants/appTheme';
 import { strings } from '@/constants/strings';
@@ -39,7 +40,8 @@ interface Choice {
 }
 
 // Catalogue de Dessine-moi (maquette D1) : « Mélange » (par défaut) ou une ou plusieurs des 12 catégories,
-// en affiches de couleur, puis « Continuer » vers la fiche du jeu. Choisir une catégorie quitte
+// en cases à dégradé vertical (AppColors.drawGradients, libellés blancs), puis « Continuer » vers la fiche du
+// jeu. Case non choisie atténuée (opacité), case choisie : bordure blanche et coche verte. Choisir une catégorie quitte
 // « Mélange » ; appuyer sur « Mélange » efface les catégories. Rien de choisi : « Continuer » désactivé.
 export function DrawCategoryPicker({ onBack, onContinue }: DrawCategoryPickerProps) {
   const [choice, setChoice] = useState<Choice>({ isMix: true, ids: [] });
@@ -94,15 +96,13 @@ export function DrawCategoryPicker({ onBack, onContinue }: DrawCategoryPickerPro
         accessibilityRole="checkbox"
         accessibilityState={{ checked: choice.isMix }}
         onPress={() => setChoice((current) => (current.isMix ? { isMix: false, ids: [] } : { isMix: true, ids: [] }))}
-        style={({ pressed }) => [styles.mix, choice.isMix && styles.mixSelected, pressed && styles.pressed]}>
-        <View style={styles.mixDisc}>
-          <DrawCategoryIcon category="mix" size={22} color={AppColors.accent} />
-        </View>
+        style={({ pressed }) => [styles.mix, verticalGradient(AppColors.drawMixGradient), !choice.isMix && styles.tileIdle, pressed && styles.pressed]}>
+        <DrawCategoryIcon category="mix" size={TILE_ICON} color={AppColors.ink} />
         <View style={styles.barTexts}>
           <Text style={styles.mixTitle}>{texts.mix}</Text>
           <Text style={styles.mixHint}>{texts.mixHint}</Text>
         </View>
-        {choice.isMix && <CheckBadge />}
+        {choice.isMix && <SelectedMarks />}
       </Pressable>
       <View style={styles.grid} onLayout={(event) => setGridWidth(event.nativeEvent.layout.width)}>
         {tileWidth > 0 &&
@@ -117,13 +117,14 @@ export function DrawCategoryPicker({ onBack, onContinue }: DrawCategoryPickerPro
                 onPress={() => toggle(category)}
                 style={({ pressed }) => [
                   styles.tile,
-                  { width: tileWidth, backgroundColor: AppColors.drawCategories[category] },
-                  isSelected ? styles.tileSelected : styles.tileIdle,
+                  { width: tileWidth },
+                  verticalGradient(AppColors.drawGradients[category]),
+                  !isSelected && styles.tileIdle,
                   pressed && styles.pressed,
                 ]}>
                 <DrawCategoryIcon category={category} size={TILE_ICON} color={AppColors.ink} />
                 <ButtonLabel style={[styles.tileName, { fontSize: nameSize }]}>{category}</ButtonLabel>
-                {isSelected && <CheckBadge />}
+                {isSelected && <SelectedMarks />}
               </Pressable>
             );
           })}
@@ -132,18 +133,36 @@ export function DrawCategoryPicker({ onBack, onContinue }: DrawCategoryPickerPro
   );
 }
 
-// Pastille de coche en haut à droite d'une catégorie choisie.
-function CheckBadge() {
+// Fond d'une case : dégradé vertical, couleur du haut vers celle du bas.
+function verticalGradient([top, bottom]: readonly [string, string]) {
+  return gradientStyle(`linear-gradient(180deg, ${top} 0%, ${bottom} 100%)`);
+}
+
+// Case choisie : bordure blanche dessinée par-dessus le dégradé (une bordure transparente laisserait voir le
+// dégradé répété sous elle, en liseré) et pastille de coche verte en haut à droite.
+function SelectedMarks() {
   return (
-    <View style={styles.badge}>
-      <SettingsIcon name="check" color={AppColors.correct} />
-    </View>
+    <>
+      <View pointerEvents="none" style={styles.selectionRing} />
+      <View style={styles.badge}>
+        <SettingsIcon name="check" color={AppColors.correct} />
+      </View>
+    </>
   );
 }
 
-const TILE_ICON = 32;
+const TILE_ICON = 40;
 const BADGE = 32;
+// Bordure blanche d'une case choisie ; la même place est gardée en marge intérieure quand elle est absente.
+const SELECTION_BORDER = 3;
 const BRAND_SIZE = 26;
+
+// Libellés blancs sur les dégradés : ombre dure vers le bas, sans flou.
+const LABEL_SHADOW = {
+  textShadowColor: AppColors.drawLabelShadow,
+  textShadowOffset: { width: 0, height: 2 },
+  textShadowRadius: 0,
+};
 
 const styles = StyleSheet.create({
   header: {
@@ -176,31 +195,19 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: Spacing.three,
-    padding: Spacing.three,
+    padding: Spacing.three + SELECTION_BORDER,
     borderRadius: AppSizes.radius,
-    borderWidth: 2,
-    borderColor: AppColors.chipBorder,
-    backgroundColor: AppColors.surface,
-  },
-  mixSelected: {
-    borderWidth: 3,
-    borderColor: AppColors.selection,
-  },
-  mixDisc: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    justifyContent: 'center',
-    alignItems: 'center',
-    backgroundColor: AppColors.inkSurface,
+    boxShadow: AppShadows.hard,
   },
   mixTitle: {
+    ...LABEL_SHADOW,
     color: AppColors.text,
     fontFamily: AppFonts.black,
     fontSize: 16,
   },
   mixHint: {
-    color: AppColors.textMuted,
+    ...LABEL_SHADOW,
+    color: AppColors.text,
     fontFamily: AppFonts.bold,
     fontSize: 13,
   },
@@ -214,27 +221,29 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     gap: Spacing.two,
-    paddingHorizontal: Spacing.one,
-    paddingVertical: Spacing.three,
+    paddingHorizontal: Spacing.one + SELECTION_BORDER,
+    paddingVertical: Spacing.three + SELECTION_BORDER,
     borderRadius: AppSizes.radius,
-    borderWidth: 3,
-    borderColor: 'transparent',
     boxShadow: AppShadows.hard,
   },
   tileIdle: {
     opacity: 0.85,
   },
-  tileSelected: {
+  selectionRing: {
+    ...StyleSheet.absoluteFill,
+    borderRadius: AppSizes.radius,
+    borderWidth: SELECTION_BORDER,
     borderColor: AppColors.selection,
   },
   tileName: {
-    color: AppColors.ink,
+    ...LABEL_SHADOW,
+    color: AppColors.text,
     fontFamily: AppFonts.black,
   },
   badge: {
     position: 'absolute',
-    top: -BADGE / 3,
-    right: -BADGE / 3,
+    top: SELECTION_BORDER - BADGE / 3,
+    right: SELECTION_BORDER - BADGE / 3,
     width: BADGE,
     height: BADGE,
     borderRadius: BADGE / 2,

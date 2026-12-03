@@ -208,22 +208,27 @@ export const AppColors = {
   // dans les puces de filtre (Culture générale, ou thème inconnu, sur « ? »).
   // Accueil (maquette H1) : couleur de chaque tuile de jeu, texte encre dessus, bord blanc.
   gameTiles: { quiz: Palette.pinkSoft, blindTest: Palette.cyan, bluff: Palette.green, draw: Palette.gold } satisfies Record<GameType, string>,
-  // Dessine-moi, affiches des catégories (maquette D1) : couleurs de la charte et des affiches du catalogue,
-  // texte et icône encre. Rose vif (alertes) jamais utilisé : Sport prend le rose des affiches.
-  drawCategories: {
-    Animal: Palette.pinkSoft,
-    Nourriture: Palette.glowOrange,
-    Objet: PosterColors.blue[0],
-    Maison: Palette.goldDeep,
-    Nature: Palette.green,
-    Lieu: PosterColors.violet[0],
-    Transport: Palette.cyan,
-    Métier: PosterColors.green[0],
-    Sport: PosterColors.pink[0],
-    Loisir: Palette.gold,
-    Vêtement: Palette.pinkLight,
-    Corps: Palette.cyan,
-  } satisfies Record<DrawCategory, string>,
+  // Gribouille, cases des catégories : dégradé vertical [haut, bas] entre deux couleurs voisines (esprit des
+  // affiches du Quiz), libellé blanc avec une ombre dure (drawLabelShadow) ; illustrations en couleurs fixes.
+  // Cases claires (Maison, Nature, Loisir, Corps) : bas foncé, même teinte, pour un contraste du blanc d'au moins
+  // 3:1 à la hauteur du libellé.
+  drawGradients: {
+    Animal: ['#ff8fb3', '#d9468a'],
+    Nourriture: ['#ffa63d', '#ff4f4a'],
+    Objet: ['#4fa8ff', '#2b55e0'],
+    Maison: ['#ffcb3d', '#d85e00'],
+    Nature: ['#86f7a0', '#188d69'],
+    Lieu: ['#b982ff', '#6a36e0'],
+    Transport: ['#3fe9ff', '#1f84e6'],
+    Métier: ['#45e6a0', '#12957a'],
+    Sport: ['#ff62ab', '#d11f6c'],
+    Loisir: ['#ffd83d', '#c76400'],
+    Vêtement: ['#ff86c1', '#dc439a'],
+    Corps: ['#58ecff', '#1683ce'],
+  } satisfies Record<DrawCategory, readonly [string, string]>,
+  // « Mélange » : dégradé violet profond [haut, bas], bordure blanche.
+  drawMixGradient: ['#a97bff', '#5b2bd1'] as const,
+  drawLabelShadow: 'rgba(15, 5, 60, 0.35)',
   onGameTile: Palette.ink,
   // Logo L5 : face or, relief rose vif (choix du logo, pas une alerte), ombre encre sous le relief.
   logoFace: Palette.gold,
