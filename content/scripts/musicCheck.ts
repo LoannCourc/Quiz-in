@@ -64,6 +64,9 @@ export interface FoundTrack {
   // Code ISRC de l'enregistrement (lu sur /track/{id} de Deezer) : retrouver le même morceau chez une autre
   // source d'extraits. Absent si `music:lookup` a été relancé depuis (la recherche Deezer ne le donne pas).
   isrc?: string
+  // Adresse stable de l'extrait chez une autre source (https, sans expiration), recopiée par le build dans
+  // music.previewUrl : jouée seulement si config/audioSource vaut « stored » (shared/audioResolution.ts).
+  previewUrl?: string
   title: string
   artist: string
   album: string
@@ -105,9 +108,34 @@ export function readMusicCheck(quizId: string): MusicCheckFile | null {
 }
 
 export function writeMusicCheck(check: MusicCheckFile, markdown: string): void {
+  writeMusicCheckJson(check)
+  writeFileSync(join(musicCheckDir, `${check.quizId}.md`), markdown)
+}
+
+// Le fichier JSON seul (le .md de lecture reste celui de music:lookup).
+export function writeMusicCheckJson(check: MusicCheckFile): void {
   mkdirSync(musicCheckDir, { recursive: true })
   writeFileSync(musicCheckPath(check.quizId), `${JSON.stringify(check, null, 2)}\n`)
-  writeFileSync(join(musicCheckDir, `${check.quizId}.md`), markdown)
+}
+
+// Champs ajoutés après la recherche (ISRC, adresse gardée) : repris tels quels quand la nouvelle recherche
+// retient le même morceau (même identifiant Deezer), jamais pour un autre morceau.
+export function keepAddedFields(found: FoundTrack | null, previous: FoundTrack | null | undefined): FoundTrack | null {
+  if (!found || !previous || previous.id !== found.id) return found
+  return withAddedFields(found, { isrc: previous.isrc, previewUrl: previous.previewUrl })
+}
+
+// Champs ajoutés placés juste après l'identifiant, comme dans les fichiers existants (diff d'une ligne).
+export function withAddedFields(found: FoundTrack, added: Pick<FoundTrack, 'isrc' | 'previewUrl'>): FoundTrack {
+  const { id, isrc, previewUrl, ...rest } = found
+  const nextIsrc = added.isrc ?? isrc
+  const nextPreviewUrl = added.previewUrl ?? previewUrl
+  return {
+    id,
+    ...(nextIsrc !== undefined && { isrc: nextIsrc }),
+    ...(nextPreviewUrl !== undefined && { previewUrl: nextPreviewUrl }),
+    ...rest,
+  }
 }
 
 // Paroles explicites : refusées (public familial), sauf dans les blind tests de rap (décision du 1er novembre 2026 :

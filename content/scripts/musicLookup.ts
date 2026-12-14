@@ -1,11 +1,13 @@
 // Recherche des morceaux d'un blind test dans l'API Deezer, une seule fois, à la construction du contenu.
 // Usage (depuis content/) : npm run music:lookup -- <quizId>
 // Écrit music-check/<quizId>.json (à vérifier puis à cocher) et music-check/<quizId>.md (lecture).
-// Un morceau déjà vérifié dont l'artiste et le titre n'ont pas changé est conservé tel quel.
+// Un morceau déjà vérifié dont l'artiste et le titre n'ont pas changé est conservé tel quel ; sinon, si la recherche
+// retient le même morceau, son ISRC et son adresse gardée (found.isrc, found.previewUrl) sont conservés.
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
 import {
+  keepAddedFields,
   quizFile,
   readMusicCheck,
   sameQuery,
@@ -172,7 +174,9 @@ async function main() {
       tracks.push(kept)
       continue
     }
-    const { found, alternatives } = await lookUp(question.music)
+    const lookedUp = await lookUp(question.music)
+    const found = keepAddedFields(lookedUp.found, kept?.found)
+    const { alternatives } = lookedUp
     const query = { artist: question.music.artist, title: question.music.title }
     tracks.push({ questionId: question.id, query, found, alternatives, verified: false })
     console.log(`${found ? '✓' : '✗'} ${query.artist} — ${query.title}${found ? ` → ${found.id}` : ' : introuvable'}`)
