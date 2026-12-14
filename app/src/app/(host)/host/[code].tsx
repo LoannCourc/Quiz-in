@@ -40,6 +40,7 @@ import { useBluff } from '@/hooks/useBluff';
 import { useDraw } from '@/hooks/useDraw';
 import { useAudioUrls } from '@/hooks/useAudioUrls';
 import { useBadgeTracking } from '@/hooks/useBadgeTracking';
+import { useAudioSourceSetting } from '@/hooks/useAudioSourceSetting';
 import { useBlindTestEnabled } from '@/hooks/useBlindTestEnabled';
 import { useCastGame, type CastGame } from '@/hooks/useCastGame';
 import { useGameQuestions } from '@/hooks/useGameQuestions';
@@ -150,7 +151,8 @@ function HostGame({ code, session }: { code: string; session: Session }) {
   const gameQuestions = questions.kind === 'ready' ? questions.questions : null;
   // Blind test : adresses des extraits, récupérées dès le salon et renouvelées avant expiration.
   const isBlindTestEnabled = useBlindTestEnabled() === true;
-  const audio = useAudioUrls(gameQuestions, isBlindTestEnabled);
+  const audioSourceSetting = useAudioSourceSetting();
+  const audio = useAudioUrls(gameQuestions, isBlindTestEnabled, audioSourceSetting);
   const engine = useHostEngine({
     code,
     session,

@@ -13,6 +13,7 @@ import {
 import { nbspFr } from './typography'
 import { isValidQuizId } from './quizCatalog'
 import { extractOf } from './audioPlayback'
+import { isValidPreviewUrl } from './audioResolution'
 import { questionDurationS } from './gameFlow'
 import { isBlindTestDecade, isBlindTestGenre } from './blindTestCatalog'
 import { isQuizIconName } from './themeIcons'
@@ -80,7 +81,7 @@ function isAudioSource(value: unknown): value is AudioSourceId {
 // dans la preview ; la durée (celle du timer) est vérifiée avec la question (fitsBlindTestTimer).
 export function parseMusicTrack(value: unknown): MusicTrack | null {
   if (!isRecord(value)) return null
-  const { source, id, title, artist, startS, titleAliases, artistAliases } = value
+  const { source, id, title, artist, startS, titleAliases, artistAliases, previewUrl } = value
   if (!isAudioSource(source) || !isNonEmptyString(id) || !isNonEmptyString(title) || !isNonEmptyString(artist)) return null
   if (startS !== undefined && !(isFiniteNumber(startS) && startS >= 0 && startS < AUDIO_PREVIEW_S)) return null
   if (titleAliases !== undefined && !isStringList(titleAliases)) return null
@@ -90,6 +91,8 @@ export function parseMusicTrack(value: unknown): MusicTrack | null {
   if (startS !== undefined) track.startS = startS as number
   if (titleAliases !== undefined) track.titleAliases = titleAliases
   if (artistAliases !== undefined) track.artistAliases = artistAliases
+  // Adresse gardée invalide : ignorée, le morceau reste jouable par sa source.
+  if (isValidPreviewUrl(previewUrl)) track.previewUrl = previewUrl
   return track
 }
 

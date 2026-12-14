@@ -1,10 +1,11 @@
-import { AUDIO_URL_MIN_VALIDITY_MS, AUDIO_URL_REFRESH_INTERVAL_MS } from '@shared/constants';
+import { needsAudioRefresh, type AudioSourceSetting, type HeldAudio } from '@shared/audioResolution';
+import { AUDIO_URL_REFRESH_INTERVAL_MS } from '@shared/constants';
 import { selectGameQuestions, type AudioUrls } from '@shared/hostEngine';
 import { isClassicQuestion } from '@shared/gameQuestions';
 import type { GameQuestion, Question } from '@shared/types';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
-import { resolveAudio, type ResolvedAudio } from '@/lib/audio/audioSource';
+import { resolveAudio } from '@/lib/audio/audioSource';
 
 // none : pas de blind test (ou interrupteur coupé). loading : premières adresses en cours.
 // ready : toutes les adresses sont là. missing : au moins un extrait introuvable ou source injoignable.
@@ -19,9 +20,15 @@ export interface GameAudioUrls {
 
 // Blind test, côté hôte : récupère auprès de la source audio l'adresse de chaque extrait de la partie,
 // dès le salon, puis la renouvelle avant qu'elle expire (Deezer : environ 15 min). Toute adresse publiée
-// garde ainsi au moins AUDIO_URL_MIN_VALIDITY_MS de validité, quelle que soit la durée des pauses.
-export function useAudioUrls(questions: readonly GameQuestion[] | null, isEnabled: boolean): GameAudioUrls {
-  const [resolved, setResolved] = useState<Record<string, ResolvedAudio>>({});
+// garde ainsi au moins AUDIO_URL_MIN_VALIDITY_MS de validité, quelle que soit la durée des pauses ; une adresse
+// gardée (réglage « stored ») n'expire pas et n'est jamais redemandée. sourceSetting null : réglage pas encore lu,
+// rien n'est demandé.
+export function useAudioUrls(
+  questions: readonly GameQuestion[] | null,
+  isEnabled: boolean,
+  sourceSetting: AudioSourceSetting | null,
+): GameAudioUrls {
+  const [resolved, setResolved] = useState<Record<string, HeldAudio>>({});
   const [failedIds, setFailedIds] = useState<readonly string[]>([]);
   const inFlight = useRef(new Set<string>());
   const tracks = useMemo(
@@ -29,17 +36,17 @@ export function useAudioUrls(questions: readonly GameQuestion[] | null, isEnable
     [questions, isEnabled],
   );
 
-  // Demande une adresse pour chaque extrait absent ou qui expire bientôt (jamais deux fois en même temps).
+  // Demande une adresse pour chaque extrait absent, obtenu sous un autre réglage ou qui expire bientôt (jamais deux
+  // fois en même temps).
   const refresh = useCallback(() => {
+    if (sourceSetting === null) return;
     const now = Date.now();
     for (const { id, music } of tracks) {
-      const current = resolved[id];
-      const isFresh = current !== undefined && current.expiresAt - now > AUDIO_URL_MIN_VALIDITY_MS;
-      if (!music || isFresh || inFlight.current.has(id)) continue;
+      if (!music || !needsAudioRefresh(resolved[id], sourceSetting, now) || inFlight.current.has(id)) continue;
       inFlight.current.add(id);
-      resolveAudio(music)
+      resolveAudio(music, sourceSetting)
         .then((audio) => {
-          setResolved((previous) => ({ ...previous, [id]: audio }));
+          setResolved((previous) => ({ ...previous, [id]: { ...audio, setting: sourceSetting } }));
           setFailedIds((previous) => previous.filter((failed) => failed !== id));
         })
         .catch((error: unknown) => {
@@ -49,7 +56,7 @@ export function useAudioUrls(questions: readonly GameQuestion[] | null, isEnable
         })
         .finally(() => inFlight.current.delete(id));
     }
-  }, [tracks, resolved]);
+  }, [tracks, resolved, sourceSetting]);
 
   useEffect(() => {
     refresh();

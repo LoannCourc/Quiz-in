@@ -13,7 +13,9 @@ import { join } from 'node:path'
 
 import { isAnswerCorrect, normalizeAnswer } from '../../shared/answerMatching'
 import { extractOf } from '../../shared/audioPlayback'
+import { isValidPreviewUrl } from '../../shared/audioResolution'
 import {
+  AUDIO_URL_MAX_LENGTH,
   CHOICE_COUNT,
   EXPLANATION_MAX_LENGTH,
   FREE_ANSWER_MAX_LENGTH,
@@ -338,7 +340,12 @@ function checkTrack(quizId: string, question: SourceQuestion, genre?: unknown): 
   // Public familial : jamais de version marquée explicite par Deezer.
   if (entry.found.explicit && !allowsExplicit(genre)) return { kind: 'pending', reason: 'version marquée explicite : choisir une autre version ou un autre morceau' }
   if (!entry.verified) return { kind: 'pending', reason: 'non vérifié (verified: false)' }
-  const track = parseMusicTrack({ source: 'deezer', id: entry.found.id, title, artist, startS, titleAliases, artistAliases })
+  // Adresse gardée (config/audioSource « stored ») : recopiée telle quelle, refusée si elle n'est pas valide.
+  const { previewUrl } = entry.found
+  if (previewUrl !== undefined && !isValidPreviewUrl(previewUrl)) {
+    return { kind: 'error', reason: `found.previewUrl : adresse https de ${AUDIO_URL_MAX_LENGTH} caractères au plus attendue` }
+  }
+  const track = parseMusicTrack({ source: 'deezer', id: entry.found.id, title, artist, startS, titleAliases, artistAliases, previewUrl })
   if (!track || !fitsBlindTestTimer(track, question.timeLimit)) {
     return { kind: 'error', reason: 'extrait invalide : startS + timer de la question ≤ 30 s (startS de 0 à 10 avec le timer de 20 s)' }
   }

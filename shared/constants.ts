@@ -180,6 +180,14 @@ export const AUDIO_EXTRACT_START_S = 0;
 // laquelle il reste moins de AUDIO_URL_MIN_VALIDITY_MS, en vérifiant toutes les AUDIO_URL_REFRESH_INTERVAL_MS.
 export const AUDIO_URL_MIN_VALIDITY_MS = 5 * 60_000;
 export const AUDIO_URL_REFRESH_INTERVAL_MS = 60_000;
+// Adresse d'un extrait publiée dans la session : https et 2 048 caractères au plus (règle de la base
+// currentQuestion/audio/url et nextAudio/url). Une adresse gardée (music.previewUrl) suit la même limite.
+export const AUDIO_URL_MAX_LENGTH = 2048;
+// Réglage à distance de la façon d'obtenir les extraits (console Firebase seulement, lu par l'hôte) : absent
+// ou « deezer », l'hôte demande l'adresse à la source du morceau (comportement d'origine) ; « stored », il
+// prend d'abord l'adresse gardée avec le morceau (music.previewUrl), avec repli sur la source. Voir
+// shared/audioResolution.ts.
+export const AUDIO_SOURCE_SETTING_PATH = 'config/audioSource';
 // Fin de l'extrait à la fin de son timing (20 s ou 30 s), fondus en cosinus joués par la rampe native du
 // moteur audio de la TV :
 // - tout le monde a répondu avant la fin du chrono : l'extrait continue, puis s'éteint sur ses

@@ -177,6 +177,9 @@ export interface MusicTrack {
   // Réponse libre : autres écritures acceptées du titre (« Satisfaction ») et de l'artiste (« Gims »).
   titleAliases?: string[];
   artistAliases?: string[];
+  // Adresse stable de l'extrait de 30 s, gardée avec le morceau (https, sans expiration) : utilisée seulement
+  // si config/audioSource vaut « stored » (shared/audioResolution.ts). Absente : la source du morceau.
+  previewUrl?: string;
 }
 
 // Extrait publié pendant QUESTION : seulement une adresse temporaire, jamais l'identifiant ni le titre.
