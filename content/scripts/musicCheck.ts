@@ -61,6 +61,9 @@ export function realTracks(question: TrackQuestion): string[] {
 
 export interface FoundTrack {
   id: string
+  // Code ISRC de l'enregistrement (lu sur /track/{id} de Deezer) : retrouver le même morceau chez une autre
+  // source d'extraits. Absent si `music:lookup` a été relancé depuis (la recherche Deezer ne le donne pas).
+  isrc?: string
   title: string
   artist: string
   album: string
