@@ -1,4 +1,5 @@
 import {
+  attributeBlocking,
   blockingWithin,
   cpuOf,
   debugChangeNumber,
@@ -8,8 +9,10 @@ import {
   debugStartsNewStep,
   debugWrittenAt,
   decodingWithin,
+  samplesDuring,
   type DebugCounts,
   type DebugEntry,
+  type DebugSpan,
 } from '@shared/tvDebug'
 import type { PublicSession } from '@shared/types'
 
@@ -18,8 +21,10 @@ import { musicPlayer } from '../sound/musicPlayer'
 import { subscriptionCounts } from '../subscriptions'
 import { browserCounts, nativeClearTimeout, nativeSetTimeout } from './browserCounters'
 import { timeCpuLoop } from './cpuLoop'
-import { decodeSpans, downloadsWithin, musicLoadsWithin } from './loadLog'
+import { FrameProbe } from './frameProbe'
+import { decodeSpans, decodeWork, downloadsWithin, measureImages, musicLoadsWithin } from './loadLog'
 import { MainThreadWatch } from './mainThreadWatch'
+import { noteWork, startWorkLog, stopWorkLog, workSpans } from './workLog'
 import { WorkerWatch } from './workerWatch'
 
 // Compteur de ressources (?debug=1) : une ligne par étape, écrite 1 s après le dernier champ reçu, quand
@@ -86,12 +91,14 @@ class DebugMonitor {
   private lastReadAt = 0
   // Un relevé en attente du Worker s'abandonne quand le compteur s'éteint.
   private run = 0
-  private readonly mainThread = new MainThreadWatch()
+  private readonly frames = new FrameProbe()
+  private readonly mainThread = new MainThreadWatch(() => this.frames.wake())
   private readonly worker = new WorkerWatch()
   private readonly listeners = new Set<() => void>()
 
   start(): void {
     this.isRunning = true
+    startWorkLog()
     this.mainThread.start()
     this.worker.start()
     // Deux calculs à blanc : la première mesure ne doit pas compter la compilation de la boucle.
@@ -103,6 +110,8 @@ class DebugMonitor {
   // Compteur éteint, ou autre partie : tout repart de zéro.
   stop(): void {
     this.isRunning = false
+    stopWorkLog()
+    this.frames.stop()
     this.mainThread.stop()
     this.worker.stop()
     this.run += 1
@@ -144,8 +153,18 @@ class DebugMonitor {
     } else {
       this.pending.push({ before, after: session, firstAt: now, lastAt: now, displayedAt: null, renders: 0 })
     }
+    this.frames.wake()
     if (this.timer !== null) nativeClearTimeout(this.timer)
     this.timer = nativeSetTimeout(() => this.close(), SETTLE_MS)
+  }
+
+  renderStart(): number {
+    return performance.now()
+  }
+
+  // Rendu de la partie, de son début à la fin de ses effets d'affichage.
+  noteReact(from: number): void {
+    noteWork('react', from, performance.now())
   }
 
   noteRender(): void {
@@ -174,12 +193,15 @@ class DebugMonitor {
     this.lastReadAt = performance.now()
     const { run } = this
     // Après la boucle du fil principal : jamais les deux en même temps.
-    void this.worker.probe().then((passes) => {
+    void this.worker.probe().then(async (passes) => {
+      const images = run === this.run ? await measureImages() : null
       if (run !== this.run) return
       const workerCpu = cpuOf(passes)
-      const complete = entries.map(({ entry, from, to }): DebugEntry => ({
+      const complete = entries.map(({ entry, from, to, busy }): DebugEntry => ({
         ...entry,
+        images,
         workerCpu,
+        workerDuring: passes === null ? null : samplesDuring(this.worker.samples, busy, from, to),
         workerLate: passes === null ? null : blockingWithin(this.worker.late, from, to),
       }))
       this.entries = [...this.entries, ...complete].slice(-MAX_ENTRIES)
@@ -190,7 +212,7 @@ class DebugMonitor {
 
   // Une étape, de l'action de l'hôte à endsAt (étape suivante, ou relevé). freeFrom : fin du relevé précédent
   // (null : étape d'une rafale, la précédente la touche).
-  private entryOf(step: Pending, endsAt: number, freeFrom: number | null, counts: DebugCounts, cpu: DebugEntry['cpu']): { entry: DebugEntry; from: number; to: number } {
+  private entryOf(step: Pending, endsAt: number, freeFrom: number | null, counts: DebugCounts, cpu: DebugEntry['cpu']): { entry: DebugEntry; from: number; to: number; busy: readonly DebugSpan[] } {
     const { before, after, firstAt, lastAt, displayedAt, renders } = step
     const from = debugPhase(before)
     const to = debugPhase(after)
@@ -202,6 +224,8 @@ class DebugMonitor {
     const startedAt = firstAt - (networkMs ?? 0)
     const { blocked, longTasks } = this.mainThread
     const { loads } = musicPlayer.stats
+    const lineFrom = Math.min(freeFrom ?? startedAt, startedAt)
+    const busy = [...blocked, ...(longTasks ?? [])]
     const entry: DebugEntry = {
       id: this.nextId++,
       from,
@@ -219,12 +243,15 @@ class DebugMonitor {
       workerLate: null,
       cpu,
       workerCpu: null,
+      workerDuring: null,
+      attribution: attributeBlocking(busy, [...workSpans(), ...decodeWork(loads)], lineFrom, endsAt),
+      images: null,
       decoding: decodingWithin(decodeSpans(loads), startedAt, endsAt),
-      musicLoads: musicLoadsWithin(loads, startedAt, endsAt),
+      musicLoads: musicLoadsWithin(loads, blocked, startedAt, endsAt),
       downloads: downloadsWithin(startedAt, endsAt),
       counts,
     }
-    return { entry, from: Math.min(freeFrom ?? startedAt, startedAt), to: endsAt }
+    return { entry, from: lineFrom, to: endsAt, busy }
   }
 }
 

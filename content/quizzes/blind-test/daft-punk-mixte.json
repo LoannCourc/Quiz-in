@@ -1,0 +1,217 @@
+{
+  "id": "daft-punk-mixte",
+  "gameType": "blindTest",
+  "title": "Daft Punk : mix",
+  "theme": "Musique",
+  "description": "Du robot rock aux Champs-Élysées : dix titres du duo électro.",
+  "audience": "all",
+  "poster": "cyan",
+  "icon": "discoBall",
+  "genre": "electro",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "dfp-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Harder, Better, Faster, Stronger – Daft Punk",
+        "Veridis Quo – Daft Punk",
+        "Face to Face – Daft Punk",
+        "Voyager – Daft Punk"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Harder, Better, Faster, Stronger"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Daft Punk",
+        "title": "Harder, Better, Faster, Stronger"
+      }
+    },
+    {
+      "id": "dfp-02",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Burnin' – Daft Punk",
+        "Revolution 909 – Daft Punk",
+        "Rollin' & Scratchin' – Daft Punk",
+        "Digital Love – Daft Punk"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Digital Love"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Daft Punk",
+        "title": "Digital Love"
+      }
+    },
+    {
+      "id": "dfp-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Alive – Daft Punk",
+        "Human After All – Daft Punk",
+        "Da Funk – Daft Punk",
+        "The Prime Time of Your Life – Daft Punk"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Da Funk"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Daft Punk",
+        "title": "Da Funk"
+      }
+    },
+    {
+      "id": "dfp-04",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Television Rules the Nation – Daft Punk",
+        "Aerodynamic – Daft Punk",
+        "Crescendolls – Daft Punk",
+        "Short Circuit – Daft Punk"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Aerodynamic"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Daft Punk",
+        "title": "Aerodynamic"
+      }
+    },
+    {
+      "id": "dfp-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Technologic – Daft Punk",
+        "Superheroes – Daft Punk",
+        "High Life – Daft Punk",
+        "Nightvision – Daft Punk"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Technologic"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Daft Punk",
+        "title": "Technologic"
+      }
+    },
+    {
+      "id": "dfp-06",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Too Long – Daft Punk",
+        "Fragments of Time – Daft Punk",
+        "Doin' It Right – Daft Punk",
+        "Robot Rock – Daft Punk"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Robot Rock"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Daft Punk",
+        "title": "Robot Rock"
+      }
+    },
+    {
+      "id": "dfp-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Touch – Daft Punk",
+        "Contact – Daft Punk",
+        "Instant Crush – Daft Punk",
+        "Within – Daft Punk"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Instant Crush"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Daft Punk",
+        "title": "Instant Crush"
+      }
+    },
+    {
+      "id": "dfp-08",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Beyond – Daft Punk",
+        "Lose Yourself to Dance – Daft Punk",
+        "Motherboard – Daft Punk",
+        "Derezzed – Daft Punk"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Lose Yourself to Dance"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Daft Punk",
+        "title": "Lose Yourself to Dance"
+      }
+    },
+    {
+      "id": "dfp-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Giorgio by Moroder – Daft Punk",
+        "Teachers – Daft Punk",
+        "The Game Has Changed – Daft Punk",
+        "Rinzler – Daft Punk"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Giorgio by Moroder"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Daft Punk",
+        "title": "Giorgio by Moroder"
+      }
+    },
+    {
+      "id": "dfp-10",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Fall – Daft Punk",
+        "End of Line – Daft Punk",
+        "Phoenix – Daft Punk",
+        "Something About Us – Daft Punk"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Something About Us"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Daft Punk",
+        "title": "Something About Us"
+      }
+    }
+  ]
+}

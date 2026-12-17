@@ -11,7 +11,9 @@ export function useDebugEnabled(): boolean {
 
 // Première image après chaque transition ; sans effet hors d'une transition mesurée.
 export function useDebugDisplayed(): void {
+  const renderedFrom = debugMonitor.renderStart()
   useLayoutEffect(() => {
+    debugMonitor.noteReact(renderedFrom)
     if (!debugMonitor.isPending) return
     debugMonitor.noteRender()
     const frameId = nativeRequestFrame(() => debugMonitor.noteDisplayed())

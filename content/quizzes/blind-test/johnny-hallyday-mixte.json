@@ -1,0 +1,218 @@
+{
+  "id": "johnny-hallyday-mixte",
+  "gameType": "blindTest",
+  "title": "Johnny Hallyday : mix",
+  "theme": "Musique",
+  "description": "Du Pénitencier à Allumer le feu : un blind test 100 % Johnny.",
+  "audience": "all",
+  "poster": "red",
+  "icon": "guitar",
+  "genre": "rock",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "jhy-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Que je t'aime – Johnny Hallyday",
+        "Allumer le feu – Johnny Hallyday",
+        "L'envie – Johnny Hallyday",
+        "Quelque chose de Tennessee – Johnny Hallyday"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Que je t'aime"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Johnny Hallyday",
+        "title": "Que je t'aime"
+      }
+    },
+    {
+      "id": "jhy-02",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Je suis né dans la rue – Johnny Hallyday",
+        "Laura – Johnny Hallyday",
+        "Un dimanche de janvier – Johnny Hallyday",
+        "Gabrielle – Johnny Hallyday"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Gabrielle"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Johnny Hallyday",
+        "title": "Gabrielle"
+      }
+    },
+    {
+      "id": "jhy-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Pour moi la vie va commencer – Johnny Hallyday",
+        "Toute la musique que j'aime – Johnny Hallyday",
+        "Marie – Johnny Hallyday",
+        "Ça ne change pas un homme – Johnny Hallyday"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Marie"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Johnny Hallyday",
+        "title": "Marie"
+      }
+    },
+    {
+      "id": "jhy-04",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Le bon temps du rock and roll – Johnny Hallyday",
+        "Le pénitencier – Johnny Hallyday",
+        "Diego libre dans sa tête – Johnny Hallyday",
+        "Tout au bout de nos peines – Johnny Hallyday"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Le pénitencier"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Johnny Hallyday",
+        "title": "Le pénitencier"
+      }
+    },
+    {
+      "id": "jhy-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Noir c'est noir – Johnny Hallyday",
+        "Souvenirs souvenirs – Johnny Hallyday",
+        "Da dou ron ron – Johnny Hallyday",
+        "L'idole des jeunes – Johnny Hallyday"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Noir c'est noir"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Johnny Hallyday",
+        "title": "Noir c'est noir"
+      }
+    },
+    {
+      "id": "jhy-06",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Excuse-moi partenaire – Johnny Hallyday",
+        "Un jour viendra – Johnny Hallyday",
+        "Rock'n'roll attitude – Johnny Hallyday",
+        "Retiens la nuit – Johnny Hallyday"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Retiens la nuit"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Johnny Hallyday",
+        "title": "Retiens la nuit"
+      }
+    },
+    {
+      "id": "jhy-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Je t'attends – Johnny Hallyday",
+        "Requiem pour un fou – Johnny Hallyday",
+        "Sang pour sang – Johnny Hallyday",
+        "Respect – Johnny Hallyday"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Sang pour sang"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Johnny Hallyday",
+        "title": "Sang pour sang"
+      }
+    },
+    {
+      "id": "jhy-08",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "J'ai un problème – Johnny Hallyday",
+        "Oh Ma Jolie Sarah – Johnny Hallyday",
+        "Johnny B. Goode – Johnny Hallyday",
+        "Elle m'oublie – Johnny Hallyday"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Oh Ma Jolie Sarah"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Johnny Hallyday",
+        "title": "Oh ! ma jolie Sarah",
+        "displayTitle": "Oh Ma Jolie Sarah"
+      }
+    },
+    {
+      "id": "jhy-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Je te promets – Johnny Hallyday",
+        "Aimer vivre – Johnny Hallyday",
+        "Vivre pour le meilleur – Johnny Hallyday",
+        "Ce que je sais – Johnny Hallyday"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Je te promets"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Johnny Hallyday",
+        "title": "Je te promets"
+      }
+    },
+    {
+      "id": "jhy-10",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Si tu pars – Johnny Hallyday",
+        "T'aimer si mal – Johnny Hallyday",
+        "Quand revient la nuit – Johnny Hallyday",
+        "Ma gueule – Johnny Hallyday"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Ma gueule"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Johnny Hallyday",
+        "title": "Ma gueule"
+      }
+    }
+  ]
+}

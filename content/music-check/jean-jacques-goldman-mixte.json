@@ -1,0 +1,567 @@
+{
+  "quizId": "jean-jacques-goldman-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "jjg-01",
+      "query": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Il suffira d'un signe"
+      },
+      "found": {
+        "id": "596760",
+        "isrc": "FRZ088100800",
+        "title": "Il suffira d'un signe",
+        "artist": "Jean-Jacques Goldman",
+        "album": "A l'envers",
+        "durationS": 350,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/596760",
+        "explicit": false,
+        "rank": 740422
+      },
+      "alternatives": [
+        {
+          "id": "730169432",
+          "title": "Il suffira d'un signe",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Singulier 81 - 89",
+          "durationS": 262,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730169432",
+          "explicit": false,
+          "rank": 670952
+        },
+        {
+          "id": "4023698211",
+          "title": "Il suffira d'un signe",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Il suffira d'un signe",
+          "durationS": 260,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4023698211",
+          "explicit": false,
+          "rank": 352014
+        },
+        {
+          "id": "2639933",
+          "title": "Il suffira d'un signe",
+          "artist": "Jean-Jacques Goldman",
+          "album": "La collection 81-89",
+          "durationS": 350,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2639933",
+          "explicit": false,
+          "rank": 381350
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jjg-02",
+      "query": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Quand la musique est bonne"
+      },
+      "found": {
+        "id": "7120489",
+        "isrc": "FRZ088200250",
+        "title": "Quand la musique est bonne",
+        "artist": "Jean-Jacques Goldman",
+        "album": "Quand la musique est bonne",
+        "durationS": 230,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/7120489",
+        "explicit": false,
+        "rank": 902368
+      },
+      "alternatives": [
+        {
+          "id": "730169452",
+          "title": "Quand la musique est bonne",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Singulier 81 - 89",
+          "durationS": 230,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730169452",
+          "explicit": false,
+          "rank": 542047
+        },
+        {
+          "id": "2639945",
+          "title": "Quand la musique est bonne",
+          "artist": "Jean-Jacques Goldman",
+          "album": "La collection 81-89",
+          "durationS": 230,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2639945",
+          "explicit": false,
+          "rank": 449996
+        },
+        {
+          "id": "730182982",
+          "title": "Quand la musique est bonne (Live En public 1986)",
+          "artist": "Jean-Jacques Goldman",
+          "album": "En public (Live)",
+          "durationS": 306,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730182982",
+          "explicit": false,
+          "rank": 340754
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jjg-03",
+      "query": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Puisque tu pars"
+      },
+      "found": {
+        "id": "582165",
+        "isrc": "FRZ088700050",
+        "title": "Puisque tu pars",
+        "artist": "Jean-Jacques Goldman",
+        "album": "Entre gris clair et gris foncé",
+        "durationS": 450,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/582165",
+        "explicit": false,
+        "rank": 809374
+      },
+      "alternatives": [
+        {
+          "id": "730169702",
+          "title": "Puisque tu pars",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Singulier 81 - 89",
+          "durationS": 450,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730169702",
+          "explicit": false,
+          "rank": 525252
+        },
+        {
+          "id": "2639979",
+          "title": "Puisque tu pars",
+          "artist": "Jean-Jacques Goldman",
+          "album": "La collection 81-89",
+          "durationS": 450,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2639979",
+          "explicit": false,
+          "rank": 359643
+        },
+        {
+          "id": "4271565392",
+          "title": "Puisque tu pars (Edit radio)",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Puisque tu pars",
+          "durationS": 279,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4271565392",
+          "explicit": false,
+          "rank": 399775
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jjg-04",
+      "query": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Comme toi"
+      },
+      "found": {
+        "id": "7120485",
+        "isrc": "FRZ088200260",
+        "title": "Comme toi",
+        "artist": "Jean-Jacques Goldman",
+        "album": "Quand la musique est bonne",
+        "durationS": 257,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/7120485",
+        "explicit": false,
+        "rank": 847401
+      },
+      "alternatives": [
+        {
+          "id": "730169462",
+          "title": "Comme toi",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Singulier 81 - 89",
+          "durationS": 257,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730169462",
+          "explicit": false,
+          "rank": 517776
+        },
+        {
+          "id": "2639941",
+          "title": "Comme toi",
+          "artist": "Jean-Jacques Goldman",
+          "album": "La collection 81-89",
+          "durationS": 257,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2639941",
+          "explicit": false,
+          "rank": 404634
+        },
+        {
+          "id": "4280601702",
+          "title": "Comme toi",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Comme toi",
+          "durationS": 260,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4280601702",
+          "explicit": false,
+          "rank": 70192
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jjg-05",
+      "query": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Encore un matin"
+      },
+      "found": {
+        "id": "730187082",
+        "isrc": "FRZ088300060",
+        "title": "Encore un matin",
+        "artist": "Jean-Jacques Goldman",
+        "album": "Positif",
+        "durationS": 251,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/730187082",
+        "explicit": false,
+        "rank": 756280
+      },
+      "alternatives": [
+        {
+          "id": "2639957",
+          "title": "Encore un matin",
+          "artist": "Jean-Jacques Goldman",
+          "album": "La collection 81-89",
+          "durationS": 251,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2639957",
+          "explicit": false,
+          "rank": 499973
+        },
+        {
+          "id": "730169542",
+          "title": "Encore un matin",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Singulier 81 - 89",
+          "durationS": 251,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730169542",
+          "explicit": false,
+          "rank": 448388
+        },
+        {
+          "id": "730166252",
+          "title": "Encore un matin (Live Un tour ensemble 2002)",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Un tour ensemble (Live)",
+          "durationS": 268,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730166252",
+          "explicit": false,
+          "rank": 504864
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jjg-06",
+      "query": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Pas toi"
+      },
+      "found": {
+        "id": "730166792",
+        "isrc": "FRZ088500090",
+        "title": "Pas toi",
+        "artist": "Jean-Jacques Goldman",
+        "album": "Non homologué",
+        "durationS": 331,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/730166792",
+        "explicit": false,
+        "rank": 779776
+      },
+      "alternatives": [
+        {
+          "id": "730169662",
+          "title": "Pas toi",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Singulier 81 - 89",
+          "durationS": 331,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730169662",
+          "explicit": false,
+          "rank": 462529
+        },
+        {
+          "id": "2639965",
+          "title": "Pas toi",
+          "artist": "Jean-Jacques Goldman",
+          "album": "La collection 81-89",
+          "durationS": 331,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2639965",
+          "explicit": false,
+          "rank": 403418
+        },
+        {
+          "id": "14892134",
+          "title": "Pas toi (Live En passant 1998)",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Tournée 98 - En passant (Live)",
+          "durationS": 444,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14892134",
+          "explicit": false,
+          "rank": 402807
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jjg-07",
+      "query": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Je marche seul"
+      },
+      "found": {
+        "id": "730166832",
+        "isrc": "FRZ088500060",
+        "title": "Je marche seul",
+        "artist": "Jean-Jacques Goldman",
+        "album": "Non homologué",
+        "durationS": 243,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/730166832",
+        "explicit": false,
+        "rank": 777051
+      },
+      "alternatives": [
+        {
+          "id": "730169632",
+          "title": "Je marche seul",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Singulier 81 - 89",
+          "durationS": 243,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730169632",
+          "explicit": false,
+          "rank": 454286
+        },
+        {
+          "id": "2639969",
+          "title": "Je marche seul",
+          "artist": "Jean-Jacques Goldman",
+          "album": "La collection 81-89",
+          "durationS": 243,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2639969",
+          "explicit": false,
+          "rank": 356546
+        },
+        {
+          "id": "62780458",
+          "title": "Je marche seul (Version longue)",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Quelques choses bizarres (81-91)",
+          "durationS": 357,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/62780458",
+          "explicit": false,
+          "rank": 340298
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jjg-08",
+      "query": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "C'est ta chance"
+      },
+      "found": {
+        "id": "582159",
+        "isrc": "FRZ088700060",
+        "title": "C'est ta chance",
+        "artist": "Jean-Jacques Goldman",
+        "album": "Entre gris clair et gris foncé",
+        "durationS": 304,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/582159",
+        "explicit": false,
+        "rank": 641111
+      },
+      "alternatives": [
+        {
+          "id": "730169712",
+          "title": "C'est ta chance",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Singulier 81 - 89",
+          "durationS": 304,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730169712",
+          "explicit": false,
+          "rank": 476513
+        },
+        {
+          "id": "2639976",
+          "title": "C'est ta chance",
+          "artist": "Jean-Jacques Goldman",
+          "album": "La collection 81-89",
+          "durationS": 308,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2639976",
+          "explicit": false,
+          "rank": 291972
+        },
+        {
+          "id": "730177512",
+          "title": "C'est ta chance (Live Traces 1989)",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Traces (Live)",
+          "durationS": 391,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730177512",
+          "explicit": false,
+          "rank": 296650
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jjg-09",
+      "query": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Veiller tard"
+      },
+      "found": {
+        "id": "7120488",
+        "isrc": "FRZ088200390",
+        "title": "Veiller tard",
+        "artist": "Jean-Jacques Goldman",
+        "album": "Quand la musique est bonne",
+        "durationS": 230,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/7120488",
+        "explicit": false,
+        "rank": 579024
+      },
+      "alternatives": [
+        {
+          "id": "2639944",
+          "title": "Veiller tard",
+          "artist": "Jean-Jacques Goldman",
+          "album": "La collection 81-89",
+          "durationS": 230,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2639944",
+          "explicit": false,
+          "rank": 340076
+        },
+        {
+          "id": "730169512",
+          "title": "Veiller tard (Live)",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Singulier 81 - 89",
+          "durationS": 248,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730169512",
+          "explicit": false,
+          "rank": 533369
+        },
+        {
+          "id": "730166302",
+          "title": "Veiller tard (Live Un tour ensemble 2002)",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Un tour ensemble (Live)",
+          "durationS": 407,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730166302",
+          "explicit": false,
+          "rank": 494383
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jjg-10",
+      "query": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Elle a fait un bébé toute seule"
+      },
+      "found": {
+        "id": "582170",
+        "isrc": "FRZ088700390",
+        "title": "Elle a fait un bébé toute seule",
+        "artist": "Jean-Jacques Goldman",
+        "album": "Entre gris clair et gris foncé",
+        "durationS": 230,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/582170",
+        "explicit": false,
+        "rank": 696441
+      },
+      "alternatives": [
+        {
+          "id": "730169692",
+          "title": "Elle a fait un bébé toute seule",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Singulier 81 - 89",
+          "durationS": 230,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/730169692",
+          "explicit": false,
+          "rank": 447918
+        },
+        {
+          "id": "4342514252",
+          "title": "Elle a fait un bébé toute seule (Version maxi)",
+          "artist": "Jean-Jacques Goldman",
+          "album": "Elle a fait un bébé toute seule",
+          "durationS": 261,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4342514252",
+          "explicit": false,
+          "rank": 274155
+        },
+        {
+          "id": "2639982",
+          "title": "Elle a fait un bébé toute seule",
+          "artist": "Jean-Jacques Goldman",
+          "album": "La collection 81-89",
+          "durationS": 230,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2639982",
+          "explicit": false,
+          "rank": 293500
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

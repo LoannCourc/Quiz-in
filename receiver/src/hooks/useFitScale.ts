@@ -1,4 +1,5 @@
 import { useLayoutEffect, useState } from 'react'
+import { timeWork } from '../lib/debug/workLog'
 
 // Échelle réduite par pas jusqu'à ce que tout tienne : au plus MAX_STEPS mesures par échelle, faites avant
 // l'affichage (effet de mise en page), donc sans clignotement.
@@ -41,7 +42,8 @@ export function useFitScale(fitKey: string, options: FitOptions): (element: HTML
     const names = variablesKey.split(',')
     const settings: FitOptions = { variables: names, boxes, texts, includeRoot }
     if (!root) return
-    const fit = () => {
+    const fit = () => timeWork('fit', fitNow)
+    const fitNow = () => {
       names.forEach((name) => root.style.setProperty(name, '1'))
       for (const name of names) {
         let scale = 1

@@ -1,0 +1,189 @@
+{
+  "id": "dinosaures-enfants",
+  "title": "Spécial enfants : les dinosaures",
+  "theme": "Sciences et nature",
+  "description": "Tyrannosaure, tricératops et fossiles : dix questions faciles sur les dinosaures, pensées pour les enfants.",
+  "audience": "kids",
+  "poster": "green",
+  "level": "easy",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "din-01",
+      "text": "Quel dinosaure est surnommé le « roi des dinosaures » ?",
+      "options": [
+        "Le diplodocus",
+        "Le tricératops",
+        "Le tyrannosaure",
+        "Le vélociraptor"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "tyrannosaure",
+        "le tyrannosaure",
+        "t-rex",
+        "t rex",
+        "tyrannosaurus rex"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "din-02",
+      "text": "Quel dinosaure a trois cornes sur la tête ?",
+      "options": [
+        "Le stégosaure",
+        "Le tricératops",
+        "Le tyrannosaure",
+        "Le diplodocus"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "tricératops",
+        "le tricératops",
+        "triceratops"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "din-03",
+      "text": "Quel dinosaure au très long cou mangeait les feuilles des arbres ?",
+      "options": [
+        "Le diplodocus",
+        "Le tyrannosaure",
+        "Le vélociraptor",
+        "Le tricératops"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "diplodocus",
+        "le diplodocus"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "din-04",
+      "text": "Comment appelle-t-on les restes d'animaux anciens conservés dans la roche ?",
+      "options": [
+        "Des minéraux",
+        "Des cristaux",
+        "Des météorites",
+        "Des fossiles"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "fossiles",
+        "des fossiles",
+        "fossile",
+        "un fossile"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "din-05",
+      "text": "Comment s'appelle le scientifique qui étudie les dinosaures et les fossiles ?",
+      "options": [
+        "Un archéologue",
+        "Un géologue",
+        "Un paléontologue",
+        "Un astronome"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "paléontologue",
+        "un paléontologue",
+        "paleontologue"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "din-06",
+      "text": "Il y a environ combien d'années les dinosaures géants ont-ils disparu ?",
+      "options": [
+        "6 000 ans",
+        "66 millions d'années",
+        "1 million d'années",
+        "1 milliard d'années"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "66 millions",
+        "66 millions d'années",
+        "soixante-six millions d'années"
+      ],
+      "difficulty": 2,
+      "explanation": "Une grande catastrophe, probablement la chute d'un astéroïde, en serait la cause."
+    },
+    {
+      "id": "din-07",
+      "text": "Quel animal d'aujourd'hui descend des dinosaures ?",
+      "options": [
+        "L'oiseau",
+        "Le lézard",
+        "La grenouille",
+        "Le requin"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "oiseau",
+        "l'oiseau",
+        "les oiseaux",
+        "oiseaux"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "din-08",
+      "text": "Quel dinosaure a des plaques sur le dos et des piques au bout de la queue ?",
+      "options": [
+        "Le tricératops",
+        "Le diplodocus",
+        "Le tyrannosaure",
+        "Le stégosaure"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "stégosaure",
+        "le stégosaure",
+        "stegosaure"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "din-09",
+      "text": "Dans quel film des dinosaures vivent-ils dans un parc ?",
+      "options": [
+        "Jumanji",
+        "King Kong",
+        "Jurassic Park",
+        "Le Monde de Nemo"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "jurassic park",
+        "jurassic world"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "din-10",
+      "text": "Comment naissaient les bébés dinosaures ?",
+      "options": [
+        "Dans une poche comme le kangourou",
+        "Dans des œufs",
+        "Dans des cocons",
+        "Directement dans l'eau"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "oeufs",
+        "des œufs",
+        "des oeufs",
+        "dans des œufs",
+        "dans des oeufs",
+        "œufs"
+      ],
+      "difficulty": 1
+    }
+  ]
+}

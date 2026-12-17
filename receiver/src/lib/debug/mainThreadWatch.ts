@@ -16,6 +16,13 @@ export class MainThreadWatch {
   private timer: ReturnType<typeof nativeSetTimeout> | null = null
   private observer: PerformanceObserver | null = null
 
+  // Après chaque retard du battement.
+  private readonly onLate: () => void
+
+  constructor(onLate: () => void) {
+    this.onLate = onLate
+  }
+
   start(): void {
     this.stop()
     this.beat()
@@ -41,7 +48,10 @@ export class MainThreadWatch {
     const expectedAt = performance.now() + BEAT_MS
     this.timer = nativeSetTimeout(() => {
       const now = performance.now()
-      if (now - expectedAt > LATE_MS) this.blocked = [...this.blocked, { from: expectedAt, to: now }].slice(-MAX_SPANS)
+      if (now - expectedAt > LATE_MS) {
+        this.blocked = [...this.blocked, { from: expectedAt, to: now }].slice(-MAX_SPANS)
+        this.onLate()
+      }
       this.beat()
     }, BEAT_MS)
   }

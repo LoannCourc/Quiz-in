@@ -1,9 +1,11 @@
+import { END_APP_CARD_DELAY_MS, showsEndAppCard } from '@shared/appDownload'
 import { podiumEntryMs } from '@shared/rankingTimeline'
 import { SUSPENSE_DRUMROLL_MS } from '@shared/sound'
 import type { PublicSession } from '@shared/types'
 import { useEffect, useState } from 'react'
 
 import { Confetti, ConfettiRain } from '../components/Confetti'
+import { EndAppCard } from '../components/EndAppCard'
 import { Podium } from '../components/Podium'
 import { QuizNameLine } from '../components/QuizNameLine'
 import { RankingList } from '../components/RankingList'
@@ -19,6 +21,9 @@ import './EndScreen.css'
 const PODIUM_SIZE = 3
 // Au-delà, les lignes suivant le podium passent sur deux colonnes pour tenir à l'écran.
 const SINGLE_COLUMN_MAX_ROWS = 6
+// Avec la carte de l'appli (jusqu'à 12 joueurs) : liste en haut de sa colonne, deux colonnes dès 5 lignes, pour
+// laisser le coin bas droit libre dès l'arrivée de l'écran (rien ne bouge quand la carte apparaît).
+const SINGLE_COLUMN_MAX_ROWS_WITH_APP_CARD = 4
 // La danse de fin commence quand le 1er a fini de monter sur le podium (animation d'arrivée de 500 ms).
 const DANCE_START_DELAY_MS = 500
 
@@ -64,6 +69,12 @@ function EndPodium({ session, podiumStartMs }: { session: PublicSession; podiumS
   // Confettis à l'arrivée du 1er, avec le tada, puis pluie légère ; la danse commence une fois le 1er posé.
   const isFirstIn = useDelayPassed(session.phaseStartedAt, podiumEntryMs(0, podiumStartMs))
   const isDancing = useDelayPassed(session.phaseStartedAt, podiumEntryMs(0, podiumStartMs) + DANCE_START_DELAY_MS)
+  // Carte « À vous d'organiser… » : END_APP_CARD_DELAY_MS après que le 1er est posé, jusqu'à 12 joueurs. Le choix du
+  // prochain jeu remplace cet écran par le salon d'attente (ReceiverScreen) : la carte n'y est jamais. Jamais en
+  // Groupe : le podium des équipes et les meilleurs joueurs occupent toute la largeur, aucun coin n'est libre.
+  const hasAppCard = !session.settings.teams && showsEndAppCard(Object.keys(session.players).length)
+  const isAppCardTime = useDelayPassed(session.phaseStartedAt, podiumEntryMs(0, podiumStartMs) + DANCE_START_DELAY_MS + END_APP_CARD_DELAY_MS)
+  const appCard = hasAppCard && isAppCardTime && <EndAppCard />
   const confetti = isFirstIn && (
     <>
       <Confetti />
@@ -72,7 +83,7 @@ function EndPodium({ session, podiumStartMs }: { session: PublicSession; podiumS
   )
   const players = sortByRank(session.players)
   const others = players.slice(PODIUM_SIZE)
-  const isCrowded = others.length > SINGLE_COLUMN_MAX_ROWS
+  const isCrowded = others.length > (hasAppCard ? SINGLE_COLUMN_MAX_ROWS_WITH_APP_CARD : SINGLE_COLUMN_MAX_ROWS)
 
   // Groupe : podium des équipes, puis les meilleurs joueurs (maquette G3).
   if (session.settings.teams) {
@@ -87,7 +98,7 @@ function EndPodium({ session, podiumStartMs }: { session: PublicSession; podiumS
   }
 
   return (
-    <main className="screen end">
+    <main className={hasAppCard ? 'screen end has-app-card' : 'screen end'}>
       {confetti}
       <QuizNameLine place="end" />
       <h1 className="hero-title">{strings.end.title}</h1>
@@ -95,6 +106,7 @@ function EndPodium({ session, podiumStartMs }: { session: PublicSession; podiumS
         <Podium players={players.slice(0, PODIUM_SIZE)} delays={delays} dance={isDancing} />
         <RankingList players={others} columns={isCrowded ? 2 : 1} dance={isDancing} />
       </div>
+      {appCard}
     </main>
   )
 }

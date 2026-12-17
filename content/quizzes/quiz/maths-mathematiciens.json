@@ -1,0 +1,176 @@
+{
+  "id": "maths-mathematiciens",
+  "title": "Les grands mathématiciens",
+  "theme": "Sciences et nature",
+  "description": "De Pythagore à Turing : dix questions sur les esprits brillants qui ont marqué l'histoire des mathématiques.",
+  "audience": "all",
+  "poster": "violet",
+  "level": "medium",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "mmt-01",
+      "text": "Quel mathématicien grec est célèbre pour son théorème sur les triangles rectangles ?",
+      "options": [
+        "Euclide",
+        "Pythagore",
+        "Archimède",
+        "Thalès"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "pythagore"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mmt-02",
+      "text": "Quel savant grec aurait crié « Eurêka ! » en sortant de son bain ?",
+      "options": [
+        "Archimède",
+        "Pythagore",
+        "Euclide",
+        "Aristote"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "archimede"
+      ],
+      "difficulty": 1,
+      "explanation": "Il venait de comprendre la poussée qui porte aujourd'hui son nom."
+    },
+    {
+      "id": "mmt-03",
+      "text": "Quel mathématicien et philosophe français a donné son nom au repère cartésien ?",
+      "options": [
+        "Blaise Pascal",
+        "Pierre de Fermat",
+        "Évariste Galois",
+        "René Descartes"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "descartes",
+        "rené descartes",
+        "rene descartes"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mmt-04",
+      "text": "Quel mathématicien français a écrit en marge d'un livre ne pas avoir la place de démontrer un célèbre théorème ?",
+      "options": [
+        "Blaise Pascal",
+        "René Descartes",
+        "Pierre de Fermat",
+        "Joseph Fourier"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "fermat",
+        "pierre de fermat"
+      ],
+      "difficulty": 3,
+      "explanation": "Sa démonstration n'a été trouvée qu'en 1994, par Andrew Wiles."
+    },
+    {
+      "id": "mmt-05",
+      "text": "Quelle mathématicienne britannique du XIXe siècle est considérée comme la première programmeuse de l'histoire ?",
+      "options": [
+        "Grace Hopper",
+        "Ada Lovelace",
+        "Sophie Germain",
+        "Emmy Noether"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "ada lovelace",
+        "lovelace"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mmt-06",
+      "text": "Quel mathématicien allemand aurait additionné en quelques secondes les nombres de 1 à 100 quand il était enfant ?",
+      "options": [
+        "Carl Friedrich Gauss",
+        "Leonhard Euler",
+        "Bernhard Riemann",
+        "Gottfried Leibniz"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "gauss",
+        "carl friedrich gauss",
+        "carl gauss"
+      ],
+      "difficulty": 3,
+      "explanation": "Selon la légende, il a regroupé les nombres par paires de 101."
+    },
+    {
+      "id": "mmt-07",
+      "text": "Quel mathématicien britannique a contribué à casser le code Enigma pendant la Seconde Guerre mondiale ?",
+      "options": [
+        "Charles Babbage",
+        "John von Neumann",
+        "Bertrand Russell",
+        "Alan Turing"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "turing",
+        "alan turing"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mmt-08",
+      "text": "Quel savant grec a donné son nom à un théorème sur les droites parallèles et les proportions ?",
+      "options": [
+        "Euclide",
+        "Pythagore",
+        "Thalès",
+        "Hippocrate"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "thalès",
+        "thales"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mmt-09",
+      "text": "Quel mathématicien indien autodidacte a été invité à Cambridge par le mathématicien G. H. Hardy ?",
+      "options": [
+        "Aryabhata",
+        "Srinivasa Ramanujan",
+        "Brahmagupta",
+        "Subrahmanyan Chandrasekhar"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "ramanujan",
+        "srinivasa ramanujan"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "mmt-10",
+      "text": "Quel mathématicien suisse du XVIIIe siècle a donné son nom au nombre e (2,718...) ?",
+      "options": [
+        "Leonhard Euler",
+        "Jacques Bernoulli",
+        "Carl Friedrich Gauss",
+        "Pierre-Simon de Laplace"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "euler",
+        "leonhard euler"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

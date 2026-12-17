@@ -1,0 +1,175 @@
+{
+  "id": "etats-unis",
+  "title": "Les États-Unis",
+  "theme": "Géographie",
+  "description": "Capitale, grandes villes, parcs nationaux et fleuves : un tour des États-Unis en dix questions.",
+  "audience": "all",
+  "poster": "blue",
+  "level": "medium",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "usa-01",
+      "text": "Quelle est la capitale des États-Unis ?",
+      "options": [
+        "Washington D.C.",
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "washington",
+        "washington dc",
+        "washington d.c.",
+        "washington d c"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "usa-02",
+      "text": "Quel État américain est le plus peuplé ?",
+      "options": [
+        "Le Texas",
+        "La Floride",
+        "New York",
+        "La Californie"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "californie",
+        "la californie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "usa-03",
+      "text": "Quel fleuve traverse La Nouvelle-Orléans avant de se jeter dans le golfe du Mexique ?",
+      "options": [
+        "Le Missouri",
+        "Le Colorado",
+        "Le Mississippi",
+        "L'Hudson"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "mississippi",
+        "le mississippi"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "usa-04",
+      "text": "Combien d'étoiles compte le drapeau américain ?",
+      "options": [
+        "48",
+        "50",
+        "52",
+        "13"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "50",
+        "cinquante"
+      ],
+      "difficulty": 1,
+      "explanation": "Une étoile par État. Les 13 bandes rappellent les treize colonies d'origine."
+    },
+    {
+      "id": "usa-05",
+      "text": "Quelle ville américaine est surnommée la « Windy City » ?",
+      "options": [
+        "Chicago",
+        "Boston",
+        "Seattle",
+        "San Francisco"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "chicago"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "usa-06",
+      "text": "Quel parc national américain est célèbre pour son geyser Old Faithful ?",
+      "options": [
+        "Yosemite",
+        "Zion",
+        "Bryce Canyon",
+        "Yellowstone"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "yellowstone"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "usa-07",
+      "text": "Quel est le plus grand État américain par la superficie ?",
+      "options": [
+        "Le Texas",
+        "La Californie",
+        "L'Alaska",
+        "Le Montana"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "alaska",
+        "l'alaska"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "usa-08",
+      "text": "Quelle chaîne de montagnes longe la côte est des États-Unis ?",
+      "options": [
+        "Les Rocheuses",
+        "Les Appalaches",
+        "La Sierra Nevada",
+        "Les Cascades"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "appalaches",
+        "les appalaches"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "usa-09",
+      "text": "Dans quelle ville américaine se trouve le quartier d'Hollywood ?",
+      "options": [
+        "Los Angeles",
+        "San Diego",
+        "San Francisco",
+        "Las Vegas"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "los angeles",
+        "la"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "usa-10",
+      "text": "Quel océan borde la côte ouest des États-Unis ?",
+      "options": [
+        "L'océan Atlantique",
+        "L'océan Indien",
+        "L'océan Arctique",
+        "L'océan Pacifique"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "pacifique",
+        "l'océan pacifique",
+        "océan pacifique"
+      ],
+      "difficulty": 1
+    }
+  ]
+}

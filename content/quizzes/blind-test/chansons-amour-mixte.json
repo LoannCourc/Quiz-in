@@ -1,0 +1,218 @@
+{
+  "id": "chansons-amour-mixte",
+  "gameType": "blindTest",
+  "title": "Chansons d'amour",
+  "theme": "Musique",
+  "description": "Déclarations, ballades et slows : dix chansons pour tomber amoureux.",
+  "audience": "all",
+  "poster": "pink",
+  "icon": "cd",
+  "genre": "pop",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "cam-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Unchained Melody – The Righteous Brothers",
+        "Perfect – Ed Sheeran",
+        "All of Me – John Legend",
+        "At Last – Etta James"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Perfect"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Ed Sheeran",
+        "title": "Perfect"
+      }
+    },
+    {
+      "id": "cam-02",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Can't Help Falling in Love – Elvis Presley",
+        "Femmes... je vous aime – Julien Clerc",
+        "Je veux – Zaz",
+        "Someone You Loved – Lewis Capaldi"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Elvis Presley"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Elvis Presley",
+        "title": "Can't Help Falling in Love"
+      }
+    },
+    {
+      "id": "cam-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Stay with Me – Sam Smith",
+        "If I Ain't Got You – Alicia Keys",
+        "Let's Get It On – Marvin Gaye",
+        "Just the Way You Are – Bruno Mars"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Just the Way You Are"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Bruno Mars",
+        "title": "Just the Way You Are"
+      }
+    },
+    {
+      "id": "cam-04",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Can't Get Enough of Your Love, Babe – Barry White",
+        "Hello – Lionel Richie",
+        "Et si tu n'existais pas – Joe Dassin",
+        "Killing Me Softly with His Song – Roberta Flack"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Joe Dassin"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Joe Dassin",
+        "title": "Et si tu n'existais pas"
+      }
+    },
+    {
+      "id": "cam-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "You Can Leave Your Hat On – Joe Cocker",
+        "Je t'aime... moi non plus – Serge Gainsbourg",
+        "When a Man Loves a Woman – Percy Sledge",
+        "Ain't No Sunshine – Bill Withers"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Je t'aime... moi non plus"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Serge Gainsbourg",
+        "title": "Je t'aime moi non plus",
+        "displayTitle": "Je t'aime... moi non plus"
+      }
+    },
+    {
+      "id": "cam-06",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Aline – Christophe",
+        "I Just Called to Say I Love You – Stevie Wonder",
+        "I Don't Want to Miss a Thing – Aerosmith",
+        "(Everything I Do) I Do It for You – Bryan Adams"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Christophe"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Christophe",
+        "title": "Aline"
+      }
+    },
+    {
+      "id": "cam-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "I'm Yours – Jason Mraz",
+        "A Thousand Years – Christina Perri",
+        "Quand on n'a que l'amour – Jacques Brel",
+        "Je vais t'aimer – Michel Sardou"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Je vais t'aimer"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Michel Sardou",
+        "title": "Je vais t'aimer"
+      }
+    },
+    {
+      "id": "cam-08",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "L'Hymne à l'amour – Édith Piaf",
+        "Je t'aime – Lara Fabian",
+        "Sauver l'amour – Daniel Balavoine",
+        "Il est mort le soleil – Nicoletta"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Daniel Balavoine"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Daniel Balavoine",
+        "title": "Sauver l'amour"
+      }
+    },
+    {
+      "id": "cam-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Pour une amourette – Leny Escudero",
+        "Je m'en vais – Vianney",
+        "Tombé du ciel – Jacques Higelin",
+        "Chanter pour ceux qui sont loin de chez eux – Michel Berger"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Je m'en vais"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Vianney",
+        "title": "Je m'en vais"
+      }
+    },
+    {
+      "id": "cam-10",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Grace Kelly – MIKA",
+        "Ma philosophie – Amel Bent",
+        "Truly Madly Deeply – Savage Garden",
+        "Endless Love – Diana Ross"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "MIKA"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "MIKA",
+        "title": "Grace Kelly"
+      }
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "litterature-classiques",
+  "title": "Littérature : les grands classiques",
+  "theme": "Culture générale",
+  "description": "Hugo, Camus, Orwell et Dumas : dix questions sur les romans que tout le monde a lus, ou fait semblant.",
+  "audience": "all",
+  "poster": "violet",
+  "level": "medium",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "lcl-01",
+      "text": "Qui a écrit « Le Petit Prince » ?",
+      "options": [
+        "Jules Verne",
+        "Albert Camus",
+        "Marcel Pagnol",
+        "Antoine de Saint-Exupéry"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "saint-exupéry",
+        "saint exupéry",
+        "antoine de saint-exupéry"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "lcl-02",
+      "text": "Quel écrivain est l'auteur des « Trois Mousquetaires » ?",
+      "options": [
+        "Victor Hugo",
+        "Honoré de Balzac",
+        "Alexandre Dumas",
+        "Émile Zola"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "dumas",
+        "alexandre dumas"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "lcl-03",
+      "text": "Dans quel roman de Victor Hugo apparaît le personnage de Quasimodo ?",
+      "options": [
+        "Les Misérables",
+        "Notre-Dame de Paris",
+        "Quatre-vingt-treize",
+        "L'Homme qui rit"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "notre-dame de paris",
+        "notre dame de paris"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "lcl-04",
+      "text": "Qui a écrit « L'Étranger », publié en 1942 ?",
+      "options": [
+        "Albert Camus",
+        "Jean-Paul Sartre",
+        "André Gide",
+        "Louis Aragon"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "camus",
+        "albert camus"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "lcl-05",
+      "text": "Quel écrivain britannique a créé le détective Sherlock Holmes ?",
+      "options": [
+        "Agatha Christie",
+        "Edgar Allan Poe",
+        "Charles Dickens",
+        "Arthur Conan Doyle"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "conan doyle",
+        "arthur conan doyle",
+        "doyle"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "lcl-06",
+      "text": "Quel écrivain a publié « Madame Bovary » en 1857 ?",
+      "options": [
+        "Stendhal",
+        "Guy de Maupassant",
+        "Gustave Flaubert",
+        "Émile Zola"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "flaubert",
+        "gustave flaubert"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "lcl-07",
+      "text": "Qui a écrit « 1984 » ?",
+      "options": [
+        "Aldous Huxley",
+        "George Orwell",
+        "Ray Bradbury",
+        "H. G. Wells"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "orwell",
+        "george orwell"
+      ],
+      "difficulty": 2,
+      "explanation": "Le roman a donné les expressions « Big Brother » et « novlangue »."
+    },
+    {
+      "id": "lcl-08",
+      "text": "Quel écrivain russe est l'auteur de « Guerre et Paix » ?",
+      "options": [
+        "Léon Tolstoï",
+        "Fiodor Dostoïevski",
+        "Anton Tchekhov",
+        "Nicolas Gogol"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "tolstoï",
+        "tolstoi",
+        "léon tolstoï",
+        "leon tolstoi"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "lcl-09",
+      "text": "Dans quel roman de Jules Verne le capitaine Nemo apparaît-il ?",
+      "options": [
+        "Le Tour du monde en quatre-vingts jours",
+        "Voyage au centre de la Terre",
+        "De la Terre à la Lune",
+        "Vingt mille lieues sous les mers"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "vingt mille lieues sous les mers",
+        "20000 lieues sous les mers",
+        "20 000 lieues sous les mers"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "lcl-10",
+      "text": "Quel poète a écrit le recueil « Les Fleurs du mal » ?",
+      "options": [
+        "Arthur Rimbaud",
+        "Paul Verlaine",
+        "Charles Baudelaire",
+        "Alfred de Musset"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "baudelaire",
+        "charles baudelaire"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

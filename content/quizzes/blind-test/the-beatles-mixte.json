@@ -1,0 +1,217 @@
+{
+  "id": "the-beatles-mixte",
+  "gameType": "blindTest",
+  "title": "The Beatles : mix",
+  "theme": "Musique",
+  "description": "Liverpool années 60 : dix titres des Fab Four.",
+  "audience": "all",
+  "poster": "orange",
+  "icon": "cd",
+  "genre": "rock",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "btl-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Get Back – The Beatles",
+        "Something – The Beatles",
+        "A Hard Day's Night – The Beatles",
+        "Let It Be – The Beatles"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Let It Be"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "The Beatles",
+        "title": "Let It Be"
+      }
+    },
+    {
+      "id": "btl-02",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "I Want to Hold Your Hand – The Beatles",
+        "Twist and Shout – The Beatles",
+        "Yesterday – The Beatles",
+        "Can't Buy Me Love – The Beatles"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Yesterday"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "The Beatles",
+        "title": "Yesterday"
+      }
+    },
+    {
+      "id": "btl-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "She Loves You – The Beatles",
+        "Come Together – The Beatles",
+        "Strawberry Fields Forever – The Beatles",
+        "Lucy in the Sky with Diamonds – The Beatles"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Come Together"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "The Beatles",
+        "title": "Come Together"
+      }
+    },
+    {
+      "id": "btl-04",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Here Comes the Sun – The Beatles",
+        "Blackbird – The Beatles",
+        "Norwegian Wood (This Bird Has Flown) – The Beatles",
+        "Revolution – The Beatles"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Here Comes the Sun"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "The Beatles",
+        "title": "Here Comes the Sun"
+      }
+    },
+    {
+      "id": "btl-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Back in the U.S.S.R. – The Beatles",
+        "Ob-La-Di, Ob-La-Da – The Beatles",
+        "Hello, Goodbye – The Beatles",
+        "Help! – The Beatles"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Help!"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "The Beatles",
+        "title": "Help!"
+      }
+    },
+    {
+      "id": "btl-06",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Day Tripper – The Beatles",
+        "Ticket to Ride – The Beatles",
+        "Penny Lane – The Beatles",
+        "Taxman – The Beatles"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Penny Lane"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "The Beatles",
+        "title": "Penny Lane"
+      }
+    },
+    {
+      "id": "btl-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "In My Life – The Beatles",
+        "Yellow Submarine – The Beatles",
+        "With a Little Help from My Friends – The Beatles",
+        "Octopus's Garden – The Beatles"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Yellow Submarine"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "The Beatles",
+        "title": "Yellow Submarine"
+      }
+    },
+    {
+      "id": "btl-08",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Eleanor Rigby – The Beatles",
+        "Because – The Beatles",
+        "I Am the Walrus – The Beatles",
+        "Drive My Car – The Beatles"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Eleanor Rigby"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "The Beatles",
+        "title": "Eleanor Rigby"
+      }
+    },
+    {
+      "id": "btl-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Eight Days a Week – The Beatles",
+        "And I Love Her – The Beatles",
+        "Girl – The Beatles",
+        "Michelle – The Beatles"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Michelle"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "The Beatles",
+        "title": "Michelle"
+      }
+    },
+    {
+      "id": "btl-10",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Nowhere Man – The Beatles",
+        "Paperback Writer – The Beatles",
+        "All You Need Is Love – The Beatles",
+        "Rain – The Beatles"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "All You Need Is Love"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "The Beatles",
+        "title": "All You Need Is Love"
+      }
+    }
+  ]
+}

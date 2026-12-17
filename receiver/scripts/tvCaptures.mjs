@@ -29,6 +29,9 @@ const SCREENS = [
   ['quiz-paused', 'status=paused'],
   ['quiz-ended', 'status=ended'],
   ['quiz-ended-20', 'status=ended&players=20&names=long'],
+  // Jusqu'à 12 joueurs : carte « À vous d'organiser… » en bas à droite, 8,4 s après l'ouverture (--wait=9500).
+  ['quiz-ended-12', 'status=ended&players=12&names=long'],
+  ['quiz-ended-teams', 'status=ended&teams=1&teamcount=4'],
   ['free-question', 'status=question&mode=free'],
   ['free-validation', 'status=validation&mode=free'],
   ['free-reveal', 'status=reveal&mode=free'],

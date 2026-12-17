@@ -1,0 +1,567 @@
+{
+  "quizId": "slows-ballades-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "slb-01",
+      "query": {
+        "artist": "John Lennon",
+        "title": "Imagine"
+      },
+      "found": {
+        "id": "7193834",
+        "isrc": "GBAYE1000769",
+        "title": "Imagine (Remastered 2010)",
+        "artist": "John Lennon",
+        "album": "Imagine",
+        "durationS": 184,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/7193834",
+        "explicit": false,
+        "rank": 892710
+      },
+      "alternatives": [
+        {
+          "id": "7163299",
+          "title": "Imagine (Remastered 2010)",
+          "artist": "John Lennon",
+          "album": "Signature Box",
+          "durationS": 184,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/7163299",
+          "explicit": false,
+          "rank": 471573
+        },
+        {
+          "id": "1056714232",
+          "title": "Imagine",
+          "artist": "John Lennon Experience",
+          "album": "Imagine - Remembering Lennon 40th Anniversary",
+          "durationS": 188,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1056714232",
+          "explicit": false,
+          "rank": 343085
+        },
+        {
+          "id": "1372701282",
+          "title": "Imagine (Remastered)",
+          "artist": "John Lennon",
+          "album": "1971: The Year That Music Changed Everything",
+          "durationS": 184,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1372701282",
+          "explicit": false,
+          "rank": 217110
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "slb-02",
+      "query": {
+        "artist": "Jeff Buckley",
+        "title": "Hallelujah"
+      },
+      "found": {
+        "id": "108733464",
+        "isrc": "USSM19400915",
+        "title": "Hallelujah",
+        "artist": "Jeff Buckley",
+        "album": "Grace",
+        "durationS": 414,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/108733464",
+        "explicit": false,
+        "rank": 830899
+      },
+      "alternatives": [
+        {
+          "id": "733728072",
+          "title": "Hallelujah (Radio Edit)",
+          "artist": "Jeff Buckley",
+          "album": "Hallelujah",
+          "durationS": 255,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/733728072",
+          "explicit": false,
+          "rank": 636589
+        },
+        {
+          "id": "733720342",
+          "title": "Hallelujah",
+          "artist": "Jeff Buckley",
+          "album": "Grace (Legacy Edition)",
+          "durationS": 414,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/733720342",
+          "explicit": false,
+          "rank": 382869
+        },
+        {
+          "id": "1134011",
+          "title": "Hallelujah",
+          "artist": "Jeff Buckley",
+          "album": "Reprises Pop Rock: Great Covers Great Songs",
+          "durationS": 412,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1134011",
+          "explicit": false,
+          "rank": 307711
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "slb-03",
+      "query": {
+        "artist": "Eric Clapton",
+        "title": "Tears in Heaven"
+      },
+      "found": {
+        "id": "4654895",
+        "isrc": "USRE19100010",
+        "title": "Tears in Heaven",
+        "artist": "Eric Clapton",
+        "album": "Rush (Music from the Motion Picture Soundtrack)",
+        "durationS": 271,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4654895",
+        "explicit": false,
+        "rank": 709579
+      },
+      "alternatives": [
+        {
+          "id": "1940201277",
+          "title": "Tears in Heaven",
+          "artist": "Eric Clapton",
+          "album": "Clapton Chronicles: The Best of Eric Clapton",
+          "durationS": 271,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1940201277",
+          "explicit": false,
+          "rank": 454536
+        },
+        {
+          "id": "2701940922",
+          "title": "TEARS IN HEAVEN (原曲歌手:Eric Clapton)",
+          "artist": "歌っちゃ王",
+          "album": "TEARS IN HEAVEN (ガイド無しカラオケ)[原曲歌手:Eric Clapton]",
+          "durationS": 269,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2701940922",
+          "explicit": false,
+          "rank": 31374
+        },
+        {
+          "id": "1933842237",
+          "title": "Tears in Heaven (Acoustic Live)",
+          "artist": "Eric Clapton",
+          "album": "Unplugged (Live)",
+          "durationS": 280,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1933842237",
+          "explicit": false,
+          "rank": 762286
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "slb-04",
+      "query": {
+        "artist": "Johnny Cash",
+        "title": "Hurt"
+      },
+      "found": {
+        "id": "128846783",
+        "isrc": "USDJ20200650",
+        "title": "Hurt",
+        "artist": "Johnny Cash",
+        "album": "American IV: The Man Comes Around",
+        "durationS": 216,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/128846783",
+        "explicit": false,
+        "rank": 806548
+      },
+      "alternatives": [
+        {
+          "id": "3063200",
+          "title": "Hurt",
+          "artist": "Johnny Cash",
+          "album": "Unearthed",
+          "durationS": 216,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3063200",
+          "explicit": false,
+          "rank": 415633
+        },
+        {
+          "id": "75388828",
+          "title": "Hurt so Bad",
+          "artist": "Johnny Cash",
+          "album": "I Would Like to See You Again",
+          "durationS": 152,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/75388828",
+          "explicit": false,
+          "rank": 25087
+        },
+        {
+          "id": "65690370",
+          "title": "Further On Up The Road (Album Version)",
+          "artist": "Johnny Cash",
+          "album": "American V: A Hundred Highways",
+          "durationS": 205,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/65690370",
+          "explicit": false,
+          "rank": 561782
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "slb-05",
+      "query": {
+        "artist": "Kansas",
+        "title": "Dust in the Wind"
+      },
+      "found": {
+        "id": "855863",
+        "isrc": "USSM19803732",
+        "title": "Dust in the Wind",
+        "artist": "Kansas",
+        "album": "The Best Of Kansas",
+        "durationS": 206,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/855863",
+        "explicit": false,
+        "rank": 857999
+      },
+      "alternatives": [
+        {
+          "id": "830342",
+          "title": "Dust in the Wind",
+          "artist": "Kansas",
+          "album": "Point Of Know Return (Expanded Edition)",
+          "durationS": 204,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/830342",
+          "explicit": false,
+          "rank": 658260
+        },
+        {
+          "id": "116264908",
+          "title": "Dust In The Wind",
+          "artist": "Kansas",
+          "album": "Always Never The Same",
+          "durationS": 241,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116264908",
+          "explicit": false,
+          "rank": 359493
+        },
+        {
+          "id": "3958484",
+          "title": "Dust in the Wind",
+          "artist": "Kansas",
+          "album": "Bikers Best",
+          "durationS": 207,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3958484",
+          "explicit": false,
+          "rank": 387341
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "slb-06",
+      "query": {
+        "artist": "Passenger",
+        "title": "Let Her Go"
+      },
+      "found": {
+        "id": "64482460",
+        "isrc": "GBMQN1100004",
+        "title": "Let Her Go",
+        "artist": "Passenger",
+        "album": "Let Her Go",
+        "durationS": 252,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/64482460",
+        "explicit": false,
+        "rank": 831834
+      },
+      "alternatives": [
+        {
+          "id": "724841252",
+          "title": "Let Her Go (Recorded at Deezer, Sao Paulo)",
+          "artist": "Passenger",
+          "album": "Deezer Session",
+          "durationS": 215,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/724841252",
+          "explicit": false,
+          "rank": 585803
+        },
+        {
+          "id": "2422108755",
+          "title": "Let Her Go (Anniversary Edition)",
+          "artist": "Passenger",
+          "album": "All the Little Lights (Anniversary Edition)",
+          "durationS": 256,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2422108755",
+          "explicit": false,
+          "rank": 528665
+        },
+        {
+          "id": "1971013597",
+          "title": "Let Her Go",
+          "artist": "Passenger",
+          "album": "Let Her Go",
+          "durationS": 252,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1971013597",
+          "explicit": false,
+          "rank": 249751
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "slb-07",
+      "query": {
+        "artist": "Andrea Bocelli",
+        "title": "Time to Say Goodbye"
+      },
+      "found": {
+        "id": "2693742812",
+        "isrc": "ITZ042400031",
+        "title": "Time To Say Goodbye",
+        "artist": "Andrea Bocelli",
+        "album": "Time To Say Goodbye",
+        "durationS": 294,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2693742812",
+        "explicit": false,
+        "rank": 337890
+      },
+      "alternatives": [
+        {
+          "id": "3058150511",
+          "title": "Time To Say Goodbye",
+          "artist": "Andrea Bocelli",
+          "album": "Duets (30th Anniversary)",
+          "durationS": 294,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3058150511",
+          "explicit": false,
+          "rank": 266978
+        },
+        {
+          "id": "3266946041",
+          "title": "Time To Say Goodbye",
+          "artist": "Andrea Bocelli",
+          "album": "Duets (30th Anniversary / Deluxe)",
+          "durationS": 294,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3266946041",
+          "explicit": false,
+          "rank": 230028
+        },
+        {
+          "id": "94107392",
+          "title": "Time To Say Goodbye (Live At Central Park, New York / 2011)",
+          "artist": "Andrea Bocelli",
+          "album": "Concerto: One Night In Central Park (Remastered)",
+          "durationS": 254,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/94107392",
+          "explicit": false,
+          "rank": 336510
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "slb-08",
+      "query": {
+        "artist": "Coldplay",
+        "title": "Fix You"
+      },
+      "found": {
+        "id": "3106505",
+        "isrc": "GBAYE0500605",
+        "title": "Fix You",
+        "artist": "Coldplay",
+        "album": "X&Y",
+        "durationS": 295,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3106505",
+        "explicit": false,
+        "rank": 907858
+      },
+      "alternatives": [
+        {
+          "id": "74780399",
+          "title": "Fix You",
+          "artist": "Coldplay",
+          "album": "Fix You",
+          "durationS": 277,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/74780399",
+          "explicit": false,
+          "rank": 303925
+        },
+        {
+          "id": "1593059671",
+          "title": "Fix You",
+          "artist": "Coldplay",
+          "album": "Sad Soft Rock",
+          "durationS": 277,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1593059671",
+          "explicit": false,
+          "rank": 190386
+        },
+        {
+          "id": "2584746302",
+          "title": "Fix You",
+          "artist": "Coldplay",
+          "album": "As Melhores do Rock Internacional e Nacional",
+          "durationS": 295,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2584746302",
+          "explicit": false,
+          "rank": 37632
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "slb-09",
+      "query": {
+        "artist": "Sinéad O'Connor",
+        "title": "Nothing Compares 2 U"
+      },
+      "found": {
+        "id": "1787569267",
+        "isrc": "GBAYK9000017",
+        "title": "Nothing Compares 2 U",
+        "artist": "Sinéad O'Connor",
+        "album": "So Far: The Best of Sinéad O'Connor",
+        "durationS": 280,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1787569267",
+        "explicit": false,
+        "rank": 831988
+      },
+      "alternatives": [
+        {
+          "id": "1798617797",
+          "title": "Nothing Compares 2 U (2009 Remaster)",
+          "artist": "Sinéad O'Connor",
+          "album": "I Do Not Want What I Haven't Got (Deluxe Version)",
+          "durationS": 310,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1798617797",
+          "explicit": false,
+          "rank": 704705
+        },
+        {
+          "id": "14408110",
+          "title": "Nothing Compares 2 U",
+          "artist": "Sinéad O'Connor",
+          "album": "Reeling In The Decades",
+          "durationS": 280,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14408110",
+          "explicit": false,
+          "rank": 478895
+        },
+        {
+          "id": "1984838427",
+          "title": "Nothing Compares 2 U",
+          "artist": "Sinéad O'Connor",
+          "album": "I Do Not Want What I Haven't Got",
+          "durationS": 280,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1984838427",
+          "explicit": false,
+          "rank": 357724
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "slb-10",
+      "query": {
+        "artist": "Lana Del Rey",
+        "title": "Summertime Sadness"
+      },
+      "found": {
+        "id": "18190280",
+        "isrc": "GBUM71111565",
+        "title": "Summertime Sadness",
+        "artist": "Lana Del Rey",
+        "album": "Born To Die",
+        "durationS": 265,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/18190280",
+        "explicit": false,
+        "rank": 953764
+      },
+      "alternatives": [
+        {
+          "id": "16149860",
+          "title": "Summertime Sadness",
+          "artist": "Lana Del Rey",
+          "album": "Born To Die",
+          "durationS": 265,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/16149860",
+          "explicit": false,
+          "rank": 813635
+        },
+        {
+          "id": "16150107",
+          "title": "Summertime Sadness",
+          "artist": "Lana Del Rey",
+          "album": "Born To Die (Deluxe Version)",
+          "durationS": 265,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/16150107",
+          "explicit": false,
+          "rank": 477403
+        },
+        {
+          "id": "71078415",
+          "title": "Summertime Sadness",
+          "artist": "Lana Del Rey",
+          "album": "Born To Die - The Paradise Edition",
+          "durationS": 265,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/71078415",
+          "explicit": false,
+          "rank": 425957
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

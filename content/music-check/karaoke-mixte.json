@@ -1,0 +1,567 @@
+{
+  "quizId": "karaoke-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "kar-01",
+      "query": {
+        "artist": "The Human League",
+        "title": "Don't You Want Me"
+      },
+      "found": {
+        "id": "3092940",
+        "isrc": "GBAAA0200924",
+        "title": "Don't You Want Me",
+        "artist": "The Human League",
+        "album": "Dare!",
+        "durationS": 236,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3092940",
+        "explicit": false,
+        "rank": 760999
+      },
+      "alternatives": [
+        {
+          "id": "3090430",
+          "title": "Don't You Want Me",
+          "artist": "The Human League",
+          "album": "The Very Best Of The Human League",
+          "durationS": 238,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3090430",
+          "explicit": false,
+          "rank": 530976
+        },
+        {
+          "id": "3152080",
+          "title": "Don't You Want Me",
+          "artist": "The Human League",
+          "album": "The Greatest Hits",
+          "durationS": 237,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3152080",
+          "explicit": false,
+          "rank": 627363
+        },
+        {
+          "id": "17105912",
+          "title": "Don't You Want Me (2012 Remaster)",
+          "artist": "The Human League",
+          "album": "Dare/Fascination! (2012 - Remaster)",
+          "durationS": 237,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/17105912",
+          "explicit": false,
+          "rank": 267355
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "kar-02",
+      "query": {
+        "artist": "Dexys Midnight Runners",
+        "title": "Come On Eileen"
+      },
+      "found": {
+        "id": "106344460",
+        "isrc": "GBF088200006",
+        "title": "Come On Eileen",
+        "artist": "Dexys Midnight Runners",
+        "album": "Too Rye Ay",
+        "durationS": 278,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/106344460",
+        "explicit": false,
+        "rank": 825415
+      },
+      "alternatives": [
+        {
+          "id": "4255658",
+          "title": "Come On Eileen (Single Edit)",
+          "artist": "Dexys Midnight Runners",
+          "album": "Come On Eileen / Dubious",
+          "durationS": 208,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4255658",
+          "explicit": false,
+          "rank": 687742
+        },
+        {
+          "id": "840619282",
+          "title": "Come On Eileen",
+          "artist": "Dexys Midnight Runners",
+          "album": "Too Rye Ay",
+          "durationS": 287,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/840619282",
+          "explicit": false,
+          "rank": 631448
+        },
+        {
+          "id": "906586",
+          "title": "Come On Eileen",
+          "artist": "Dexys Midnight Runners",
+          "album": "'80s Pop #1's",
+          "durationS": 252,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/906586",
+          "explicit": false,
+          "rank": 463024
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "kar-03",
+      "query": {
+        "artist": "The Buggles",
+        "title": "Video Killed the Radio Star"
+      },
+      "found": {
+        "id": "2509817",
+        "isrc": "GBAAN7900013",
+        "title": "Video Killed The Radio Star",
+        "artist": "The Buggles",
+        "album": "The Age Of Plastic",
+        "durationS": 253,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2509817",
+        "explicit": false,
+        "rank": 810233
+      },
+      "alternatives": [
+        {
+          "id": "907751",
+          "title": "Video Killed The Radio Star",
+          "artist": "The Buggles",
+          "album": "Music For Seventies",
+          "durationS": 248,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/907751",
+          "explicit": false,
+          "rank": 653478
+        },
+        {
+          "id": "4255660",
+          "title": "Video Killed The Radio Star (Single Version)",
+          "artist": "The Buggles",
+          "album": "Video Killed The Radio Star / Kid Dynamo",
+          "durationS": 200,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4255660",
+          "explicit": false,
+          "rank": 537564
+        },
+        {
+          "id": "2449584",
+          "title": "Video Killed The Radio Star",
+          "artist": "The Buggles",
+          "album": "The Age Of Plastic",
+          "durationS": 248,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2449584",
+          "explicit": false,
+          "rank": 413937
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "kar-04",
+      "query": {
+        "artist": "The Proclaimers",
+        "title": "I'm Gonna Be (500 Miles)"
+      },
+      "found": {
+        "id": "3109247",
+        "isrc": "GBAYK8800055",
+        "title": "I'm Gonna Be (500 Miles)",
+        "artist": "The Proclaimers",
+        "album": "The Best Of",
+        "durationS": 219,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3109247",
+        "explicit": false,
+        "rank": 740262
+      },
+      "alternatives": [
+        {
+          "id": "3111030",
+          "title": "I'm Gonna Be (500 Miles)",
+          "artist": "The Proclaimers",
+          "album": "Sunshine on Leith",
+          "durationS": 219,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3111030",
+          "explicit": false,
+          "rank": 504162
+        },
+        {
+          "id": "13928358",
+          "title": "I'm Gonna Be (500 Miles) (2011 Remaster)",
+          "artist": "The Proclaimers",
+          "album": "Sunshine on Leith (2011 Remaster)",
+          "durationS": 218,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/13928358",
+          "explicit": false,
+          "rank": 272207
+        },
+        {
+          "id": "68016275",
+          "title": "I'm Gonna Be (500 Miles) (2011 Remaster)",
+          "artist": "The Proclaimers",
+          "album": "The Very Best Of",
+          "durationS": 218,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/68016275",
+          "explicit": false,
+          "rank": 229400
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "kar-05",
+      "query": {
+        "artist": "The Bangles",
+        "title": "Walk Like an Egyptian"
+      },
+      "found": {
+        "id": "1056919",
+        "isrc": "USSM19802606",
+        "title": "Walk Like An Egyptian",
+        "artist": "The Bangles",
+        "album": "Greatest Hits",
+        "durationS": 201,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1056919",
+        "explicit": false,
+        "rank": 778512
+      },
+      "alternatives": [
+        {
+          "id": "610231",
+          "title": "Walk Like an Egyptian",
+          "artist": "The Bangles",
+          "album": "The Essential Bangles",
+          "durationS": 203,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/610231",
+          "explicit": false,
+          "rank": 548992
+        },
+        {
+          "id": "5404533",
+          "title": "Walk Like an Egyptian",
+          "artist": "The Bangles",
+          "album": "80s 100 Hits",
+          "durationS": 202,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/5404533",
+          "explicit": false,
+          "rank": 335560
+        },
+        {
+          "id": "70508990",
+          "title": "Walk Like an Egyptian",
+          "artist": "The Bangles",
+          "album": "Different Light",
+          "durationS": 202,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/70508990",
+          "explicit": false,
+          "rank": 277124
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "kar-06",
+      "query": {
+        "artist": "Bill Haley & His Comets",
+        "title": "Rock Around the Clock"
+      },
+      "found": {
+        "id": "1749949",
+        "isrc": "USA560728489",
+        "title": "Rock Around The Clock",
+        "artist": "Bill Haley & His Comets",
+        "album": "Rockabilly Original Masters",
+        "durationS": 134,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1749949",
+        "explicit": false,
+        "rank": 613650
+      },
+      "alternatives": [
+        {
+          "id": "5169011",
+          "title": "Rock Around The Clock",
+          "artist": "Bill Haley & His Comets",
+          "album": "Biggest Hits",
+          "durationS": 135,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/5169011",
+          "explicit": false,
+          "rank": 386573
+        },
+        {
+          "id": "602444242",
+          "title": "(We're Gonna) Rock Around The Clock",
+          "artist": "Bill Haley & His Comets",
+          "album": "Rock Around The Clock",
+          "durationS": 130,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/602444242",
+          "explicit": false,
+          "rank": 457440
+        },
+        {
+          "id": "907686",
+          "title": "(We're Gonna) Rock Around The Clock (Single Version)",
+          "artist": "Bill Haley & His Comets",
+          "album": "Music For Sixties",
+          "durationS": 130,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/907686",
+          "explicit": false,
+          "rank": 338104
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "kar-07",
+      "query": {
+        "artist": "Ritchie Valens",
+        "title": "La Bamba"
+      },
+      "found": {
+        "id": "104816990",
+        "isrc": "DK5C50052192",
+        "title": "La Bamba",
+        "artist": "Ritchie Valens",
+        "album": "Donna",
+        "durationS": 128,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/104816990",
+        "explicit": false,
+        "rank": 485645
+      },
+      "alternatives": [
+        {
+          "id": "13975941",
+          "title": "La Bamba (Single Version)",
+          "artist": "Ritchie Valens",
+          "album": "Ritchie Valens",
+          "durationS": 126,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/13975941",
+          "explicit": false,
+          "rank": 410676
+        },
+        {
+          "id": "3860022",
+          "title": "La Bamba (Recorded at Gold Star)",
+          "artist": "Ritchie Valens",
+          "album": "The Ritchie Valens Story",
+          "durationS": 129,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3860022",
+          "explicit": false,
+          "rank": 289661
+        },
+        {
+          "id": "89882697",
+          "title": "La Bamba",
+          "artist": "Ritchie Valens",
+          "album": "Le disque d'or de la fête - 70 tubes pour danser toute la nuit: Rock'n'roll, Twist, Madison, Disco, Années 80, Slow, Fiesta !",
+          "durationS": 127,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/89882697",
+          "explicit": false,
+          "rank": 168544
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "kar-08",
+      "query": {
+        "artist": "ABBA",
+        "title": "Gimme! Gimme! Gimme! (A Man After Midnight)"
+      },
+      "found": {
+        "id": "884041",
+        "isrc": "SEAYD7901120",
+        "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+        "artist": "ABBA",
+        "album": "ABBA Gold",
+        "durationS": 289,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/884041",
+        "explicit": false,
+        "rank": 935426
+      },
+      "alternatives": [
+        {
+          "id": "2545088",
+          "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+          "artist": "ABBA",
+          "album": "Voulez-Vous",
+          "durationS": 294,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2545088",
+          "explicit": false,
+          "rank": 616333
+        },
+        {
+          "id": "76376882",
+          "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+          "artist": "ABBA",
+          "album": "Abba Gold Anniversary Edition",
+          "durationS": 289,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/76376882",
+          "explicit": false,
+          "rank": 473694
+        },
+        {
+          "id": "1073822312",
+          "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+          "artist": "ABBA",
+          "album": "Thank You For The Music",
+          "durationS": 288,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1073822312",
+          "explicit": false,
+          "rank": 320669
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "kar-09",
+      "query": {
+        "artist": "Lady Gaga",
+        "title": "Born This Way"
+      },
+      "found": {
+        "id": "11747931",
+        "isrc": "USUM71100638",
+        "title": "Born This Way",
+        "artist": "Lady Gaga",
+        "album": "Born This Way (International Special Edition Version)",
+        "durationS": 260,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/11747931",
+        "explicit": false,
+        "rank": 762871
+      },
+      "alternatives": [
+        {
+          "id": "11747914",
+          "title": "Born This Way",
+          "artist": "Lady Gaga",
+          "album": "Born This Way (International Standard Version)",
+          "durationS": 260,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/11747914",
+          "explicit": false,
+          "rank": 456075
+        },
+        {
+          "id": "1414907302",
+          "title": "Born This Way",
+          "artist": "Lady Gaga",
+          "album": "BORN THIS WAY THE TENTH ANNIVERSARY",
+          "durationS": 260,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1414907302",
+          "explicit": false,
+          "rank": 389031
+        },
+        {
+          "id": "11747947",
+          "title": "Born This Way (The Country Road Version)",
+          "artist": "Lady Gaga",
+          "album": "Born This Way (International Special Edition Version)",
+          "durationS": 261,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/11747947",
+          "explicit": false,
+          "rank": 300022
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "kar-10",
+      "query": {
+        "artist": "The Weather Girls",
+        "title": "It's Raining Men"
+      },
+      "found": {
+        "id": "555755",
+        "isrc": "USSM19913325",
+        "title": "It's Raining Men",
+        "artist": "The Weather Girls",
+        "album": "The Best of Disco",
+        "durationS": 211,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/555755",
+        "explicit": false,
+        "rank": 799668
+      },
+      "alternatives": [
+        {
+          "id": "831211",
+          "title": "It's Raining Men",
+          "artist": "The Weather Girls",
+          "album": "Super Hits",
+          "durationS": 326,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/831211",
+          "explicit": false,
+          "rank": 753426
+        },
+        {
+          "id": "7410095",
+          "title": "It's Raining Men",
+          "artist": "The Weather Girls",
+          "album": "Success",
+          "durationS": 324,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/7410095",
+          "explicit": false,
+          "rank": 373444
+        },
+        {
+          "id": "539080",
+          "title": "It's Raining Men",
+          "artist": "The Weather Girls",
+          "album": "The Very Best Of The Pointer Sisters & The Weather Girls",
+          "durationS": 324,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/539080",
+          "explicit": false,
+          "rank": 357996
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

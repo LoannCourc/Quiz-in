@@ -1,0 +1,143 @@
+{
+  "id": "bluff-corps-humain",
+  "gameType": "bluff",
+  "title": "Corps humain : à ne pas croire",
+  "theme": "Sciences et nature",
+  "description": "Estomac, cœur, os et salive : dix chiffres et faits sur le corps humain, vrais mais difficiles à croire.",
+  "audience": "all",
+  "poster": "pink",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à relire",
+  "questions": [
+    {
+      "id": "bch-01",
+      "text": "Tous les combien de temps l'estomac renouvelle-t-il sa paroi ?",
+      "answer": "Tous les trois à quatre jours, pour résister à son propre acide.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Une fois par mois, pendant le sommeil.",
+        "Tous les ans, au changement de saison.",
+        "Jamais : la paroi dure toute la vie."
+      ],
+      "example": "Chaque matin, au réveil.",
+      "difficulty": 3
+    },
+    {
+      "id": "bch-02",
+      "text": "Combien de temps a duré le hoquet de l'Américain Charles Osborne ?",
+      "answer": "Environ 68 ans, de 1922 à 1990.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Une dizaine d'années, de 1950 à 1960.",
+        "Environ 33 ans, sans interruption.",
+        "Quatre ans, après une chute de cheval."
+      ],
+      "example": "Une vingtaine d'années, interrompues par un rhume.",
+      "difficulty": 2
+    },
+    {
+      "id": "bch-03",
+      "text": "Combien de temps un globule rouge vit-il dans le sang ?",
+      "answer": "Environ quatre mois, avant d'être recyclé par la rate.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Une semaine, avant d'être remplacé par la moelle.",
+        "Un an, comme tous les globules.",
+        "Trois ans, grâce à une enveloppe renforcée."
+      ],
+      "example": "Environ 24 heures, quand on pratique du sport.",
+      "difficulty": 3
+    },
+    {
+      "id": "bch-04",
+      "text": "Combien d'os un bébé a-t-il à la naissance ?",
+      "answer": "Environ 300, qui se soudent peu à peu jusqu'à 206 à l'âge adulte.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Exactement 206, comme les adultes, mais plus petits.",
+        "Une centaine, qui se multiplient avec la croissance.",
+        "Plus de 600, dont beaucoup deviennent du cartilage."
+      ],
+      "example": "Environ 150, dont la moitié dans les mains.",
+      "difficulty": 2
+    },
+    {
+      "id": "bch-05",
+      "text": "Quelle part de l'énergie du corps le cerveau consomme-t-il ?",
+      "answer": "Environ 20 %, alors qu'il pèse 2 % du poids du corps.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Environ 5 %, comme une ampoule de faible puissance.",
+        "Plus de la moitié, surtout pendant les repas.",
+        "Environ 40 %, mais seulement quand on réfléchit."
+      ],
+      "example": "Moins de 1 %, grâce à ses réserves de graisse.",
+      "difficulty": 2
+    },
+    {
+      "id": "bch-06",
+      "text": "Comment s'appelle le plus petit os du corps humain, caché dans l'oreille ?",
+      "answer": "L'étrier, qui mesure environ trois millimètres.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Le pisiforme, dans le poignet.",
+        "L'osselet, qui mesure moins d'un millimètre.",
+        "Le sésamoïde, sous le gros orteil."
+      ],
+      "example": "Le vomer, derrière le nez.",
+      "difficulty": 3
+    },
+    {
+      "id": "bch-07",
+      "text": "Quand se forment les empreintes digitales d'un bébé ?",
+      "answer": "Avant la naissance, vers le troisième mois de grossesse.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Dans les semaines qui suivent la naissance.",
+        "Vers l'âge d'un an, quand il commence à marcher.",
+        "Entre sept et huit mois de grossesse."
+      ],
+      "example": "À la puberté, avec les changements hormonaux.",
+      "difficulty": 2
+    },
+    {
+      "id": "bch-08",
+      "text": "Combien de fois le cœur bat-il en une journée ?",
+      "answer": "Environ 100 000 fois.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "À peine 20 000 fois.",
+        "Près de 500 000 fois.",
+        "Environ un million de fois."
+      ],
+      "example": "Environ 50 000 fois.",
+      "difficulty": 1
+    },
+    {
+      "id": "bch-09",
+      "text": "Combien de salive produit-on en une journée ?",
+      "answer": "Environ un litre.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Environ un verre : 20 centilitres.",
+        "Environ quatre litres, surtout au repas.",
+        "Environ une cuillère, sauf en mangeant."
+      ],
+      "example": "Environ trois litres, dont la moitié la nuit.",
+      "difficulty": 2
+    },
+    {
+      "id": "bch-10",
+      "text": "Quel est l'os le plus long du corps humain ?",
+      "answer": "Le fémur, dans la cuisse.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Le tibia, dans la jambe.",
+        "L'humérus, dans le bras.",
+        "Le péroné, à côté du tibia."
+      ],
+      "example": "La colonne vertébrale, qui compte 33 vertèbres.",
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "bluff-inventions-hasard",
+  "gameType": "bluff",
+  "title": "Inventions nées par hasard",
+  "theme": "Sciences et nature",
+  "description": "Velcro, Téflon, dynamite, cellophane : dix inventions sorties d'un hasard, d'une erreur ou d'une idée inattendue.",
+  "audience": "all",
+  "poster": "orange",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à relire",
+  "questions": [
+    {
+      "id": "bih-01",
+      "text": "Comment les corn flakes sont-ils nés, à la fin du XIXe siècle ?",
+      "answer": "Des frères ont oublié de la pâte de blé, qui s'est transformée en flocons.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Un cuisinier a laissé tomber du maïs dans une poêle brûlante.",
+        "Un boulanger voulait faire une brioche sans œufs ni beurre.",
+        "Une infirmière cherchait un petit déjeuner pour ses malades."
+      ],
+      "example": "Un moine a laissé du blé sécher trop longtemps sur le toit d'une abbaye.",
+      "difficulty": 1
+    },
+    {
+      "id": "bih-02",
+      "text": "Qu'est-ce qui a inspiré le Velcro à l'ingénieur George de Mestral ?",
+      "answer": "Des fruits de bardane accrochés au poil de son chien après une promenade.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Les pattes d'un gecko, qui adhèrent aux murs lisses.",
+        "Les épines d'un oursin trouvé sur une plage bretonne.",
+        "Les crochets d'un hameçon pris dans un filet de pêche."
+      ],
+      "example": "Des brindilles collées sur la laine de ses moutons dans les Alpes.",
+      "difficulty": 2
+    },
+    {
+      "id": "bih-03",
+      "text": "Comment la saccharine, premier édulcorant artificiel, a-t-elle été découverte en 1879 ?",
+      "answer": "Un chimiste a senti un goût sucré sur ses mains, qu'il avait oublié de laver.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Un pharmacien a renversé du sirop de maïs dans une cuve de goudron.",
+        "Un apprenti a goûté un produit de laboratoire pour plaisanter.",
+        "Un confiseur a mélangé deux colorants par erreur."
+      ],
+      "example": "Un cuisinier a utilisé un produit de nettoyage à la place du sucre dans un gâteau.",
+      "difficulty": 2
+    },
+    {
+      "id": "bih-04",
+      "text": "Qu'a remarqué Wilhelm Röntgen dans son laboratoire en 1895, avant de découvrir les rayons X ?",
+      "answer": "Un écran se mettait à briller, alors que son tube était couvert de carton noir.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Une plaque photo voilée dans un tiroir fermé à clé.",
+        "Sa main apparaissait en ombre sur la vitre de la fenêtre.",
+        "Ses lunettes chauffaient dès qu'il approchait de la lampe."
+      ],
+      "example": "Un fil de cuivre devenait rouge sans être relié à aucune source.",
+      "difficulty": 2
+    },
+    {
+      "id": "bih-05",
+      "text": "Pour soigner quoi le minoxidil, utilisé contre la chute de cheveux, a-t-il d'abord été testé ?",
+      "answer": "L'hypertension : les patients voyaient leurs poils repousser.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Les brûlures de la peau, en pommade.",
+        "Les rhumatismes, en friction sur les articulations.",
+        "Les infections du cuir chevelu, en lotion."
+      ],
+      "example": "Les migraines, avec un effet inattendu sur la barbe des malades.",
+      "difficulty": 2
+    },
+    {
+      "id": "bih-06",
+      "text": "Que cherchait à fabriquer le chimiste Roy Plunkett quand il a découvert le Téflon, en 1938 ?",
+      "answer": "Un nouveau gaz réfrigérant : il a trouvé une poudre blanche très glissante.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Un nouvel engrais : il a trouvé une poudre qui repoussait l'eau.",
+        "Un explosif plus stable : il a obtenu un solide qui ne collait à rien.",
+        "Un colorant pour textile : il a obtenu une poudre qui ne brûle pas."
+      ],
+      "example": "Un vernis pour bateaux : il a obtenu une pâte que rien ne parvenait à salir.",
+      "difficulty": 2
+    },
+    {
+      "id": "bih-07",
+      "text": "Comment l'aspartame, édulcorant très courant, a-t-il été découvert en 1965 ?",
+      "answer": "Un chimiste cherchait un médicament contre l'ulcère et s'est léché le doigt.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Un cuisinier a testé un colorant alimentaire et l'a trouvé très sucré.",
+        "Un étudiant a confondu du sel avec un produit chimique.",
+        "Un fabricant de chewing-gum a goûté une résine importée du Brésil."
+      ],
+      "example": "Un chimiste testait un produit pour conserver les fruits et a goûté une goutte.",
+      "difficulty": 2
+    },
+    {
+      "id": "bih-08",
+      "text": "Qu'est-ce qui a donné à Jacques Brandenberger l'idée de la cellophane ?",
+      "answer": "Une nappe tachée de vin, au restaurant : il a rêvé d'un tissu imperméable.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Un sac de farine éclaté dans sa cuisine, qu'il a voulu emballer.",
+        "Un parapluie qui laissait passer la pluie un jour d'orage.",
+        "Un vitrail de cathédrale qu'il rêvait de rendre souple."
+      ],
+      "example": "Une serviette en papier détrempée, à remplacer par un film transparent.",
+      "difficulty": 3
+    },
+    {
+      "id": "bih-09",
+      "text": "Pourquoi Benjamin Franklin a-t-il inventé les lunettes à double foyer ?",
+      "answer": "Il voulait lire et regarder au loin sans changer de lunettes.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Il voulait protéger ses yeux de la fumée des bougies.",
+        "Il voulait corriger sa vue sans enlever sa perruque.",
+        "Il voulait lire deux livres en même temps à la lumière."
+      ],
+      "example": "Il voulait voir les étoiles et ses notes en même temps.",
+      "difficulty": 2
+    },
+    {
+      "id": "bih-10",
+      "text": "Comment Alfred Nobel a-t-il rendu la nitroglycérine plus sûre pour inventer la dynamite ?",
+      "answer": "En la mélangeant à de la terre de diatomées, qui l'absorbe comme une éponge.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "En la refroidissant dans de la glace avant chaque transport.",
+        "En l'enfermant dans des tubes de verre remplis d'eau.",
+        "En la mélangeant à de la cire d'abeille."
+      ],
+      "example": "En la mêlant à de la sciure de bois, qui amortissait les chocs.",
+      "difficulty": 3
+    }
+  ]
+}

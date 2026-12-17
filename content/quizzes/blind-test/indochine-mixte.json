@@ -1,0 +1,217 @@
+{
+  "id": "indochine-mixte",
+  "gameType": "blindTest",
+  "title": "Indochine : mix",
+  "theme": "Musique",
+  "description": "De L'Aventurier à Black City : dix titres d'Indochine.",
+  "audience": "all",
+  "poster": "cyan",
+  "icon": "guitar",
+  "genre": "rock",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "idc-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "La vie est belle – Indochine",
+        "Le grand secret – Indochine",
+        "Alice & June – Indochine",
+        "Canary Bay – Indochine"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Canary Bay"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Indochine",
+        "title": "Canary Bay"
+      }
+    },
+    {
+      "id": "idc-02",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Black City Parade – Indochine",
+        "Memoria – Indochine",
+        "3e sexe – Indochine",
+        "Nos célébrations – Indochine"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "3e sexe"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Indochine",
+        "title": "3e sexe"
+      }
+    },
+    {
+      "id": "idc-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Un singe en hiver – Indochine",
+        "Miss Paramount – Indochine",
+        "Unisexe – Indochine",
+        "Marilyn – Indochine"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Miss Paramount"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Indochine",
+        "title": "Miss Paramount"
+      }
+    },
+    {
+      "id": "idc-04",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Tes yeux noirs – Indochine",
+        "Karma Girls – Indochine",
+        "Kimono dans l'ambulance – Indochine",
+        "La machine à rattraper le temps – Indochine"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Tes yeux noirs"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Indochine",
+        "title": "Tes yeux noirs"
+      }
+    },
+    {
+      "id": "idc-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Electrastar – Indochine",
+        "Mao Boy – Indochine",
+        "Pink Water – Indochine",
+        "Le dernier jour – Indochine"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Le dernier jour"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Indochine",
+        "title": "Le dernier jour"
+      }
+    },
+    {
+      "id": "idc-06",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Satellite – Indochine",
+        "Trois nuits par semaine – Indochine",
+        "Punishment Park – Indochine",
+        "Le Baiser – Indochine"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Punishment Park"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Indochine",
+        "title": "Punishment Park"
+      }
+    },
+    {
+      "id": "idc-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Un été français – Indochine",
+        "Station 13 – Indochine",
+        "Paradize – Indochine",
+        "Little Dolls – Indochine"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Station 13"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Indochine",
+        "title": "Station 13"
+      }
+    },
+    {
+      "id": "idc-08",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "College Boy – Indochine",
+        "Popstitute – Indochine",
+        "Gloria – Indochine",
+        "Kao Bang – Indochine"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "College Boy"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Indochine",
+        "title": "College Boy"
+      }
+    },
+    {
+      "id": "idc-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Des fleurs pour Salinger – Indochine",
+        "Juste toi et moi – Indochine",
+        "Les Tzars – Indochine",
+        "Un jour dans notre vie – Indochine"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Un jour dans notre vie"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Indochine",
+        "title": "Un jour dans notre vie"
+      }
+    },
+    {
+      "id": "idc-10",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Le Lac – Indochine",
+        "Belfast – Indochine",
+        "Savoure le rouge – Indochine",
+        "Salombo – Indochine"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Savoure le rouge"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Indochine",
+        "title": "Savoure le rouge"
+      }
+    }
+  ]
+}

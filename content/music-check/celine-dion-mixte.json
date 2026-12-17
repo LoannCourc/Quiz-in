@@ -1,0 +1,567 @@
+{
+  "quizId": "celine-dion-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "cdn-01",
+      "query": {
+        "artist": "Céline Dion",
+        "title": "S'il suffisait d'aimer"
+      },
+      "found": {
+        "id": "627441",
+        "isrc": "CAC229800092",
+        "title": "S'il suffisait d'aimer",
+        "artist": "Céline Dion",
+        "album": "S'il suffisait d'aimer",
+        "durationS": 215,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/627441",
+        "explicit": false,
+        "rank": 919825
+      },
+      "alternatives": [
+        {
+          "id": "4037098471",
+          "title": "S'il suffisait d'aimer",
+          "artist": "Céline Dion",
+          "album": "On ne change pas",
+          "durationS": 215,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4037098471",
+          "explicit": false,
+          "rank": 362739
+        },
+        {
+          "id": "77913131",
+          "title": "S'il suffisait d'aimer (Live in Quebec City) (Live from Quebec City, Canada - July 2013)",
+          "artist": "Céline Dion",
+          "album": "Céline... Une seule fois / Live 2013",
+          "durationS": 280,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/77913131",
+          "explicit": false,
+          "rank": 308476
+        },
+        {
+          "id": "833457",
+          "title": "S'il Suffisait D'Aimer (Live at Stade de France, Paris, France - June 1999)",
+          "artist": "Céline Dion",
+          "album": "Au Coeur Du Stade (Live)",
+          "durationS": 311,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/833457",
+          "explicit": false,
+          "rank": 263367
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cdn-02",
+      "query": {
+        "artist": "Céline Dion",
+        "title": "All by Myself"
+      },
+      "found": {
+        "id": "714269242",
+        "isrc": "CAC229800162",
+        "title": "All By Myself",
+        "artist": "Céline Dion",
+        "album": "Falling into You",
+        "durationS": 312,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/714269242",
+        "explicit": false,
+        "rank": 840623
+      },
+      "alternatives": [
+        {
+          "id": "14552293",
+          "title": "All By Myself (Radio Edit)",
+          "artist": "Céline Dion",
+          "album": "My Love Essential Collection",
+          "durationS": 239,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14552293",
+          "explicit": false,
+          "rank": 557854
+        },
+        {
+          "id": "2850976802",
+          "title": "All By Myself",
+          "artist": "Céline Dion",
+          "album": "JE SUIS : CÉLINE DION (Bande originale du film)",
+          "durationS": 310,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2850976802",
+          "explicit": false,
+          "rank": 270996
+        },
+        {
+          "id": "2850969212",
+          "title": "All By Myself",
+          "artist": "Céline Dion",
+          "album": "I AM: CELINE DION (Original Motion Picture Soundtrack)",
+          "durationS": 311,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2850969212",
+          "explicit": false,
+          "rank": 357434
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cdn-03",
+      "query": {
+        "artist": "Céline Dion",
+        "title": "The Power of Love"
+      },
+      "found": {
+        "id": "70627953",
+        "isrc": "CAC220003069",
+        "title": "The Power of Love",
+        "artist": "Céline Dion",
+        "album": "The Colour Of My Love",
+        "durationS": 342,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/70627953",
+        "explicit": false,
+        "rank": 839319
+      },
+      "alternatives": [
+        {
+          "id": "619724802",
+          "title": "The Power of Love (Radio Edit)",
+          "artist": "Céline Dion",
+          "album": "All the Way...A Decade of Song",
+          "durationS": 287,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/619724802",
+          "explicit": false,
+          "rank": 669686
+        },
+        {
+          "id": "2850969042",
+          "title": "The Power of Love",
+          "artist": "Céline Dion",
+          "album": "I AM: CELINE DION (Original Motion Picture Soundtrack)",
+          "durationS": 342,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2850969042",
+          "explicit": false,
+          "rank": 451020
+        },
+        {
+          "id": "14552287",
+          "title": "The Power of Love (Radio Edit)",
+          "artist": "Céline Dion",
+          "album": "My Love Essential Collection",
+          "durationS": 287,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14552287",
+          "explicit": false,
+          "rank": 388987
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cdn-04",
+      "query": {
+        "artist": "Céline Dion",
+        "title": "Because You Loved Me"
+      },
+      "found": {
+        "id": "14552288",
+        "isrc": "CAC229600025",
+        "title": "Because You Loved Me (Theme from \"Up Close and Personal\")",
+        "artist": "Céline Dion",
+        "album": "My Love Essential Collection",
+        "durationS": 273,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/14552288",
+        "explicit": false,
+        "rank": 789920
+      },
+      "alternatives": [
+        {
+          "id": "714269202",
+          "title": "Because You Loved Me (Theme from \"Up Close and Personal\")",
+          "artist": "Céline Dion",
+          "album": "Falling into You",
+          "durationS": 273,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/714269202",
+          "explicit": false,
+          "rank": 454705
+        },
+        {
+          "id": "2850969092",
+          "title": "Because You Loved Me",
+          "artist": "Céline Dion",
+          "album": "I AM: CELINE DION (Original Motion Picture Soundtrack)",
+          "durationS": 273,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2850969092",
+          "explicit": false,
+          "rank": 350368
+        },
+        {
+          "id": "2850976742",
+          "title": "Because You Loved Me",
+          "artist": "Céline Dion",
+          "album": "JE SUIS : CÉLINE DION (Bande originale du film)",
+          "durationS": 276,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2850976742",
+          "explicit": false,
+          "rank": 245256
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cdn-05",
+      "query": {
+        "artist": "Céline Dion",
+        "title": "Think Twice"
+      },
+      "found": {
+        "id": "70627955",
+        "isrc": "CAC229900138",
+        "title": "Think Twice",
+        "artist": "Céline Dion",
+        "album": "The Colour Of My Love",
+        "durationS": 287,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/70627955",
+        "explicit": false,
+        "rank": 634058
+      },
+      "alternatives": [
+        {
+          "id": "14552281",
+          "title": "Think Twice",
+          "artist": "Céline Dion",
+          "album": "My Love Essential Collection",
+          "durationS": 287,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14552281",
+          "explicit": false,
+          "rank": 369125
+        },
+        {
+          "id": "621054982",
+          "title": "Think Twice",
+          "artist": "Céline Dion",
+          "album": "My Love Ultimate Essential Collection",
+          "durationS": 287,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/621054982",
+          "explicit": false,
+          "rank": 249054
+        },
+        {
+          "id": "454853242",
+          "title": "Think Twice",
+          "artist": "Céline Dion",
+          "album": "Love Songs - 100 Hits: Ballads, sad songs and tear jerkers inc. Beyonce, Michael Jackson and John Legend",
+          "durationS": 287,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/454853242",
+          "explicit": false,
+          "rank": 269778
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cdn-06",
+      "query": {
+        "artist": "Céline Dion",
+        "title": "I'm Alive"
+      },
+      "found": {
+        "id": "14552292",
+        "isrc": "CAC220200007",
+        "title": "I'm Alive",
+        "artist": "Céline Dion",
+        "album": "My Love Essential Collection",
+        "durationS": 210,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/14552292",
+        "explicit": false,
+        "rank": 888923
+      },
+      "alternatives": [
+        {
+          "id": "763661952",
+          "title": "I'm Alive",
+          "artist": "Céline Dion",
+          "album": "A New Day Has Come",
+          "durationS": 210,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/763661952",
+          "explicit": false,
+          "rank": 495513
+        },
+        {
+          "id": "2850969492",
+          "title": "I'm Alive",
+          "artist": "Céline Dion",
+          "album": "I AM: CELINE DION (Original Motion Picture Soundtrack)",
+          "durationS": 210,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2850969492",
+          "explicit": false,
+          "rank": 396640
+        },
+        {
+          "id": "2850976862",
+          "title": "I'm Alive",
+          "artist": "Céline Dion",
+          "album": "JE SUIS : CÉLINE DION (Bande originale du film)",
+          "durationS": 210,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2850976862",
+          "explicit": false,
+          "rank": 271630
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cdn-07",
+      "query": {
+        "artist": "Céline Dion",
+        "title": "A New Day Has Come"
+      },
+      "found": {
+        "id": "763662102",
+        "isrc": "CAC220100155",
+        "title": "A New Day Has Come",
+        "artist": "Céline Dion",
+        "album": "A New Day Has Come",
+        "durationS": 342,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/763662102",
+        "explicit": false,
+        "rank": 640722
+      },
+      "alternatives": [
+        {
+          "id": "2850969062",
+          "title": "A New Day Has Come",
+          "artist": "Céline Dion",
+          "album": "I AM: CELINE DION (Original Motion Picture Soundtrack)",
+          "durationS": 239,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2850969062",
+          "explicit": false,
+          "rank": 517876
+        },
+        {
+          "id": "2276416367",
+          "title": "A New Day Has Come",
+          "artist": "Céline Dion",
+          "album": "Love Again (Soundtrack from the Motion Picture)",
+          "durationS": 341,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2276416367",
+          "explicit": false,
+          "rank": 270742
+        },
+        {
+          "id": "2850976712",
+          "title": "A New Day Has Come",
+          "artist": "Céline Dion",
+          "album": "JE SUIS : CÉLINE DION (Bande originale du film)",
+          "durationS": 239,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2850976712",
+          "explicit": false,
+          "rank": 246828
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cdn-08",
+      "query": {
+        "artist": "Céline Dion",
+        "title": "It's All Coming Back to Me Now"
+      },
+      "found": {
+        "id": "714269192",
+        "isrc": "CAC229800163",
+        "title": "It's All Coming Back to Me Now",
+        "artist": "Céline Dion",
+        "album": "Falling into You",
+        "durationS": 456,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/714269192",
+        "explicit": false,
+        "rank": 812890
+      },
+      "alternatives": [
+        {
+          "id": "619757072",
+          "title": "It's All Coming Back to Me Now (Radio Version)",
+          "artist": "Céline Dion",
+          "album": "The Very Best of Celine Dion",
+          "durationS": 329,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/619757072",
+          "explicit": false,
+          "rank": 623285
+        },
+        {
+          "id": "14552282",
+          "title": "It's All Coming Back to Me Now (Radio Edit 1)",
+          "artist": "Céline Dion",
+          "album": "My Love Essential Collection",
+          "durationS": 327,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14552282",
+          "explicit": false,
+          "rank": 536121
+        },
+        {
+          "id": "2276416317",
+          "title": "It's All Coming Back to Me Now",
+          "artist": "Céline Dion",
+          "album": "Love Again (Soundtrack from the Motion Picture)",
+          "durationS": 349,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2276416317",
+          "explicit": false,
+          "rank": 344689
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cdn-09",
+      "query": {
+        "artist": "Céline Dion",
+        "title": "Where Does My Heart Beat Now"
+      },
+      "found": {
+        "id": "1016725",
+        "isrc": "CAC229900067",
+        "title": "Where Does My Heart Beat Now",
+        "artist": "Céline Dion",
+        "album": "Celine Dion",
+        "durationS": 273,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1016725",
+        "explicit": false,
+        "rank": 565840
+      },
+      "alternatives": [
+        {
+          "id": "2276416347",
+          "title": "Where Does My Heart Beat Now",
+          "artist": "Céline Dion",
+          "album": "Love Again (Soundtrack from the Motion Picture)",
+          "durationS": 274,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2276416347",
+          "explicit": false,
+          "rank": 253598
+        },
+        {
+          "id": "714264732",
+          "title": "Where Does My Heart Beat Now",
+          "artist": "Céline Dion",
+          "album": "Unison",
+          "durationS": 272,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/714264732",
+          "explicit": false,
+          "rank": 274739
+        },
+        {
+          "id": "3990009491",
+          "title": "Where Does My Heart Beat Now (Live à l'Olympia, Paris, France - September 1994)",
+          "artist": "Céline Dion",
+          "album": "A L'Olympia",
+          "durationS": 496,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3990009491",
+          "explicit": false,
+          "rank": 116034
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cdn-10",
+      "query": {
+        "artist": "Céline Dion",
+        "title": "That's the Way It Is"
+      },
+      "found": {
+        "id": "14552286",
+        "isrc": "CAC229900134",
+        "title": "That's the Way It Is",
+        "artist": "Céline Dion",
+        "album": "My Love Essential Collection",
+        "durationS": 241,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/14552286",
+        "explicit": false,
+        "rank": 751951
+      },
+      "alternatives": [
+        {
+          "id": "2276416387",
+          "title": "That's the Way It Is",
+          "artist": "Céline Dion",
+          "album": "Love Again (Soundtrack from the Motion Picture)",
+          "durationS": 243,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2276416387",
+          "explicit": false,
+          "rank": 309936
+        },
+        {
+          "id": "619757112",
+          "title": "That's the Way It Is",
+          "artist": "Céline Dion",
+          "album": "The Very Best of Celine Dion",
+          "durationS": 241,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/619757112",
+          "explicit": false,
+          "rank": 337693
+        },
+        {
+          "id": "619724882",
+          "title": "That's the Way It Is",
+          "artist": "Céline Dion",
+          "album": "All the Way...A Decade of Song",
+          "durationS": 241,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/619724882",
+          "explicit": false,
+          "rank": 258102
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

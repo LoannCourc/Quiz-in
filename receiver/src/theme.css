@@ -154,4 +154,7 @@
   --example-shadow: #12063a;
   --example-label-surface: #ffd23f;
   --example-label-text: #1c0b4f;
+  /* Fin de partie : petite carte « À vous d'organiser la prochaine soirée ! » (QR code vers la page /app). */
+  --end-app-card-surface: #2b1566;
+  --end-app-card-shadow: #12063a;
 }

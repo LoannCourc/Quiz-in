@@ -5,6 +5,7 @@ import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useState, type ReactNode } from 'react';
 
 import { BadgeNotice, badgeToastDelayMs } from '@/components/badges/LazyBadges';
+import { BackToMenuButton } from '@/components/player/BackToMenuButton';
 import { PlayerGame } from '@/components/player/game/PlayerGame';
 import { JoinForm } from '@/components/player/JoinForm';
 import { HostAwayNotice, WaitingHostNotice } from '@/components/player/HostAwayNotice';
@@ -118,7 +119,7 @@ function JoinRoom({ code, viaLink, onRetry }: { code: string; viaLink: boolean; 
     case 'notFound':
       // Supprimée pendant qu'on la suivait : fin normale (l'hôte a quitté).
       return (
-        <WelcomeScreen code={code}>
+        <WelcomeScreen code={code} footer={state.wasRemoved ? <BackToMenuButton /> : undefined}>
           {state.wasRemoved ? (
             <PlayerNotice message={strings.join.gameOver} showOtherCode />
           ) : (
@@ -130,7 +131,7 @@ function JoinRoom({ code, viaLink, onRetry }: { code: string; viaLink: boolean; 
 
   if (isRemoved) {
     return (
-      <WelcomeScreen code={code}>
+      <WelcomeScreen code={code} footer={<BackToMenuButton />}>
         <PlayerNotice message={strings.join.refusals.removed} tone="error" showOtherCode />
       </WelcomeScreen>
     );
@@ -247,7 +248,8 @@ function RegisteredPlayerContent({ code, state, serverOffsetMs }: RegisteredPlay
         bluff={bluff}
         draw={draw}
         quizName={quizName}
-        quitLink={<PlayerQuitLink code={code} />}
+        // Fin de partie : « Retour au menu », bien visible, sans confirmation (plus rien à perdre).
+        quitLink={status === 'ended' ? <BackToMenuButton /> : <PlayerQuitLink code={code} />}
         notice={isEditing ? strings.profile.editInterrupted(me.avatar, me.name) : undefined}
       />
     );

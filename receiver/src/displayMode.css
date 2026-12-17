@@ -58,7 +58,8 @@
 .tv-light .draw-found-banner,
 .tv-light .lobby-avatars .avatar,
 .tv-light .starting-number,
-.tv-light .starting-go {
+.tv-light .starting-go,
+.tv-light .end-app-card {
   animation-duration: 1ms !important;
 }
 
@@ -108,6 +109,7 @@
 
   .answer-pill.is-correct,
   .bluff-example,
+  .end-app-card,
   .answer-gauge,
   .interim-leader,
   .interim-bar,

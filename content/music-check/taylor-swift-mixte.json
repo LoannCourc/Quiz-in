@@ -1,0 +1,567 @@
+{
+  "quizId": "taylor-swift-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "tsw-01",
+      "query": {
+        "artist": "Taylor Swift",
+        "title": "Love Story"
+      },
+      "found": {
+        "id": "2917264",
+        "isrc": "USCJY0803447",
+        "title": "Love Story",
+        "artist": "Taylor Swift",
+        "album": "Fearless (International Version)",
+        "durationS": 237,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2917264",
+        "explicit": false,
+        "rank": 776570
+      },
+      "alternatives": [
+        {
+          "id": "1332676982",
+          "title": "Love Story (Taylor’s Version)",
+          "artist": "Taylor Swift",
+          "album": "Fearless (Taylor's Version)",
+          "durationS": 235,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1332676982",
+          "explicit": false,
+          "rank": 687554
+        },
+        {
+          "id": "4634579",
+          "title": "Love Story",
+          "artist": "Taylor Swift",
+          "album": "Fearless (Platinum Edition)",
+          "durationS": 233,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4634579",
+          "explicit": false,
+          "rank": 507184
+        },
+        {
+          "id": "1241796632",
+          "title": "Love Story (Taylor’s Version)",
+          "artist": "Taylor Swift",
+          "album": "Love Story (Taylor’s Version)",
+          "durationS": 235,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1241796632",
+          "explicit": false,
+          "rank": 544394
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tsw-02",
+      "query": {
+        "artist": "Taylor Swift",
+        "title": "Blank Space"
+      },
+      "found": {
+        "id": "89077547",
+        "isrc": "USCJY1431309",
+        "title": "Blank Space",
+        "artist": "Taylor Swift",
+        "album": "1989 (Deluxe)",
+        "durationS": 232,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/89077547",
+        "explicit": false,
+        "rank": 856483
+      },
+      "alternatives": [
+        {
+          "id": "2512293191",
+          "title": "Blank Space (Taylor's Version)",
+          "artist": "Taylor Swift",
+          "album": "1989 (Taylor's Version)",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2512293191",
+          "explicit": false,
+          "rank": 647048
+        },
+        {
+          "id": "89077521",
+          "title": "Blank Space",
+          "artist": "Taylor Swift",
+          "album": "1989",
+          "durationS": 232,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/89077521",
+          "explicit": false,
+          "rank": 635213
+        },
+        {
+          "id": "2516448101",
+          "title": "Blank Space (Taylor's Version)",
+          "artist": "Taylor Swift",
+          "album": "1989 (Taylor's Version) (Deluxe)",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2516448101",
+          "explicit": false,
+          "rank": 461961
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tsw-03",
+      "query": {
+        "artist": "Taylor Swift",
+        "title": "Anti-Hero"
+      },
+      "found": {
+        "id": "1976903157",
+        "isrc": "USUG12205736",
+        "title": "Anti-Hero",
+        "artist": "Taylor Swift",
+        "album": "Midnights",
+        "durationS": 200,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1976903157",
+        "explicit": false,
+        "rank": 806376
+      },
+      "alternatives": [
+        {
+          "id": "2300267745",
+          "title": "Anti-Hero",
+          "artist": "Taylor Swift",
+          "album": "Midnights (The Til Dawn Edition)",
+          "durationS": 200,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2300267745",
+          "explicit": false,
+          "rank": 510914
+        },
+        {
+          "id": "1977132237",
+          "title": "Anti-Hero",
+          "artist": "Taylor Swift",
+          "album": "Midnights (3am Edition)",
+          "durationS": 200,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1977132237",
+          "explicit": false,
+          "rank": 434929
+        },
+        {
+          "id": "1976903397",
+          "title": "Anti-Hero",
+          "artist": "Taylor Swift",
+          "album": "Midnights",
+          "durationS": 200,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1976903397",
+          "explicit": false,
+          "rank": 350671
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tsw-04",
+      "query": {
+        "artist": "Taylor Swift",
+        "title": "You Belong with Me"
+      },
+      "found": {
+        "id": "4634582",
+        "isrc": "USCJY0803328",
+        "title": "You Belong With Me",
+        "artist": "Taylor Swift",
+        "album": "Fearless (Platinum Edition)",
+        "durationS": 232,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4634582",
+        "explicit": false,
+        "rank": 627635
+      },
+      "alternatives": [
+        {
+          "id": "1332677012",
+          "title": "You Belong With Me (Taylor’s Version)",
+          "artist": "Taylor Swift",
+          "album": "Fearless (Taylor's Version)",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1332677012",
+          "explicit": false,
+          "rank": 736982
+        },
+        {
+          "id": "2917267",
+          "title": "You Belong With Me",
+          "artist": "Taylor Swift",
+          "album": "Fearless (International Version)",
+          "durationS": 232,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2917267",
+          "explicit": false,
+          "rank": 360586
+        },
+        {
+          "id": "1376203102",
+          "title": "You Belong With Me (Taylor’s Version)",
+          "artist": "Taylor Swift",
+          "album": "Fearless (Taylor’s Version): The I Remember What You Said Last Night Chapter",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1376203102",
+          "explicit": false,
+          "rank": 197801
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tsw-05",
+      "query": {
+        "artist": "Taylor Swift",
+        "title": "Bad Blood"
+      },
+      "found": {
+        "id": "89077559",
+        "isrc": "USCJY1431369",
+        "title": "Bad Blood",
+        "artist": "Taylor Swift",
+        "album": "1989 (Deluxe)",
+        "durationS": 212,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/89077559",
+        "explicit": false,
+        "rank": 751963
+      },
+      "alternatives": [
+        {
+          "id": "372049961",
+          "title": "Bad Blood",
+          "artist": "Taylor Swift",
+          "album": "Bad Blood",
+          "durationS": 199,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/372049961",
+          "explicit": false,
+          "rank": 665323
+        },
+        {
+          "id": "2512293251",
+          "title": "Bad Blood (Taylor's Version)",
+          "artist": "Taylor Swift",
+          "album": "1989 (Taylor's Version)",
+          "durationS": 211,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2512293251",
+          "explicit": false,
+          "rank": 548820
+        },
+        {
+          "id": "2516448161",
+          "title": "Bad Blood (Taylor's Version)",
+          "artist": "Taylor Swift",
+          "album": "1989 (Taylor's Version) (Deluxe)",
+          "durationS": 211,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2516448161",
+          "explicit": false,
+          "rank": 418525
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tsw-06",
+      "query": {
+        "artist": "Taylor Swift",
+        "title": "Style"
+      },
+      "found": {
+        "id": "89077549",
+        "isrc": "USCJY1431319",
+        "title": "Style",
+        "artist": "Taylor Swift",
+        "album": "1989 (Deluxe)",
+        "durationS": 231,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/89077549",
+        "explicit": false,
+        "rank": 791510
+      },
+      "alternatives": [
+        {
+          "id": "2512293201",
+          "title": "Style (Taylor's Version)",
+          "artist": "Taylor Swift",
+          "album": "1989 (Taylor's Version)",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2512293201",
+          "explicit": false,
+          "rank": 662411
+        },
+        {
+          "id": "2516448111",
+          "title": "Style (Taylor's Version)",
+          "artist": "Taylor Swift",
+          "album": "1989 (Taylor's Version) (Deluxe)",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2516448111",
+          "explicit": false,
+          "rank": 452166
+        },
+        {
+          "id": "89077523",
+          "title": "Style",
+          "artist": "Taylor Swift",
+          "album": "1989",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/89077523",
+          "explicit": false,
+          "rank": 387352
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tsw-07",
+      "query": {
+        "artist": "Taylor Swift",
+        "title": "Cruel Summer"
+      },
+      "found": {
+        "id": "737967292",
+        "isrc": "USUG11901472",
+        "title": "Cruel Summer",
+        "artist": "Taylor Swift",
+        "album": "Lover",
+        "durationS": 178,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/737967292",
+        "explicit": false,
+        "rank": 907898
+      },
+      "alternatives": [
+        {
+          "id": "2504709421",
+          "title": "Cruel Summer",
+          "artist": "Taylor Swift",
+          "album": "The Cruelest Summer",
+          "durationS": 178,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2504709421",
+          "explicit": false,
+          "rank": 232742
+        },
+        {
+          "id": "2195692797",
+          "title": "Cruel Summer",
+          "artist": "Taylor Swift",
+          "album": "The More Lover Chapter",
+          "durationS": 178,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2195692797",
+          "explicit": false,
+          "rank": 185065
+        },
+        {
+          "id": "2535046291",
+          "title": "Cruel Summer",
+          "artist": "Taylor Swift",
+          "album": "The Cruelest Summer",
+          "durationS": 178,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2535046291",
+          "explicit": false,
+          "rank": 120439
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tsw-08",
+      "query": {
+        "artist": "Taylor Swift",
+        "title": "Lover"
+      },
+      "found": {
+        "id": "737967302",
+        "isrc": "USUG11901473",
+        "title": "Lover",
+        "artist": "Taylor Swift",
+        "album": "Lover",
+        "durationS": 221,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/737967302",
+        "explicit": false,
+        "rank": 732599
+      },
+      "alternatives": [
+        {
+          "id": "804025872",
+          "title": "Lover (Remix)",
+          "artist": "Taylor Swift",
+          "album": "Lover (Remix)",
+          "durationS": 223,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/804025872",
+          "explicit": false,
+          "rank": 524873
+        },
+        {
+          "id": "819182152",
+          "title": "Lover (First Dance Remix)",
+          "artist": "Taylor Swift",
+          "album": "Lover (First Dance Remix)",
+          "durationS": 235,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/819182152",
+          "explicit": false,
+          "rank": 318227
+        },
+        {
+          "id": "962410432",
+          "title": "Lover (Live From Paris)",
+          "artist": "Taylor Swift",
+          "album": "Lover (Live From Paris)",
+          "durationS": 229,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/962410432",
+          "explicit": false,
+          "rank": 275013
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tsw-09",
+      "query": {
+        "artist": "Taylor Swift",
+        "title": "All Too Well"
+      },
+      "found": {
+        "id": "529117811",
+        "isrc": "USCJY1231021",
+        "title": "All Too Well",
+        "artist": "Taylor Swift",
+        "album": "Red (Deluxe Edition)",
+        "durationS": 329,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/529117811",
+        "explicit": false,
+        "rank": 425763
+      },
+      "alternatives": [
+        {
+          "id": "1550966352",
+          "title": "All Too Well (Taylor's Version)",
+          "artist": "Taylor Swift",
+          "album": "Red (Taylor's Version)",
+          "durationS": 329,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1550966352",
+          "explicit": false,
+          "rank": 665095
+        },
+        {
+          "id": "1550966602",
+          "title": "All Too Well (10 Minute Version) (Taylor's Version) (From The Vault)",
+          "artist": "Taylor Swift",
+          "album": "Red (Taylor's Version)",
+          "durationS": 613,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1550966602",
+          "explicit": true,
+          "rank": 737666
+        },
+        {
+          "id": "1557742822",
+          "title": "All Too Well (Sad Girl Autumn Version) - Recorded at Long Pond Studios",
+          "artist": "Taylor Swift",
+          "album": "All Too Well (Sad Girl Autumn Version) - Recorded at Long Pond Studios",
+          "durationS": 598,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1557742822",
+          "explicit": true,
+          "rank": 445049
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tsw-10",
+      "query": {
+        "artist": "Taylor Swift",
+        "title": "Willow"
+      },
+      "found": {
+        "id": "1199760462",
+        "isrc": "USUG12004699",
+        "title": "willow",
+        "artist": "Taylor Swift",
+        "album": "evermore (deluxe version)",
+        "durationS": 214,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1199760462",
+        "explicit": false,
+        "rank": 670872
+      },
+      "alternatives": [
+        {
+          "id": "1173900882",
+          "title": "willow",
+          "artist": "Taylor Swift",
+          "album": "evermore",
+          "durationS": 214,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1173900882",
+          "explicit": false,
+          "rank": 543110
+        },
+        {
+          "id": "1173901042",
+          "title": "willow",
+          "artist": "Taylor Swift",
+          "album": "evermore",
+          "durationS": 214,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1173901042",
+          "explicit": false,
+          "rank": 466639
+        },
+        {
+          "id": "1178016702",
+          "title": "willow (lonely witch version)",
+          "artist": "Taylor Swift",
+          "album": "willow (lonely witch version)",
+          "durationS": 214,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1178016702",
+          "explicit": false,
+          "rank": 269961
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

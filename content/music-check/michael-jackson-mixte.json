@@ -1,0 +1,567 @@
+{
+  "quizId": "michael-jackson-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "mjk-01",
+      "query": {
+        "artist": "Michael Jackson",
+        "title": "Beat It"
+      },
+      "found": {
+        "id": "4763165",
+        "isrc": "USSM19902990",
+        "title": "Beat It",
+        "artist": "Michael Jackson",
+        "album": "Michael Jackson's This Is It",
+        "durationS": 258,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4763165",
+        "explicit": false,
+        "rank": 970264
+      },
+      "alternatives": [
+        {
+          "id": "555640",
+          "title": "Beat It",
+          "artist": "Michael Jackson",
+          "album": "Thriller 25 Super Deluxe Edition",
+          "durationS": 258,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/555640",
+          "explicit": false,
+          "rank": 777584
+        },
+        {
+          "id": "831272",
+          "title": "Beat It",
+          "artist": "Michael Jackson",
+          "album": "Thriller",
+          "durationS": 258,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/831272",
+          "explicit": false,
+          "rank": 736196
+        },
+        {
+          "id": "3967022571",
+          "title": "Beat It",
+          "artist": "Michael Jackson",
+          "album": "Michael: Songs From The Motion Picture",
+          "durationS": 258,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3967022571",
+          "explicit": false,
+          "rank": 614151
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "mjk-02",
+      "query": {
+        "artist": "Michael Jackson",
+        "title": "Smooth Criminal"
+      },
+      "found": {
+        "id": "59509511",
+        "isrc": "USSM11204989",
+        "title": "Smooth Criminal (2012 Remaster)",
+        "artist": "Michael Jackson",
+        "album": "Bad (Remastered)",
+        "durationS": 257,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/59509511",
+        "explicit": false,
+        "rank": 643001
+      },
+      "alternatives": [
+        {
+          "id": "4603400",
+          "title": "Smooth Criminal (Remastered Radio Edit)",
+          "artist": "Michael Jackson",
+          "album": "Michael Jackson's This Is It",
+          "durationS": 251,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4603400",
+          "explicit": false,
+          "rank": 950613
+        },
+        {
+          "id": "59509621",
+          "title": "Smooth Criminal (2012 Remaster)",
+          "artist": "Michael Jackson",
+          "album": "Bad 25th Anniversary",
+          "durationS": 251,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/59509621",
+          "explicit": false,
+          "rank": 571976
+        },
+        {
+          "id": "14552208",
+          "title": "Smooth Criminal (Immortal Version)",
+          "artist": "Michael Jackson",
+          "album": "Immortal",
+          "durationS": 120,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14552208",
+          "explicit": false,
+          "rank": 542773
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "mjk-03",
+      "query": {
+        "artist": "Michael Jackson",
+        "title": "Bad"
+      },
+      "found": {
+        "id": "59509531",
+        "isrc": "USSM11204980",
+        "title": "Bad (2012 Remaster)",
+        "artist": "Michael Jackson",
+        "album": "Bad 25th Anniversary",
+        "durationS": 247,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/59509531",
+        "explicit": false,
+        "rank": 907253
+      },
+      "alternatives": [
+        {
+          "id": "59509421",
+          "title": "Bad (2012 Remaster)",
+          "artist": "Michael Jackson",
+          "album": "Bad (Remastered)",
+          "durationS": 247,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/59509421",
+          "explicit": false,
+          "rank": 675637
+        },
+        {
+          "id": "3967022631",
+          "title": "Bad (2012 Remaster)",
+          "artist": "Michael Jackson",
+          "album": "Michael: Songs From The Motion Picture",
+          "durationS": 247,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3967022631",
+          "explicit": false,
+          "rank": 572244
+        },
+        {
+          "id": "8164631",
+          "title": "Bad",
+          "artist": "Michael Jackson",
+          "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+          "durationS": 247,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/8164631",
+          "explicit": false,
+          "rank": 467574
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "mjk-04",
+      "query": {
+        "artist": "Michael Jackson",
+        "title": "Black or White"
+      },
+      "found": {
+        "id": "15593566",
+        "isrc": "USSM19000733",
+        "title": "Black or White",
+        "artist": "Michael Jackson",
+        "album": "Dangerous",
+        "durationS": 256,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/15593566",
+        "explicit": false,
+        "rank": 853524
+      },
+      "alternatives": [
+        {
+          "id": "13129208",
+          "title": "Black or White (Single Version)",
+          "artist": "Michael Jackson",
+          "album": "Number Ones",
+          "durationS": 203,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/13129208",
+          "explicit": false,
+          "rank": 759608
+        },
+        {
+          "id": "8164628",
+          "title": "Black or White",
+          "artist": "Michael Jackson",
+          "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+          "durationS": 256,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/8164628",
+          "explicit": false,
+          "rank": 484855
+        },
+        {
+          "id": "4603406",
+          "title": "Black or White (Remastered Version)",
+          "artist": "Michael Jackson",
+          "album": "Michael Jackson's This Is It",
+          "durationS": 256,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4603406",
+          "explicit": false,
+          "rank": 487414
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "mjk-05",
+      "query": {
+        "artist": "Michael Jackson",
+        "title": "Man in the Mirror"
+      },
+      "found": {
+        "id": "4603411",
+        "isrc": "USSM10905828",
+        "title": "Man in the Mirror (Remastered Version)",
+        "artist": "Michael Jackson",
+        "album": "Michael Jackson's This Is It",
+        "durationS": 319,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4603411",
+        "explicit": false,
+        "rank": 842795
+      },
+      "alternatives": [
+        {
+          "id": "59509481",
+          "title": "Man in the Mirror (2012 Remaster)",
+          "artist": "Michael Jackson",
+          "album": "Bad (Remastered)",
+          "durationS": 318,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/59509481",
+          "explicit": false,
+          "rank": 607818
+        },
+        {
+          "id": "13129206",
+          "title": "Man in the Mirror (2003 Edit)",
+          "artist": "Michael Jackson",
+          "album": "Number Ones",
+          "durationS": 303,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/13129206",
+          "explicit": false,
+          "rank": 520830
+        },
+        {
+          "id": "8164633",
+          "title": "Man in the Mirror",
+          "artist": "Michael Jackson",
+          "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+          "durationS": 319,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/8164633",
+          "explicit": false,
+          "rank": 483129
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "mjk-06",
+      "query": {
+        "artist": "Michael Jackson",
+        "title": "Heal the World"
+      },
+      "found": {
+        "id": "15593565",
+        "isrc": "USSM10024731",
+        "title": "Heal the World",
+        "artist": "Michael Jackson",
+        "album": "Dangerous",
+        "durationS": 384,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/15593565",
+        "explicit": false,
+        "rank": 864380
+      },
+      "alternatives": [
+        {
+          "id": "8164640",
+          "title": "Heal the World",
+          "artist": "Michael Jackson",
+          "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+          "durationS": 384,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/8164640",
+          "explicit": false,
+          "rank": 497775
+        },
+        {
+          "id": "858907",
+          "title": "Heal The World",
+          "artist": "Michael Jackson",
+          "album": "Michael Jackson Greatest Hits HIStory Volume I",
+          "durationS": 384,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/858907",
+          "explicit": false,
+          "rank": 405133
+        },
+        {
+          "id": "14874856",
+          "title": "Heal the World",
+          "artist": "Michael Jackson",
+          "album": "The Essential Michael Jackson",
+          "durationS": 384,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14874856",
+          "explicit": false,
+          "rank": 434918
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "mjk-07",
+      "query": {
+        "artist": "Michael Jackson",
+        "title": "Don't Stop 'Til You Get Enough"
+      },
+      "found": {
+        "id": "15586296",
+        "isrc": "USSM17900816",
+        "title": "Don't Stop 'Til You Get Enough",
+        "artist": "Michael Jackson",
+        "album": "Off the Wall",
+        "durationS": 364,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/15586296",
+        "explicit": false,
+        "rank": 926325
+      },
+      "alternatives": [
+        {
+          "id": "13129197",
+          "title": "Don't Stop 'Til You Get Enough (2003 Edit)",
+          "artist": "Michael Jackson",
+          "album": "Number Ones",
+          "durationS": 235,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/13129197",
+          "explicit": false,
+          "rank": 819290
+        },
+        {
+          "id": "3967022561",
+          "title": "Don't Stop 'Til You Get Enough",
+          "artist": "Michael Jackson",
+          "album": "Michael: Songs From The Motion Picture",
+          "durationS": 365,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3967022561",
+          "explicit": false,
+          "rank": 612123
+        },
+        {
+          "id": "8164638",
+          "title": "Don't Stop 'Til You Get Enough",
+          "artist": "Michael Jackson",
+          "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+          "durationS": 364,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/8164638",
+          "explicit": false,
+          "rank": 461941
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "mjk-08",
+      "query": {
+        "artist": "Michael Jackson",
+        "title": "Rock with You"
+      },
+      "found": {
+        "id": "15586286",
+        "isrc": "USSM17900817",
+        "title": "Rock with You (Single Version)",
+        "artist": "Michael Jackson",
+        "album": "Off the Wall",
+        "durationS": 219,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/15586286",
+        "explicit": false,
+        "rank": 876610
+      },
+      "alternatives": [
+        {
+          "id": "8164629",
+          "title": "Rock With You",
+          "artist": "Michael Jackson",
+          "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+          "durationS": 219,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/8164629",
+          "explicit": false,
+          "rank": 650431
+        },
+        {
+          "id": "14874839",
+          "title": "Rock with You (Single Version)",
+          "artist": "Michael Jackson",
+          "album": "The Essential Michael Jackson",
+          "durationS": 203,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14874839",
+          "explicit": false,
+          "rank": 638446
+        },
+        {
+          "id": "13129198",
+          "title": "Rock with You (Single Version)",
+          "artist": "Michael Jackson",
+          "album": "Number Ones",
+          "durationS": 203,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/13129198",
+          "explicit": false,
+          "rank": 583242
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "mjk-09",
+      "query": {
+        "artist": "Michael Jackson",
+        "title": "Off the Wall"
+      },
+      "found": {
+        "id": "15586317",
+        "isrc": "USSM17900820",
+        "title": "Off the Wall",
+        "artist": "Michael Jackson",
+        "album": "Off the Wall",
+        "durationS": 245,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/15586317",
+        "explicit": false,
+        "rank": 723122
+      },
+      "alternatives": [
+        {
+          "id": "14874840",
+          "title": "Off the Wall",
+          "artist": "Michael Jackson",
+          "album": "The Essential Michael Jackson",
+          "durationS": 225,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14874840",
+          "explicit": false,
+          "rank": 495657
+        },
+        {
+          "id": "395174992",
+          "title": "Off The Wall (Live 1987 FM Broadcast)",
+          "artist": "Michael Jackson",
+          "album": "Live On Stage FM Broadcast - Yokohama Stadium 27th September 1987",
+          "durationS": 218,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/395174992",
+          "explicit": false,
+          "rank": 243176
+        },
+        {
+          "id": "3105937621",
+          "title": "Off the Wall (Live)",
+          "artist": "Michael Jackson",
+          "album": "Greatest Hits Broadcast Collection",
+          "durationS": 219,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3105937621",
+          "explicit": false,
+          "rank": 102762
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "mjk-10",
+      "query": {
+        "artist": "Michael Jackson",
+        "title": "She's Out of My Life"
+      },
+      "found": {
+        "id": "15586288",
+        "isrc": "USSM17900822",
+        "title": "She's Out of My Life",
+        "artist": "Michael Jackson",
+        "album": "Off the Wall",
+        "durationS": 218,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/15586288",
+        "explicit": false,
+        "rank": 593176
+      },
+      "alternatives": [
+        {
+          "id": "8164630",
+          "title": "She's Out Of My Life (Album Version)",
+          "artist": "Michael Jackson",
+          "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+          "durationS": 217,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/8164630",
+          "explicit": false,
+          "rank": 434176
+        },
+        {
+          "id": "14874850",
+          "title": "She's Out of My Life",
+          "artist": "Michael Jackson",
+          "album": "The Essential Michael Jackson",
+          "durationS": 218,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14874850",
+          "explicit": false,
+          "rank": 395553
+        },
+        {
+          "id": "848042",
+          "title": "She's Out Of My Life",
+          "artist": "Michael Jackson",
+          "album": "Michael Jackson Greatest Hits HIStory Volume I",
+          "durationS": 217,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/848042",
+          "explicit": false,
+          "rank": 162637
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

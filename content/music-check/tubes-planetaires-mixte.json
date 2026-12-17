@@ -1,0 +1,567 @@
+{
+  "quizId": "tubes-planetaires-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "tpl-01",
+      "query": {
+        "artist": "PSY",
+        "title": "Gangnam Style"
+      },
+      "found": {
+        "id": "394338432",
+        "isrc": "FR0Z50017628",
+        "title": "Gangnam style",
+        "artist": "Psy",
+        "album": "Until the morning 2",
+        "durationS": 219,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/394338432",
+        "explicit": false,
+        "rank": 393338
+      },
+      "alternatives": [
+        {
+          "id": "60726278",
+          "title": "Gangnam Style (강남스타일)",
+          "artist": "Psy",
+          "album": "Gangnam Style (강남스타일)",
+          "durationS": 219,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/60726278",
+          "explicit": false,
+          "rank": 820099
+        },
+        {
+          "id": "2153937227",
+          "title": "Gangnam Style (Sped Up)",
+          "artist": "Psy",
+          "album": "Sped Up Hits Vol. 1",
+          "durationS": 199,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2153937227",
+          "explicit": false,
+          "rank": 302831
+        },
+        {
+          "id": "2153937457",
+          "title": "Gangnam Style (Sped Up)",
+          "artist": "Psy",
+          "album": "Sped Up Hits Vol. 1",
+          "durationS": 199,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2153937457",
+          "explicit": false,
+          "rank": 26148
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tpl-02",
+      "query": {
+        "artist": "Lil Nas X",
+        "title": "Old Town Road"
+      },
+      "found": {
+        "id": "699056262",
+        "isrc": "USSM11901941",
+        "title": "Old Town Road",
+        "artist": "Lil Nas X",
+        "album": "7",
+        "durationS": 113,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/699056262",
+        "explicit": false,
+        "rank": 814298
+      },
+      "alternatives": [
+        {
+          "id": "2317912615",
+          "title": "Old Town Road",
+          "artist": "Lil Nas X",
+          "album": "Pop para Trabalhar 2023",
+          "durationS": 113,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2317912615",
+          "explicit": false,
+          "rank": 287087
+        },
+        {
+          "id": "699056192",
+          "title": "Old Town Road (feat. Billy Ray Cyrus) (Remix)",
+          "artist": "Lil Nas X",
+          "album": "7",
+          "durationS": 157,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/699056192",
+          "explicit": false,
+          "rank": 773691
+        },
+        {
+          "id": "671579702",
+          "title": "Old Town Road (Diplo Remix)",
+          "artist": "Lil Nas X",
+          "album": "Old Town Road (Diplo Remix)",
+          "durationS": 204,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/671579702",
+          "explicit": false,
+          "rank": 585955
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tpl-03",
+      "query": {
+        "artist": "Rema",
+        "title": "Calm Down"
+      },
+      "found": {
+        "id": "1873297197",
+        "isrc": "NGA3B2214021",
+        "title": "Calm Down",
+        "artist": "Rema",
+        "album": "Calm Down",
+        "durationS": 239,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1873297197",
+        "explicit": false,
+        "rank": 932870
+      },
+      "alternatives": [
+        {
+          "id": "1644464022",
+          "title": "Calm Down",
+          "artist": "Rema",
+          "album": "Calm Down",
+          "durationS": 220,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1644464022",
+          "explicit": false,
+          "rank": 887804
+        },
+        {
+          "id": "1689965137",
+          "title": "Calm Down",
+          "artist": "Rema",
+          "album": "Rave & Roses",
+          "durationS": 220,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1689965137",
+          "explicit": false,
+          "rank": 423418
+        },
+        {
+          "id": "2248578367",
+          "title": "Calm Down",
+          "artist": "Rema",
+          "album": "Rave & Roses Ultra",
+          "durationS": 220,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2248578367",
+          "explicit": false,
+          "rank": 295418
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tpl-04",
+      "query": {
+        "artist": "Lady Gaga",
+        "title": "Poker Face"
+      },
+      "found": {
+        "id": "6789673",
+        "isrc": "USUM70824409",
+        "title": "Poker Face",
+        "artist": "Lady Gaga",
+        "album": "Hits Of The Decade 2000-2009",
+        "durationS": 237,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/6789673",
+        "explicit": false,
+        "rank": 351491
+      },
+      "alternatives": [
+        {
+          "id": "2603558",
+          "title": "Poker Face",
+          "artist": "Lady Gaga",
+          "album": "The Fame",
+          "durationS": 237,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2603558",
+          "explicit": true,
+          "rank": 956248
+        },
+        {
+          "id": "734508762",
+          "title": "Poker Face",
+          "artist": "Lady Gaga",
+          "album": "The Fame Monster (Deluxe Edition)",
+          "durationS": 237,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/734508762",
+          "explicit": true,
+          "rank": 591629
+        },
+        {
+          "id": "4709951",
+          "title": "Poker Face",
+          "artist": "Lady Gaga",
+          "album": "The Fame Monster (International Deluxe)",
+          "durationS": 237,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4709951",
+          "explicit": true,
+          "rank": 508757
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tpl-05",
+      "query": {
+        "artist": "Katy Perry",
+        "title": "Roar"
+      },
+      "found": {
+        "id": "71645431",
+        "isrc": "USUM71308669",
+        "title": "Roar",
+        "artist": "Katy Perry",
+        "album": "PRISM (Deluxe)",
+        "durationS": 223,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/71645431",
+        "explicit": false,
+        "rank": 896113
+      },
+      "alternatives": [
+        {
+          "id": "69863090",
+          "title": "Roar",
+          "artist": "Katy Perry",
+          "album": "Roar",
+          "durationS": 223,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/69863090",
+          "explicit": false,
+          "rank": 515292
+        },
+        {
+          "id": "1123468832",
+          "title": "Roar",
+          "artist": "Katy Perry",
+          "album": "Empowered",
+          "durationS": 223,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1123468832",
+          "explicit": false,
+          "rank": 294942
+        },
+        {
+          "id": "71645386",
+          "title": "Roar",
+          "artist": "Katy Perry",
+          "album": "PRISM",
+          "durationS": 223,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/71645386",
+          "explicit": false,
+          "rank": 309563
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tpl-06",
+      "query": {
+        "artist": "Maroon 5",
+        "title": "Girls Like You"
+      },
+      "found": {
+        "id": "1110625612",
+        "isrc": "USUM71806260",
+        "title": "Girls Like You",
+        "artist": "Maroon 5",
+        "album": "Cleaning Jams",
+        "durationS": 236,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1110625612",
+        "explicit": false,
+        "rank": 262369
+      },
+      "alternatives": [
+        {
+          "id": "498130042",
+          "title": "Girls Like You (Cardi B Version)",
+          "artist": "Maroon 5",
+          "album": "Girls Like You",
+          "durationS": 236,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/498130042",
+          "explicit": true,
+          "rank": 845497
+        },
+        {
+          "id": "511062592",
+          "title": "Girls Like You",
+          "artist": "Maroon 5",
+          "album": "Red Pill Blues (Deluxe)",
+          "durationS": 215,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/511062592",
+          "explicit": true,
+          "rank": 675584
+        },
+        {
+          "id": "511053902",
+          "title": "Girls Like You",
+          "artist": "Maroon 5",
+          "album": "Red Pill Blues",
+          "durationS": 215,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/511053902",
+          "explicit": true,
+          "rank": 373404
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tpl-07",
+      "query": {
+        "artist": "Major Lazer",
+        "title": "Lean On"
+      },
+      "found": {
+        "id": "113876568",
+        "isrc": "QMUY41500008",
+        "title": "Lean On",
+        "artist": "Major Lazer",
+        "album": "Peace Is The Mission : Extended",
+        "durationS": 177,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/113876568",
+        "explicit": false,
+        "rank": 907141
+      },
+      "alternatives": [
+        {
+          "id": "569166532",
+          "title": "Lean On",
+          "artist": "Major Lazer",
+          "album": "Major Lazer Essentials",
+          "durationS": 177,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/569166532",
+          "explicit": false,
+          "rank": 623117
+        },
+        {
+          "id": "657813082",
+          "title": "Lean On",
+          "artist": "Major Lazer",
+          "album": "Teen Spirit (Original Motion Picture Soundtrack)",
+          "durationS": 178,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/657813082",
+          "explicit": false,
+          "rank": 611398
+        },
+        {
+          "id": "101350932",
+          "title": "Lean On (feat. MØ & DJ Snake)",
+          "artist": "Major Lazer",
+          "album": "Peace Is the Mission",
+          "durationS": 176,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/101350932",
+          "explicit": false,
+          "rank": 561123
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tpl-08",
+      "query": {
+        "artist": "LMFAO",
+        "title": "Party Rock Anthem"
+      },
+      "found": {
+        "id": "12565420",
+        "isrc": "USUM71100061",
+        "title": "Party Rock Anthem",
+        "artist": "LMFAO",
+        "album": "Sorry For Party Rocking",
+        "durationS": 263,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/12565420",
+        "explicit": false,
+        "rank": 831299
+      },
+      "alternatives": [
+        {
+          "id": "2494401221",
+          "title": "Party Rock Anthem (Radio Edit)",
+          "artist": "LMFAO",
+          "album": "Schifoan Is Des´ Leiwandste",
+          "durationS": 233,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2494401221",
+          "explicit": false,
+          "rank": 513904
+        },
+        {
+          "id": "1001046662",
+          "title": "Party Rock Anthem",
+          "artist": "LMFAO",
+          "album": "Bucks Party",
+          "durationS": 264,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1001046662",
+          "explicit": false,
+          "rank": 255230
+        },
+        {
+          "id": "12452629",
+          "title": "Party Rock Anthem (Cherry Cherry Boom Boom Bomber Refreak)",
+          "artist": "LMFAO",
+          "album": "Party Rock Anthem (Remixes)",
+          "durationS": 245,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/12452629",
+          "explicit": false,
+          "rank": 202985
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tpl-09",
+      "query": {
+        "artist": "*NSYNC",
+        "title": "Bye Bye Bye"
+      },
+      "found": {
+        "id": "632447",
+        "isrc": "USJI10000001",
+        "title": "Bye Bye Bye",
+        "artist": "*NSYNC",
+        "album": "No Strings Attached",
+        "durationS": 199,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/632447",
+        "explicit": false,
+        "rank": 851923
+      },
+      "alternatives": [
+        {
+          "id": "71183268",
+          "title": "Bye Bye Bye",
+          "artist": "*NSYNC",
+          "album": "No Strings Attached",
+          "durationS": 199,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/71183268",
+          "explicit": false,
+          "rank": 505100
+        },
+        {
+          "id": "2930817891",
+          "title": "Bye Bye Bye",
+          "artist": "*NSYNC",
+          "album": "Bye Bye Bye",
+          "durationS": 199,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2930817891",
+          "explicit": false,
+          "rank": 408959
+        },
+        {
+          "id": "5180995",
+          "title": "Bye Bye Bye",
+          "artist": "*NSYNC",
+          "album": "The Collection",
+          "durationS": 199,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/5180995",
+          "explicit": false,
+          "rank": 249880
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "tpl-10",
+      "query": {
+        "artist": "Vanilla Ice",
+        "title": "Ice Ice Baby"
+      },
+      "found": {
+        "id": "2397026",
+        "isrc": "USA560845821",
+        "title": "Ice Ice Baby",
+        "artist": "Vanilla Ice",
+        "album": "Vanilla Ice Is Back! - Hip Hop Classics",
+        "durationS": 254,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2397026",
+        "explicit": false,
+        "rank": 714129
+      },
+      "alternatives": [
+        {
+          "id": "3366332",
+          "title": "Ice Ice Baby",
+          "artist": "Vanilla Ice",
+          "album": "To The Extreme",
+          "durationS": 271,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3366332",
+          "explicit": false,
+          "rank": 550068
+        },
+        {
+          "id": "3153876",
+          "title": "Ice Ice Baby (Radio Edit)",
+          "artist": "Vanilla Ice",
+          "album": "Ice Ice Baby",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3153876",
+          "explicit": false,
+          "rank": 537988
+        },
+        {
+          "id": "3153877",
+          "title": "Ice Ice Baby",
+          "artist": "Vanilla Ice",
+          "album": "Ice Ice Baby",
+          "durationS": 271,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3153877",
+          "explicit": false,
+          "rank": 192288
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": "tubes-planetaires-mixte",
+  "gameType": "blindTest",
+  "title": "Tubes planétaires",
+  "theme": "Musique",
+  "description": "Des morceaux écoutés partout dans le monde depuis trente ans.",
+  "audience": "all",
+  "poster": "violet",
+  "icon": "star",
+  "genre": "pop",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "tpl-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Closer – The Chainsmokers",
+        "Bad Guy – Billie Eilish",
+        "Rockstar – Post Malone",
+        "Gangnam Style – PSY"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Gangnam Style"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "PSY",
+        "title": "Gangnam Style"
+      }
+    },
+    {
+      "id": "tpl-02",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Radioactive – Imagine Dragons",
+        "Shut Up and Dance – Walk the Moon",
+        "Old Town Road – Lil Nas X",
+        "Sorry – Justin Bieber"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Lil Nas X"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Lil Nas X",
+        "title": "Old Town Road"
+      }
+    },
+    {
+      "id": "tpl-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Counting Stars – OneRepublic",
+        "Calm Down – Rema",
+        "Dynamite – BTS",
+        "Danza Kuduro – Don Omar"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Calm Down"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Rema",
+        "title": "Calm Down"
+      }
+    },
+    {
+      "id": "tpl-04",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Poker Face – Lady Gaga",
+        "Cheap Thrills – Sia",
+        "Stay – The Kid LAROI",
+        "Domino – Jessie J"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Lady Gaga"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Lady Gaga",
+        "title": "Poker Face"
+      }
+    },
+    {
+      "id": "tpl-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Tsunami – DVBBS",
+        "Seven Nation Army – The White Stripes",
+        "Rude Boy – Rihanna",
+        "Roar – Katy Perry"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Roar"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Katy Perry",
+        "title": "Roar"
+      }
+    },
+    {
+      "id": "tpl-06",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Starboy – The Weeknd",
+        "Timber – Pitbull",
+        "Girls Like You – Maroon 5",
+        "Cuban Pete – Jim Carrey"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Maroon 5"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Maroon 5",
+        "title": "Girls Like You"
+      }
+    },
+    {
+      "id": "tpl-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Havana – Camila Cabello",
+        "Lean On – Major Lazer",
+        "Mi gente – J Balvin",
+        "Alone – Alan Walker"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Lean On"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Major Lazer",
+        "title": "Lean On"
+      }
+    },
+    {
+      "id": "tpl-08",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Party Rock Anthem – LMFAO",
+        "Don't Start Now – Dua Lipa",
+        "Treat You Better – Shawn Mendes",
+        "7 Years – Lukas Graham"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "LMFAO"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "LMFAO",
+        "title": "Party Rock Anthem"
+      }
+    },
+    {
+      "id": "tpl-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Chasing Cars – Snow Patrol",
+        "Clocks – Coldplay",
+        "Higher Love – Kygo",
+        "Bye Bye Bye – *NSYNC"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Bye Bye Bye"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "*NSYNC",
+        "title": "Bye Bye Bye"
+      }
+    },
+    {
+      "id": "tpl-10",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Rather Be – Clean Bandit",
+        "Cheerleader – OMI",
+        "Ice Ice Baby – Vanilla Ice",
+        "Can't Stop the Feeling! – Justin Timberlake"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Vanilla Ice"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Vanilla Ice",
+        "title": "Ice Ice Baby"
+      }
+    }
+  ]
+}

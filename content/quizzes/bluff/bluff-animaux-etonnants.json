@@ -1,0 +1,143 @@
+{
+  "id": "bluff-animaux-etonnants",
+  "gameType": "bluff",
+  "title": "Animaux étonnants",
+  "theme": "Sciences et nature",
+  "description": "Flamants, paresseux, loutres et fourmis : dix animaux aux comportements surprenants, que vous allez peut-être inventer.",
+  "audience": "all",
+  "poster": "green",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à relire",
+  "questions": [
+    {
+      "id": "bae-01",
+      "text": "Pourquoi les flamants roses sont-ils roses ?",
+      "answer": "À cause des pigments des crevettes et des algues qu'ils mangent.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Ils naissent roses et perdent peu à peu leur couleur.",
+        "Leur peau produit un pigment quand ils vivent au soleil.",
+        "Ils se roulent dans l'argile rose des lacs salés."
+      ],
+      "example": "Le sel des lacs colore leurs plumes jour après jour.",
+      "difficulty": 1
+    },
+    {
+      "id": "bae-02",
+      "text": "Que sécrète la peau de l'hippopotame ?",
+      "answer": "Un liquide rougeâtre qui protège du soleil et des microbes.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Une huile qui l'aide à glisser dans l'eau.",
+        "Une colle qui attire les petits oiseaux nettoyeurs.",
+        "Un lait rose qu'il partage avec ses petits."
+      ],
+      "example": "Une sueur blanche qui sèche en croûte contre les moustiques.",
+      "difficulty": 2
+    },
+    {
+      "id": "bae-03",
+      "text": "Que ne peut pas faire un kangourou ?",
+      "answer": "Marcher à reculons.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Nager dans une rivière.",
+        "Dormir sur le côté.",
+        "Sauter plus de deux mètres de haut."
+      ],
+      "example": "Boire de l'eau salée.",
+      "difficulty": 2
+    },
+    {
+      "id": "bae-04",
+      "text": "Pourquoi les fourmis ont-elles deux estomacs ?",
+      "answer": "L'un est pour elles, l'autre sert à transporter la nourriture à partager.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "L'un digère le sucre, l'autre digère les protéines.",
+        "L'un sert de réserve d'eau pour les jours de grande chaleur.",
+        "L'un est pour les larves, qui n'ont pas encore de bouche."
+      ],
+      "example": "L'un fonctionne la nuit et l'autre le jour.",
+      "difficulty": 2
+    },
+    {
+      "id": "bae-05",
+      "text": "Quel goût un chat ne peut-il pas percevoir ?",
+      "answer": "Le sucré.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Le salé.",
+        "L'amer.",
+        "Le piquant."
+      ],
+      "example": "L'acide.",
+      "difficulty": 2
+    },
+    {
+      "id": "bae-06",
+      "text": "À quelle fréquence le paresseux descend-il de son arbre pour faire ses besoins ?",
+      "answer": "Environ une fois par semaine.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Une fois par jour, toujours au même endroit.",
+        "Une fois par mois, au bord d'une rivière.",
+        "Jamais : il les fait depuis les branches."
+      ],
+      "example": "Une fois par an, à la saison des pluies.",
+      "difficulty": 2
+    },
+    {
+      "id": "bae-07",
+      "text": "Que font les loutres de mer pour ne pas dériver pendant leur sommeil ?",
+      "answer": "Elles se tiennent par la patte ou s'enroulent dans des algues.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Elles s'attachent à un rocher avec leur queue.",
+        "Elles dorment à tour de rôle, une seule à la fois.",
+        "Elles se glissent dans les crevasses de la banquise."
+      ],
+      "example": "Elles s'accrochent à un tronc flottant avec leurs dents.",
+      "difficulty": 2
+    },
+    {
+      "id": "bae-08",
+      "text": "Qui couve l'œuf du manchot empereur pendant l'hiver antarctique ?",
+      "answer": "Le mâle, sur ses pattes, pendant plus de deux mois, sans manger.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "La femelle, qui reste sur place pendant que le mâle chasse.",
+        "Les deux parents, à tour de rôle, toutes les heures.",
+        "Toute la colonie, en tournant par groupes de dix."
+      ],
+      "example": "Un jeune manchot de l'année précédente, choisi par le chef de la colonie.",
+      "difficulty": 2
+    },
+    {
+      "id": "bae-09",
+      "text": "Que font les chauves-souris vampires pour nourrir une voisine qui n'a rien bu ?",
+      "answer": "Elles régurgitent du sang pour la nourrir.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Elles lui montrent un animal endormi à mordre.",
+        "Elles lui lèchent les ailes pour la réchauffer.",
+        "Elles lui offrent des fruits qu'elles ont mis de côté."
+      ],
+      "example": "Elles lui laissent une partie de leur place au dortoir.",
+      "difficulty": 3
+    },
+    {
+      "id": "bae-10",
+      "text": "Combien de vertèbres la girafe a-t-elle dans le cou ?",
+      "answer": "Sept, comme l'humain et la plupart des mammifères.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Une vingtaine, ce qui la rend très souple.",
+        "Douze, qui s'emboîtent comme des anneaux.",
+        "Trois seulement, mais très longues."
+      ],
+      "example": "Quinze, avec des muscles très puissants.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "bluff-sport-origines",
+  "gameType": "bluff",
+  "title": "Sports : drôles d'origines",
+  "theme": "Sport",
+  "description": "Rugby, badminton, Ballon d'Or et Roland-Garros : dix origines surprenantes de sports, de noms et de trophées.",
+  "audience": "all",
+  "poster": "red",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à relire",
+  "questions": [
+    {
+      "id": "bso-01",
+      "text": "Selon la légende, comment le rugby est-il né en 1823 ?",
+      "answer": "Un élève a pris le ballon à pleines mains en plein match de football.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Un entraîneur a interdit les pieds pour éviter les blessures.",
+        "Deux équipes se sont disputé un ballon tombé d'une charrette.",
+        "Un arbitre a perdu son sifflet et a laissé les joueurs inventer."
+      ],
+      "example": "Un élève a attrapé le ballon pour échapper à une bagarre.",
+      "difficulty": 2
+    },
+    {
+      "id": "bso-02",
+      "text": "Pourquoi les premiers ballons de rugby avaient-ils une forme ovale ?",
+      "answer": "Ils étaient gonflés à partir de vessies de porc, qui ne sont pas rondes.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Pour rouler de façon imprévisible sur les terrains boueux.",
+        "Parce que le cuir ne se cousait qu'en bandes allongées.",
+        "Pour mieux tenir dans la main avec des gants."
+      ],
+      "example": "Pour passer entre les poteaux sans toucher la barre.",
+      "difficulty": 2
+    },
+    {
+      "id": "bso-03",
+      "text": "Pourquoi les balles de Wimbledon sont-elles jaunes depuis 1986 ?",
+      "answer": "Pour mieux les voir à la télévision.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Parce que la peinture blanche abîmait le gazon.",
+        "Pour imiter la couleur des anciennes balles de cuir.",
+        "Pour se démarquer des autres tournois."
+      ],
+      "example": "Parce que le gazon était devenu trop foncé.",
+      "difficulty": 2
+    },
+    {
+      "id": "bso-04",
+      "text": "Quel nageur olympique est devenu le premier Tarzan du cinéma parlant ?",
+      "answer": "Johnny Weissmuller, cinq fois médaillé d'or olympique.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Duke Kahanamoku, l'inventeur du surf moderne.",
+        "Mark Spitz, médaillé d'or aux Jeux de Munich.",
+        "Gertrude Ederle, première à traverser la Manche."
+      ],
+      "example": "Tom Daley, plongeur et acteur de séries télévisées.",
+      "difficulty": 2
+    },
+    {
+      "id": "bso-05",
+      "text": "D'où vient le nom du badminton ?",
+      "answer": "D'une demeure anglaise, Badminton House, où le jeu était pratiqué.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Du nom de son inventeur, le colonel Bad Minton.",
+        "D'un mot hindi qui désigne le volant en plumes.",
+        "D'un village gallois où a eu lieu le premier tournoi."
+      ],
+      "example": "Du nom d'un duc qui perdit son volant dans un étang.",
+      "difficulty": 2
+    },
+    {
+      "id": "bso-06",
+      "text": "Quel magazine a créé le Ballon d'Or, en 1956 ?",
+      "answer": "France Football, un magazine français.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "L'Équipe, le quotidien sportif.",
+        "Le journal Le Monde, avec la FIFA.",
+        "Le magazine américain Sports Illustrated."
+      ],
+      "example": "Eurosport, en partenariat avec l'UEFA.",
+      "difficulty": 2
+    },
+    {
+      "id": "bso-07",
+      "text": "Comment les premiers Jeux d'hiver de 1924, à Chamonix, s'appelaient-ils à l'époque ?",
+      "answer": "Semaine internationale des sports d'hiver, rebaptisée Jeux olympiques après coup.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Jeux des neiges, en attendant l'accord du comité.",
+        "Grand Prix des Alpes, organisé par un journal.",
+        "Festival olympique blanc."
+      ],
+      "example": "Les Jeux du Mont-Blanc, jusqu'en 1928.",
+      "difficulty": 3
+    },
+    {
+      "id": "bso-08",
+      "text": "D'où vient le nom du stade de Roland-Garros ?",
+      "answer": "D'un aviateur français, héros de la traversée de la Méditerranée en 1913.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "D'un joueur de tennis, champion de France en 1925.",
+        "D'un architecte qui a dessiné les premiers courts.",
+        "D'un propriétaire terrien qui a vendu le terrain."
+      ],
+      "example": "D'un maire de Paris passionné de tennis.",
+      "difficulty": 2
+    },
+    {
+      "id": "bso-09",
+      "text": "Pourquoi le ballon Telstar de 1970 avait-il des pentagones noirs ?",
+      "answer": "Pour mieux le voir sur les télévisions en noir et blanc.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Pour imiter l'ancien ballon de cuir.",
+        "Pour le distinguer du ballon d'entraînement.",
+        "Pour cacher les coutures des panneaux."
+      ],
+      "example": "Pour rappeler le noir du maillot du gardien.",
+      "difficulty": 2
+    },
+    {
+      "id": "bso-10",
+      "text": "Où sont nés les Jeux paralympiques, en 1948 ?",
+      "answer": "Dans un hôpital anglais, Stoke Mandeville, pour des soldats blessés.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Dans un stade de Rome, pour des athlètes aveugles.",
+        "Dans une école de Paris, pour d'anciens combattants.",
+        "Dans un parc de Londres, à l'initiative du roi."
+      ],
+      "example": "Dans un sanatorium de Suisse, pendant l'hiver.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": "michael-jackson-mixte",
+  "gameType": "blindTest",
+  "title": "Michael Jackson : mix",
+  "theme": "Musique",
+  "description": "Le roi de la pop : dix titres pour les fans de moonwalk.",
+  "audience": "all",
+  "poster": "violet",
+  "icon": "star",
+  "genre": "pop",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "mjk-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Human Nature – Michael Jackson",
+        "P.Y.T. (Pretty Young Thing) – Michael Jackson",
+        "Wanna Be Startin' Somethin' – Michael Jackson",
+        "Beat It – Michael Jackson"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Beat It"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Michael Jackson",
+        "title": "Beat It"
+      }
+    },
+    {
+      "id": "mjk-02",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Remember the Time – Michael Jackson",
+        "Smile – Michael Jackson",
+        "Smooth Criminal – Michael Jackson",
+        "You Are Not Alone – Michael Jackson"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Smooth Criminal"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Michael Jackson",
+        "title": "Smooth Criminal"
+      }
+    },
+    {
+      "id": "mjk-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Earth Song – Michael Jackson",
+        "Bad – Michael Jackson",
+        "They Don't Care About Us – Michael Jackson",
+        "Dirty Diana – Michael Jackson"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Bad"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Michael Jackson",
+        "title": "Bad"
+      }
+    },
+    {
+      "id": "mjk-04",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Black or White – Michael Jackson",
+        "Leave Me Alone – Michael Jackson",
+        "Another Part of Me – Michael Jackson",
+        "Ben – Michael Jackson"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Black or White"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Michael Jackson",
+        "title": "Black or White"
+      }
+    },
+    {
+      "id": "mjk-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Got to Be There – Michael Jackson",
+        "Jam – Michael Jackson",
+        "In the Closet – Michael Jackson",
+        "Man in the Mirror – Michael Jackson"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Man in the Mirror"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Michael Jackson",
+        "title": "Man in the Mirror"
+      }
+    },
+    {
+      "id": "mjk-06",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Will You Be There – Michael Jackson",
+        "Gone Too Soon – Michael Jackson",
+        "Heal the World – Michael Jackson",
+        "Stranger in Moscow – Michael Jackson"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Heal the World"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Michael Jackson",
+        "title": "Heal the World"
+      }
+    },
+    {
+      "id": "mjk-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Blood on the Dance Floor – Michael Jackson",
+        "Don't Stop 'Til You Get Enough – Michael Jackson",
+        "Speed Demon – Michael Jackson",
+        "Liberian Girl – Michael Jackson"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Don't Stop 'Til You Get Enough"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Michael Jackson",
+        "title": "Don't Stop 'Til You Get Enough"
+      }
+    },
+    {
+      "id": "mjk-08",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Rock with You – Michael Jackson",
+        "Butterflies – Michael Jackson",
+        "You Rock My World – Michael Jackson",
+        "Cry – Michael Jackson"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Rock with You"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Michael Jackson",
+        "title": "Rock with You"
+      }
+    },
+    {
+      "id": "mjk-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Childhood – Michael Jackson",
+        "Dangerous – Michael Jackson",
+        "Who Is It – Michael Jackson",
+        "Off the Wall – Michael Jackson"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Off the Wall"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Michael Jackson",
+        "title": "Off the Wall"
+      }
+    },
+    {
+      "id": "mjk-10",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Give In to Me – Michael Jackson",
+        "Ghosts – Michael Jackson",
+        "She's Out of My Life – Michael Jackson",
+        "The Lady in My Life – Michael Jackson"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "She's Out of My Life"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Michael Jackson",
+        "title": "She's Out of My Life"
+      }
+    }
+  ]
+}

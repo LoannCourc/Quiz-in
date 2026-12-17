@@ -1,0 +1,567 @@
+{
+  "quizId": "daft-punk-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "dfp-01",
+      "query": {
+        "artist": "Daft Punk",
+        "title": "Harder, Better, Faster, Stronger"
+      },
+      "found": {
+        "id": "3135556",
+        "isrc": "GBDUW0000059",
+        "title": "Harder, Better, Faster, Stronger",
+        "artist": "Daft Punk",
+        "album": "Discovery",
+        "durationS": 226,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3135556",
+        "explicit": false,
+        "rank": 810329
+      },
+      "alternatives": [
+        {
+          "id": "3428967",
+          "title": "Harder, Better, Faster, Stronger (Alive Radio Edit 2007)",
+          "artist": "Daft Punk",
+          "album": "Harder, Better, Faster, Stronger (Alive Radio Edit 2007)",
+          "durationS": 204,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3428967",
+          "explicit": false,
+          "rank": 550179
+        },
+        {
+          "id": "3138878",
+          "title": "Harder, Better, Faster, Stronger",
+          "artist": "Daft Punk",
+          "album": "Harder, Better, Faster, Stronger",
+          "durationS": 226,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3138878",
+          "explicit": false,
+          "rank": 410796
+        },
+        {
+          "id": "14598352",
+          "title": "Harder, Better, Faster, Stronger",
+          "artist": "Daft Punk",
+          "album": "Musique, Vol. 1",
+          "durationS": 226,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14598352",
+          "explicit": false,
+          "rank": 356321
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dfp-02",
+      "query": {
+        "artist": "Daft Punk",
+        "title": "Digital Love"
+      },
+      "found": {
+        "id": "3135555",
+        "isrc": "GBDUW0000058",
+        "title": "Digital Love",
+        "artist": "Daft Punk",
+        "album": "Discovery",
+        "durationS": 301,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3135555",
+        "explicit": false,
+        "rank": 758096
+      },
+      "alternatives": [
+        {
+          "id": "3428781",
+          "title": "Digital Love (Radio Edit)",
+          "artist": "Daft Punk",
+          "album": "Digital Love",
+          "durationS": 240,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3428781",
+          "explicit": false,
+          "rank": 394971
+        },
+        {
+          "id": "14598359",
+          "title": "Digital Love",
+          "artist": "Daft Punk",
+          "album": "Musique, Vol. 1",
+          "durationS": 301,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14598359",
+          "explicit": false,
+          "rank": 305483
+        },
+        {
+          "id": "3428782",
+          "title": "Digital Love",
+          "artist": "Daft Punk",
+          "album": "Digital Love",
+          "durationS": 301,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3428782",
+          "explicit": false,
+          "rank": 169179
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dfp-03",
+      "query": {
+        "artist": "Daft Punk",
+        "title": "Da Funk"
+      },
+      "found": {
+        "id": "3129772",
+        "isrc": "GBDUW0600006",
+        "title": "Da Funk",
+        "artist": "Daft Punk",
+        "album": "Homework",
+        "durationS": 328,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3129772",
+        "explicit": false,
+        "rank": 776740
+      },
+      "alternatives": [
+        {
+          "id": "1651462462",
+          "title": "Da Funk",
+          "artist": "Daft Punk",
+          "album": "Homework (25th Anniversary Edition)",
+          "durationS": 328,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1651462462",
+          "explicit": false,
+          "rank": 417394
+        },
+        {
+          "id": "14598346",
+          "title": "Da Funk",
+          "artist": "Daft Punk",
+          "album": "Musique, Vol. 1",
+          "durationS": 328,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14598346",
+          "explicit": false,
+          "rank": 367932
+        },
+        {
+          "id": "7744464",
+          "title": "Da Funk",
+          "artist": "Daft Punk",
+          "album": "Da Funk",
+          "durationS": 334,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/7744464",
+          "explicit": false,
+          "rank": 233494
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dfp-04",
+      "query": {
+        "artist": "Daft Punk",
+        "title": "Aerodynamic"
+      },
+      "found": {
+        "id": "3135554",
+        "isrc": "GBDUW0000057",
+        "title": "Aerodynamic",
+        "artist": "Daft Punk",
+        "album": "Discovery",
+        "durationS": 212,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3135554",
+        "explicit": false,
+        "rank": 765541
+      },
+      "alternatives": [
+        {
+          "id": "3157688",
+          "title": "Aerodynamic",
+          "artist": "Daft Punk",
+          "album": "Aerodynamic",
+          "durationS": 212,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3157688",
+          "explicit": false,
+          "rank": 397382
+        },
+        {
+          "id": "3167846",
+          "title": "One More Time / Aerodynamic",
+          "artist": "Daft Punk",
+          "album": "Alive 2007",
+          "durationS": 370,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3167846",
+          "explicit": false,
+          "rank": 604935
+        },
+        {
+          "id": "3167847",
+          "title": "Aerodynamic Beats / Gabrielle , Forget About the World",
+          "artist": "Daft Punk",
+          "album": "Alive 2007",
+          "durationS": 211,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3167847",
+          "explicit": false,
+          "rank": 527625
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dfp-05",
+      "query": {
+        "artist": "Daft Punk",
+        "title": "Technologic"
+      },
+      "found": {
+        "id": "3155983",
+        "isrc": "GBDUW0400109",
+        "title": "Technologic",
+        "artist": "Daft Punk",
+        "album": "Human After All",
+        "durationS": 284,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3155983",
+        "explicit": false,
+        "rank": 660774
+      },
+      "alternatives": [
+        {
+          "id": "14598355",
+          "title": "Technologic (Radio Edit)",
+          "artist": "Daft Punk",
+          "album": "Musique, Vol. 1",
+          "durationS": 166,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14598355",
+          "explicit": false,
+          "rank": 367975
+        },
+        {
+          "id": "3157513",
+          "title": "Technologic (Radio Edit)",
+          "artist": "Daft Punk",
+          "album": "Technologic (Radio Edit)",
+          "durationS": 166,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3157513",
+          "explicit": false,
+          "rank": 197737
+        },
+        {
+          "id": "3167840",
+          "title": "Touch It / Technologic",
+          "artist": "Daft Punk",
+          "album": "Alive 2007",
+          "durationS": 329,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3167840",
+          "explicit": true,
+          "rank": 595177
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dfp-06",
+      "query": {
+        "artist": "Daft Punk",
+        "title": "Robot Rock"
+      },
+      "found": {
+        "id": "3155977",
+        "isrc": "GBDUW0400103",
+        "title": "Robot Rock",
+        "artist": "Daft Punk",
+        "album": "Human After All",
+        "durationS": 287,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3155977",
+        "explicit": false,
+        "rank": 664036
+      },
+      "alternatives": [
+        {
+          "id": "3428759",
+          "title": "Robot Rock (Edit)",
+          "artist": "Daft Punk",
+          "album": "Robot Rock (Edit)",
+          "durationS": 187,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3428759",
+          "explicit": false,
+          "rank": 322025
+        },
+        {
+          "id": "14598354",
+          "title": "Robot Rock",
+          "artist": "Daft Punk",
+          "album": "Musique, Vol. 1",
+          "durationS": 287,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14598354",
+          "explicit": false,
+          "rank": 344954
+        },
+        {
+          "id": "3167839",
+          "title": "Robot Rock / Oh Yeah",
+          "artist": "Daft Punk",
+          "album": "Alive 2007",
+          "durationS": 387,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3167839",
+          "explicit": false,
+          "rank": 576874
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dfp-07",
+      "query": {
+        "artist": "Daft Punk",
+        "title": "Instant Crush"
+      },
+      "found": {
+        "id": "67238732",
+        "isrc": "USQX91300105",
+        "title": "Instant Crush (feat. Julian Casablancas)",
+        "artist": "Daft Punk",
+        "album": "Random Access Memories",
+        "durationS": 337,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/67238732",
+        "explicit": false,
+        "rank": 972797
+      },
+      "alternatives": [
+        {
+          "id": "2478010351",
+          "title": "Instant Crush (Drumless Edition) (feat. Julian Casablancas)",
+          "artist": "Daft Punk",
+          "album": "Random Access Memories (Drumless Edition)",
+          "durationS": 337,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2478010351",
+          "explicit": false,
+          "rank": 553532
+        },
+        {
+          "id": "2271580977",
+          "title": "Instant Crush (feat. Julian Casablancas)",
+          "artist": "Daft Punk",
+          "album": "Random Access Memories (10th Anniversary Edition)",
+          "durationS": 337,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2271580977",
+          "explicit": false,
+          "rank": 535899
+        },
+        {
+          "id": "578612792",
+          "title": "Instant Crush",
+          "artist": "Sweet Little Band",
+          "album": "Babies Go Daft Punk",
+          "durationS": 209,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/578612792",
+          "explicit": false,
+          "rank": 57666
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dfp-08",
+      "query": {
+        "artist": "Daft Punk",
+        "title": "Lose Yourself to Dance"
+      },
+      "found": {
+        "id": "67238733",
+        "isrc": "USQX91300106",
+        "title": "Lose Yourself to Dance (feat. Pharrell Williams)",
+        "artist": "Daft Punk",
+        "album": "Random Access Memories",
+        "durationS": 353,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/67238733",
+        "explicit": false,
+        "rank": 843964
+      },
+      "alternatives": [
+        {
+          "id": "2478010401",
+          "title": "Lose Yourself to Dance (Drumless Edition) (feat. Pharrell Williams)",
+          "artist": "Daft Punk",
+          "album": "Random Access Memories (Drumless Edition)",
+          "durationS": 353,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2478010401",
+          "explicit": false,
+          "rank": 428855
+        },
+        {
+          "id": "2271580987",
+          "title": "Lose Yourself to Dance (feat. Pharrell Williams)",
+          "artist": "Daft Punk",
+          "album": "Random Access Memories (10th Anniversary Edition)",
+          "durationS": 353,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2271580987",
+          "explicit": false,
+          "rank": 402901
+        },
+        {
+          "id": "3155977",
+          "title": "Robot Rock",
+          "artist": "Daft Punk",
+          "album": "Human After All",
+          "durationS": 287,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3155977",
+          "explicit": false,
+          "rank": 664036
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dfp-09",
+      "query": {
+        "artist": "Daft Punk",
+        "title": "Giorgio by Moroder"
+      },
+      "found": {
+        "id": "67238730",
+        "isrc": "USQX91300103",
+        "title": "Giorgio by Moroder",
+        "artist": "Daft Punk",
+        "album": "Random Access Memories",
+        "durationS": 544,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/67238730",
+        "explicit": false,
+        "rank": 793082
+      },
+      "alternatives": [
+        {
+          "id": "2271580957",
+          "title": "Giorgio by Moroder",
+          "artist": "Daft Punk",
+          "album": "Random Access Memories (10th Anniversary Edition)",
+          "durationS": 544,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2271580957",
+          "explicit": false,
+          "rank": 421679
+        },
+        {
+          "id": "2478010261",
+          "title": "Giorgio by Moroder (Drumless Edition)",
+          "artist": "Daft Punk",
+          "album": "Random Access Memories (Drumless Edition)",
+          "durationS": 544,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2478010261",
+          "explicit": false,
+          "rank": 344468
+        },
+        {
+          "id": "91661810",
+          "title": "Giorgio By Moroder",
+          "artist": "Music Legends",
+          "album": "8 bit Daft : a Tribute to the Punk Robots",
+          "durationS": 134,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/91661810",
+          "explicit": false,
+          "rank": 18185
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dfp-10",
+      "query": {
+        "artist": "Daft Punk",
+        "title": "Something About Us"
+      },
+      "found": {
+        "id": "3135561",
+        "isrc": "GBDUW0000064",
+        "title": "Something About Us",
+        "artist": "Daft Punk",
+        "album": "Discovery",
+        "durationS": 232,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3135561",
+        "explicit": false,
+        "rank": 817122
+      },
+      "alternatives": [
+        {
+          "id": "3097522",
+          "title": "Something About Us",
+          "artist": "Daft Punk",
+          "album": "Something About Us (Love Theme from Interstella)",
+          "durationS": 232,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3097522",
+          "explicit": false,
+          "rank": 401002
+        },
+        {
+          "id": "3097519",
+          "title": "Something About Us (Love Theme from Interstella 5555)",
+          "artist": "Daft Punk",
+          "album": "Something About Us (Love Theme from Interstella)",
+          "durationS": 134,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3097519",
+          "explicit": false,
+          "rank": 375399
+        },
+        {
+          "id": "14598353",
+          "title": "Something About Us",
+          "artist": "Daft Punk",
+          "album": "Musique, Vol. 1",
+          "durationS": 232,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14598353",
+          "explicit": false,
+          "rank": 309213
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

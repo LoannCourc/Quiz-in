@@ -1,0 +1,143 @@
+{
+  "id": "bluff-mots-du-quotidien",
+  "gameType": "bluff",
+  "title": "Mots du quotidien : origines",
+  "theme": "Culture générale",
+  "description": "Quarantaine, macadam, dollar, ordinateur : dix mots du quotidien dont l'histoire est surprenante.",
+  "audience": "all",
+  "poster": "gold",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à relire",
+  "questions": [
+    {
+      "id": "bmq-01",
+      "text": "D'où vient le mot « quarantaine » ?",
+      "answer": "Des quarante jours d'isolement imposés aux navires à Venise, lors de la peste.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Des quarante ans d'âge du roi qui l'avait décrétée.",
+        "Des quarante marins qui devaient rester à bord.",
+        "Des quarante médecins réunis pour la première fois."
+      ],
+      "example": "Des quarante degrés de fièvre qui annonçaient la maladie.",
+      "difficulty": 2
+    },
+    {
+      "id": "bmq-02",
+      "text": "D'où vient le mot « bureau » ?",
+      "answer": "De la bure, l'étoffe de laine qui recouvrait autrefois les tables de travail.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Du nom d'un fonctionnaire de Louis XIV, Jean Bureau.",
+        "Du latin « bureo », qui signifie « écrire ».",
+        "D'un village de Picardie réputé pour ses meubles."
+      ],
+      "example": "Du mot « bourrer », parce qu'on y rangeait des papiers.",
+      "difficulty": 2
+    },
+    {
+      "id": "bmq-03",
+      "text": "D'où vient le mot « macadam » ?",
+      "answer": "De l'ingénieur écossais John McAdam, qui a mis au point ce revêtement.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Du grec « makros » (long) et « adamas » (dur).",
+        "D'un village anglais, célèbre pour ses carrières.",
+        "De l'acronyme d'une société de travaux publics."
+      ],
+      "example": "D'un marchand de pierres, Adam Mac, installé à Londres.",
+      "difficulty": 2
+    },
+    {
+      "id": "bmq-04",
+      "text": "D'où vient le mot « dollar » ?",
+      "answer": "Du thaler, une pièce d'argent frappée dans la vallée de Joachimsthal.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Du nom d'un banquier de Boston, Dolar.",
+        "Du mot espagnol « dolor », parce que la monnaie coûtait cher.",
+        "De l'abréviation d'un mot néerlandais pour l'or."
+      ],
+      "example": "Du nom d'une rivière du Texas, riche en mines d'argent.",
+      "difficulty": 3
+    },
+    {
+      "id": "bmq-05",
+      "text": "D'où vient le mot « chauffeur » pour désigner un conducteur ?",
+      "answer": "Il fallait chauffer la chaudière des premières voitures à vapeur.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Le conducteur devait chauffer le moteur en tournant la manivelle.",
+        "Il chauffait les passagers avec une bouillotte en hiver.",
+        "Il portait un manteau de fourrure pour chauffer sa cabine."
+      ],
+      "example": "Il chauffait l'huile des lampes du carrosse.",
+      "difficulty": 2
+    },
+    {
+      "id": "bmq-06",
+      "text": "Pourquoi les premiers chars britanniques de 1916 ont-ils été appelés « tanks » ?",
+      "answer": "Pour cacher leur nature en les faisant passer pour des réservoirs d'eau.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Parce qu'ils ressemblaient à des citernes de pétrole.",
+        "Parce qu'ils étaient fabriqués dans une usine de bidons.",
+        "Parce que leur inventeur s'appelait Tank."
+      ],
+      "example": "Parce qu'ils transportaient du carburant pour d'autres engins.",
+      "difficulty": 2
+    },
+    {
+      "id": "bmq-07",
+      "text": "D'où vient le mot « zéro » ?",
+      "answer": "De l'arabe « sifr », qui désigne le vide et a aussi donné « chiffre ».",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Du latin « zeros », qui signifie « rien du tout ».",
+        "D'un mot grec qui désigne un cercle vide.",
+        "Du nom d'un mathématicien indien, Zéro Dasa."
+      ],
+      "example": "De l'italien « zero », créé par les marchands de Florence.",
+      "difficulty": 3
+    },
+    {
+      "id": "bmq-08",
+      "text": "D'où vient le mot « cravate » ?",
+      "answer": "Des cavaliers croates au service de Louis XIII, qui portaient un foulard au cou.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "D'un tailleur parisien, Pierre Cravat.",
+        "Du mot « cravache », le fouet des cavaliers.",
+        "D'une ville de Croatie du nom de Cravate."
+      ],
+      "example": "D'un général hongrois du XVIe siècle.",
+      "difficulty": 2
+    },
+    {
+      "id": "bmq-09",
+      "text": "Qui a inventé le mot « ordinateur », en 1955 ?",
+      "answer": "Un professeur de latin, Jacques Perret, à la demande d'IBM France.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Un ingénieur de Bull, après un concours interne.",
+        "Un académicien, pour traduire « computer » à la radio.",
+        "Un journaliste du Monde, dans un article sur les machines."
+      ],
+      "example": "Un mathématicien de l'université de Grenoble, en 1962.",
+      "difficulty": 3
+    },
+    {
+      "id": "bmq-10",
+      "text": "D'où vient le mot « calepin » ?",
+      "answer": "D'Ambrogio Calepino, auteur d'un grand dictionnaire latin très répandu.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "D'une marque de papier, Calepin & Fils.",
+        "D'un mot ancien qui veut dire « petit cahier ».",
+        "D'un moine copiste du nom de Calepin."
+      ],
+      "example": "Du nom d'une rue de Lyon où l'on vendait des carnets.",
+      "difficulty": 3
+    }
+  ]
+}

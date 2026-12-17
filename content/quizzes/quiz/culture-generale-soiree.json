@@ -1,0 +1,178 @@
+{
+  "id": "culture-generale-soiree",
+  "title": "Culture générale : version soirée",
+  "theme": "Culture générale",
+  "description": "Dix questions de culture générale accessibles à tous, parfaites pour lancer une soirée entre amis.",
+  "audience": "all",
+  "poster": "orange",
+  "level": "medium",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "cso-01",
+      "text": "Combien de joueurs une équipe de basket compte-t-elle sur le terrain ?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "5",
+        "cinq"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "cso-02",
+      "text": "Quel instrument de mesure sert à connaître la température ?",
+      "options": [
+        "Le thermomètre",
+        "Le baromètre",
+        "Le chronomètre",
+        "L'anémomètre"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "thermomètre",
+        "le thermomètre",
+        "thermometre"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "cso-03",
+      "text": "Quel est le plus petit pays du monde ?",
+      "options": [
+        "Monaco",
+        "Saint-Marin",
+        "Le Liechtenstein",
+        "Le Vatican"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "vatican",
+        "le vatican",
+        "cité du vatican"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "cso-04",
+      "text": "Quel est le plus long fleuve d'Europe ?",
+      "options": [
+        "Le Danube",
+        "Le Rhin",
+        "La Volga",
+        "La Seine"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "volga",
+        "la volga"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "cso-05",
+      "text": "Combien de cordes une guitare classique compte-t-elle ?",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "6",
+        "six"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "cso-06",
+      "text": "Quelle est la formule chimique de l'eau ?",
+      "options": [
+        "H2O",
+        "HO2",
+        "H2O2",
+        "OH"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "h2o"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "cso-07",
+      "text": "Quel peintre a réalisé « La Nuit étoilée » ?",
+      "options": [
+        "Claude Monet",
+        "Pablo Picasso",
+        "Paul Cézanne",
+        "Vincent van Gogh"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "van gogh",
+        "vincent van gogh",
+        "vangogh"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "cso-08",
+      "text": "Dans quel pays se trouve la tour de Pise ?",
+      "options": [
+        "L'Espagne",
+        "La Grèce",
+        "L'Italie",
+        "Le Portugal"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "italie",
+        "l'italie"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "cso-09",
+      "text": "Quel animal est l'un des symboles nationaux de la Chine ?",
+      "options": [
+        "Le tigre",
+        "Le panda géant",
+        "Le yack",
+        "Le chameau"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "panda",
+        "le panda",
+        "panda géant",
+        "le panda géant"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "cso-10",
+      "text": "Dans quel pays se trouve la ville de Rio de Janeiro ?",
+      "options": [
+        "Le Brésil",
+        "L'Argentine",
+        "Le Portugal",
+        "La Colombie"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "brésil",
+        "le brésil",
+        "bresil"
+      ],
+      "difficulty": 1
+    }
+  ]
+}

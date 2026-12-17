@@ -1,0 +1,217 @@
+{
+  "id": "jean-jacques-goldman-mixte",
+  "gameType": "blindTest",
+  "title": "Goldman : mix",
+  "theme": "Musique",
+  "description": "Envole-moi, Au bout de mes rêves… dix chansons de Jean-Jacques Goldman.",
+  "audience": "all",
+  "poster": "blue",
+  "icon": "microphone",
+  "genre": "chanson",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "jjg-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Envole-moi – Jean-Jacques Goldman",
+        "Il suffira d'un signe – Jean-Jacques Goldman",
+        "Au bout de mes rêves – Jean-Jacques Goldman",
+        "Là-bas – Jean-Jacques Goldman"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Il suffira d'un signe"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Il suffira d'un signe"
+      }
+    },
+    {
+      "id": "jjg-02",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Quand la musique est bonne – Jean-Jacques Goldman",
+        "On ira – Jean-Jacques Goldman",
+        "Long is the road – Jean-Jacques Goldman",
+        "Filles faciles – Jean-Jacques Goldman"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Quand la musique est bonne"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Quand la musique est bonne"
+      }
+    },
+    {
+      "id": "jjg-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Bonne idée – Jean-Jacques Goldman",
+        "Minoritaire – Jean-Jacques Goldman",
+        "Entre gris clair et gris foncé – Jean-Jacques Goldman",
+        "Puisque tu pars – Jean-Jacques Goldman"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Puisque tu pars"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Puisque tu pars"
+      }
+    },
+    {
+      "id": "jjg-04",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Tout était dit – Jean-Jacques Goldman",
+        "Les choses – Jean-Jacques Goldman",
+        "Comme toi – Jean-Jacques Goldman",
+        "Peur de rien blues – Jean-Jacques Goldman"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Comme toi"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Comme toi"
+      }
+    },
+    {
+      "id": "jjg-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Famille – Jean-Jacques Goldman",
+        "Encore un matin – Jean-Jacques Goldman",
+        "La vie par procuration – Jean-Jacques Goldman",
+        "Sache que je – Jean-Jacques Goldman"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Encore un matin"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Encore un matin"
+      }
+    },
+    {
+      "id": "jjg-06",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Pas toi – Jean-Jacques Goldman",
+        "Tournent les violons – Jean-Jacques Goldman",
+        "Né en 17 à Leidenstadt – Jean-Jacques Goldman",
+        "Il y a – Jean-Jacques Goldman"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Pas toi"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Pas toi"
+      }
+    },
+    {
+      "id": "jjg-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Quand tu danses – Jean-Jacques Goldman",
+        "Nos mains – Jean-Jacques Goldman",
+        "Être le premier – Jean-Jacques Goldman",
+        "Je marche seul – Jean-Jacques Goldman"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Je marche seul"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Je marche seul"
+      }
+    },
+    {
+      "id": "jjg-08",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Doux – Jean-Jacques Goldman",
+        "Pas l'indifférence – Jean-Jacques Goldman",
+        "C'est ta chance – Jean-Jacques Goldman",
+        "Confidentiel – Jean-Jacques Goldman"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "C'est ta chance"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "C'est ta chance"
+      }
+    },
+    {
+      "id": "jjg-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Il changeait la vie – Jean-Jacques Goldman",
+        "Veiller tard – Jean-Jacques Goldman",
+        "Je commence demain – Jean-Jacques Goldman",
+        "Ton autre chemin – Jean-Jacques Goldman"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Veiller tard"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Veiller tard"
+      }
+    },
+    {
+      "id": "jjg-10",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Elle a fait un bébé toute seule – Jean-Jacques Goldman",
+        "Elle attend – Jean-Jacques Goldman",
+        "Le coureur – Jean-Jacques Goldman",
+        "Natacha – Jean-Jacques Goldman"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Elle a fait un bébé toute seule"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Jean-Jacques Goldman",
+        "title": "Elle a fait un bébé toute seule"
+      }
+    }
+  ]
+}

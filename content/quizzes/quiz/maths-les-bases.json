@@ -1,0 +1,185 @@
+{
+  "id": "maths-les-bases",
+  "title": "Les maths : les bases",
+  "theme": "Sciences et nature",
+  "description": "Tables de multiplication, formes et nombres : les bases des maths, sans prise de tête, en dix questions.",
+  "audience": "all",
+  "poster": "blue",
+  "level": "easy",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "mba-01",
+      "text": "Combien font 7 × 8 ?",
+      "options": [
+        "56",
+        "48",
+        "54",
+        "64"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "56",
+        "cinquante-six",
+        "cinquante six"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mba-02",
+      "text": "Quel est le résultat de 100 divisé par 4 ?",
+      "options": [
+        "20",
+        "40",
+        "50",
+        "25"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "25",
+        "vingt-cinq",
+        "vingt cinq"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mba-03",
+      "text": "Combien de côtés a un hexagone ?",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "6",
+        "six"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mba-04",
+      "text": "Comment s'appelle un triangle dont les trois côtés sont égaux ?",
+      "options": [
+        "Isocèle",
+        "Équilatéral",
+        "Rectangle",
+        "Scalène"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "équilatéral",
+        "equilateral",
+        "équilatérale",
+        "triangle équilatéral"
+      ],
+      "difficulty": 2,
+      "explanation": "Isocèle : deux côtés égaux. Scalène : trois côtés différents."
+    },
+    {
+      "id": "mba-05",
+      "text": "Quelle est la valeur approchée de pi ?",
+      "options": [
+        "3,14",
+        "2,71",
+        "1,62",
+        "9,81"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "3,14",
+        "3.14",
+        "3,1416",
+        "3.1416"
+      ],
+      "difficulty": 1,
+      "explanation": "Pi est le rapport entre la circonférence d'un cercle et son diamètre."
+    },
+    {
+      "id": "mba-06",
+      "text": "Quel est le seul nombre premier pair ?",
+      "options": [
+        "1",
+        "4",
+        "6",
+        "2"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "2",
+        "deux"
+      ],
+      "difficulty": 2,
+      "explanation": "Tous les autres nombres pairs sont divisibles par 2, donc non premiers."
+    },
+    {
+      "id": "mba-07",
+      "text": "Combien font 12 au carré (12 × 12) ?",
+      "options": [
+        "122",
+        "124",
+        "144",
+        "164"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "144",
+        "cent quarante-quatre",
+        "cent quarante quatre"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mba-08",
+      "text": "Combien de degrés mesure un angle droit ?",
+      "options": [
+        "45",
+        "90",
+        "100",
+        "180"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "90",
+        "quatre-vingt-dix",
+        "quatre vingt dix",
+        "90°"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mba-09",
+      "text": "Quelle est la racine carrée de 81 ?",
+      "options": [
+        "9",
+        "8",
+        "7",
+        "10"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "9",
+        "neuf"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mba-10",
+      "text": "Comment appelle-t-on le résultat d'une addition ?",
+      "options": [
+        "Le produit",
+        "Le quotient",
+        "La différence",
+        "La somme"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "somme",
+        "la somme"
+      ],
+      "difficulty": 1
+    }
+  ]
+}

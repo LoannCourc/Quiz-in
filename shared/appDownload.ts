@@ -1,6 +1,8 @@
-import { ANDROID_PACKAGE, IOS_APP_STORE_ID } from './constants';
+import { PLAYERS_SITE_URL } from './constants';
 
-// Carte « Ça t’a plu ? » de fin de partie (site des joueurs) : quel store proposer et avec quel lien.
+// Appels à installer l'appli en fin de partie : carte du site des joueurs et carte de la TV. Les deux passent par la
+// page de redirection du site des joueurs (`/app`, fichier app/public/app.html), seul endroit où les liens des
+// stores sont construits (source de la mesure, jeton de campagne App Store).
 
 export type AppStore = 'googlePlay' | 'appStore';
 
@@ -16,23 +18,27 @@ export function downloadStoresFor(userAgent: string, maxTouchPoints: number): Ap
   return ['googlePlay', 'appStore'];
 }
 
-// Étiquette de source des téléchargements venus de la carte (rapports d'acquisition de la Play Console).
-export const END_CARD_SOURCE = 'fin-de-partie';
+// Source de chaque appel, transmise aux stores (rapports d'acquisition de la Play Console, campagne App Store).
+export const APP_LINK_SOURCES = {
+  // Carte « La prochaine soirée, c'est chez toi ? » du site des joueurs.
+  phoneEndCard: 'fin-de-partie',
+  // QR code de la carte de l'écran de fin de la TV.
+  tvEndCard: 'tv-fin',
+} as const;
 
-// Jeton de fournisseur (`pt`) d'un lien de campagne créé dans App Store Connect ; null tant qu'il n'existe
-// pas : le lien reste celui de la fiche, sans campagne.
-export const APP_STORE_PROVIDER_TOKEN: string | null = null;
-
-export function googlePlayUrl(source: string): string {
-  const referrer = encodeURIComponent(`utm_source=${source}&utm_medium=site-joueurs`);
-  return `https://play.google.com/store/apps/details?id=${ANDROID_PACKAGE}&referrer=${referrer}`;
+// Adresse de la page de redirection : elle envoie chaque téléphone vers son store ; `store` force le store
+// (bouton choisi sur la carte du téléphone), sinon il est déduit de l'appareil (ordinateur : les deux boutons).
+export function appLinkUrl(source: string, store?: AppStore): string {
+  const params = new URLSearchParams({ src: source });
+  if (store) params.set('store', store);
+  return `${PLAYERS_SITE_URL}/app?${params.toString()}`;
 }
 
-export function appStoreUrl(campaign: string, providerToken: string | null): string {
-  const base = `https://apps.apple.com/fr/app/id${IOS_APP_STORE_ID}`;
-  return providerToken ? `${base}?pt=${encodeURIComponent(providerToken)}&ct=${encodeURIComponent(campaign)}&mt=8` : base;
-}
+// Carte de l'écran de fin de la TV : en fondu END_APP_CARD_DELAY_MS après que le 1er est posé sur le podium,
+// et seulement jusqu'à END_APP_CARD_MAX_PLAYERS joueurs (au-delà, le classement prend la place).
+export const END_APP_CARD_DELAY_MS = 6000;
+export const END_APP_CARD_MAX_PLAYERS = 12;
 
-export function storeUrl(store: AppStore): string {
-  return store === 'googlePlay' ? googlePlayUrl(END_CARD_SOURCE) : appStoreUrl(END_CARD_SOURCE, APP_STORE_PROVIDER_TOKEN);
+export function showsEndAppCard(playerCount: number): boolean {
+  return playerCount <= END_APP_CARD_MAX_PLAYERS;
 }

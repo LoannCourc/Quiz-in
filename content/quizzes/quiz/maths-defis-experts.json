@@ -1,0 +1,186 @@
+{
+  "id": "maths-defis-experts",
+  "title": "Maths : défis pour experts",
+  "theme": "Sciences et nature",
+  "description": "Nombres premiers, factorielles et grands théorèmes : dix questions de maths réservées aux plus costauds.",
+  "audience": "experts",
+  "poster": "gold",
+  "level": "hard",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "mde-01",
+      "text": "Quel est le plus petit nombre premier supérieur à 100 ?",
+      "options": [
+        "103",
+        "107",
+        "101",
+        "109"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "101",
+        "cent un"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mde-02",
+      "text": "Combien de faces a un dodécaèdre régulier ?",
+      "options": [
+        "8",
+        "12",
+        "10",
+        "20"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "12",
+        "douze"
+      ],
+      "difficulty": 2,
+      "explanation": "Chaque face est un pentagone régulier."
+    },
+    {
+      "id": "mde-03",
+      "text": "Combien vaut 0 factorielle (0!) ?",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "Cela n'existe pas"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "1",
+        "un"
+      ],
+      "difficulty": 3,
+      "explanation": "Par convention, 0! = 1, ce qui garde les formules de dénombrement cohérentes."
+    },
+    {
+      "id": "mde-04",
+      "text": "Quel est le plus petit nombre parfait, c'est-à-dire égal à la somme de ses diviseurs propres ?",
+      "options": [
+        "10",
+        "12",
+        "28",
+        "6"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "6",
+        "six"
+      ],
+      "difficulty": 3,
+      "explanation": "1 + 2 + 3 = 6. Le suivant est 28."
+    },
+    {
+      "id": "mde-05",
+      "text": "Quelle est la somme des angles intérieurs d'un hexagone ?",
+      "options": [
+        "540°",
+        "900°",
+        "720°",
+        "1 080°"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "720",
+        "720°",
+        "720 degrés"
+      ],
+      "difficulty": 3,
+      "explanation": "On la calcule avec (n - 2) × 180°, soit 4 × 180°."
+    },
+    {
+      "id": "mde-06",
+      "text": "Comment s'appelle le nombre 1 suivi de cent zéros ?",
+      "options": [
+        "Un yotta",
+        "Un googol",
+        "Une myriade",
+        "Un zénith"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "googol",
+        "un googol",
+        "gogol"
+      ],
+      "difficulty": 3,
+      "explanation": "Le nom Google vient d'une déformation de « googol »."
+    },
+    {
+      "id": "mde-07",
+      "text": "Quel théorème célèbre Andrew Wiles a-t-il démontré en 1994 ?",
+      "options": [
+        "Le dernier théorème de Fermat",
+        "La conjecture de Goldbach",
+        "L'hypothèse de Riemann",
+        "La conjecture de Syracuse"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "dernier théorème de fermat",
+        "le dernier théorème de fermat",
+        "théorème de fermat"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "mde-08",
+      "text": "Quel est le chiffre des unités de 7 puissance 4 ?",
+      "options": [
+        "3",
+        "7",
+        "9",
+        "1"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "1",
+        "un"
+      ],
+      "difficulty": 3,
+      "explanation": "7 × 7 × 7 × 7 = 2 401."
+    },
+    {
+      "id": "mde-09",
+      "text": "Combien existe-t-il de nombres premiers ?",
+      "options": [
+        "Exactement 1 000",
+        "Environ un milliard",
+        "Une infinité",
+        "Personne ne le sait"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "une infinité",
+        "infini",
+        "l'infini",
+        "une infinite"
+      ],
+      "difficulty": 2,
+      "explanation": "Euclide l'a démontré il y a plus de 2 000 ans."
+    },
+    {
+      "id": "mde-10",
+      "text": "Comment s'appelle la suite 1, 1, 2, 3, 5, 8, 13... où chaque terme est la somme des deux précédents ?",
+      "options": [
+        "La suite de Syracuse",
+        "La suite de Fibonacci",
+        "La suite d'Euler",
+        "Le triangle de Pascal"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "fibonacci",
+        "la suite de fibonacci",
+        "suite de fibonacci"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

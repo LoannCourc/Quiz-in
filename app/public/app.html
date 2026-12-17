@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Installer Quiz'in</title>
+<meta name="description" content="Quiz'in : le quiz de soirée qui s'affiche sur ta télé. Disponible sur Google Play et l'App Store.">
+<meta name="robots" content="noindex">
+<style>
+  :root { --ink:#1b0a45; --violet:#3a1280; --gold:#ffd23d; --cyan:#3fe9ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; font-family: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:#fff; background:radial-gradient(circle at 50% 0%, #7a35d9, #3a1280 55%, #170646); line-height:1.5; }
+  main { max-width:520px; margin:0 auto; padding:48px 20px; text-align:center; }
+  h1 { margin:0 0 8px; font-size:2.2rem; color:var(--gold); letter-spacing:.5px; }
+  p { margin:0 0 28px; font-size:1.1rem; font-weight:700; }
+  .stores { display:grid; gap:14px; }
+  .store { display:block; padding:14px 20px; border:3px solid var(--cyan); border-radius:999px; color:var(--cyan); font-weight:900; font-size:1.05rem; text-decoration:none; }
+  .store:hover, .store:focus { background:rgba(63,233,255,.12); }
+  .store[hidden] { display:none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Quiz'in</h1>
+  <p>La prochaine soirée, c’est chez toi&nbsp;? Installe Quiz’in&nbsp;: l’appli affiche le quiz sur ta télé.</p>
+  <div class="stores">
+    <a class="store" id="google-play" href="https://play.google.com/store/apps/details?id=com.herocorp.quizin">Télécharger sur Google Play</a>
+    <a class="store" id="app-store" href="https://apps.apple.com/fr/app/id6820975402">Télécharger sur l’App Store</a>
+  </div>
+</main>
+<!-- Page /app du site des joueurs (réécriture dans firebase.json) : envoie chaque téléphone vers son store.
+     ?src=<source> : source de la mesure (carte du téléphone : fin-de-partie ; QR code de la TV : tv-fin).
+     ?store=googlePlay|appStore : store imposé (bouton choisi sur la carte du téléphone).
+     Android → Google Play, iPhone et iPad → App Store, ordinateur ou appareil inconnu → les deux boutons.
+     Seul endroit où les liens des stores sont construits ; les règles sont testées par tests/unit/appDownload.test.ts. -->
+<script id="app-links">
+// ▼▼▼ Jeton de fournisseur (`pt`) d'un lien de campagne App Store Connect, entre guillemets : 'xxxxxx'.
+//     null : lien simple vers la fiche, sans campagne (mesure App Store impossible).
+var APP_STORE_PROVIDER_TOKEN = null;
+// ▲▲▲
+
+var ANDROID_PACKAGE = 'com.herocorp.quizin';
+var IOS_APP_STORE_ID = '6820975402';
+var DEFAULT_SOURCE = 'direct';
+
+// Source lue dans l'adresse : minuscules, chiffres et tirets seulement (sinon « direct »).
+function sourceFrom(search) {
+  var src = new URLSearchParams(search).get('src');
+  return src && /^[a-z0-9-]{1,40}$/.test(src) ? src : DEFAULT_SOURCE;
+}
+
+// Store de l'appareil : iPadOS se présente comme un Mac, reconnu à son écran tactile. null : ordinateur ou inconnu.
+function deviceStore(userAgent, maxTouchPoints) {
+  if (/iPhone|iPad|iPod/.test(userAgent) || (userAgent.indexOf('Macintosh') >= 0 && maxTouchPoints > 1)) return 'appStore';
+  if (/Android/i.test(userAgent)) return 'googlePlay';
+  return null;
+}
+
+// Store vers lequel rediriger : celui imposé par ?store=, sinon celui de l'appareil (null : afficher les deux).
+function targetStore(search, userAgent, maxTouchPoints) {
+  var store = new URLSearchParams(search).get('store');
+  if (store === 'googlePlay' || store === 'appStore') return store;
+  return deviceStore(userAgent, maxTouchPoints);
+}
+
+function googlePlayUrl(source) {
+  var referrer = encodeURIComponent('utm_source=' + source + '&utm_medium=quizin');
+  return 'https://play.google.com/store/apps/details?id=' + ANDROID_PACKAGE + '&referrer=' + referrer;
+}
+
+function appStoreUrl(source, providerToken) {
+  var base = 'https://apps.apple.com/fr/app/id' + IOS_APP_STORE_ID;
+  return providerToken ? base + '?pt=' + encodeURIComponent(providerToken) + '&ct=' + encodeURIComponent(source) + '&mt=8' : base;
+}
+
+function storeUrl(store, source) {
+  return store === 'googlePlay' ? googlePlayUrl(source) : appStoreUrl(source, APP_STORE_PROVIDER_TOKEN);
+}
+
+function start() {
+  var source = sourceFrom(location.search);
+  document.getElementById('google-play').href = storeUrl('googlePlay', source);
+  document.getElementById('app-store').href = storeUrl('appStore', source);
+  var store = targetStore(location.search, navigator.userAgent || '', navigator.maxTouchPoints || 0);
+  if (!store) return;
+  // Téléphone : seul son bouton reste (si la redirection est bloquée), puis on part vers le store.
+  document.getElementById(store === 'googlePlay' ? 'app-store' : 'google-play').hidden = true;
+  location.replace(storeUrl(store, source));
+}
+
+if (typeof document !== 'undefined') start();
+</script>
+</body>
+</html>

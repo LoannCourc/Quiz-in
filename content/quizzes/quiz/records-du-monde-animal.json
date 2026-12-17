@@ -1,0 +1,178 @@
+{
+  "id": "records-du-monde-animal",
+  "title": "Records du monde animal",
+  "theme": "Sciences et nature",
+  "description": "Le plus grand, le plus rapide, le plus endormi : dix questions sur les records des animaux.",
+  "audience": "all",
+  "poster": "green",
+  "level": "easy",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "ran-01",
+      "text": "Quel est le plus grand animal de la planète ?",
+      "options": [
+        "La baleine bleue",
+        "L'éléphant d'Afrique",
+        "Le requin-baleine",
+        "La girafe"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "baleine bleue",
+        "la baleine bleue"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ran-02",
+      "text": "Quel animal terrestre court le plus vite ?",
+      "options": [
+        "Le lion",
+        "L'antilope",
+        "Le lévrier",
+        "Le guépard"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "guépard",
+        "le guépard"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ran-03",
+      "text": "Quel oiseau est le plus rapide en piqué, à plus de 300 km/h ?",
+      "options": [
+        "L'aigle royal",
+        "Le martinet",
+        "Le faucon pèlerin",
+        "Le pigeon voyageur"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "faucon pèlerin",
+        "le faucon pèlerin"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ran-04",
+      "text": "Quel est l'animal le plus haut du monde ?",
+      "options": [
+        "L'éléphant",
+        "La girafe",
+        "L'autruche",
+        "Le chameau"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "girafe",
+        "la girafe"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ran-05",
+      "text": "Quel mammifère a la gestation la plus longue, d'environ 22 mois ?",
+      "options": [
+        "L'éléphant",
+        "La baleine bleue",
+        "La girafe",
+        "Le rhinocéros"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "éléphant",
+        "l'éléphant"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ran-06",
+      "text": "Quel est le plus gros oiseau du monde ?",
+      "options": [
+        "L'émeu",
+        "Le condor",
+        "Le pélican",
+        "L'autruche"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "autruche",
+        "l'autruche"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ran-07",
+      "text": "Quel animal dort le plus, jusqu'à vingt heures par jour ?",
+      "options": [
+        "Le paresseux",
+        "Le lion",
+        "Le koala",
+        "Le panda"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "koala",
+        "le koala"
+      ],
+      "difficulty": 2,
+      "explanation": "Les feuilles d'eucalyptus sont très pauvres en énergie."
+    },
+    {
+      "id": "ran-08",
+      "text": "Quel animal marin possède trois cœurs ?",
+      "options": [
+        "Le dauphin",
+        "La pieuvre",
+        "La baleine",
+        "Le requin"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "pieuvre",
+        "la pieuvre",
+        "poulpe",
+        "le poulpe"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ran-09",
+      "text": "Quel est le seul mammifère capable de voler vraiment ?",
+      "options": [
+        "La chauve-souris",
+        "L'écureuil volant",
+        "Le pangolin",
+        "Le kangourou"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "chauve-souris",
+        "la chauve-souris"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ran-10",
+      "text": "Quel animal terrestre peut vivre plus de 150 ans ?",
+      "options": [
+        "L'éléphant",
+        "Le perroquet",
+        "Le crocodile",
+        "La tortue géante"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "tortue géante",
+        "la tortue géante",
+        "tortue",
+        "la tortue"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

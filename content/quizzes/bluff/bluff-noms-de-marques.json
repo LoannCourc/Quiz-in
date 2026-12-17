@@ -1,0 +1,143 @@
+{
+  "id": "bluff-noms-de-marques",
+  "gameType": "bluff",
+  "title": "D'où viennent les noms de marques ?",
+  "theme": "Culture générale",
+  "description": "Nike, Google, IKEA, Starbucks : dix marques mondiales dont l'origine du nom est bien plus surprenante qu'on ne le pense.",
+  "audience": "all",
+  "poster": "cyan",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à relire",
+  "questions": [
+    {
+      "id": "bnm-01",
+      "text": "D'où vient le nom de la marque Nike ?",
+      "answer": "De la déesse grecque de la victoire.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "D'un coureur olympique, vainqueur du marathon de 1896.",
+        "D'un mot grec qui signifie « chaussure ailée ».",
+        "D'un fleuve qui traverse l'Oregon."
+      ],
+      "example": "Des initiales de trois amis de l'équipe d'athlétisme d'une université.",
+      "difficulty": 1
+    },
+    {
+      "id": "bnm-02",
+      "text": "Que signifie le nom Adidas ?",
+      "answer": "C'est le surnom et le nom de famille du fondateur : Adi Dassler.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Une phrase de slogan : All Day I Dream About Sports.",
+        "Un mot allemand qui signifie « course ».",
+        "Les initiales des trois fondateurs de l'entreprise."
+      ],
+      "example": "Un mot inventé pour sonner comme « adieu » en allemand.",
+      "difficulty": 1
+    },
+    {
+      "id": "bnm-03",
+      "text": "D'où vient le nom des bonbons Haribo ?",
+      "answer": "Des initiales de Hans Riegel et de sa ville, Bonn.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "D'un mot allemand qui veut dire « petit ours ».",
+        "Des initiales des trois premiers ingrédients de la recette.",
+        "Du nom du premier magasin ouvert en Bavière."
+      ],
+      "example": "D'un mélange du nom du fondateur et de celui de son premier ours en gélatine.",
+      "difficulty": 2
+    },
+    {
+      "id": "bnm-04",
+      "text": "D'où vient le nom du moteur de recherche Google ?",
+      "answer": "D'une faute d'orthographe de « googol », un nombre suivi de cent zéros.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Du bruit d'un bébé qui babille, « goo-gle ».",
+        "D'un jeu de mots entre « go » et « eagle ».",
+        "Du nom du chien des deux fondateurs."
+      ],
+      "example": "Des initiales d'un projet de bibliothèque mondiale de l'université de Stanford.",
+      "difficulty": 2
+    },
+    {
+      "id": "bnm-05",
+      "text": "D'où vient le nom de la boisson Pepsi ?",
+      "answer": "De la dyspepsie : la boisson était censée aider la digestion.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Du prénom de la fille de son inventeur, Pepsie.",
+        "D'un mot grec qui signifie « pétillant ».",
+        "Du nom d'une plante tropicale qui sert d'arôme."
+      ],
+      "example": "Du nom du pharmacien qui l'a mise au point, un certain Pepys.",
+      "difficulty": 2
+    },
+    {
+      "id": "bnm-06",
+      "text": "Que signifie le nom IKEA ?",
+      "answer": "Les initiales du fondateur, de sa ferme et de son village.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Un mot suédois qui signifie « maison simple ».",
+        "Les initiales des cinq premiers meubles vendus.",
+        "Le nom d'un lac de Laponie."
+      ],
+      "example": "Les initiales de quatre frères menuisiers du sud de la Suède.",
+      "difficulty": 2
+    },
+    {
+      "id": "bnm-07",
+      "text": "Quel personnage littéraire a donné son nom à Starbucks ?",
+      "answer": "Starbuck, le second du capitaine Achab dans « Moby Dick ».",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Un trappeur de l'État de Washington, ami du fondateur.",
+        "Un mot de marin pour désigner un café très fort.",
+        "Le héros d'un roman d'aventures de Jack London."
+      ],
+      "example": "Le cuisinier du bateau du capitaine Nemo dans « Vingt mille lieues sous les mers ».",
+      "difficulty": 3
+    },
+    {
+      "id": "bnm-08",
+      "text": "D'où vient le nom de la technologie sans fil Bluetooth ?",
+      "answer": "D'un roi viking du Xe siècle, Harald à la dent bleue, qui avait unifié des peuples.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "D'une baie bleue qu'un ingénieur mangeait au déjeuner.",
+        "D'un dentiste suédois, inventeur des premiers appareils sans fil.",
+        "D'un code secret utilisé par l'armée pendant la guerre froide."
+      ],
+      "example": "D'une couleur choisie par hasard par l'équipe marketing en 1998.",
+      "difficulty": 2
+    },
+    {
+      "id": "bnm-09",
+      "text": "D'où vient le nom de Nokia ?",
+      "answer": "D'une rivière de Finlande, près de laquelle se trouvait l'usine de papier.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "De deux mots finnois qui signifient « bruit » et « radio ».",
+        "Du nom du fondateur de l'entreprise, Nok Kia.",
+        "D'un village de Laponie réputé pour ses forêts."
+      ],
+      "example": "D'une ancienne tribu de trappeurs du nord de la Finlande.",
+      "difficulty": 3
+    },
+    {
+      "id": "bnm-10",
+      "text": "D'où vient le nom de l'entreprise Adobe, créatrice de Photoshop ?",
+      "answer": "D'un ruisseau, Adobe Creek, qui coulait derrière la maison d'un des fondateurs.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "De la brique de terre crue, symbole de simplicité.",
+        "Du nom du village d'origine des fondateurs.",
+        "D'un jeu de mots avec « a door to be »."
+      ],
+      "example": "Du nom d'une rue de San José où l'entreprise a ouvert son premier bureau.",
+      "difficulty": 3
+    }
+  ]
+}

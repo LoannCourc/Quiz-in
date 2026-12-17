@@ -23,6 +23,12 @@
   "title": "(Don't Fear) The Reaper",
   "checkedAt": "2026-11-02"
  },
+ "(Everything I Do) I Do It for You – Bryan Adams": {
+  "id": "1182159",
+  "artist": "Bryan Adams",
+  "title": "(Everything I Do) I Do It For You",
+  "checkedAt": "2026-12-01"
+ },
  "(Everything I Do) I Do It For You – Bryan Adams": {
   "id": "1182159",
   "artist": "Bryan Adams",
@@ -89,6 +95,12 @@
   "title": "1979",
   "checkedAt": "2026-10-15"
  },
+ "1990 – Orelsan": {
+  "id": "13789086",
+  "artist": "Orelsan",
+  "title": "1990",
+  "checkedAt": "2026-12-01"
+ },
  "1ère fois – Imen Es": {
   "id": "3266152531",
   "artist": "Imen Es",
@@ -113,6 +125,12 @@
   "title": "21 & Over",
   "explicit": true,
   "checkedAt": "2026-11-02"
+ },
+ "22 – Taylor Swift": {
+  "id": "529117821",
+  "artist": "Taylor Swift",
+  "title": "22",
+  "checkedAt": "2026-12-01"
  },
  "22.11.2013 – Madame Monsieur": {
   "id": "476859582",
@@ -195,6 +213,12 @@
   "title": "60 millions d'amis",
   "checkedAt": "2026-11-01"
  },
+ "7 Years – Lukas Graham": {
+  "id": "122016704",
+  "artist": "Lukas Graham",
+  "title": "7 Years",
+  "checkedAt": "2026-12-01"
+ },
  "777-9311 – The Time": {
   "id": "3929331",
   "artist": "The Time",
@@ -206,6 +230,12 @@
   "artist": "disiz",
   "title": "91 Unda",
   "checkedAt": "2026-10-15"
+ },
+ "99 Red Balloons – Nena": {
+  "id": "3786206012",
+  "artist": "Nena",
+  "title": "99 Red Balloons",
+  "checkedAt": "2026-12-01"
  },
  "99.9 Percent – Jeru the Damaja": {
   "id": "1424959792",
@@ -267,6 +297,12 @@
   "artist": "Kid Loco",
   "title": "A grand love theme",
   "checkedAt": "2026-10-15"
+ },
+ "A Hard Day's Night – The Beatles": {
+  "id": "116348602",
+  "artist": "The Beatles",
+  "title": "A Hard Day's Night (Remastered 2015)",
+  "checkedAt": "2026-12-01"
  },
  "A Holly Jolly Christmas – Burl Ives": {
   "id": "584448352",
@@ -340,6 +376,10 @@
   "title": "A nos actes manqués",
   "checkedAt": "2026-11-02"
  },
+ "À nos actes manqués – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "À nos souvenirs – Trois Cafés Gourmands": {
   "id": "4184553182",
   "artist": "Trois Cafés Gourmands",
@@ -370,6 +410,12 @@
   "artist": "College",
   "title": "A Real Hero",
   "checkedAt": "2026-10-15"
+ },
+ "A Thousand Years – Christina Perri": {
+  "id": "14499484",
+  "artist": "Christina Perri",
+  "title": "a thousand years",
+  "checkedAt": "2026-12-01"
  },
  "A tire d'ailes – Soan": {
   "id": "620983662",
@@ -407,6 +453,12 @@
   "artist": "Procol Harum",
   "title": "A Whiter Shade of Pale (2007 Remaster)",
   "checkedAt": "2026-10-15"
+ },
+ "A-Punk – Vampire Weekend": {
+  "id": "937332",
+  "artist": "Vampire Weekend",
+  "title": "A-Punk",
+  "checkedAt": "2026-12-01"
  },
  "ABC – The Jackson 5": {
   "id": "920082",
@@ -504,11 +556,23 @@
   "title": "Aigre-doux",
   "checkedAt": "2026-10-15"
  },
+ "Ailleurs – Orelsan": {
+  "id": "3637839292",
+  "artist": "Orelsan",
+  "title": "Ailleurs",
+  "checkedAt": "2026-12-01"
+ },
  "Aimer à perdre la raison – Jean Ferrat": {
   "id": "96459142",
   "artist": "Jean Ferrat",
   "title": "Aimer à perdre la raison",
   "checkedAt": "2026-11-01"
+ },
+ "Aimer vivre – Johnny Hallyday": {
+  "id": "2461763",
+  "artist": "Johnny Hallyday",
+  "title": "Aimer vivre",
+  "checkedAt": "2026-12-01"
  },
  "Ain't Gonna Hurt Nobody – Kid 'n Play": {
   "id": "3245593021",
@@ -616,6 +680,12 @@
   "title": "Alexandrie Alexandra",
   "checkedAt": "2026-10-15"
  },
+ "Alice & June – Indochine": {
+  "id": "105052136",
+  "artist": "Indochine",
+  "title": "Alice & June (Version album)",
+  "checkedAt": "2026-12-01"
+ },
  "Alien – Japan": {
   "id": "15756816",
   "artist": "Japan",
@@ -627,6 +697,12 @@
   "artist": "Christophe",
   "title": "Aline",
   "checkedAt": "2026-10-15"
+ },
+ "Alive – Daft Punk": {
+  "id": "3129783",
+  "artist": "Daft Punk",
+  "title": "Alive",
+  "checkedAt": "2026-12-01"
  },
  "Alive – Krewella": {
   "id": "38019911",
@@ -749,6 +825,12 @@
   "title": "All The Right Moves",
   "checkedAt": "2026-11-01"
  },
+ "All the Small Things – Blink-182": {
+  "id": "127354207",
+  "artist": "blink-182",
+  "title": "All The Small Things",
+  "checkedAt": "2026-12-01"
+ },
  "All the Young Dudes – Mott the Hoople": {
   "id": "13149413",
   "artist": "Mott the Hoople",
@@ -791,6 +873,12 @@
   "artist": "Cristobal Tapia De Veer",
   "title": "Aloha! (Main Title Theme) (from “The White Lotus: Season 1”)",
   "checkedAt": "2026-11-20"
+ },
+ "Alone – Alan Walker": {
+  "id": "141822951",
+  "artist": "Alan Walker",
+  "title": "Alone",
+  "checkedAt": "2026-12-01"
  },
  "Alone – Marshmello": {
   "id": "125244224",
@@ -906,6 +994,12 @@
   "title": "Amor y Guerra",
   "checkedAt": "2026-11-02"
  },
+ "Amore scusami – Dalida": {
+  "id": "3069027011",
+  "artist": "Dalida",
+  "title": "Amore scusami",
+  "checkedAt": "2026-12-01"
+ },
  "Amour censure – Hoshi": {
   "id": "1705864297",
   "artist": "Hoshi",
@@ -948,6 +1042,12 @@
   "title": "Anastasia",
   "checkedAt": "2026-10-15"
  },
+ "And I Love Her – The Beatles": {
+  "id": "116348434",
+  "artist": "The Beatles",
+  "title": "And I Love Her (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "Andalouse – Kendji Girac": {
   "id": "98356864",
   "artist": "Kendji Girac",
@@ -984,6 +1084,12 @@
   "title": "Angels Like You",
   "checkedAt": "2026-11-02"
  },
+ "Angie – The Rolling Stones": {
+  "id": "2124880",
+  "artist": "The Rolling Stones",
+  "title": "Angie (Remastered 2005)",
+  "checkedAt": "2026-12-01"
+ },
  "Another Brick in the Wall, Pt. 2 – Pink Floyd": {
   "id": "116914094",
   "artist": "Pink Floyd",
@@ -1013,6 +1119,12 @@
   "artist": "Real McCoy",
   "title": "Another Night",
   "checkedAt": "2026-10-15"
+ },
+ "Another Part of Me – Michael Jackson": {
+  "id": "59509471",
+  "artist": "Michael Jackson",
+  "title": "Another Part of Me (2012 Remaster)",
+  "checkedAt": "2026-12-01"
  },
  "Another Rise, Another Fall – Miami Horror": {
   "id": "3961561911",
@@ -1186,6 +1298,12 @@
   "title": "At The Helm",
   "checkedAt": "2026-11-02"
  },
+ "Athéna – Orelsan": {
+  "id": "1544258432",
+  "artist": "Orelsan",
+  "title": "Athéna",
+  "checkedAt": "2026-12-01"
+ },
  "Atlas – Battles": {
   "id": "5785866",
   "artist": "Battles",
@@ -1260,6 +1378,12 @@
   "id": null,
   "checkedAt": "2026-10-15"
  },
+ "August – Taylor Swift": {
+  "id": "1053765282",
+  "artist": "Taylor Swift",
+  "title": "august",
+  "checkedAt": "2026-12-01"
+ },
  "Aujourd’hui – Jenifer": {
   "id": "132200704",
   "artist": "Jenifer",
@@ -1278,6 +1402,10 @@
   "title": "Autobiography",
   "checkedAt": "2026-11-02"
  },
+ "Autre monde – Stromae": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Autumn Sun – Emilíana Torrini": {
   "id": "70122728",
   "artist": "Emilíana Torrini",
@@ -1289,6 +1417,12 @@
   "artist": "Yannick Noah",
   "title": "Aux arbres citoyens",
   "checkedAt": "2026-10-15"
+ },
+ "Ave Cesaria – Stromae": {
+  "id": "69879252",
+  "artist": "Stromae",
+  "title": "ave cesaria",
+  "checkedAt": "2026-12-01"
  },
  "Ave Maria – Charles Aznavour": {
   "id": "89311333",
@@ -1308,6 +1442,12 @@
   "title": "Avec classe",
   "checkedAt": "2026-11-02"
  },
+ "Avec le temps – Dalida": {
+  "id": "1126317",
+  "artist": "Dalida",
+  "title": "Avec le temps",
+  "checkedAt": "2026-12-01"
+ },
  "Avec le temps – Léo Ferré": {
   "id": "70335739",
   "artist": "Léo Ferré",
@@ -1320,11 +1460,21 @@
   "title": "Avec les mots",
   "checkedAt": "2026-11-02"
  },
+ "Avec toi – Stromae": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Avenir – Louane": {
   "id": "3260573431",
   "artist": "Louane",
   "title": "Avenir",
   "checkedAt": "2026-10-15"
+ },
+ "AVF – Stromae": {
+  "id": "69879261",
+  "artist": "Stromae",
+  "title": "avf",
+  "checkedAt": "2026-12-01"
  },
  "Awake Tonight – Afrojack": {
   "id": "3930376831",
@@ -1381,6 +1531,10 @@
   "title": "Baba O'Riley",
   "checkedAt": "2026-10-15"
  },
+ "Babe Baby – Indochine": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Baby – A2H": {
   "id": "566925492",
   "artist": "A2H",
@@ -1433,11 +1587,29 @@
   "title": "Back in the Night",
   "checkedAt": "2026-10-15"
  },
+ "Back in the U.S.S.R. – The Beatles": {
+  "id": "116348192",
+  "artist": "The Beatles",
+  "title": "Back In The U.S.S.R. (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "Back to Basics – Alex Gopher": {
   "id": "120533682",
   "artist": "Alex Gopher",
   "title": "Back to Basics",
   "checkedAt": "2026-10-15"
+ },
+ "Back to Black – Amy Winehouse": {
+  "id": "102517254",
+  "artist": "Amy Winehouse",
+  "title": "Back To Black",
+  "checkedAt": "2026-12-01"
+ },
+ "Back to December – Taylor Swift": {
+  "id": "2355587715",
+  "artist": "Taylor Swift",
+  "title": "Back To December (Taylor's Version)",
+  "checkedAt": "2026-12-01"
  },
  "Backcountry – Skee Mask": {
   "id": "486411372",
@@ -1474,6 +1646,12 @@
   "artist": "Donna Summer",
   "title": "Bad Girls",
   "checkedAt": "2026-11-01"
+ },
+ "Bad Guy – Billie Eilish": {
+  "id": "655095912",
+  "artist": "Billie Eilish",
+  "title": "bad guy",
+  "checkedAt": "2026-12-01"
  },
  "Bad Habits – Ed Sheeran": {
   "id": "1529509472",
@@ -1661,6 +1839,12 @@
   "title": "BB's Theme (From \"Death Stranding\" Score)",
   "checkedAt": "2026-11-20"
  },
+ "Be Alright – Dean Lewis": {
+  "id": "1154194382",
+  "artist": "Dean Lewis",
+  "title": "Be Alright",
+  "checkedAt": "2026-12-01"
+ },
  "Be Free – Loggins & Messina": {
   "id": "1069138",
   "artist": "Loggins & Messina",
@@ -1721,6 +1905,12 @@
   "title": "Beauty and the Beast",
   "checkedAt": "2026-11-02"
  },
+ "Because – The Beatles": {
+  "id": "116348466",
+  "artist": "The Beatles",
+  "title": "Because (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "Because of You – Kelly Clarkson": {
   "id": "546130",
   "artist": "Kelly Clarkson",
@@ -1757,17 +1947,35 @@
   "title": "Been Waiting",
   "checkedAt": "2026-11-02"
  },
+ "Begin Again – Taylor Swift": {
+  "id": "1550966462",
+  "artist": "Taylor Swift",
+  "title": "Begin Again (Taylor's Version)",
+  "checkedAt": "2026-12-01"
+ },
  "Behind Blue Eyes – Limp Bizkit": {
   "id": "1143499",
   "artist": "Limp Bizkit",
   "title": "Behind Blue Eyes",
   "checkedAt": "2026-11-01"
  },
+ "Bejeweled – Taylor Swift": {
+  "id": "1976903227",
+  "artist": "Taylor Swift",
+  "title": "Bejeweled",
+  "checkedAt": "2026-12-01"
+ },
  "Belalim – Udo Lindenberg": {
   "id": "620269932",
   "artist": "Udo Lindenberg",
   "title": "Belalim",
   "checkedAt": "2026-11-01"
+ },
+ "Belfast – Indochine": {
+  "id": "79543750",
+  "artist": "Indochine",
+  "title": "Belfast",
+  "checkedAt": "2026-12-01"
  },
  "Believe (Shooting Stars) – R3HAB": {
   "id": "3050727361",
@@ -1803,12 +2011,24 @@
   "title": "Belsunce Breakdown",
   "checkedAt": "2026-10-15"
  },
+ "Ben – Michael Jackson": {
+  "id": "2177874",
+  "artist": "Michael Jackson",
+  "title": "Ben (Single Version)",
+  "checkedAt": "2026-12-01"
+ },
  "Béni – USKY": {
   "id": "2800005372",
   "artist": "USKY",
   "title": "Béni",
   "explicit": true,
   "checkedAt": "2026-11-01"
+ },
+ "Besame mucho – Dalida": {
+  "id": "1165854",
+  "artist": "Dalida",
+  "title": "Besame mucho",
+  "checkedAt": "2026-12-01"
  },
  "Besoin De Rien, Envie De Toi – Peter & Sloane": {
   "id": "3923721831",
@@ -1850,11 +2070,23 @@
   "title": "Better Off Alone",
   "checkedAt": "2026-11-01"
  },
+ "Betty – Taylor Swift": {
+  "id": "1031382492",
+  "artist": "Taylor Swift",
+  "title": "betty",
+  "checkedAt": "2026-12-01"
+ },
  "Between The Lines – Peter Bjorn and John": {
   "id": "2120251717",
   "artist": "Peter Bjorn and John",
   "title": "Between The Lines",
   "checkedAt": "2026-11-02"
+ },
+ "Beyond – Daft Punk": {
+  "id": "67238736",
+  "artist": "Daft Punk",
+  "title": "Beyond",
+  "checkedAt": "2026-12-01"
  },
  "BFG Division – Mick Gordon": {
   "id": "3905421581",
@@ -1885,6 +2117,12 @@
  "Bienvenue à Raggasonic – Raggasonic": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "Bienvenue chez moi – Stromae": {
+  "id": "6297551",
+  "artist": "Stromae",
+  "title": "Bienvenue Chez Moi",
+  "checkedAt": "2026-12-01"
  },
  "Bienvenue dans la Secte – La secte phonétik": {
   "id": "4727551",
@@ -1960,6 +2198,12 @@
   "title": "Black Betty",
   "checkedAt": "2026-10-15"
  },
+ "Black City Parade – Indochine": {
+  "id": "79543738",
+  "artist": "Indochine",
+  "title": "Black City Parade",
+  "checkedAt": "2026-12-01"
+ },
  "Black Hole Sun – Soundgarden": {
   "id": "78631539",
   "artist": "Soundgarden",
@@ -1977,6 +2221,12 @@
   "artist": "PHANTOGRAM",
   "title": "Black Out Days (Sped Up)",
   "checkedAt": "2026-10-15"
+ },
+ "Blackbird – The Beatles": {
+  "id": "116348212",
+  "artist": "The Beatles",
+  "title": "Blackbird (Remastered 2009)",
+  "checkedAt": "2026-12-01"
  },
  "Blah Blah Blah – Armin van Buuren": {
   "id": "757592622",
@@ -2013,6 +2263,12 @@
   "artist": "Razorlight",
   "title": "Blood For Wild Blood",
   "checkedAt": "2026-10-15"
+ },
+ "Blood on the Dance Floor – Michael Jackson": {
+  "id": "403699662",
+  "artist": "Michael Jackson",
+  "title": "Blood on the Dance Floor",
+  "checkedAt": "2026-12-01"
  },
  "Blood Red – Landmvrks": {
   "id": "3116792081",
@@ -2056,6 +2312,12 @@
   "title": "Blue Moon",
   "checkedAt": "2026-11-02"
  },
+ "Body Language – Queen": {
+  "id": "4091932101",
+  "artist": "Queen",
+  "title": "Body Language",
+  "checkedAt": "2026-12-01"
+ },
  "Body On Me – Ashanti": {
   "id": "925026",
   "artist": "Ashanti",
@@ -2093,6 +2355,18 @@
   "artist": "A Tribe Called Quest",
   "title": "Bonita Applebum",
   "checkedAt": "2026-10-15"
+ },
+ "Bonne idée – Jean-Jacques Goldman": {
+  "id": "581841",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Bonne idée",
+  "checkedAt": "2026-12-01"
+ },
+ "Bonne journée – Stromae": {
+  "id": "1674114647",
+  "artist": "Stromae",
+  "title": "Bonne journée",
+  "checkedAt": "2026-12-01"
  },
  "Bons baisers de Fort-de-France – La Compagnie Créole": {
   "id": "13025824",
@@ -2191,6 +2465,12 @@
   "title": "Born To Run",
   "checkedAt": "2026-10-15"
  },
+ "Boss – Orelsan": {
+  "id": "3637839302",
+  "artist": "Orelsan",
+  "title": "Boss",
+  "checkedAt": "2026-12-01"
+ },
  "Bouge! – Tandem": {
   "id": "515861772",
   "artist": "Tandem",
@@ -2255,6 +2535,12 @@
   "title": "Breakfast In America (Remastered 2010)",
   "checkedAt": "2026-10-15"
  },
+ "Breakthru – Queen": {
+  "id": "4092326661",
+  "artist": "Queen",
+  "title": "Breakthru",
+  "checkedAt": "2026-12-01"
+ },
  "Breathe – SeeB": {
   "id": "120737372",
   "artist": "SeeB",
@@ -2296,6 +2582,12 @@
   "artist": "Caterina barbieri",
   "title": "Broken Melody",
   "checkedAt": "2026-11-02"
+ },
+ "Brown Eyed Girl – Van Morrison": {
+  "id": "5981840",
+  "artist": "Van Morrison",
+  "title": "Brown Eyed Girl",
+  "checkedAt": "2026-12-01"
  },
  "Bruxelles je t’aime – Angèle": {
   "id": "1573406502",
@@ -2345,6 +2637,12 @@
   "title": "Burn It to the Ground",
   "checkedAt": "2026-10-15"
  },
+ "Burnin' – Daft Punk": {
+  "id": "3129781",
+  "artist": "Daft Punk",
+  "title": "Burnin'",
+  "checkedAt": "2026-12-01"
+ },
  "Bury Us Alive – Strfkr": {
   "id": "1982224307",
   "artist": "STRFKR",
@@ -2374,6 +2672,12 @@
   "artist": "Junior Family",
   "title": "But pour Rudy",
   "checkedAt": "2026-11-02"
+ },
+ "Butterflies – Michael Jackson": {
+  "id": "15176732",
+  "artist": "Michael Jackson",
+  "title": "Butterflies",
+  "checkedAt": "2026-12-01"
  },
  "Bye Bye – Ménélik": {
   "id": "955752",
@@ -2452,11 +2756,21 @@
   "explicit": true,
   "checkedAt": "2026-11-01"
  },
+ "C'est pas d'l'amour – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "C'est peut-être – Mon Côté Punk": {
   "id": "14915014",
   "artist": "Mon Côté Punk",
   "title": "C'est peut-être",
   "checkedAt": "2026-11-01"
+ },
+ "C'est que du bonheur – Stromae": {
+  "id": "1674114587",
+  "artist": "Stromae",
+  "title": "C’est que du bonheur",
+  "checkedAt": "2026-12-01"
  },
  "C'Est Toi Qui M'As Fait – François Feldman": {
   "id": "2112732",
@@ -2493,6 +2807,12 @@
   "artist": "Mademoiselle K",
   "title": "Ça me vexe",
   "checkedAt": "2026-11-02"
+ },
+ "Ça ne change pas un homme – Johnny Hallyday": {
+  "id": "558520452",
+  "artist": "Johnny Hallyday",
+  "title": "Ça ne change pas un homme",
+  "checkedAt": "2026-12-01"
  },
  "Ça plane pour moi – Plastic Bertrand": {
   "id": "12216125",
@@ -2624,6 +2944,12 @@
   "title": "Can You Hear The Music",
   "checkedAt": "2026-11-02"
  },
+ "Can't Buy Me Love – The Beatles": {
+  "id": "116348438",
+  "artist": "The Beatles",
+  "title": "Can't Buy Me Love (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "Can't Fight the Moonlight – LeAnn Rimes": {
   "id": "75779409",
   "artist": "LeAnn Rimes",
@@ -2641,6 +2967,12 @@
   "artist": "The Real Thing",
   "title": "Can't Get By Without You",
   "checkedAt": "2026-10-15"
+ },
+ "Can't Get Enough of Your Love, Babe – Barry White": {
+  "id": "575086742",
+  "artist": "Barry White",
+  "title": "Can't Get Enough Of Your Love, Babe",
+  "checkedAt": "2026-12-01"
  },
  "Can't Get You out of My Head – Kylie Minogue": {
   "id": "3098100",
@@ -2718,6 +3050,12 @@
   "title": "Car Wash (Single Version)",
   "checkedAt": "2026-10-15"
  },
+ "Cardigan – Taylor Swift": {
+  "id": "1031382712",
+  "artist": "Taylor Swift",
+  "title": "cardigan",
+  "checkedAt": "2026-12-01"
+ },
  "Careless Whisper – George Michael": {
   "id": "14525086",
   "artist": "George Michael",
@@ -2788,6 +3126,18 @@
   "title": "Ce jour-là",
   "checkedAt": "2026-11-02"
  },
+ "Ce n'était qu'un rêve – Céline Dion": {
+  "id": "4037098791",
+  "artist": "Céline Dion",
+  "title": "Ce n'etait qu'un reve",
+  "checkedAt": "2026-12-01"
+ },
+ "Ce que je sais – Johnny Hallyday": {
+  "id": "921376",
+  "artist": "Johnny Hallyday",
+  "title": "Ce que je sais",
+  "checkedAt": "2026-12-01"
+ },
  "Ce soir ne sors pas – Lacrim": {
   "id": "428974522",
   "artist": "Lacrim",
@@ -2840,6 +3190,12 @@
   "title": "Chameleon",
   "checkedAt": "2026-10-15"
  },
+ "Champagne Problems – Taylor Swift": {
+  "id": "1173900892",
+  "artist": "Taylor Swift",
+  "title": "champagne problems",
+  "checkedAt": "2026-12-01"
+ },
  "Chandelier – Sia": {
   "id": "79587580",
   "artist": "Sia",
@@ -2851,6 +3207,12 @@
   "artist": "Tears for Fears",
   "title": "Change",
   "checkedAt": "2026-11-01"
+ },
+ "Changement – Orelsan": {
+  "id": "3764906",
+  "artist": "Orelsan",
+  "title": "Changement",
+  "checkedAt": "2026-12-01"
  },
  "Chanson dégagée – Anne Sylvestre": {
   "id": "744304782",
@@ -2875,6 +3237,12 @@
   "artist": "Les Forbans",
   "title": "Chante",
   "checkedAt": "2026-11-01"
+ },
+ "Chanter pour ceux qui sont loin de chez eux – Michel Berger": {
+  "id": "46279231",
+  "artist": "Michel Berger",
+  "title": "Chanter pour ceux qui sont loin de chez eux (Remasterisé en 2002)",
+  "checkedAt": "2026-12-01"
  },
  "Chanter pour elles – Axelle Red": {
   "id": "4170244272",
@@ -2935,11 +3303,23 @@
   "title": "Cheek To Cheek",
   "checkedAt": "2026-11-02"
  },
+ "Cheerleader – OMI": {
+  "id": "76500485",
+  "artist": "OMI",
+  "title": "Cheerleader",
+  "checkedAt": "2026-12-01"
+ },
  "Cheers Then – Bananarama": {
   "id": "421388882",
   "artist": "Bananarama",
   "title": "Cheers Then",
   "checkedAt": "2026-11-02"
+ },
+ "Cheese – Stromae": {
+  "id": "6297561",
+  "artist": "Stromae",
+  "title": "Cheese",
+  "checkedAt": "2026-12-01"
  },
  "Chelsea Dagger – The Fratellis": {
   "id": "1138633",
@@ -2976,6 +3356,12 @@
   "artist": "Ennio Morricone",
   "title": "Chi Mai (From “Maddalena”)",
   "checkedAt": "2026-11-02"
+ },
+ "Childhood – Michael Jackson": {
+  "id": "8164650",
+  "artist": "Michael Jackson",
+  "title": "Childhood (Theme from \"Free Willy 2\")",
+  "checkedAt": "2026-12-01"
  },
  "Children – Robert Miles": {
   "id": "91348522",
@@ -3029,6 +3415,18 @@
   "title": "Chrono Trigger",
   "checkedAt": "2026-11-20"
  },
+ "Ciao amore ciao – Dalida": {
+  "id": "139876245",
+  "artist": "Dalida",
+  "title": "Ciao amore, ciao",
+  "checkedAt": "2026-12-01"
+ },
+ "Ciao ciao bambina – Dalida": {
+  "id": "139876141",
+  "artist": "Dalida",
+  "title": "Ciao, ciao bambina",
+  "checkedAt": "2026-12-01"
+ },
  "Cinema – Benny Benassi": {
   "id": "69295405",
   "artist": "Benny Benassi",
@@ -3059,6 +3457,12 @@
   "title": "Civil War",
   "checkedAt": "2026-11-01"
  },
+ "Civilisation – Orelsan": {
+  "id": "1544258442",
+  "artist": "Orelsan",
+  "title": "Civilisation",
+  "checkedAt": "2026-12-01"
+ },
  "Clarity – ZEDD": {
   "id": "60904700",
   "artist": "ZEDD",
@@ -3076,6 +3480,12 @@
   "artist": "Marie Dauphin",
   "title": "Clémentine (Bande originale du feuilleton TV)",
   "checkedAt": "2026-11-02"
+ },
+ "Clocks – Coldplay": {
+  "id": "3098841",
+  "artist": "Coldplay",
+  "title": "Clocks",
+  "checkedAt": "2026-12-01"
  },
  "Close to You – Fun Factory": {
   "id": "128631891",
@@ -3190,6 +3600,12 @@
   "title": "Come On Over (All I Want Is You)",
   "checkedAt": "2026-11-01"
  },
+ "Come prima – Dalida": {
+  "id": "139876123",
+  "artist": "Dalida",
+  "title": "Come prima",
+  "checkedAt": "2026-12-01"
+ },
  "Come Sail Away – Styx": {
   "id": "2289263",
   "artist": "Styx",
@@ -3223,6 +3639,12 @@
  "Comme des enfants – Cœur de pirate": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "Comme disait Mistinguett – Dalida": {
+  "id": "1165852",
+  "artist": "Dalida",
+  "title": "Comme disait Mistinguett",
+  "checkedAt": "2026-12-01"
  },
  "Comme Elle Est Belle – Cyril Mokaiesh": {
   "id": "7274561",
@@ -3315,6 +3737,12 @@
   "title": "Concerning Hobbits",
   "checkedAt": "2026-11-02"
  },
+ "Confidentiel – Jean-Jacques Goldman": {
+  "id": "730166842",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Confidentiel",
+  "checkedAt": "2026-12-01"
+ },
  "Conquest of Paradise – Vangelis": {
   "id": "101078874",
   "artist": "Vangelis",
@@ -3326,6 +3754,12 @@
   "artist": "Procol Harum",
   "title": "Conquistador (2009 Remaster)",
   "checkedAt": "2026-10-15"
+ },
+ "Contact – Daft Punk": {
+  "id": "67238740",
+  "artist": "Daft Punk",
+  "title": "Contact",
+  "checkedAt": "2026-12-01"
  },
  "Conte de la mort subite – La Cliqua": {
   "id": null,
@@ -3350,6 +3784,12 @@
  "Corleone – Lacrim": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "Cornelia Street – Taylor Swift": {
+  "id": "737967362",
+  "artist": "Taylor Swift",
+  "title": "Cornelia Street",
+  "checkedAt": "2026-12-01"
  },
  "Correspondance – Fabe": {
   "id": null,
@@ -3392,6 +3832,17 @@
   "explicit": true,
   "checkedAt": "2026-11-01"
  },
+ "Courant d'air – Orelsan": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
+ "Courez courez – Orelsan": {
+  "id": "3766768",
+  "artist": "Orelsan",
+  "title": "Courez Courez",
+  "explicit": true,
+  "checkedAt": "2026-12-01"
+ },
  "Crank That (Soulja Boy) – Soulja Boy": {
   "id": "3992114611",
   "artist": "Soulja Boy",
@@ -3416,6 +3867,12 @@
   "artist": "Paolo Tuci",
   "title": "Creamy, Merveilleuse Creamy",
   "checkedAt": "2026-11-02"
+ },
+ "Crescendolls – Daft Punk": {
+  "id": "3135557",
+  "artist": "Daft Punk",
+  "title": "Crescendolls",
+  "checkedAt": "2026-12-01"
  },
  "Creuse encore et encore – Liane Foly": {
   "id": "105650930",
@@ -3448,11 +3905,23 @@
   "explicit": true,
   "checkedAt": "2026-11-01"
  },
+ "Cry – Michael Jackson": {
+  "id": "15177546",
+  "artist": "Michael Jackson",
+  "title": "Cry",
+  "checkedAt": "2026-12-01"
+ },
  "Crystalised – The xx": {
   "id": "3787857",
   "artist": "The xx",
   "title": "Crystalised",
   "checkedAt": "2026-10-15"
+ },
+ "Cuban Pete – Jim Carrey": {
+  "id": "70206040",
+  "artist": "Jim Carrey",
+  "title": "Cuban Pete (C & C Pop Radio Edit)",
+  "checkedAt": "2026-12-01"
  },
  "Cutting Shapes – Don Diablo": {
   "id": "452768722",
@@ -3478,6 +3947,12 @@
   "title": "D.I.S.C.O. (Single Version)",
   "checkedAt": "2026-10-15"
  },
+ "D'amour ou d'amitié – Céline Dion": {
+  "id": "897720",
+  "artist": "Céline Dion",
+  "title": "D'amour ou d'amitié",
+  "checkedAt": "2026-12-01"
+ },
  "D'aventures en aventures – Serge Lama": {
   "id": "1121033",
   "artist": "Serge Lama",
@@ -3494,6 +3969,12 @@
  "Da Da Da – Trio": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "Da dou ron ron – Johnny Hallyday": {
+  "id": "2295204",
+  "artist": "Johnny Hallyday",
+  "title": "Da Dou Ron Ron",
+  "checkedAt": "2026-12-01"
  },
  "Da Joint – EPMD": {
   "id": "2178632",
@@ -3527,6 +4008,13 @@
   "title": "DAISIES",
   "checkedAt": "2026-11-02"
  },
+ "Dákiti – Bad Bunny": {
+  "id": "1122450992",
+  "artist": "Bad Bunny",
+  "title": "DÁKITI",
+  "explicit": true,
+  "checkedAt": "2026-12-01"
+ },
  "Dance Monkey – Tones and I": {
   "id": "739870792",
   "artist": "Tones and I",
@@ -3557,6 +4045,12 @@
   "title": "Danger Zone (From \"Top Gun\" Original Soundtrack)",
   "checkedAt": "2026-11-02"
  },
+ "Dangerous – Michael Jackson": {
+  "id": "15593572",
+  "artist": "Michael Jackson",
+  "title": "Dangerous",
+  "checkedAt": "2026-12-01"
+ },
  "Daniela – Les Chaussettes Noires": {
   "id": "1109265",
   "artist": "Les Chaussettes Noires",
@@ -3569,6 +4063,10 @@
   "title": "Dans l'univers",
   "explicit": true,
   "checkedAt": "2026-11-01"
+ },
+ "Dans la place pour être – Orelsan": {
+  "id": null,
+  "checkedAt": "2026-12-01"
  },
  "Dans les yeux d'Emilie – Collectif Métissé": {
   "id": "2376936595",
@@ -3612,6 +4110,12 @@
   "title": "Dans ton kulte",
   "checkedAt": "2026-11-02"
  },
+ "Dans un autre monde – Céline Dion": {
+  "id": "627438",
+  "artist": "Céline Dion",
+  "title": "Dans un autre monde",
+  "checkedAt": "2026-12-01"
+ },
  "Dans un autre monde – Charlotte Hervieux": {
   "id": "804009232",
   "artist": "Charlotte Hervieux",
@@ -3642,6 +4146,12 @@
   "title": "Dark Horse",
   "checkedAt": "2026-11-01"
  },
+ "Darla dirladada – Dalida": {
+  "id": "1582059",
+  "artist": "Dalida",
+  "title": "Darla dirladada",
+  "checkedAt": "2026-12-01"
+ },
  "Das Boot – Klaus Doldinger": {
   "id": "698764",
   "artist": "Klaus Doldinger",
@@ -3653,6 +4163,12 @@
   "artist": "Marcel Dettmann",
   "title": "Dawning Revisited",
   "checkedAt": "2026-11-02"
+ },
+ "Day Tripper – The Beatles": {
+  "id": "116348614",
+  "artist": "The Beatles",
+  "title": "Day Tripper (Remastered 2015)",
+  "checkedAt": "2026-12-01"
  },
  "Daydream – The Lovin' Spoonful": {
   "id": "970192",
@@ -3709,6 +4225,18 @@
   "title": "Décibelle (Album Version)",
   "checkedAt": "2026-11-02"
  },
+ "Déclaration – Stromae": {
+  "id": "1674114627",
+  "artist": "Stromae",
+  "title": "Déclaration",
+  "checkedAt": "2026-12-01"
+ },
+ "Défiler – Stromae": {
+  "id": "491498112",
+  "artist": "Stromae",
+  "title": "Défiler (Bande originale de la capsule No. 5 Mosaert)",
+  "checkedAt": "2026-12-01"
+ },
  "Dein ist mein ganzes Herz – Heinz Rudolf Kunze": {
   "id": "699130",
   "artist": "Heinz Rudolf Kunze",
@@ -3720,6 +4248,12 @@
   "artist": "Stephan Eicher",
   "title": "Déjeuner en paix",
   "checkedAt": "2026-11-02"
+ },
+ "Delicate – Taylor Swift": {
+  "id": "435491482",
+  "artist": "Taylor Swift",
+  "title": "Delicate",
+  "checkedAt": "2026-12-01"
  },
  "Demain – Lord Esperanza": {
   "id": "705334952",
@@ -3757,6 +4291,12 @@
   "title": "Dérangé",
   "checkedAt": "2026-11-02"
  },
+ "Derezzed – Daft Punk": {
+  "id": "1173629952",
+  "artist": "Daft Punk",
+  "title": "Derezzed",
+  "checkedAt": "2026-12-01"
+ },
  "Dernière danse – Kyo": {
   "id": "614693",
   "artist": "Kyo",
@@ -3768,6 +4308,12 @@
   "artist": "Gérard Blanc",
   "title": "Des chemins différents",
   "checkedAt": "2026-11-02"
+ },
+ "Des fleurs pour Salinger – Indochine": {
+  "id": "4403251011",
+  "artist": "Indochine",
+  "title": "Des fleurs pour Salinger (Arena Tour, Le Film)",
+  "checkedAt": "2026-12-01"
  },
  "Dès que j'te vois – Vanessa Paradis": {
   "id": "906719",
@@ -3823,6 +4369,12 @@
   "title": "Désormais",
   "checkedAt": "2026-11-20"
  },
+ "Destin – Céline Dion": {
+  "id": "4762939",
+  "artist": "Céline Dion",
+  "title": "Destin",
+  "checkedAt": "2026-12-01"
+ },
  "Destination Calabria – Alex Gaudino": {
   "id": "5406699",
   "artist": "Alex Gaudino",
@@ -3854,6 +4406,12 @@
   "title": "Dexter Main Title",
   "checkedAt": "2026-11-20"
  },
+ "Diego libre dans sa tête – Johnny Hallyday": {
+  "id": "771039542",
+  "artist": "Johnny Hallyday",
+  "title": "Diego, libre dans sa tête",
+  "checkedAt": "2026-12-01"
+ },
  "Diego, libre dans sa tête – Johnny Hallyday": {
   "id": "771039542",
   "artist": "Johnny Hallyday",
@@ -3866,6 +4424,13 @@
   "title": "Dieu m'a donné la foi",
   "checkedAt": "2026-10-15"
  },
+ "Différent – Orelsan": {
+  "id": "3766759",
+  "artist": "Orelsan",
+  "title": "Différent",
+  "explicit": true,
+  "checkedAt": "2026-12-01"
+ },
  "Dígale – David Bisbal": {
   "id": "63460906",
   "artist": "David Bisbal",
@@ -3877,6 +4442,12 @@
   "artist": "Raya Real",
   "title": "Dile",
   "checkedAt": "2026-10-15"
+ },
+ "Dirty Diana – Michael Jackson": {
+  "id": "59509611",
+  "artist": "Michael Jackson",
+  "title": "Dirty Diana (2012 Remaster)",
+  "checkedAt": "2026-12-01"
  },
  "Dis Quand Reviendras-Tu ? – La Grande Sophie": {
   "id": "2797695",
@@ -3974,11 +4545,23 @@
   "title": "Doctor Who Theme (TV Version)",
   "checkedAt": "2026-11-20"
  },
+ "Dodo – Stromae": {
+  "id": "6297557",
+  "artist": "Stromae",
+  "title": "Dodo",
+  "checkedAt": "2026-12-01"
+ },
  "Dog – Wavves": {
   "id": "1871594607",
   "artist": "Wavves",
   "title": "Dog",
   "checkedAt": "2026-11-02"
+ },
+ "Doin' It Right – Daft Punk": {
+  "id": "67238739",
+  "artist": "Daft Punk",
+  "title": "Doin' it Right (feat. Panda Bear)",
+  "checkedAt": "2026-12-01"
  },
  "Doin' Our Own Dang – Jungle Brothers": {
   "id": "5619076",
@@ -3997,6 +4580,18 @@
   "artist": "Agoria",
   "title": "Dominae",
   "checkedAt": "2026-10-15"
+ },
+ "Domino – Jessie J": {
+  "id": "14405198",
+  "artist": "Jessie J",
+  "title": "Domino",
+  "checkedAt": "2026-12-01"
+ },
+ "Don't Blame Me – Taylor Swift": {
+  "id": "435491472",
+  "artist": "Taylor Swift",
+  "title": "Don’t Blame Me",
+  "checkedAt": "2026-12-01"
  },
  "Don't Cha – The Pussycat Dolls": {
   "id": "1161005",
@@ -4049,6 +4644,12 @@
   "artist": "Elton John",
   "title": "Don't Go Breaking My Heart",
   "checkedAt": "2026-10-15"
+ },
+ "Don't Know Why – Norah Jones": {
+  "id": "3155839",
+  "artist": "Norah Jones",
+  "title": "Don't Know Why",
+  "checkedAt": "2026-12-01"
  },
  "Don't Leave Me This Way – Thelma Houston": {
   "id": "3067260",
@@ -4111,6 +4712,12 @@
   "title": "Don't Stand So Close To Me",
   "checkedAt": "2026-11-02"
  },
+ "Don't Start Now – Dua Lipa": {
+  "id": "1124841652",
+  "artist": "Dua Lipa",
+  "title": "Don't Start Now",
+  "checkedAt": "2026-12-01"
+ },
  "Don't Stop Believin' – Journey": {
   "id": "625643",
   "artist": "Journey",
@@ -4171,17 +4778,41 @@
   "title": "Double Dutch Bus",
   "checkedAt": "2026-10-15"
  },
+ "Double vie – Orelsan": {
+  "id": "13789080",
+  "artist": "Orelsan",
+  "title": "Double vie",
+  "checkedAt": "2026-12-01"
+ },
  "Douce France – Charles Trenet": {
   "id": "413669852",
   "artist": "Charles Trenet",
   "title": "Douce France (Remasterisé en 2017)",
   "checkedAt": "2026-10-15"
  },
+ "Doux – Jean-Jacques Goldman": {
+  "id": "582175",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Doux",
+  "checkedAt": "2026-12-01"
+ },
  "Doux type, tout sweet – David Koven": {
   "id": "4223294",
   "artist": "David Koven",
   "title": "Doux type, tout sweet",
   "checkedAt": "2026-11-02"
+ },
+ "Down Bad – Taylor Swift": {
+  "id": "2757496251",
+  "artist": "Taylor Swift",
+  "title": "Down Bad",
+  "checkedAt": "2026-12-01"
+ },
+ "Down Under – Men at Work": {
+  "id": "1030221",
+  "artist": "Men at Work",
+  "title": "Down Under",
+  "checkedAt": "2026-12-01"
  },
  "Downton Abbey - The Suite – John Lunn": {
   "id": "1728101187",
@@ -4249,6 +4880,12 @@
   "title": "Drive",
   "checkedAt": "2026-10-15"
  },
+ "Drive My Car – The Beatles": {
+  "id": "116348252",
+  "artist": "The Beatles",
+  "title": "Drive My Car (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "Drive Safe – Myles Smith": {
   "id": "3811288132",
   "artist": "Myles Smith",
@@ -4258,6 +4895,12 @@
  "drivers license – Olivia Rodrigo": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "Drivers License – Olivia Rodrigo": {
+  "id": "1378352192",
+  "artist": "Olivia Rodrigo",
+  "title": "drivers license",
+  "checkedAt": "2026-12-01"
  },
  "Du côte de chez Swann – Dave": {
   "id": "580789",
@@ -4270,6 +4913,18 @@
   "artist": "Mokless",
   "title": "Du mal en t'aimant",
   "checkedAt": "2026-11-02"
+ },
+ "Du moment qu'on s'aime – Dalida": {
+  "id": "68876330",
+  "artist": "Dalida",
+  "title": "Du moment qu'on s'aime",
+  "checkedAt": "2026-12-01"
+ },
+ "Du propre – Orelsan": {
+  "id": "1544258322",
+  "artist": "Orelsan",
+  "title": "Du propre",
+  "checkedAt": "2026-12-01"
  },
  "Du rhum des femmes – Soldat Louis": {
   "id": "2574497",
@@ -4313,6 +4968,12 @@
   "title": "Dying To Love",
   "checkedAt": "2026-11-02"
  },
+ "Dynamite – BTS": {
+  "id": "1564465082",
+  "artist": "BTS",
+  "title": "Dynamite",
+  "checkedAt": "2026-12-01"
+ },
  "E Samba – Junior Jack": {
   "id": "3843591",
   "artist": "Junior Jack",
@@ -4325,6 +4986,12 @@
   "title": "E.K.N.Y. (Ed Koch New York)",
   "explicit": true,
   "checkedAt": "2026-11-02"
+ },
+ "Earth Song – Michael Jackson": {
+  "id": "8164645",
+  "artist": "Michael Jackson",
+  "title": "Earth Song",
+  "checkedAt": "2026-12-01"
  },
  "Easy – Commodores": {
   "id": "2177862",
@@ -4380,6 +5047,12 @@
   "title": "Ego (Radio Edit)",
   "checkedAt": "2026-10-15"
  },
+ "Eight Days a Week – The Beatles": {
+  "id": "116348606",
+  "artist": "The Beatles",
+  "title": "Eight Days A Week (Remastered 2015)",
+  "checkedAt": "2026-12-01"
+ },
  "El Amante – Nicky Jam": {
   "id": "140421777",
   "artist": "Nicky Jam",
@@ -4434,6 +5107,12 @@
   "title": "Elaine Paige",
   "checkedAt": "2026-10-15"
  },
+ "Electrastar – Indochine": {
+  "id": "870084",
+  "artist": "Indochine",
+  "title": "Electrastar",
+  "checkedAt": "2026-12-01"
+ },
  "Electric Dub – Juan Atkins": {
   "id": "1736339277",
   "artist": "Juan Atkins",
@@ -4486,6 +5165,12 @@
   "title": "Elle a les yeux revolver",
   "checkedAt": "2026-10-15"
  },
+ "Elle attend – Jean-Jacques Goldman": {
+  "id": "730169652",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Elle attend",
+  "checkedAt": "2026-12-01"
+ },
  "Elle danse seule – Yannick Noah": {
   "id": null,
   "checkedAt": "2026-10-15"
@@ -4512,6 +5197,12 @@
   "title": "Elle M'a Tout Volé",
   "checkedAt": "2026-11-02"
  },
+ "Elle m'oublie – Johnny Hallyday": {
+  "id": "2313697",
+  "artist": "Johnny Hallyday",
+  "title": "Elle m'oublie",
+  "checkedAt": "2026-12-01"
+ },
  "Elle me contrôle – Corneille": {
   "id": null,
   "checkedAt": "2026-10-15"
@@ -4537,6 +5228,12 @@
  "Elle rame – Rim'K": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "Elle viendra quand même – Orelsan": {
+  "id": "13789091",
+  "artist": "Orelsan",
+  "title": "Elle viendra quand même",
+  "checkedAt": "2026-12-01"
  },
  "Embody – SebastiAn": {
   "id": "11272924",
@@ -4596,11 +5293,29 @@
   "id": null,
   "checkedAt": "2026-10-15"
  },
+ "Enchanted – Taylor Swift": {
+  "id": "2355587775",
+  "artist": "Taylor Swift",
+  "title": "Enchanted (Taylor's Version)",
+  "checkedAt": "2026-12-01"
+ },
  "Encore et encore – Francis Cabrel": {
   "id": "72064788",
   "artist": "Francis Cabrel",
   "title": "Encore et encore (Remastered)",
   "checkedAt": "2026-10-15"
+ },
+ "Encore un soir – Céline Dion": {
+  "id": "130855172",
+  "artist": "Céline Dion",
+  "title": "Encore un soir",
+  "checkedAt": "2026-12-01"
+ },
+ "Encore une fois – Orelsan": {
+  "id": "3637839332",
+  "artist": "Orelsan",
+  "title": "Encore une fois",
+  "checkedAt": "2026-12-01"
  },
  "Encore une fois – Sash!": {
   "id": "133204792",
@@ -4608,11 +5323,29 @@
   "title": "Encore Une Fois (Future Breeze Edit)",
   "checkedAt": "2026-10-15"
  },
+ "End Game – Taylor Swift": {
+  "id": "435491452",
+  "artist": "Taylor Swift",
+  "title": "End Game",
+  "checkedAt": "2026-12-01"
+ },
+ "End of Line – Daft Punk": {
+  "id": "1173629942",
+  "artist": "Daft Punk",
+  "title": "End of Line",
+  "checkedAt": "2026-12-01"
+ },
  "End Of The Road – Boyz II Men": {
   "id": "2426056",
   "artist": "Boyz II Men",
   "title": "End Of The Road",
   "checkedAt": "2026-11-01"
+ },
+ "Endless Love – Diana Ross": {
+  "id": "3436840",
+  "artist": "Diana Ross",
+  "title": "Endless Love",
+  "checkedAt": "2026-12-01"
  },
  "Enemy – Imagine Dragons": {
   "id": "1535046792",
@@ -4655,6 +5388,12 @@
   "artist": "Metallica",
   "title": "Enter Sandman (Remastered 2021)",
   "checkedAt": "2026-11-01"
+ },
+ "Entre gris clair et gris foncé – Jean-Jacques Goldman": {
+  "id": "582155",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Entre gris clair et gris foncé",
+  "checkedAt": "2026-12-01"
  },
  "Entre Tu y Yo – Tito El Bambino": {
   "id": "704064012",
@@ -4777,6 +5516,12 @@
   "title": "Été sans fin",
   "checkedAt": "2026-11-01"
  },
+ "Être le premier – Jean-Jacques Goldman": {
+  "id": "730169472",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Etre le premier",
+  "checkedAt": "2026-12-01"
+ },
  "Être une femme – Michel Sardou": {
   "id": "6994409",
   "artist": "Michel Sardou",
@@ -4884,6 +5629,12 @@
   "title": "Evil",
   "checkedAt": "2026-10-15"
  },
+ "Excuse-moi partenaire – Johnny Hallyday": {
+  "id": "2329861",
+  "artist": "Johnny Hallyday",
+  "title": "Excuse-moi partenaire",
+  "checkedAt": "2026-12-01"
+ },
  "Expecting to Fly – Buffalo Springfield": {
   "id": "7967950",
   "artist": "Buffalo Springfield",
@@ -4913,6 +5664,12 @@
   "artist": "Calogero",
   "title": "Face à la mer",
   "checkedAt": "2026-10-15"
+ },
+ "Face to Face – Daft Punk": {
+  "id": "3135565",
+  "artist": "Daft Punk",
+  "title": "Face to Face",
+  "checkedAt": "2026-12-01"
  },
  "Facing West – The Staves": {
   "id": "61753080",
@@ -4962,6 +5719,12 @@
   "title": "Faith Hope Love",
   "checkedAt": "2026-10-15"
  },
+ "Fall – Daft Punk": {
+  "id": "1173629962",
+  "artist": "Daft Punk",
+  "title": "Fall",
+  "checkedAt": "2026-12-01"
+ },
  "Fallait Pas – Marwa Loud": {
   "id": "453659122",
   "artist": "Marwa Loud",
@@ -4979,6 +5742,12 @@
   "artist": "Alicia Keys",
   "title": "Fallin'",
   "checkedAt": "2026-10-15"
+ },
+ "Famille – Jean-Jacques Goldman": {
+  "id": "730166762",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Famille",
+  "checkedAt": "2026-12-01"
  },
  "Family Affair – Mary J. Blige": {
   "id": "7600412",
@@ -5045,6 +5814,12 @@
   "artist": "Iron Maiden",
   "title": "Fear of the Dark (2015 Remaster)",
   "checkedAt": "2026-10-15"
+ },
+ "Fearless – Taylor Swift": {
+  "id": "1332676962",
+  "artist": "Taylor Swift",
+  "title": "Fearless (Taylor’s Version)",
+  "checkedAt": "2026-12-01"
  },
  "Feel Good Inc. – Gorillaz": {
   "id": "3129407",
@@ -5122,6 +5897,12 @@
   "title": "Femme que j'aime",
   "checkedAt": "2026-11-01"
  },
+ "Femmes... je vous aime – Julien Clerc": {
+  "id": "68641704",
+  "artist": "Julien Clerc",
+  "title": "Femmes... Je vous aime",
+  "checkedAt": "2026-12-01"
+ },
  "Femmes... Je vous aime – Julien Clerc": {
   "id": "68641704",
   "artist": "Julien Clerc",
@@ -5153,6 +5934,12 @@
   "title": "FEVER DREAM",
   "checkedAt": "2026-10-15"
  },
+ "Fields of Gold – Sting": {
+  "id": "2525867",
+  "artist": "Sting",
+  "title": "Fields Of Gold",
+  "checkedAt": "2026-12-01"
+ },
  "Fight the Power – Public Enemy": {
   "id": "89805497",
   "artist": "Public Enemy",
@@ -5165,12 +5952,24 @@
   "title": "FILLE QUE J'AIME",
   "checkedAt": "2026-11-01"
  },
+ "Filles faciles – Jean-Jacques Goldman": {
+  "id": "582167",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Filles faciles",
+  "checkedAt": "2026-12-01"
+ },
  "Fin de ce monde – ISHA": {
   "id": "3592929092",
   "artist": "ISHA",
   "title": "Fin de ce monde",
   "explicit": true,
   "checkedAt": "2026-11-01"
+ },
+ "Finir mal – Orelsan": {
+  "id": "13789081",
+  "artist": "Orelsan",
+  "title": "Finir mal",
+  "checkedAt": "2026-12-01"
  },
  "Firestone – Kygo": {
   "id": "90726629",
@@ -5195,6 +5994,12 @@
   "artist": "Deorro",
   "title": "Five More Hours",
   "checkedAt": "2026-11-02"
+ },
+ "Flash – Queen": {
+  "id": "4092336171",
+  "artist": "Queen",
+  "title": "Flash",
+  "checkedAt": "2026-12-01"
  },
  "Flash In The Night – Secret Service": {
   "id": "1170312",
@@ -5283,6 +6088,12 @@
   "artist": "Miley Cyrus",
   "title": "Flowers",
   "checkedAt": "2026-10-15"
+ },
+ "Fly – Céline Dion": {
+  "id": "714269342",
+  "artist": "Céline Dion",
+  "title": "Fly",
+  "checkedAt": "2026-12-01"
  },
  "Fly – Ludovico Einaudi": {
   "id": "1386411742",
@@ -5422,6 +6233,12 @@
   "title": "Forget Me Nots (Remastered)",
   "checkedAt": "2026-10-15"
  },
+ "Fortnight – Taylor Swift": {
+  "id": "2753115381",
+  "artist": "Taylor Swift",
+  "title": "Fortnight",
+  "checkedAt": "2026-12-01"
+ },
  "Fortunate Son – Creedence Clearwater Revival": {
   "id": "883648",
   "artist": "Creedence Clearwater Revival",
@@ -5445,6 +6262,12 @@
   "artist": "Ofenbach",
   "title": "Four To The Floor",
   "checkedAt": "2026-11-02"
+ },
+ "Fragments of Time – Daft Punk": {
+  "id": "67238738",
+  "artist": "Daft Punk",
+  "title": "Fragments of Time (feat. Todd Edwards)",
+  "checkedAt": "2026-12-01"
  },
  "Frankenska – The Toasters": {
   "id": "10347890",
@@ -5515,6 +6338,12 @@
   "title": "Friends",
   "checkedAt": "2026-10-15"
  },
+ "Friends Will Be Friends – Queen": {
+  "id": "4092326731",
+  "artist": "Queen",
+  "title": "Friends Will Be Friends",
+  "checkedAt": "2026-12-01"
+ },
  "From My Heart and My Soul – Terrace Martin": {
   "id": "992621322",
   "artist": "Terrace Martin",
@@ -5563,6 +6392,10 @@
   "title": "Galvanize",
   "checkedAt": "2026-10-15"
  },
+ "Game Over – Daft Punk": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Game Over – Vitaa": {
   "id": "72544835",
   "artist": "Vitaa",
@@ -5575,6 +6408,12 @@
   "title": "Gang Shit No Lame Shit",
   "explicit": true,
   "checkedAt": "2026-11-02"
+ },
+ "Garde-moi la dernière danse – Dalida": {
+  "id": "139876129",
+  "artist": "Dalida",
+  "title": "Garde-moi la dernière danse",
+  "checkedAt": "2026-12-01"
  },
  "Gare du Nord – Dimitri from Paris": {
   "id": null,
@@ -5613,6 +6452,12 @@
   "artist": "Gilles Vigneault",
   "title": "Gens du pays",
   "checkedAt": "2026-10-15"
+ },
+ "Get Back – The Beatles": {
+  "id": "116348668",
+  "artist": "The Beatles",
+  "title": "Get Back (Remastered 2009)",
+  "checkedAt": "2026-12-01"
  },
  "Get Busy – Sean Paul": {
   "id": "364292561",
@@ -5681,6 +6526,12 @@
   "title": "Ghostbusters (from the \"Ghostbusters\" Original Motion Picture Soundtrack)",
   "checkedAt": "2026-10-15"
  },
+ "Ghosts – Michael Jackson": {
+  "id": "403699762",
+  "artist": "Michael Jackson",
+  "title": "Ghosts",
+  "checkedAt": "2026-12-01"
+ },
  "Ghosts – Mosimann": {
   "id": "3784998222",
   "artist": "Mosimann",
@@ -5692,6 +6543,12 @@
   "artist": "We Are Scientists",
   "title": "Ghouls",
   "checkedAt": "2026-10-15"
+ },
+ "Gigi in Paradisco – Dalida": {
+  "id": "6487176",
+  "artist": "Dalida",
+  "title": "Gigi In Paradisco",
+  "checkedAt": "2026-12-01"
  },
  "Gimme All Your Lovin' – ZZ Top": {
   "id": "3788398252",
@@ -5717,6 +6574,12 @@
   "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
   "checkedAt": "2026-10-15"
  },
+ "Girl – The Beatles": {
+  "id": "116348268",
+  "artist": "The Beatles",
+  "title": "Girl (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "Girl on Fire – Alicia Keys": {
   "id": "62082981",
   "artist": "Alicia Keys",
@@ -5728,6 +6591,18 @@
   "artist": "Cyndi Lauper",
   "title": "Girls Just Want to Have Fun",
   "checkedAt": "2026-10-15"
+ },
+ "Girls on Film – Duran Duran": {
+  "id": "3362898",
+  "artist": "Duran Duran",
+  "title": "Girls On Film",
+  "checkedAt": "2026-12-01"
+ },
+ "Give In to Me – Michael Jackson": {
+  "id": "15593568",
+  "artist": "Michael Jackson",
+  "title": "Give In to Me",
+  "checkedAt": "2026-12-01"
  },
  "Give It To Me – Timbaland": {
   "id": "4685512",
@@ -5758,6 +6633,16 @@
   "artist": "La Caution",
   "title": "Glamour sur le globe",
   "checkedAt": "2026-11-02"
+ },
+ "Gloire et lumière – Orelsan": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
+ "Gloria – Indochine": {
+  "id": "402757522",
+  "artist": "Indochine",
+  "title": "Gloria (feat. Asia Argento)",
+  "checkedAt": "2026-12-01"
  },
  "Gloria – Laura Branigan": {
   "id": "675801",
@@ -5884,11 +6769,23 @@
   "title": "Goldeneye",
   "checkedAt": "2026-10-15"
  },
+ "Gondolier – Dalida": {
+  "id": "139876111",
+  "artist": "Dalida",
+  "title": "Gondolier",
+  "checkedAt": "2026-12-01"
+ },
  "Gone To Pieces – Nik Kershaw": {
   "id": "65200266",
   "artist": "Nik Kershaw",
   "title": "Gone To Pieces",
   "checkedAt": "2026-11-02"
+ },
+ "Gone Too Soon – Michael Jackson": {
+  "id": "15593571",
+  "artist": "Michael Jackson",
+  "title": "Gone Too Soon",
+  "checkedAt": "2026-12-01"
  },
  "Gonna Make You Sweat – C+C Music Factory": {
   "id": "1065728",
@@ -5913,6 +6810,12 @@
   "artist": "Chappell Roan",
   "title": "Good Luck, Babe!",
   "checkedAt": "2026-10-15"
+ },
+ "Good Old-Fashioned Lover Boy – Queen": {
+  "id": "4092336151",
+  "artist": "Queen",
+  "title": "Good Old-Fashioned Lover Boy",
+  "checkedAt": "2026-12-01"
  },
  "Good Reason – Gracie Abrams": {
   "id": "4154987152",
@@ -5974,11 +6877,23 @@
   "title": "Goodbye My Lover",
   "checkedAt": "2026-10-15"
  },
+ "Gorgeous – Taylor Swift": {
+  "id": "435491512",
+  "artist": "Taylor Swift",
+  "title": "Gorgeous",
+  "checkedAt": "2026-12-01"
+ },
  "Got to Be Real – Cheryl Lynn": {
   "id": "8014760",
   "artist": "Cheryl Lynn",
   "title": "Got to Be Real",
   "checkedAt": "2026-10-15"
+ },
+ "Got to Be There – Michael Jackson": {
+  "id": "2718741",
+  "artist": "Michael Jackson",
+  "title": "Got To Be There",
+  "checkedAt": "2026-12-01"
  },
  "Got to Give It Up – Marvin Gaye": {
   "id": "4760900",
@@ -6046,6 +6961,12 @@
   "artist": "Brad Breeck",
   "title": "Gravity Falls Main Title Theme",
   "checkedAt": "2026-11-20"
+ },
+ "Great Balls of Fire – Jerry Lee Lewis": {
+  "id": "105121570",
+  "artist": "Jerry Lee Lewis",
+  "title": "Great Balls of Fire",
+  "checkedAt": "2026-12-01"
  },
  "Greatest Love of All – Whitney Houston": {
   "id": "1131194",
@@ -6188,6 +7109,12 @@
   "title": "Halo",
   "checkedAt": "2026-10-15"
  },
+ "Hammer to Fall – Queen": {
+  "id": "4092326721",
+  "artist": "Queen",
+  "title": "Hammer To Fall",
+  "checkedAt": "2026-12-01"
+ },
  "Hands Up – Ottawan": {
   "id": "1436220782",
   "artist": "Ottawan",
@@ -6227,6 +7154,12 @@
   "title": "Hate To Say I Told You So",
   "checkedAt": "2026-10-15"
  },
+ "Havana – Camila Cabello": {
+  "id": "447098092",
+  "artist": "Camila Cabello",
+  "title": "Havana (feat. Young Thug)",
+  "checkedAt": "2026-12-01"
+ },
  "Have A Nice Day – Stereophonics": {
   "id": "888118",
   "artist": "Stereophonics",
@@ -6257,11 +7190,23 @@
   "title": "Head Shoulders Knees & Toes (feat. Norma Jean Martine)",
   "checkedAt": "2026-11-02"
  },
+ "Headlong – Queen": {
+  "id": "4092326681",
+  "artist": "Queen",
+  "title": "Headlong",
+  "checkedAt": "2026-12-01"
+ },
  "Headstart For Happiness – The Style Council": {
   "id": "2230227",
   "artist": "The Style Council",
   "title": "Headstart For Happiness",
   "checkedAt": "2026-11-02"
+ },
+ "Heal – Tom Odell": {
+  "id": "65723659",
+  "artist": "Tom Odell",
+  "title": "Heal",
+  "checkedAt": "2026-12-01"
  },
  "Heard Through the Wall – Del Amitri": {
   "id": "1787676177",
@@ -6323,6 +7268,12 @@
   "title": "Heaven",
   "checkedAt": "2026-11-02"
  },
+ "Heaven for Everyone – Queen": {
+  "id": "4092326881",
+  "artist": "Queen",
+  "title": "Heaven For Everyone",
+  "checkedAt": "2026-12-01"
+ },
  "Heaven Help – Angie Stone": {
   "id": "57859991",
   "artist": "Angie Stone",
@@ -6365,11 +7316,23 @@
   "title": "Hélène",
   "checkedAt": "2026-10-15"
  },
+ "Hello – Lionel Richie": {
+  "id": "918048",
+  "artist": "Lionel Richie",
+  "title": "Hello",
+  "checkedAt": "2026-12-01"
+ },
  "Hello Mr. Monkey – Arabesque": {
   "id": "18228308",
   "artist": "Arabesque",
   "title": "Hello Mr. Monkey",
   "checkedAt": "2026-10-15"
+ },
+ "Hello, Goodbye – The Beatles": {
+  "id": "116348628",
+  "artist": "The Beatles",
+  "title": "Hello, Goodbye (Remastered 2015)",
+  "checkedAt": "2026-12-01"
  },
  "Hellraiser – Motörhead": {
   "id": "552718",
@@ -6449,6 +7412,10 @@
   "title": "Heroes (we could be)",
   "checkedAt": "2026-10-15"
  },
+ "Heureux – Stromae": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Hexagone – Renaud": {
   "id": "128093263",
   "artist": "Renaud",
@@ -6497,6 +7464,12 @@
   "title": "Hi De Ho",
   "checkedAt": "2026-10-15"
  },
+ "Hide and Seek – Imogen Heap": {
+  "id": "3140224981",
+  "artist": "Imogen Heap",
+  "title": "Hide and Seek",
+  "checkedAt": "2026-12-01"
+ },
  "High As Hell – Keith Murray": {
   "id": "13198828",
   "artist": "Keith Murray",
@@ -6504,11 +7477,23 @@
   "explicit": true,
   "checkedAt": "2026-11-02"
  },
+ "High Life – Daft Punk": {
+  "id": "3135560",
+  "artist": "Daft Punk",
+  "title": "High Life",
+  "checkedAt": "2026-12-01"
+ },
  "Higher Ground – Stevie Wonder": {
   "id": "2319297",
   "artist": "Stevie Wonder",
   "title": "Higher Ground",
   "checkedAt": "2026-10-15"
+ },
+ "Higher Love – Kygo": {
+  "id": "701281342",
+  "artist": "Kygo",
+  "title": "Higher Love",
+  "checkedAt": "2026-12-01"
  },
  "Higher Power – Coldplay": {
   "id": "1518077822",
@@ -6545,6 +7530,12 @@
   "artist": "Soprano",
   "title": "Hiro (feat. Indila)",
   "checkedAt": "2026-10-15"
+ },
+ "Hit the Road Jack – Ray Charles": {
+  "id": "1102096652",
+  "artist": "Ray Charles",
+  "title": "Hit the Road Jack (8D)",
+  "checkedAt": "2026-12-01"
  },
  "Hola Mi Amor – Srta. Dayana": {
   "id": "930055562",
@@ -6655,6 +7646,12 @@
   "title": "House of Jealous of Lovers",
   "checkedAt": "2026-11-01"
  },
+ "House'llelujah – Stromae": {
+  "id": "6297560",
+  "artist": "Stromae",
+  "title": "House'llelujah",
+  "checkedAt": "2026-12-01"
+ },
  "How Deep Is Your Love – Bee Gees": {
   "id": "350027751",
   "artist": "Bee Gees",
@@ -6692,11 +7689,29 @@
   "title": "How Ya Like Me Now",
   "checkedAt": "2026-10-15"
  },
+ "Humain à l'eau – Stromae": {
+  "id": "69879257",
+  "artist": "Stromae",
+  "title": "humain à l'eau",
+  "checkedAt": "2026-12-01"
+ },
  "Human – Rag'n'Bone Man": {
   "id": "140869461",
   "artist": "Rag'n'Bone Man",
   "title": "Human",
   "checkedAt": "2026-10-15"
+ },
+ "Human After All – Daft Punk": {
+  "id": "3155975",
+  "artist": "Daft Punk",
+  "title": "Human After All",
+  "checkedAt": "2026-12-01"
+ },
+ "Human Nature – Michael Jackson": {
+  "id": "831196",
+  "artist": "Michael Jackson",
+  "title": "Human Nature",
+  "checkedAt": "2026-12-01"
  },
  "Hung Up – Madonna": {
   "id": "679217",
@@ -6777,6 +7792,12 @@
   "title": "I Am Not My Hair (Featuring Akon)",
   "checkedAt": "2026-11-02"
  },
+ "I Am the Walrus – The Beatles": {
+  "id": "116348290",
+  "artist": "The Beatles",
+  "title": "I Am The Walrus (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "I Am Ur – Underground Resistance": {
   "id": "10858536",
   "artist": "Underground Resistance",
@@ -6820,11 +7841,23 @@
   "title": "I Don't Need A Man",
   "checkedAt": "2026-11-01"
  },
+ "I Don't Want to Miss a Thing – Aerosmith": {
+  "id": "624823",
+  "artist": "Aerosmith",
+  "title": "I Don't Want To Miss A Thing",
+  "checkedAt": "2026-12-01"
+ },
  "I Don't Want To Miss A Thing – Aerosmith": {
   "id": "624823",
   "artist": "Aerosmith",
   "title": "I Don't Want To Miss A Thing",
   "checkedAt": "2026-11-01"
+ },
+ "I Drove All Night – Céline Dion": {
+  "id": "14552291",
+  "artist": "Céline Dion",
+  "title": "I Drove All Night",
+  "checkedAt": "2026-12-01"
  },
  "I Eat Cannibals, Pt. 2 – Toto Coelo": {
   "id": "2125450977",
@@ -6886,6 +7919,12 @@
   "title": "I Heard It Through The Grapevine",
   "checkedAt": "2026-11-02"
  },
+ "I Just Called to Say I Love You – Stevie Wonder": {
+  "id": "538709362",
+  "artist": "Stevie Wonder",
+  "title": "I Just Called To Say I Love You",
+  "checkedAt": "2026-12-01"
+ },
  "I Just Want to Be Your Everything – Andy Gibb": {
   "id": "483554552",
   "artist": "Andy Gibb",
@@ -6903,6 +7942,12 @@
   "artist": "Taylor Swift",
   "title": "I Knew It, I Knew You (From \"Toy Story 5\")",
   "checkedAt": "2026-11-02"
+ },
+ "I Knew You Were Trouble – Taylor Swift": {
+  "id": "1550966342",
+  "artist": "Taylor Swift",
+  "title": "I Knew You Were Trouble (Taylor's Version)",
+  "checkedAt": "2026-12-01"
  },
  "I Know What You Want – Busta Rhymes": {
   "id": "13202000",
@@ -6982,17 +8027,35 @@
   "title": "I Wanna Love You Forever",
   "checkedAt": "2026-10-15"
  },
+ "I Want It All – Queen": {
+  "id": "4092323401",
+  "artist": "Queen",
+  "title": "I Want It All (Single Version)",
+  "checkedAt": "2026-12-01"
+ },
  "I Want More – Rival Sons": {
   "id": "1153903632",
   "artist": "Rival Sons",
   "title": "I Want More",
   "checkedAt": "2026-10-15"
  },
+ "I Want to Break Free – Queen": {
+  "id": "4092335521",
+  "artist": "Queen",
+  "title": "I Want to Break Free",
+  "checkedAt": "2026-12-01"
+ },
  "I Want To Break Free – Queen": {
   "id": "4092335521",
   "artist": "Queen",
   "title": "I Want to Break Free",
   "checkedAt": "2026-11-02"
+ },
+ "I Want to Hold Your Hand – The Beatles": {
+  "id": "116348598",
+  "artist": "The Beatles",
+  "title": "I Want To Hold Your Hand (Remastered 2015)",
+  "checkedAt": "2026-12-01"
  },
  "I Want to Know What Love Is – Foreigner": {
   "id": "3215188121",
@@ -7096,6 +8159,12 @@
   "title": "I'm Every Woman",
   "checkedAt": "2026-10-15"
  },
+ "I'm Going Slightly Mad – Queen": {
+  "id": "4092326701",
+  "artist": "Queen",
+  "title": "I'm Going Slightly Mad",
+  "checkedAt": "2026-12-01"
+ },
  "I'm In Love – Evelyn \"champagne\" King": {
   "id": "392461342",
   "artist": "Evelyn \"champagne\" King",
@@ -7132,6 +8201,12 @@
   "title": "I'm Your Captain/Closer To Home (Digitally Remastered/1990)",
   "checkedAt": "2026-11-02"
  },
+ "I'm Yours – Jason Mraz": {
+  "id": "2686140",
+  "artist": "Jason Mraz",
+  "title": "I'm Yours",
+  "checkedAt": "2026-12-01"
+ },
  "I've Got You Under My Skin – Ella Fitzgerald": {
   "id": "350019421",
   "artist": "Ella Fitzgerald",
@@ -7143,6 +8218,12 @@
   "artist": "Bernard Lavilliers",
   "title": "Idées noires",
   "checkedAt": "2026-10-15"
+ },
+ "If I Ain't Got You – Alicia Keys": {
+  "id": "629466",
+  "artist": "Alicia Keys",
+  "title": "If I Ain't Got You",
+  "checkedAt": "2026-12-01"
  },
  "If I Can't Have You – Yvonne Elliman": {
   "id": "2780958001",
@@ -7211,6 +8292,12 @@
   "title": "Il était une fois...l'espace",
   "checkedAt": "2026-11-02"
  },
+ "Il faut danser reggae – Dalida": {
+  "id": "1165857",
+  "artist": "Dalida",
+  "title": "Il faut danser reggae",
+  "checkedAt": "2026-12-01"
+ },
  "Il faut savoir – Charles Aznavour": {
   "id": "625721052",
   "artist": "Charles Aznavour",
@@ -7228,6 +8315,12 @@
   "artist": "Eddy Mitchell",
   "title": "Il ne rentre pas ce soir",
   "checkedAt": "2026-11-01"
+ },
+ "Il pleut sur Bruxelles – Dalida": {
+  "id": "1114115",
+  "artist": "Dalida",
+  "title": "Il pleut sur Bruxelles",
+  "checkedAt": "2026-12-01"
  },
  "Il suffirait de presque rien – Serge Reggiani": {
   "id": "87682349",
@@ -7257,11 +8350,23 @@
   "id": null,
   "checkedAt": "2026-10-15"
  },
+ "Il y a – Jean-Jacques Goldman": {
+  "id": "582178",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Il y a",
+  "checkedAt": "2026-12-01"
+ },
  "Il y a du soleil sur la France – Stone & Charden": {
   "id": "1756261647",
   "artist": "Stone & Charden",
   "title": "Il y a du soleil sur la France",
   "checkedAt": "2026-11-01"
+ },
+ "Il y a toujours une chanson – Dalida": {
+  "id": "3309178551",
+  "artist": "Dalida",
+  "title": "Il y a toujours une chanson",
+  "checkedAt": "2026-12-01"
  },
  "Il y a trop de gens qui t'aiment – Hélène Ségara": {
   "id": "907396",
@@ -7342,6 +8447,12 @@
   "title": "In My Gut",
   "checkedAt": "2026-10-15"
  },
+ "In My Life – The Beatles": {
+  "id": "116348272",
+  "artist": "The Beatles",
+  "title": "In My Life (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "In My Mind – Dynoro": {
   "id": "505204262",
   "artist": "Dynoro",
@@ -7353,6 +8464,12 @@
   "artist": "Phil Collins",
   "title": "In the Air Tonight (2015 Remaster)",
   "checkedAt": "2026-10-15"
+ },
+ "In the Closet – Michael Jackson": {
+  "id": "15593561",
+  "artist": "Michael Jackson",
+  "title": "In the Closet",
+  "checkedAt": "2026-12-01"
  },
  "In the Navy – Village People": {
   "id": "3809085952",
@@ -7393,6 +8510,16 @@
  "Inch Allah – Adamo": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "Incognito – Céline Dion": {
+  "id": "1078778",
+  "artist": "Céline Dion",
+  "title": "Incognito",
+  "checkedAt": "2026-12-01"
+ },
+ "Infidèle – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
  },
  "Informer – Snow": {
   "id": "3884974",
@@ -7461,11 +8588,27 @@
   "title": "Intro",
   "checkedAt": "2026-10-15"
  },
+ "Invaincu – Stromae": {
+  "id": "1674114537",
+  "artist": "Stromae",
+  "title": "Invaincu",
+  "checkedAt": "2026-12-01"
+ },
+ "Invaincus – Stromae": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Inventaire 66 – Michel Delpech": {
   "id": "2232680",
   "artist": "Michel Delpech",
   "title": "Inventaire 66",
   "checkedAt": "2026-10-15"
+ },
+ "Iris – Goo Goo Dolls": {
+  "id": "4290138",
+  "artist": "The Goo Goo Dolls",
+  "title": "Iris",
+  "checkedAt": "2026-12-01"
  },
  "Iris – The Goo Goo Dolls": {
   "id": "4290138",
@@ -7531,6 +8674,12 @@
   "title": "It Wasn't Me",
   "checkedAt": "2026-11-01"
  },
+ "It's a Hard Life – Queen": {
+  "id": "4092326651",
+  "artist": "Queen",
+  "title": "It's A Hard Life",
+  "checkedAt": "2026-12-01"
+ },
  "It's a Mean Old Man's World – Dinah Washington": {
   "id": "3136432",
   "artist": "Dinah Washington",
@@ -7584,6 +8733,12 @@
   "artist": "Small Faces",
   "title": "Itchycoo Park",
   "checkedAt": "2026-10-15"
+ },
+ "Itsi bitsi petit bikini – Dalida": {
+  "id": "1141658",
+  "artist": "Dalida",
+  "title": "Itsi bitsi petit bikini",
+  "checkedAt": "2026-12-01"
  },
  "J'accuse – Saez": {
   "id": "5696500",
@@ -7651,6 +8806,12 @@
   "artist": "Tryo",
   "title": "J'ai rien prévu pour demain",
   "checkedAt": "2026-11-02"
+ },
+ "J'ai un problème – Johnny Hallyday": {
+  "id": "2022022937",
+  "artist": "Johnny Hallyday",
+  "title": "J'ai un problème",
+  "checkedAt": "2026-12-01"
  },
  "J'ai un secret – Ycare": {
   "id": "75524942",
@@ -7782,6 +8943,12 @@
   "explicit": true,
   "checkedAt": "2026-11-01"
  },
+ "Jam – Michael Jackson": {
+  "id": "15593559",
+  "artist": "Michael Jackson",
+  "title": "Jam",
+  "checkedAt": "2026-12-01"
+ },
  "Jam on It – Newcleus": {
   "id": "51614881",
   "artist": "Newcleus",
@@ -7879,6 +9046,18 @@
   "title": "Je chante la France",
   "checkedAt": "2026-10-15"
  },
+ "Je commence demain – Jean-Jacques Goldman": {
+  "id": "582168",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Je commence demain",
+  "checkedAt": "2026-12-01"
+ },
+ "Je crois toi – Céline Dion": {
+  "id": "627430",
+  "artist": "Céline Dion",
+  "title": "Je crois toi",
+  "checkedAt": "2026-12-01"
+ },
  "Je danse le mia – IAM": {
   "id": "91045659",
   "artist": "IAM",
@@ -7932,6 +9111,10 @@
   "title": "Je n'aurai pas le temps",
   "checkedAt": "2026-10-15"
  },
+ "Je ne chante pas pour passer le temps – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Je ne sais pas – Joyce Jonathan": {
   "id": "551785942",
   "artist": "Joyce Jonathan",
@@ -7956,6 +9139,12 @@
   "title": "Je ne te dirai pas",
   "checkedAt": "2026-11-01"
  },
+ "Je ne vous oublie pas – Céline Dion": {
+  "id": "4037098441",
+  "artist": "Céline Dion",
+  "title": "Je ne vous oublie pas (inédit)",
+  "checkedAt": "2026-12-01"
+ },
  "Je pense à vous – Pierre de Maere": {
   "id": "3921630701",
   "artist": "Pierre de Maere",
@@ -7973,6 +9162,12 @@
   "artist": "Gilbert Bécaud",
   "title": "Je reviens te chercher",
   "checkedAt": "2026-10-15"
+ },
+ "Je sais pas – Céline Dion": {
+  "id": "4762936",
+  "artist": "Céline Dion",
+  "title": "Je sais pas",
+  "checkedAt": "2026-12-01"
  },
  "Je sais que tu m'aimes – Le Pied De La Pompe": {
   "id": "63312587",
@@ -7995,6 +9190,12 @@
   "artist": "Serge Lama",
   "title": "Je suis malade",
   "checkedAt": "2026-10-15"
+ },
+ "Je suis né dans la rue – Johnny Hallyday": {
+  "id": "2463437",
+  "artist": "Johnny Hallyday",
+  "title": "Je suis né dans la rue",
+  "checkedAt": "2026-12-01"
  },
  "Je suis sous... – Claude Nougaro": {
   "id": "1101587",
@@ -8025,6 +9226,16 @@
   "artist": "Lara Fabian",
   "title": "Je T’aime",
   "checkedAt": "2026-10-15"
+ },
+ "Je t'aimerai – Pierre Bachelet": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
+ "Je t'attends – Johnny Hallyday": {
+  "id": "355709941",
+  "artist": "Johnny Hallyday",
+  "title": "Je t'attends",
+  "checkedAt": "2026-12-01"
  },
  "Je t'en remets au vent – Hubert-Félix Thiéfaine": {
   "id": "538256",
@@ -8130,6 +9341,13 @@
   "title": "Jim Screechie",
   "checkedAt": "2026-11-02"
  },
+ "Jimmy Punchline – Orelsan": {
+  "id": "3766766",
+  "artist": "Orelsan",
+  "title": "Jimmy Punchline",
+  "explicit": true,
+  "checkedAt": "2026-12-01"
+ },
  "Jingle Bell Rock – Bobby Helms": {
   "id": "7810995",
   "artist": "Bobby Helms",
@@ -8153,6 +9371,18 @@
   "artist": "Vanessa Paradis",
   "title": "Joe le taxi",
   "checkedAt": "2026-11-02"
+ },
+ "Johnny B. Goode – Chuck Berry": {
+  "id": "2689636",
+  "artist": "Chuck Berry",
+  "title": "Johnny B. Goode",
+  "checkedAt": "2026-12-01"
+ },
+ "Johnny B. Goode – Johnny Hallyday": {
+  "id": "7438680",
+  "artist": "Johnny Hallyday",
+  "title": "Johnny B. Goode",
+  "checkedAt": "2026-12-01"
  },
  "Joker And The Thief – Wolfmother": {
   "id": "1182053",
@@ -8229,6 +9459,10 @@
   "explicit": true,
   "checkedAt": "2026-11-02"
  },
+ "Jusqu'ici – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Just a Friend – Biz Markie": {
   "id": "6627454",
   "artist": "Biz Markie",
@@ -8296,11 +9530,21 @@
   "title": "Just The Way You Are",
   "checkedAt": "2026-11-02"
  },
+ "Juste après – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Juste toi et moi – Alice et Moi": {
   "id": "2639664222",
   "artist": "Alice et Moi",
   "title": "Juste toi et moi",
   "checkedAt": "2026-11-02"
+ },
+ "Juste toi et moi – Indochine": {
+  "id": "10047258",
+  "artist": "Indochine",
+  "title": "Juste toi et moi",
+  "checkedAt": "2026-12-01"
  },
  "Juste une photo de toi – M. Pokora": {
   "id": "6128517",
@@ -8308,11 +9552,35 @@
   "title": "Juste une photo de toi",
   "checkedAt": "2026-11-01"
  },
+ "Kalimba de Luna – Dalida": {
+  "id": "1582052",
+  "artist": "Dalida",
+  "title": "Kalimba De Luna (French Version)",
+  "checkedAt": "2026-12-01"
+ },
+ "Kao Bang – Indochine": {
+  "id": "1048913",
+  "artist": "Indochine",
+  "title": "Kao bang",
+  "checkedAt": "2026-12-01"
+ },
+ "Karma – Taylor Swift": {
+  "id": "1976903477",
+  "artist": "Taylor Swift",
+  "title": "Karma",
+  "checkedAt": "2026-12-01"
+ },
  "Karma Chameleon – Culture Club": {
   "id": "3152791",
   "artist": "Culture Club",
   "title": "Karma Chameleon",
   "checkedAt": "2026-10-15"
+ },
+ "Karma Girls – Indochine": {
+  "id": "402757462",
+  "artist": "Indochine",
+  "title": "Karma Girls",
+  "checkedAt": "2026-12-01"
  },
  "Karma Police – Radiohead": {
   "id": "138539981",
@@ -8326,6 +9594,18 @@
   "title": "KAT (feat. La Rvfleuze)",
   "explicit": true,
   "checkedAt": "2026-11-01"
+ },
+ "Keep On Loving You – REO Speedwagon": {
+  "id": "581979",
+  "artist": "REO Speedwagon",
+  "title": "Keep on Loving You",
+  "checkedAt": "2026-12-01"
+ },
+ "Keep Yourself Alive – Queen": {
+  "id": "4092323681",
+  "artist": "Queen",
+  "title": "Keep Yourself Alive",
+  "checkedAt": "2026-12-01"
  },
  "Keeps Me Going – Otis Kane": {
   "id": "2749181461",
@@ -8391,6 +9671,12 @@
   "artist": "M83",
   "title": "Kim & Jessie",
   "checkedAt": "2026-10-15"
+ },
+ "Kimono dans l'ambulance – Indochine": {
+  "id": "402757452",
+  "artist": "Indochine",
+  "title": "Kimono dans l'ambulance",
+  "checkedAt": "2026-12-01"
  },
  "King – Olly Alexander (Years & Years)": {
   "id": "120307594",
@@ -8554,6 +9840,16 @@
   "title": "L’Amour Est un Cadeau",
   "checkedAt": "2026-11-02"
  },
+ "L'amour est un oiseau rebelle – Georges Bizet": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
+ "L'amour existe encore – Céline Dion": {
+  "id": "1073587",
+  "artist": "Céline Dion",
+  "title": "L'amour existe encore",
+  "checkedAt": "2026-12-01"
+ },
  "L'Amour Nous Guidera – Brenda Hervé": {
   "id": null,
   "checkedAt": "2026-11-02"
@@ -8652,9 +9948,21 @@
   "title": "L'histoire de la vie",
   "checkedAt": "2026-11-02"
  },
+ "L'Hymne à l'amour – Édith Piaf": {
+  "id": "29190691",
+  "artist": "Edith Piaf",
+  "title": "Hymne à l'amour",
+  "checkedAt": "2026-12-01"
+ },
  "L'hymne de nos campagnes – Tryo": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "L'idole des jeunes – Johnny Hallyday": {
+  "id": "2113110",
+  "artist": "Johnny Hallyday",
+  "title": "L'idole des jeunes",
+  "checkedAt": "2026-12-01"
  },
  "L'Obsession d'Archibald – Space Art": {
   "id": "135320464",
@@ -8733,6 +10041,12 @@
   "artist": "Los Lobos",
   "title": "La Bamba",
   "checkedAt": "2026-10-15"
+ },
+ "La Bambola – Dalida": {
+  "id": "3069027021",
+  "artist": "Dalida",
+  "title": "La bambola",
+  "checkedAt": "2026-12-01"
  },
  "La Bible, dans Fury – Zuukou mayzie": {
   "id": "3878377791",
@@ -8831,6 +10145,12 @@
   "title": "La dame de Haute-Savoie (Remastered)",
   "checkedAt": "2026-10-15"
  },
+ "La danse de Zorba – Dalida": {
+  "id": "139876167",
+  "artist": "Dalida",
+  "title": "La danse de Zorba",
+  "checkedAt": "2026-12-01"
+ },
  "La Danse des canards – JJ Lionel": {
   "id": "254954",
   "artist": "Jj Lionel",
@@ -8898,6 +10218,12 @@
   "title": "La groupie du pianiste (Remasterisé en 2002)",
   "checkedAt": "2026-10-15"
  },
+ "La Isla Bonita – Madonna": {
+  "id": "678372",
+  "artist": "Madonna",
+  "title": "La Isla Bonita",
+  "checkedAt": "2026-12-01"
+ },
  "La Java bleue – Fréhel": {
   "id": "1459726822",
   "artist": "Fréhel",
@@ -8938,6 +10264,12 @@
   "title": "La liste",
   "checkedAt": "2026-10-15"
  },
+ "La lumière – Orelsan": {
+  "id": "414838152",
+  "artist": "Orelsan",
+  "title": "La lumière",
+  "checkedAt": "2026-12-01"
+ },
  "La lumière du vide – Jil Caplan": {
   "id": "3923694871",
   "artist": "Jil Caplan",
@@ -8955,6 +10287,12 @@
   "artist": "Chansons Du Soleil",
   "title": "La Macarena",
   "checkedAt": "2026-10-15"
+ },
+ "La machine à rattraper le temps – Indochine": {
+  "id": "1131710",
+  "artist": "Indochine",
+  "title": "La machine à rattraper le temps",
+  "checkedAt": "2026-12-01"
  },
  "La Maritza – Sylvie Vartan": {
   "id": "3786127122",
@@ -9041,6 +10379,12 @@
   "title": "La petite fugue",
   "checkedAt": "2026-11-01"
  },
+ "La pluie – Orelsan": {
+  "id": "414838212",
+  "artist": "Orelsan",
+  "title": "La pluie (feat. Stromae)",
+  "checkedAt": "2026-12-01"
+ },
  "La plus belle pour aller danser – Sylvie Vartan": {
   "id": "3819673981",
   "artist": "Sylvie Vartan",
@@ -9064,6 +10408,12 @@
   "artist": "Ultra Vomit",
   "title": "La Puissance du Pouvoir",
   "checkedAt": "2026-11-02"
+ },
+ "La quête – Orelsan": {
+  "id": "1544258312",
+  "artist": "Orelsan",
+  "title": "La Quête",
+  "checkedAt": "2026-12-01"
  },
  "La rage – Keny Arkana": {
   "id": "615784812",
@@ -9150,6 +10500,12 @@
   "title": "La sentinelle endormie",
   "checkedAt": "2026-10-15"
  },
+ "La solassitude – Stromae": {
+  "id": "1674114557",
+  "artist": "Stromae",
+  "title": "La solassitude",
+  "checkedAt": "2026-12-01"
+ },
  "LA SONG – RAIN": {
   "id": "1847940067",
   "artist": "RAIN",
@@ -9203,6 +10559,12 @@
   "artist": "Monsieur Roux",
   "title": "La vie est dure mais ta peau est douce",
   "checkedAt": "2026-11-01"
+ },
+ "La vie par procuration – Jean-Jacques Goldman": {
+  "id": "730166772",
+  "artist": "Jean-Jacques Goldman",
+  "title": "La vie par procuration",
+  "checkedAt": "2026-12-01"
  },
  "La vie qu'on mène – Ninho": {
   "id": "652380172",
@@ -9309,6 +10671,12 @@
   "title": "Lambé An Dro",
   "checkedAt": "2026-11-01"
  },
+ "Las Palabras de Amor – Queen": {
+  "id": "4092336471",
+  "artist": "Queen",
+  "title": "Las Palabras De Amor (The Words of Love)",
+  "checkedAt": "2026-12-01"
+ },
  "Las Tumbas – Ismael Rivera": {
   "id": "686087052",
   "artist": "Ismael Rivera",
@@ -9324,6 +10692,18 @@
   "artist": "Disclosure",
   "title": "Latch",
   "checkedAt": "2026-10-15"
+ },
+ "Laura – Johnny Hallyday": {
+  "id": "2308591",
+  "artist": "Johnny Hallyday",
+  "title": "Laura",
+  "checkedAt": "2026-12-01"
+ },
+ "Lavender Haze – Taylor Swift": {
+  "id": "1976903377",
+  "artist": "Taylor Swift",
+  "title": "Lavender Haze",
+  "checkedAt": "2026-12-01"
  },
  "Lay Your Head Down – Keren Ann": {
   "id": "365927921",
@@ -9349,11 +10729,23 @@
   "title": "Le bagad de Lann-Bihoué",
   "checkedAt": "2026-11-01"
  },
+ "Le Baiser – Indochine": {
+  "id": "1084010",
+  "artist": "Indochine",
+  "title": "Le baiser",
+  "checkedAt": "2026-12-01"
+ },
  "Le Bal masqué – La Compagnie Créole": {
   "id": "13025821",
   "artist": "La Compagnie Créole",
   "title": "Le bal masqué",
   "checkedAt": "2026-10-15"
+ },
+ "Le ballet – Céline Dion": {
+  "id": "4762934",
+  "artist": "Céline Dion",
+  "title": "Le ballet",
+  "checkedAt": "2026-12-01"
  },
  "Le banana split – Lio": {
   "id": "2417394",
@@ -9377,6 +10769,12 @@
   "id": null,
   "checkedAt": "2026-10-15"
  },
+ "Le bon temps du rock and roll – Johnny Hallyday": {
+  "id": "2487705",
+  "artist": "Johnny Hallyday",
+  "title": "Le Bon Temps Du Rock And Roll",
+  "checkedAt": "2026-12-01"
+ },
  "Le chant des cygnes – Indochine": {
   "id": "2840316722",
   "artist": "Indochine",
@@ -9388,6 +10786,12 @@
   "artist": "Fréro Delavega",
   "title": "Le chant des sirènes",
   "checkedAt": "2026-11-01"
+ },
+ "Le chant des sirènes – Orelsan": {
+  "id": "13789077",
+  "artist": "Orelsan",
+  "title": "Le chant des sirènes",
+  "checkedAt": "2026-12-01"
  },
  "Le chanteur – Daniel Balavoine": {
   "id": "886301",
@@ -9459,6 +10863,12 @@
   "artist": "Thierry Pastor",
   "title": "Le coup de folie (version 45 T)",
   "checkedAt": "2026-11-02"
+ },
+ "Le coureur – Jean-Jacques Goldman": {
+  "id": "581846",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Le coureur",
+  "checkedAt": "2026-12-01"
  },
  "Le Creux De Ta Main – Detroit": {
   "id": "72573855",
@@ -9549,6 +10959,12 @@
   "title": "Le grand blond",
   "checkedAt": "2026-11-02"
  },
+ "Le grand secret – Indochine": {
+  "id": "870096",
+  "artist": "Indochine",
+  "title": "Le grand secret (feat. Melissa Auf der Maur)",
+  "checkedAt": "2026-12-01"
+ },
  "Le jazz et la java – Claude Nougaro": {
   "id": "1101582",
   "artist": "Claude Nougaro",
@@ -9580,6 +10996,12 @@
   "title": "Le jugement",
   "checkedAt": "2026-10-15"
  },
+ "Le Lac – Indochine": {
+  "id": "60946013",
+  "artist": "Indochine",
+  "title": "Le lac",
+  "checkedAt": "2026-12-01"
+ },
  "Le lac – Julien Doré": {
   "id": "132479808",
   "artist": "Julien Doré",
@@ -9609,6 +11031,10 @@
   "artist": "Claude François",
   "title": "Le lundi au soleil",
   "checkedAt": "2026-10-22"
+ },
+ "Le lundi au soleil – Dalida": {
+  "id": null,
+  "checkedAt": "2026-12-01"
  },
  "Le Maillot – Yanns": {
   "id": "4057648011",
@@ -9918,6 +11344,12 @@
   "title": "Lean On Me",
   "checkedAt": "2026-11-02"
  },
+ "Leave Me Alone – Michael Jackson": {
+  "id": "59509521",
+  "artist": "Michael Jackson",
+  "title": "Leave Me Alone (2012 Remaster)",
+  "checkedAt": "2026-12-01"
+ },
  "Leave the Planet – Galaxie 500": {
   "id": "16384107",
   "artist": "Galaxie 500",
@@ -9982,6 +11414,12 @@
   "title": "Les bons moments",
   "checkedAt": "2026-11-20"
  },
+ "Les choses – Jean-Jacques Goldman": {
+  "id": "730231772",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Les choses",
+  "checkedAt": "2026-12-01"
+ },
  "Les choses simples – Jenifer": {
   "id": "2109785417",
   "artist": "Jenifer",
@@ -10034,6 +11472,12 @@
   "artist": "Images",
   "title": "Les démons de minuit",
   "checkedAt": "2026-10-15"
+ },
+ "Les derniers seront les premiers – Céline Dion": {
+  "id": "4762940",
+  "artist": "Céline Dion",
+  "title": "Les derniers seront les premiers",
+  "checkedAt": "2026-12-01"
  },
  "Les deux guitares – Charles Aznavour": {
   "id": "625721032",
@@ -10111,6 +11555,12 @@
   "artist": "Jeanne Cherhal",
   "title": "Les gens qui doutent",
   "checkedAt": "2026-10-15"
+ },
+ "Les gitans – Dalida": {
+  "id": "1165864",
+  "artist": "Dalida",
+  "title": "Les gitans",
+  "checkedAt": "2026-12-01"
  },
  "Les histoires d'a – Les Rita Mitsouko": {
   "id": "355704301",
@@ -10284,6 +11734,12 @@
   "title": "Les sunlights des tropiques",
   "checkedAt": "2026-10-22"
  },
+ "Les Tzars – Indochine": {
+  "id": "1048893",
+  "artist": "Indochine",
+  "title": "Les tzars",
+  "checkedAt": "2026-12-01"
+ },
  "Les vacances au bord de la mer – Michel Jonasz": {
   "id": "365933821",
   "artist": "Michel Jonasz",
@@ -10398,6 +11854,12 @@
   "title": "Let's Dance (2018 Remaster)",
   "checkedAt": "2026-11-02"
  },
+ "Let's Get It On – Marvin Gaye": {
+  "id": "906616",
+  "artist": "Marvin Gaye",
+  "title": "Let's Get It On",
+  "checkedAt": "2026-12-01"
+ },
  "Let's Get It Started – MC Hammer": {
   "id": "3339534",
   "artist": "MC Hammer",
@@ -10433,6 +11895,12 @@
   "artist": "Kery James",
   "title": "Lettre à la République",
   "checkedAt": "2026-10-15"
+ },
+ "Liberian Girl – Michael Jackson": {
+  "id": "59509561",
+  "artist": "Michael Jackson",
+  "title": "Liberian Girl (2012 Remastered Version)",
+  "checkedAt": "2026-12-01"
  },
  "Liberté – Karen Cheryl": {
   "id": null,
@@ -10588,6 +12056,12 @@
   "explicit": true,
   "checkedAt": "2026-11-01"
  },
+ "Little Dolls – Indochine": {
+  "id": "60946009",
+  "artist": "Indochine",
+  "title": "Little Dolls",
+  "checkedAt": "2026-12-01"
+ },
  "Little Feet – Apparat": {
   "id": "4324021772",
   "artist": "Apparat",
@@ -10682,6 +12156,12 @@
   "title": "Lonely Day",
   "checkedAt": "2026-11-02"
  },
+ "Long is the road – Jean-Jacques Goldman": {
+  "id": "730187092",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Long Is the Road (Américain)",
+  "checkedAt": "2026-12-01"
+ },
  "Long Train Runnin' – The Doobie Brothers": {
   "id": "3616544",
   "artist": "The Doobie Brothers",
@@ -10700,6 +12180,12 @@
   "title": "Look at My Life",
   "checkedAt": "2026-11-02"
  },
+ "Look What You Made Me Do – Taylor Swift": {
+  "id": "435491492",
+  "artist": "Taylor Swift",
+  "title": "Look What You Made Me Do",
+  "checkedAt": "2026-12-01"
+ },
  "Look Who's Talking (Short) – Dr. Alban": {
   "id": "13210221",
   "artist": "Dr. Alban",
@@ -10717,6 +12203,12 @@
   "artist": "Teddy Swims",
   "title": "Lose Control",
   "checkedAt": "2026-10-15"
+ },
+ "Lose You to Love Me – Selena Gomez": {
+  "id": "847637202",
+  "artist": "Selena Gomez",
+  "title": "Lose You To Love Me",
+  "checkedAt": "2026-12-01"
  },
  "Loser – Beck": {
   "id": "422033092",
@@ -10778,6 +12270,12 @@
   "title": "Love Bites",
   "checkedAt": "2026-11-02"
  },
+ "Love Can Move Mountains – Céline Dion": {
+  "id": "619757082",
+  "artist": "Céline Dion",
+  "title": "Love Can Move Mountains",
+  "checkedAt": "2026-12-01"
+ },
  "Love Come Down – Evelyn \"Champagne\" King": {
   "id": "38250081",
   "artist": "Evelyn \"champagne\" King",
@@ -10817,6 +12315,12 @@
   "artist": "Cerrone",
   "title": "Love in C Minor (Edit)",
   "checkedAt": "2026-10-15"
+ },
+ "Love in Portofino – Dalida": {
+  "id": "1582028",
+  "artist": "Dalida",
+  "title": "Love In Portofino",
+  "checkedAt": "2026-12-01"
  },
  "Love Is All That Matters – Eric Carmen": {
   "id": "391677952",
@@ -10861,6 +12365,12 @@
   "title": "Love Missile F1-11",
   "checkedAt": "2026-10-15"
  },
+ "Love of My Life – Queen": {
+  "id": "4091937381",
+  "artist": "Queen",
+  "title": "Love of My Life",
+  "checkedAt": "2026-12-01"
+ },
  "Love Song – Hanson": {
   "id": "97458048",
   "artist": "Hanson",
@@ -10903,6 +12413,12 @@
   "title": "Love, Truth & Honesty",
   "checkedAt": "2026-11-02"
  },
+ "Loved Me Back to Life – Céline Dion": {
+  "id": "71917571",
+  "artist": "Céline Dion",
+  "title": "Loved Me Back to Life",
+  "checkedAt": "2026-12-01"
+ },
  "Lovely – Billie Eilish": {
   "id": "486928932",
   "artist": "Billie Eilish",
@@ -10924,6 +12440,12 @@
   "artist": "Flo Rida",
   "title": "Low (feat. T-Pain)",
   "checkedAt": "2026-11-02"
+ },
+ "Lucy in the Sky with Diamonds – The Beatles": {
+  "id": "116348674",
+  "artist": "The Beatles",
+  "title": "Lucy In The Sky With Diamonds (Remastered 2009)",
+  "checkedAt": "2026-12-01"
  },
  "Lullaby Of Birdland – Sarah Vaughan": {
   "id": "549285172",
@@ -10966,6 +12488,12 @@
   "explicit": true,
   "checkedAt": "2026-11-01"
  },
+ "Ma chambre – Céline Dion": {
+  "id": "4037098751",
+  "artist": "Céline Dion",
+  "title": "Ma chambre",
+  "checkedAt": "2026-12-01"
+ },
  "Ma conscience le morceau – Tunisiano": {
   "id": "4696423",
   "artist": "Tunisiano",
@@ -10975,6 +12503,10 @@
  "Ma définition – Booba": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "Ma douce haine – Orelsan": {
+  "id": null,
+  "checkedAt": "2026-12-01"
  },
  "Ma fille – Kofs": {
   "id": "4093487691",
@@ -10987,6 +12519,12 @@
   "artist": "Florent Pagny",
   "title": "Ma liberté de penser",
   "checkedAt": "2026-10-15"
+ },
+ "Ma meilleure ennemie – Stromae": {
+  "id": "3289333861",
+  "artist": "Stromae",
+  "title": "Ma Meilleure Ennemie (from the series Arcane League of Legends)",
+  "checkedAt": "2026-12-01"
  },
  "Ma philosophie – Amel Bent": {
   "id": "565420",
@@ -11040,6 +12578,12 @@
   "title": "Mad Mad World",
   "checkedAt": "2026-11-02"
  },
+ "Mad World – Gary Jules": {
+  "id": "9581200",
+  "artist": "Gary Jules",
+  "title": "Mad World",
+  "checkedAt": "2026-12-01"
+ },
  "Mad World – Michael Andrews": {
   "id": "83151634",
   "artist": "Michael Andrews",
@@ -11051,6 +12595,12 @@
   "artist": "Pigalle",
   "title": "Madame Louise, elle est exquise",
   "checkedAt": "2026-11-02"
+ },
+ "Made in Heaven – Queen": {
+  "id": "4092326021",
+  "artist": "Queen",
+  "title": "Made In Heaven",
+  "checkedAt": "2026-12-01"
  },
  "Made You Look – Meghan Trainor": {
   "id": "1965249667",
@@ -11179,6 +12729,12 @@
   "title": "Mala Vida",
   "checkedAt": "2026-10-15"
  },
+ "Mama – Dalida": {
+  "id": "7423546",
+  "artist": "Dalida",
+  "title": "Mama (Italian Version)",
+  "checkedAt": "2026-12-01"
+ },
  "Mama – Genesis": {
   "id": "14639826",
   "artist": "Genesis",
@@ -11247,6 +12803,12 @@
   "title": "Maniac (Flashdance Version) (Re-Recorded / Remastered)",
   "checkedAt": "2026-11-02"
  },
+ "Manifeste – Orelsan": {
+  "id": "1544258362",
+  "artist": "Orelsan",
+  "title": "Manifeste",
+  "checkedAt": "2026-12-01"
+ },
  "Manqué – Thibaut": {
   "id": "4113001861",
   "artist": "Thibaut",
@@ -11270,6 +12832,12 @@
   "artist": "Jimmy Cliff",
   "title": "Many Rivers To Cross",
   "checkedAt": "2026-11-02"
+ },
+ "Mao Boy – Indochine": {
+  "id": "4403250861",
+  "artist": "Indochine",
+  "title": "Mao Boy (Arena Tour, Le Film)",
+  "checkedAt": "2026-12-01"
  },
  "Maps – Maroon 5": {
   "id": "100052792",
@@ -11313,6 +12881,12 @@
   "title": "Marcus Garvey",
   "checkedAt": "2026-11-02"
  },
+ "Margaritaville – Jimmy Buffett": {
+  "id": "2491667",
+  "artist": "Jimmy Buffett",
+  "title": "Margaritaville",
+  "checkedAt": "2026-12-01"
+ },
  "María – Ricky Martin": {
   "id": "13704581",
   "artist": "Ricky Martin",
@@ -11324,6 +12898,12 @@
   "artist": "Sandra",
   "title": "Maria Magdalena (Remastered 1992)",
   "checkedAt": "2026-11-01"
+ },
+ "Marilyn – Indochine": {
+  "id": "870102",
+  "artist": "Indochine",
+  "title": "Marilyn",
+  "checkedAt": "2026-12-01"
  },
  "Marquer l'époque – Le 3ème Œil": {
   "id": "663121952",
@@ -11360,6 +12940,18 @@
   "artist": "Bekar",
   "title": "Mauvais film",
   "checkedAt": "2026-10-15"
+ },
+ "Mauvaise idée – Orelsan": {
+  "id": "13789079",
+  "artist": "Orelsan",
+  "title": "Mauvaise idée",
+  "checkedAt": "2026-12-01"
+ },
+ "Mauvaise journée – Stromae": {
+  "id": "1674114637",
+  "artist": "Stromae",
+  "title": "Mauvaise journée",
+  "checkedAt": "2026-12-01"
  },
  "May It Be – Enya": {
   "id": "903448482",
@@ -11398,6 +12990,12 @@
   "title": "Me So Horny",
   "checkedAt": "2026-10-15"
  },
+ "Mean – Taylor Swift": {
+  "id": "2355587745",
+  "artist": "Taylor Swift",
+  "title": "Mean (Taylor's Version)",
+  "checkedAt": "2026-12-01"
+ },
  "Médication – Malo": {
   "id": "2300038185",
   "artist": "Malo",
@@ -11429,11 +13027,23 @@
   "title": "melodrama",
   "checkedAt": "2026-10-15"
  },
+ "Meltdown – Stromae": {
+  "id": "91543088",
+  "artist": "Stromae",
+  "title": "Meltdown",
+  "checkedAt": "2026-12-01"
+ },
  "Memento Mori – Ol'Kainry": {
   "id": "71892797",
   "artist": "Ol'Kainry",
   "title": "Memento Mori",
   "checkedAt": "2026-10-15"
+ },
+ "Memoria – Indochine": {
+  "id": "79543742",
+  "artist": "Indochine",
+  "title": "Memoria",
+  "checkedAt": "2026-12-01"
  },
  "Memories – David Guetta": {
   "id": "5400243",
@@ -11459,6 +13069,12 @@
   "artist": "Will Smith",
   "title": "Men In Black (From \"Men In Black\" Soundtrack)",
   "checkedAt": "2026-11-02"
+ },
+ "Merci – Stromae": {
+  "id": "69879260",
+  "artist": "Stromae",
+  "title": "merci",
+  "checkedAt": "2026-12-01"
  },
  "Merci Patron – Les Charlots": {
   "id": "2280698",
@@ -11544,6 +13160,12 @@
   "title": "Mi Fidelidad",
   "checkedAt": "2026-11-02"
  },
+ "Mi gente – J Balvin": {
+  "id": "373362011",
+  "artist": "J Balvin",
+  "title": "Mi Gente",
+  "checkedAt": "2026-12-01"
+ },
  "Mi Gente – J Balvin": {
   "id": "373362011",
   "artist": "J Balvin",
@@ -11628,6 +13250,12 @@
   "title": "Mine",
   "checkedAt": "2026-10-15"
  },
+ "Mine – Taylor Swift": {
+  "id": "2355587695",
+  "artist": "Taylor Swift",
+  "title": "Mine (Taylor's Version)",
+  "checkedAt": "2026-12-01"
+ },
  "Minimal Freak – Blake Baxter": {
   "id": "1734330597",
   "artist": "Blake Baxter",
@@ -11640,6 +13268,12 @@
   "title": "Minnie the Moocher (Theme Song)",
   "checkedAt": "2026-11-02"
  },
+ "Minoritaire – Jean-Jacques Goldman": {
+  "id": "7120493",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Minoritaire",
+  "checkedAt": "2026-12-01"
+ },
  "Miracle – Calvin Harris": {
   "id": "2182322087",
   "artist": "Calvin Harris",
@@ -11651,6 +13285,12 @@
   "artist": "The Beat",
   "title": "Mirror in the Bathroom (2012 Remaster)",
   "checkedAt": "2026-11-02"
+ },
+ "Misled – Céline Dion": {
+  "id": "70627954",
+  "artist": "Céline Dion",
+  "title": "Misled",
+  "checkedAt": "2026-12-01"
  },
  "Miss is Ou – Parra For Cuva": {
   "id": "1136726892",
@@ -11736,6 +13376,12 @@
   "title": "Mon amant de Saint-Jean",
   "checkedAt": "2026-10-15"
  },
+ "Mon ami m'a quittée – Céline Dion": {
+  "id": "2465159",
+  "artist": "Céline Dion",
+  "title": "Mon ami m'a quittée",
+  "checkedAt": "2026-12-01"
+ },
  "Mon ami, mon Judas – Charles Aznavour": {
   "id": "89311357",
   "artist": "Charles Aznavour",
@@ -11747,6 +13393,13 @@
   "artist": "Françoise Hardy",
   "title": "Mon amie la rose",
   "checkedAt": "2026-10-15"
+ },
+ "Mon amour – Stromae": {
+  "id": "1674114617",
+  "artist": "Stromae",
+  "title": "Mon amour",
+  "explicit": true,
+  "checkedAt": "2026-12-01"
  },
  "Mon amour ma musique – Niro": {
   "id": "3437485231",
@@ -11843,6 +13496,10 @@
   "title": "Mon vieux",
   "checkedAt": "2026-10-15"
  },
+ "Monday Tuesday – Dalida": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Monday, Tuesday... Laissez-moi danser – Dalida": {
   "id": "1149273",
   "artist": "Dalida",
@@ -11920,6 +13577,18 @@
   "title": "Moteur action",
   "checkedAt": "2026-10-15"
  },
+ "Mother Love – Queen": {
+  "id": "4092326041",
+  "artist": "Queen",
+  "title": "Mother Love",
+  "checkedAt": "2026-12-01"
+ },
+ "Motherboard – Daft Punk": {
+  "id": "67238737",
+  "artist": "Daft Punk",
+  "title": "Motherboard",
+  "checkedAt": "2026-12-01"
+ },
  "Mourir d'aimer – Charles Aznavour": {
   "id": "3148161",
   "artist": "Charles Aznavour",
@@ -11962,6 +13631,12 @@
   "title": "Mr. Blue Sky",
   "checkedAt": "2026-10-15"
  },
+ "Mr. Boombastic – Shaggy": {
+  "id": "873344582",
+  "artist": "Shaggy",
+  "title": "Mr Boombastic",
+  "checkedAt": "2026-12-01"
+ },
  "Mr. Brightside – The Killers": {
   "id": "953097",
   "artist": "The Killers",
@@ -11979,6 +13654,12 @@
   "artist": "Kid Cudi",
   "title": "Mr. Rager",
   "checkedAt": "2026-11-02"
+ },
+ "Mr. Sandman – The Chordettes": {
+  "id": "2517588861",
+  "artist": "The Chordettes",
+  "title": "Mr. Sandman",
+  "checkedAt": "2026-12-01"
  },
  "Mr. Tambourine Man – The Byrds": {
   "id": "1015090",
@@ -12057,6 +13738,12 @@
   "artist": "France Gall",
   "title": "Musique",
   "checkedAt": "2026-11-02"
+ },
+ "Mustang Sally – Wilson Pickett": {
+  "id": "688931",
+  "artist": "Wilson Pickett",
+  "title": "Mustang Sally (2006 Remaster; Single Version)",
+  "checkedAt": "2026-12-01"
  },
  "Mustapha – Bob Azzam": {
   "id": "903549082",
@@ -12252,6 +13939,12 @@
   "title": "Naive",
   "checkedAt": "2026-10-15"
  },
+ "Natacha – Jean-Jacques Goldman": {
+  "id": "581851",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Natacha",
+  "checkedAt": "2026-12-01"
+ },
  "Nate's Theme – Greg Edmonson": {
   "id": "1240947622",
   "artist": "Greg Edmonson",
@@ -12269,6 +13962,16 @@
   "artist": "Odyssey",
   "title": "Native New Yorker",
   "checkedAt": "2026-10-15"
+ },
+ "Né dans la rue – Johnny Hallyday": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
+ "Né en 17 à Leidenstadt – Jean-Jacques Goldman": {
+  "id": "62780525",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Né en 17 à Leidenstadt (Version anglaise)",
+  "checkedAt": "2026-12-01"
  },
  "Ne m'attends pas – Lino": {
   "id": null,
@@ -12416,11 +14119,23 @@
   "title": "Nights In White Satin",
   "checkedAt": "2026-11-02"
  },
+ "Nightvision – Daft Punk": {
+  "id": "3135558",
+  "artist": "Daft Punk",
+  "title": "Nightvision",
+  "checkedAt": "2026-12-01"
+ },
  "Nil – Autechre": {
   "id": "29371031",
   "artist": "Autechre",
   "title": "Nil",
   "checkedAt": "2026-10-15"
+ },
+ "Nine Million Bicycles – Katie Melua": {
+  "id": "3786240782",
+  "artist": "Katie Melua",
+  "title": "Nine Million Bicycles",
+  "checkedAt": "2026-12-01"
  },
  "No Data – Digitalism": {
   "id": "809730242",
@@ -12529,11 +14244,35 @@
   "title": "Northern Star",
   "checkedAt": "2026-11-01"
  },
+ "Norwegian Wood (This Bird Has Flown) – The Beatles": {
+  "id": "116348254",
+  "artist": "The Beatles",
+  "title": "Norwegian Wood (This Bird Has Flown) (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
+ "Nos célébrations – Indochine": {
+  "id": "960695062",
+  "artist": "Indochine",
+  "title": "Nos célébrations",
+  "checkedAt": "2026-12-01"
+ },
+ "Nos mains – Jean-Jacques Goldman": {
+  "id": "581849",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Nos mains",
+  "checkedAt": "2026-12-01"
+ },
  "Nothin' But A Good Time – Poison": {
   "id": "487041162",
   "artist": "Poison",
   "title": "Nothin' But A Good Time",
   "checkedAt": "2026-11-02"
+ },
+ "Nothing Broken but My Heart – Céline Dion": {
+  "id": "1016723",
+  "artist": "Céline Dion",
+  "title": "Nothing Broken But My Heart",
+  "checkedAt": "2026-12-01"
  },
  "Nothing Else – Archive": {
   "id": "1152229",
@@ -12595,6 +14334,12 @@
   "title": "Nova-Leigh",
   "checkedAt": "2026-11-02"
  },
+ "Now I'm Here – Queen": {
+  "id": "4092338961",
+  "artist": "Queen",
+  "title": "Now I'm Here",
+  "checkedAt": "2026-12-01"
+ },
  "Now That I'm Free – Outlines": {
   "id": "61933933",
   "artist": "Outlines",
@@ -12612,6 +14357,16 @@
   "artist": "Lisa Gerrard",
   "title": "Now We Are Free",
   "checkedAt": "2026-11-02"
+ },
+ "Nowhere Man – The Beatles": {
+  "id": "116348258",
+  "artist": "The Beatles",
+  "title": "Nowhere Man (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
+ "Nuit – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
  },
  "Nuits d'Arabie – Bernard Alane": {
   "id": "668944902",
@@ -12645,6 +14400,12 @@
   "explicit": true,
   "checkedAt": "2026-11-02"
  },
+ "Ob-La-Di, Ob-La-Da – The Beatles": {
+  "id": "116348198",
+  "artist": "The Beatles",
+  "title": "Ob-La-Di, Ob-La-Da (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "Obsesión – Aventura": {
   "id": "64848628",
   "artist": "Aventura",
@@ -12668,6 +14429,12 @@
   "artist": "hard life",
   "title": "ocean view",
   "checkedAt": "2026-11-02"
+ },
+ "Octopus's Garden – The Beatles": {
+  "id": "116348460",
+  "artist": "The Beatles",
+  "title": "Octopus's Garden (Remastered 2009)",
+  "checkedAt": "2026-12-01"
  },
  "Odessa, odyssée – Keren Ann": {
   "id": "624116552",
@@ -12736,6 +14503,12 @@
   "explicit": true,
   "checkedAt": "2026-11-02"
  },
+ "On ira – Jean-Jacques Goldman": {
+  "id": "581854",
+  "artist": "Jean-Jacques Goldman",
+  "title": "On ira",
+  "checkedAt": "2026-12-01"
+ },
  "On It Maestro – Nightmares on Wax": {
   "id": "443266432",
   "artist": "Nightmares on Wax",
@@ -12747,6 +14520,10 @@
   "artist": "Coline Rio",
   "title": "On m'a dit",
   "checkedAt": "2026-11-02"
+ },
+ "On ne parle pas – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
  },
  "On se connaît – Youssoupha": {
   "id": "62766452",
@@ -12868,11 +14645,23 @@
   "title": "One United Power",
   "checkedAt": "2026-10-15"
  },
+ "One Vision – Queen": {
+  "id": "4092326751",
+  "artist": "Queen",
+  "title": "One Vision",
+  "checkedAt": "2026-12-01"
+ },
  "Only Love Can Hurt Like This – Paloma Faith": {
   "id": "87789163",
   "artist": "Paloma Faith",
   "title": "Only Love Can Hurt Like This",
   "checkedAt": "2026-10-15"
+ },
+ "Only One Road – Céline Dion": {
+  "id": "70627956",
+  "artist": "Céline Dion",
+  "title": "Only One Road",
+  "checkedAt": "2026-12-01"
  },
  "Only You – Cheat Codes": {
   "id": "515558682",
@@ -12971,6 +14760,12 @@
   "title": "Our Own Baby",
   "checkedAt": "2026-11-02"
  },
+ "Our Song – Taylor Swift": {
+  "id": "2282494",
+  "artist": "Taylor Swift",
+  "title": "Our Song",
+  "checkedAt": "2026-12-01"
+ },
  "Ouragan – Stéphanie": {
   "id": "13394793",
   "artist": "Stephanie",
@@ -13019,6 +14814,12 @@
   "title": "Owner of a Lonely Heart",
   "checkedAt": "2026-10-15"
  },
+ "P.Y.T. (Pretty Young Thing) – Michael Jackson": {
+  "id": "555643",
+  "artist": "Michael Jackson",
+  "title": "P.Y.T. (Pretty Young Thing)",
+  "checkedAt": "2026-12-01"
+ },
  "Pacific State – 808 State": {
   "id": "1476820812",
   "artist": "808 State",
@@ -13063,17 +14864,35 @@
   "id": null,
   "checkedAt": "2026-10-15"
  },
+ "Paperback Writer – The Beatles": {
+  "id": "116348618",
+  "artist": "The Beatles",
+  "title": "Paperback Writer (Remastered 2015)",
+  "checkedAt": "2026-12-01"
+ },
  "Papi chulo – Lorna": {
   "id": "2643008092",
   "artist": "Lorna",
   "title": "Papi Chulo",
   "checkedAt": "2026-10-15"
  },
+ "Paradis – Orelsan": {
+  "id": "414838222",
+  "artist": "Orelsan",
+  "title": "Paradis",
+  "checkedAt": "2026-12-01"
+ },
  "Paradise City – Guns N' Roses": {
   "id": "518458142",
   "artist": "Guns N' Roses",
   "title": "Paradise City",
   "checkedAt": "2026-11-02"
+ },
+ "Paradize – Indochine": {
+  "id": "870082",
+  "artist": "Indochine",
+  "title": "Paradize",
+  "checkedAt": "2026-12-01"
  },
  "Paranoid – Black Sabbath": {
   "id": "3788156052",
@@ -13114,6 +14933,18 @@
   "artist": "GIMS",
   "title": "PARISIENNE",
   "checkedAt": "2026-11-02"
+ },
+ "Parle plus bas – Dalida": {
+  "id": "139876307",
+  "artist": "Dalida",
+  "title": "Parle plus bas",
+  "checkedAt": "2026-12-01"
+ },
+ "Parler à mon père – Céline Dion": {
+  "id": "61542538",
+  "artist": "Céline Dion",
+  "title": "Parler à mon père",
+  "checkedAt": "2026-12-01"
  },
  "Partir là-bas – Claire Guyot": {
   "id": "84363853",
@@ -13169,6 +15000,12 @@
   "title": "Pas Jalouse",
   "checkedAt": "2026-11-02"
  },
+ "Pas l'indifférence – Jean-Jacques Goldman": {
+  "id": "596756",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Pas l'indifférence",
+  "checkedAt": "2026-12-01"
+ },
  "Pas le temps – Faf Larage": {
   "id": null,
   "checkedAt": "2026-10-15"
@@ -13176,6 +15013,12 @@
  "Pas le temps pour les regrets – Booba": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "Pas vraiment – Stromae": {
+  "id": "1674114597",
+  "artist": "Stromae",
+  "title": "Pas vraiment",
+  "checkedAt": "2026-12-01"
  },
  "Passe ton chemin – Lynda": {
   "id": "2824141382",
@@ -13200,6 +15043,12 @@
   "artist": "JYEUHAIR",
   "title": "Peace - Nouvelle École",
   "checkedAt": "2026-10-15"
+ },
+ "Peace or Violence – Stromae": {
+  "id": "6297553",
+  "artist": "Stromae",
+  "title": "Peace Or Violence",
+  "checkedAt": "2026-12-01"
  },
  "Peaches – Justin Bieber": {
   "id": "2497506791",
@@ -13285,6 +15134,12 @@
   "id": null,
   "checkedAt": "2026-11-01"
  },
+ "Petit homme – Dalida": {
+  "id": "6487167",
+  "artist": "Dalida",
+  "title": "Petit homme (Album Version)",
+  "checkedAt": "2026-12-01"
+ },
  "Petite – L (Raphaële Lannadère)": {
   "id": "11126992",
   "artist": "L (Raphaële Lannadère)",
@@ -13303,11 +15158,24 @@
   "title": "Peuples du monde",
   "checkedAt": "2026-10-15"
  },
+ "Peur de l'échec – Orelsan": {
+  "id": "3766769",
+  "artist": "Orelsan",
+  "title": "Peur De L'échec (feat. Ron Thal)",
+  "explicit": true,
+  "checkedAt": "2026-12-01"
+ },
  "Peur de rien – Anne Sila": {
   "id": "683171502",
   "artist": "Anne Sila",
   "title": "Peur de rien",
   "checkedAt": "2026-10-15"
+ },
+ "Peur de rien blues – Jean-Jacques Goldman": {
+  "id": "582179",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Peur de rien blues",
+  "checkedAt": "2026-12-01"
  },
  "Phantom – Justice": {
   "id": "10284911",
@@ -13326,6 +15194,12 @@
   "artist": "Gus Dapperton",
   "title": "PhD Rockstar",
   "checkedAt": "2026-11-02"
+ },
+ "Phoenix – Daft Punk": {
+  "id": "3129773",
+  "artist": "Daft Punk",
+  "title": "Phoenix",
+  "checkedAt": "2026-12-01"
  },
  "Pick up the Pieces – Average White Band": {
   "id": "12164497",
@@ -13369,6 +15243,12 @@
   "title": "Pilé (Gospel)",
   "checkedAt": "2026-11-01"
  },
+ "Pink Water – Indochine": {
+  "id": "567644",
+  "artist": "Indochine",
+  "title": "Pink Water (Radio Edit sans brian molko)",
+  "checkedAt": "2026-12-01"
+ },
  "Place des grands hommes – Patrick Bruel": {
   "id": "600886",
   "artist": "Patrick Bruel",
@@ -13392,6 +15272,12 @@
   "artist": "Wild Cherry",
   "title": "Play That Funky Music",
   "checkedAt": "2026-10-15"
+ },
+ "Play the Game – Queen": {
+  "id": "4092338981",
+  "artist": "Queen",
+  "title": "Play The Game",
+  "checkedAt": "2026-12-01"
  },
  "Play To The World – Barclay James Harvest": {
   "id": "63564798",
@@ -13448,6 +15334,12 @@
   "artist": "Gen",
   "title": "PLUS RIEN",
   "checkedAt": "2026-11-01"
+ },
+ "Plus rien ne m'étonne – Orelsan": {
+  "id": "13789078",
+  "artist": "Orelsan",
+  "title": "Plus rien ne m'étonne",
+  "checkedAt": "2026-12-01"
  },
  "Plush – Stone Temple Pilots": {
   "id": "2794367",
@@ -13514,6 +15406,12 @@
   "explicit": true,
   "checkedAt": "2026-11-02"
  },
+ "Popstitute – Indochine": {
+  "id": "870106",
+  "artist": "Indochine",
+  "title": "Popstitute",
+  "checkedAt": "2026-12-01"
+ },
  "Por Amarte Así – Cristian Castro": {
   "id": "13233289",
   "artist": "Cristian Castro",
@@ -13541,6 +15439,10 @@
  "Pose ton gun – Suprême NTM": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "Positif – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
  },
  "Positif – Mr. Oizo": {
   "id": "445983842",
@@ -13573,6 +15475,10 @@
   "title": "Pour ceux",
   "checkedAt": "2026-10-15"
  },
+ "Pour ceux qui restent – Johnny Hallyday": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Pour de vrai – Ichon": {
   "id": "1153342712",
   "artist": "Ichon",
@@ -13584,6 +15490,18 @@
   "artist": "Herbert Léonard",
   "title": "Pour le plaisir",
   "checkedAt": "2026-11-02"
+ },
+ "Pour moi la vie va commencer – Johnny Hallyday": {
+  "id": "2182463",
+  "artist": "Johnny Hallyday",
+  "title": "Pour moi la vie va commencer (BOF \"D'où viens-tu Johnny ?\")",
+  "checkedAt": "2026-12-01"
+ },
+ "Pour ne pas vivre seul – Dalida": {
+  "id": "139876233",
+  "artist": "Dalida",
+  "title": "Pour ne pas vivre seul",
+  "checkedAt": "2026-12-01"
  },
  "Pour que tu m'aimes encore – Céline Dion": {
   "id": "4762933",
@@ -13615,11 +15533,25 @@
   "title": "Pour un flirt (Album Version)",
   "checkedAt": "2026-10-22"
  },
+ "Pour une amourette – Alain Barrière": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
+ "Pour une amourette – Leny Escudero": {
+  "id": "2240552",
+  "artist": "Leny Escudero",
+  "title": "Pour une amourette",
+  "checkedAt": "2026-12-01"
+ },
  "Pourquoi? – Busta Flex": {
   "id": "749752",
   "artist": "Busta Flex",
   "title": "Pourquoi?",
   "checkedAt": "2026-10-15"
+ },
+ "Pourvu qu'il pleuve – Stromae": {
+  "id": null,
+  "checkedAt": "2026-12-01"
  },
  "Prayer in C – Lilly Wood And The Prick": {
   "id": "7155162",
@@ -13657,11 +15589,21 @@
   "title": "Pretty Fly (For A White Guy)",
   "checkedAt": "2026-11-01"
  },
+ "Pretty Woman – Roy Orbison": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Prince Ali – Richard Darbois": {
   "id": "668944972",
   "artist": "Richard Darbois",
   "title": "Prince Ali",
   "checkedAt": "2026-11-02"
+ },
+ "Princes of the Universe – Queen": {
+  "id": "4091934451",
+  "artist": "Queen",
+  "title": "Princes Of The Universe",
+  "checkedAt": "2026-12-01"
  },
  "Princess Of The Dawn – Accept": {
   "id": "3277139721",
@@ -13843,6 +15785,10 @@
   "title": "Quand je claque des doigts",
   "checkedAt": "2026-10-15"
  },
+ "Quand je meurs – Orelsan": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Quand la musique est bonne – Jean-Jacques Goldman": {
   "id": "7120489",
   "artist": "Jean-Jacques Goldman",
@@ -13855,17 +15801,35 @@
   "title": "Quand on arrive en ville (Remasterisé en 2009)",
   "checkedAt": "2026-11-02"
  },
+ "Quand on n'a que l'amour – Jacques Brel": {
+  "id": "931797",
+  "artist": "Jacques Brel",
+  "title": "Quand on n'a que l'amour",
+  "checkedAt": "2026-12-01"
+ },
  "Quand on prie la bonne étoile – Christiane Legrand": {
   "id": "714369262",
   "artist": "Christiane Legrand",
   "title": "Quand on prie la bonne étoile (De \"Pinocchio\"/Bande Originale Française du Film)",
   "checkedAt": "2026-11-09"
  },
+ "Quand revient la nuit – Johnny Hallyday": {
+  "id": "2307688",
+  "artist": "Johnny Hallyday",
+  "title": "Quand revient la nuit",
+  "checkedAt": "2026-12-01"
+ },
  "Quand tu chantes – Nana Mouskouri": {
   "id": "931126",
   "artist": "Nana Mouskouri",
   "title": "Quand tu chantes",
   "checkedAt": "2026-10-15"
+ },
+ "Quand tu danses – Jean-Jacques Goldman": {
+  "id": "581844",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Quand tu danses",
+  "checkedAt": "2026-12-01"
  },
  "Quand un soldat – Francis Lemarque": {
   "id": "299069",
@@ -13884,6 +15848,12 @@
   "artist": "Jean Ferrat",
   "title": "Que serais-je sans toi",
   "checkedAt": "2026-10-15"
+ },
+ "Que sont devenues les fleurs – Dalida": {
+  "id": "139876227",
+  "artist": "Dalida",
+  "title": "Que sont devenues les fleurs ?",
+  "checkedAt": "2026-12-01"
  },
  "Que Viva el Amor – Jacob Forever": {
   "id": "2405935645",
@@ -13920,6 +15890,12 @@
   "artist": "La Fouine",
   "title": "Quelque chose de spécial (Album Version)",
   "checkedAt": "2026-10-15"
+ },
+ "Quelque chose de Tennessee – Johnny Hallyday": {
+  "id": "2461757",
+  "artist": "Johnny Hallyday",
+  "title": "Quelque chose de Tennessee",
+  "checkedAt": "2026-12-01"
  },
  "Quelques gouttes suffisent – Ärsenik": {
   "id": "3134415",
@@ -14000,11 +15976,23 @@
   "title": "Radar Love",
   "checkedAt": "2026-10-15"
  },
+ "Radioactive – Imagine Dragons": {
+  "id": "63510358",
+  "artist": "Imagine Dragons",
+  "title": "Radioactive",
+  "checkedAt": "2026-12-01"
+ },
  "Radiovoice – Good Morning": {
   "id": "1004229562",
   "artist": "GOOD MORNING",
   "title": "Radiovoice",
   "checkedAt": "2026-11-02"
+ },
+ "Raelsan – Orelsan": {
+  "id": "13789076",
+  "artist": "Orelsan",
+  "title": "Raelsan",
+  "checkedAt": "2026-12-01"
  },
  "Ragysh – Todd Terje": {
   "id": "1860951707",
@@ -14024,6 +16012,18 @@
   "title": "Raid",
   "checkedAt": "2026-10-15"
  },
+ "Rail de musique – Stromae": {
+  "id": "6575059",
+  "artist": "Stromae",
+  "title": "Rail De Musique",
+  "checkedAt": "2026-12-01"
+ },
+ "Rain – The Beatles": {
+  "id": "116348856",
+  "artist": "The Beatles",
+  "title": "Rain (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "Rainbow – Emigrate": {
   "id": "3656592762",
   "artist": "Emigrate",
@@ -14041,6 +16041,12 @@
   "artist": "Rhodes",
   "title": "Raise Your Love",
   "checkedAt": "2026-10-15"
+ },
+ "Ramblin' Man – The Allman Brothers Band": {
+  "id": "541866052",
+  "artist": "The Allman Brothers Band",
+  "title": "Ramblin' Man",
+  "checkedAt": "2026-12-01"
  },
  "Ramenez la coupe à la maison – Vegedream": {
   "id": "529239981",
@@ -14060,11 +16066,23 @@
   "title": "Rap musique que j'aime",
   "checkedAt": "2026-10-15"
  },
+ "Rapper's Delight – The Sugarhill Gang": {
+  "id": "8081935",
+  "artist": "The Sugarhill Gang",
+  "title": "Rapper's Delight",
+  "checkedAt": "2026-12-01"
+ },
  "Rasputin – Boney M.": {
   "id": "998635",
   "artist": "Boney M.",
   "title": "Rasputin",
   "checkedAt": "2026-10-15"
+ },
+ "Rather Be – Clean Bandit": {
+  "id": "73982869",
+  "artist": "Clean Bandit",
+  "title": "Rather Be (feat. Jess Glynne)",
+  "checkedAt": "2026-12-01"
  },
  "Rattle – Bingo Players": {
   "id": "466013612",
@@ -14113,6 +16131,12 @@
   "artist": "Billy Idol",
   "title": "Rebel Yell",
   "checkedAt": "2026-11-01"
+ },
+ "Red – Taylor Swift": {
+  "id": "1550966322",
+  "artist": "Taylor Swift",
+  "title": "Red (Taylor's Version)",
+  "checkedAt": "2026-12-01"
  },
  "Red Alert – Basement Jaxx": {
   "id": "1095034112",
@@ -14187,6 +16211,12 @@
   "title": "Remedy",
   "checkedAt": "2026-10-15"
  },
+ "Remember the Time – Michael Jackson": {
+  "id": "15593563",
+  "artist": "Michael Jackson",
+  "title": "Remember the Time",
+  "checkedAt": "2026-12-01"
+ },
  "Rentre chez toi – Francis Lalanne": {
   "id": "24275781",
   "artist": "Francis Lalanne",
@@ -14220,6 +16250,12 @@
   "artist": "France Gall",
   "title": "Résiste (Remasterisé en 2004)",
   "checkedAt": "2026-11-01"
+ },
+ "Respect – Johnny Hallyday": {
+  "id": "126415929",
+  "artist": "Johnny Hallyday",
+  "title": "Du respect",
+  "checkedAt": "2026-12-01"
  },
  "Respect – Lunatic": {
   "id": null,
@@ -14267,6 +16303,12 @@
   "title": "Réveil inconnu",
   "checkedAt": "2026-11-02"
  },
+ "Rêves bizarres – Orelsan": {
+  "id": "681301252",
+  "artist": "Orelsan",
+  "title": "Rêves bizarres (feat. Damso)",
+  "checkedAt": "2026-12-01"
+ },
  "Rêves de compagnie – Enzo Enzo": {
   "id": "3924956481",
   "artist": "Enzo Enzo",
@@ -14279,12 +16321,24 @@
   "title": "Reviens vite et oublie (Album Version)",
   "checkedAt": "2026-10-15"
  },
+ "Revolution – The Beatles": {
+  "id": "116348110",
+  "artist": "The Beatles",
+  "title": "Revolution (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "Revolution 5 – Roots Manuva": {
   "id": "10237029",
   "artist": "Roots Manuva",
   "title": "Revolution 5",
   "explicit": true,
   "checkedAt": "2026-11-02"
+ },
+ "Revolution 909 – Daft Punk": {
+  "id": "3129771",
+  "artist": "Daft Punk",
+  "title": "Revolution 909",
+  "checkedAt": "2026-12-01"
  },
  "Rhinestone Cowboy – Glen Campbell": {
   "id": "3476217",
@@ -14358,6 +16412,12 @@
   "title": "Rien sans les autres",
   "checkedAt": "2026-10-15"
  },
+ "Riez – Stromae": {
+  "id": "1674114607",
+  "artist": "Stromae",
+  "title": "Riez",
+  "checkedAt": "2026-12-01"
+ },
  "Right Here, Right Now – Fatboy Slim": {
   "id": "3785961272",
   "artist": "Fatboy Slim",
@@ -14406,6 +16466,12 @@
   "title": "Ring Ring Ring (Ha Ha Hey)",
   "checkedAt": "2026-10-15"
  },
+ "Rinzler – Daft Punk": {
+  "id": "1173629872",
+  "artist": "Daft Punk",
+  "title": "Rinzler",
+  "checkedAt": "2026-12-01"
+ },
  "RISE – Extreme": {
   "id": "2175214657",
   "artist": "Extreme",
@@ -14423,6 +16489,12 @@
   "artist": "Tiësto",
   "title": "Ritual",
   "checkedAt": "2026-10-15"
+ },
+ "River Deep, Mountain High – Céline Dion": {
+  "id": "714269312",
+  "artist": "Céline Dion",
+  "title": "River Deep, Mountain High",
+  "checkedAt": "2026-12-01"
  },
  "Roadhouse Blues – The Doors": {
   "id": "670804",
@@ -14538,17 +16610,35 @@
   "title": "Rockollection (Version intégrale)",
   "checkedAt": "2026-10-15"
  },
+ "Rockstar – Post Malone": {
+  "id": "2246940687",
+  "artist": "Post Malone",
+  "title": "rockstar",
+  "checkedAt": "2026-12-01"
+ },
  "Rodeo – Don Choa": {
   "id": "538632",
   "artist": "Don Choa",
   "title": "Rodeo",
   "checkedAt": "2026-10-15"
  },
+ "Rollin' & Scratchin' – Daft Punk": {
+  "id": "3129776",
+  "artist": "Daft Punk",
+  "title": "Rollin' & Scratchin'",
+  "checkedAt": "2026-12-01"
+ },
  "Rollin' with Kid 'n Play – Kid 'n Play": {
   "id": "85144436",
   "artist": "Kid 'n Play",
   "title": "Rollin' With Kid 'N Play",
   "checkedAt": "2026-10-15"
+ },
+ "Romantica – Dalida": {
+  "id": "139876147",
+  "artist": "Dalida",
+  "title": "Romantica (French Version)",
+  "checkedAt": "2026-12-01"
  },
  "Romeo & Juliet – Alec R. Costandinos": {
   "id": null,
@@ -14578,11 +16668,21 @@
   "title": "Rosa",
   "checkedAt": "2026-10-15"
  },
+ "Rosanna – Toto": {
+  "id": "1079628",
+  "artist": "Toto",
+  "title": "Rosanna",
+  "checkedAt": "2026-12-01"
+ },
  "Rose rouge – St Germain": {
   "id": "35946821",
   "artist": "St Germain",
   "title": "Rose rouge",
   "checkedAt": "2026-10-15"
+ },
+ "Rouge – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
  },
  "Roule – Deen Burbigo": {
   "id": "3466719731",
@@ -14625,6 +16725,12 @@
   "artist": "The Trammps",
   "title": "Rubber Band",
   "checkedAt": "2026-10-15"
+ },
+ "Rude Boy – Rihanna": {
+  "id": "4670273",
+  "artist": "Rihanna",
+  "title": "Rude Boy",
+  "checkedAt": "2026-12-01"
  },
  "Rudolph the Red-Nosed Reindeer – Gene Autry": {
   "id": "609537",
@@ -14681,6 +16787,12 @@
  "Running with the Devil – Van Halen": {
   "id": null,
   "checkedAt": "2026-10-15"
+ },
+ "Sache que je – Jean-Jacques Goldman": {
+  "id": "581839",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Sache que je",
+  "checkedAt": "2026-12-01"
  },
  "Sacrifice – Elton John": {
   "id": "44586841",
@@ -14751,6 +16863,12 @@
   "title": "Salió El Sol",
   "checkedAt": "2026-11-02"
  },
+ "Salombo – Indochine": {
+  "id": "4403250851",
+  "artist": "Indochine",
+  "title": "Salômbo (Arena Tour, Le Film)",
+  "checkedAt": "2026-12-01"
+ },
  "Salomé – Chayanne": {
   "id": "895695",
   "artist": "Chayanne",
@@ -14798,6 +16916,12 @@
   "artist": "Shurik'n",
   "title": "Samuraï",
   "checkedAt": "2026-10-15"
+ },
+ "San – Orelsan": {
+  "id": "414838102",
+  "artist": "Orelsan",
+  "title": "San",
+  "checkedAt": "2026-12-01"
  },
  "San Francisco – Maxime Le Forestier": {
   "id": "12711462",
@@ -14852,6 +16976,16 @@
   "title": "Sarà perché ti amo",
   "checkedAt": "2026-11-01"
  },
+ "Sarbacane – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
+ "Satellite – Indochine": {
+  "id": "1058200",
+  "artist": "Indochine",
+  "title": "Satellite",
+  "checkedAt": "2026-12-01"
+ },
  "Satisfaction – Benny Benassi": {
   "id": "3412442321",
   "artist": "Benny Benassi",
@@ -14876,6 +17010,12 @@
   "title": "Sauvons Vivendi",
   "checkedAt": "2026-10-15"
  },
+ "Save Me – Queen": {
+  "id": "4092338931",
+  "artist": "Queen",
+  "title": "Save Me",
+  "checkedAt": "2026-12-01"
+ },
  "Save Your Tears – The Weeknd": {
   "id": "908604632",
   "artist": "The Weeknd",
@@ -14893,6 +17033,12 @@
   "artist": "Nelly Furtado",
   "title": "Say It Right",
   "checkedAt": "2026-11-01"
+ },
+ "Say Something – A Great Big World": {
+  "id": "72299954",
+  "artist": "A Great Big World",
+  "title": "Say Something",
+  "checkedAt": "2026-12-01"
  },
  "Say Yes To Heaven – Lana Del Rey": {
   "id": "2287764037",
@@ -14935,6 +17081,13 @@
   "artist": "Sacha Distel",
   "title": "Scoubidou (Des pommes et des poires et des...)",
   "checkedAt": "2026-10-15"
+ },
+ "Scream – Michael Jackson": {
+  "id": "8164641",
+  "artist": "Michael Jackson",
+  "title": "Scream",
+  "explicit": true,
+  "checkedAt": "2026-12-01"
  },
  "Se Acabo – The Beatnuts": {
   "id": "812501572",
@@ -15067,6 +17220,16 @@
   "title": "Seul",
   "checkedAt": "2026-10-15"
  },
+ "Seul avec des potes – Orelsan": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
+ "Seul avec du monde autour – Orelsan": {
+  "id": "1544258352",
+  "artist": "Orelsan",
+  "title": "Seul avec du monde autour",
+  "checkedAt": "2026-12-01"
+ },
  "Sev – SebastiAn": {
   "id": "809833702",
   "artist": "SebastiAn",
@@ -15078,6 +17241,16 @@
   "artist": "The White Stripes",
   "title": "Seven Nation Army",
   "checkedAt": "2026-11-02"
+ },
+ "Seven Seas of Rhye – Queen": {
+  "id": "4092321591",
+  "artist": "Queen",
+  "title": "Seven Seas of Rhye",
+  "checkedAt": "2026-12-01"
+ },
+ "Seven Years – Lukas Graham": {
+  "id": null,
+  "checkedAt": "2026-12-01"
  },
  "Sex, Drug & Rock'n'roll – Lomepal": {
   "id": null,
@@ -15149,6 +17322,12 @@
   "title": "She Doesn't Mind",
   "checkedAt": "2026-10-15"
  },
+ "She Loves You – The Beatles": {
+  "id": "116348596",
+  "artist": "The Beatles",
+  "title": "She Loves You (Mono / Remastered)",
+  "checkedAt": "2026-12-01"
+ },
  "She Said – Yael Naim": {
   "id": "605703182",
   "artist": "Yael Naim",
@@ -15197,6 +17376,12 @@
   "title": "Shining Star",
   "checkedAt": "2026-10-15"
  },
+ "Shonen – Orelsan": {
+  "id": "1544258302",
+  "artist": "Orelsan",
+  "title": "Shonen",
+  "checkedAt": "2026-12-01"
+ },
  "Shook Ones, Pt. II – Mobb Deep": {
   "id": "1044157",
   "artist": "Mobb Deep",
@@ -15209,6 +17394,12 @@
   "artist": "Salt-N-Pepa",
   "title": "Shoop",
   "checkedAt": "2026-10-15"
+ },
+ "Short Circuit – Daft Punk": {
+  "id": "3135564",
+  "artist": "Daft Punk",
+  "title": "Short Circuit",
+  "checkedAt": "2026-12-01"
  },
  "Short Dick Man – 20 Fingers": {
   "id": null,
@@ -15253,6 +17444,12 @@
   "artist": "LFO",
   "title": "Shut Down",
   "checkedAt": "2026-11-02"
+ },
+ "Shut Up and Dance – Walk the Moon": {
+  "id": "90326361",
+  "artist": "Walk The Moon",
+  "title": "Shut Up and Dance",
+  "checkedAt": "2026-12-01"
  },
  "Shut Up and Dance – Walk The Moon": {
   "id": "90326361",
@@ -15330,6 +17527,16 @@
   "title": "Si triste",
   "checkedAt": "2026-10-15"
  },
+ "Si tu m'aimes – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
+ "Si tu pars – Johnny Hallyday": {
+  "id": "2156713",
+  "artist": "Johnny Hallyday",
+  "title": "Si tu pars",
+  "checkedAt": "2026-12-01"
+ },
  "Sibérie – J9ueve": {
   "id": "3622956182",
   "artist": "J9ueve",
@@ -15376,6 +17583,12 @@
   "artist": "Arcangel",
   "title": "Sigues Con El",
   "checkedAt": "2026-11-02"
+ },
+ "Silence – Stromae": {
+  "id": "6297558",
+  "artist": "Stromae",
+  "title": "Silence",
+  "checkedAt": "2026-12-01"
  },
  "Silent Lucidity – Queensrÿche": {
   "id": "7459741",
@@ -15450,6 +17663,10 @@
   "explicit": true,
   "checkedAt": "2026-11-01"
  },
+ "Sirima – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
  "Sister – Mina Tindle": {
   "id": "17325511",
   "artist": "Mina Tindle",
@@ -15473,6 +17690,12 @@
   "artist": "Swayzak",
   "title": "Skin Diving",
   "checkedAt": "2026-11-02"
+ },
+ "Skinny Love – Bon Iver": {
+  "id": "73916142",
+  "artist": "Bon Iver",
+  "title": "Skinny Love",
+  "checkedAt": "2026-12-01"
  },
  "Skylarking – Inna De Yard": {
   "id": "927115622",
@@ -15516,6 +17739,18 @@
   "title": "Smile",
   "checkedAt": "2026-10-15"
  },
+ "Smile – Michael Jackson": {
+  "id": "8164655",
+  "artist": "Michael Jackson",
+  "title": "Smile",
+  "checkedAt": "2026-12-01"
+ },
+ "Smooth – Santana": {
+  "id": "82241402",
+  "artist": "Santana",
+  "title": "Smooth (feat. Rob Thomas)",
+  "checkedAt": "2026-12-01"
+ },
  "Smooth Operator – Big Daddy Kane": {
   "id": "12343556",
   "artist": "Big Daddy Kane",
@@ -15552,6 +17787,13 @@
   "title": "So Very Hard to Go",
   "checkedAt": "2026-10-15"
  },
+ "Soirée ratée – Orelsan": {
+  "id": "3766758",
+  "artist": "Orelsan",
+  "title": "Soirée Ratée",
+  "explicit": true,
+  "checkedAt": "2026-12-01"
+ },
  "Sois pauvre et tais toi ! – Les Sales Majestés": {
   "id": "61226452",
   "artist": "Les Sales Majestés",
@@ -15563,6 +17805,12 @@
   "artist": "Destiny's Child",
   "title": "Soldier (feat. T.I. & Lil' Wayne)",
   "checkedAt": "2026-11-01"
+ },
+ "Soleil – Dalida": {
+  "id": "1165855",
+  "artist": "Dalida",
+  "title": "Soleil",
+  "checkedAt": "2026-12-01"
  },
  "Solenzara – Louis Bertignac": {
   "id": "107685578",
@@ -15606,6 +17854,12 @@
   "title": "Someone You Loved",
   "checkedAt": "2026-10-15"
  },
+ "Something – The Beatles": {
+  "id": "116348454",
+  "artist": "The Beatles",
+  "title": "Something (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "Something Just Like This – Coldplay": {
   "id": "142706538",
   "artist": "Coldplay",
@@ -15617,6 +17871,12 @@
   "artist": "Keane",
   "title": "Somewhere Only We Know",
   "checkedAt": "2026-10-15"
+ },
+ "Sommeil – Stromae": {
+  "id": "69879259",
+  "artist": "Stromae",
+  "title": "sommeil",
+  "checkedAt": "2026-12-01"
  },
  "Son homme – Miossec": {
   "id": "555959902",
@@ -15666,6 +17926,12 @@
   "title": "Sonotone",
   "checkedAt": "2026-10-15"
  },
+ "Sorry – Justin Bieber": {
+  "id": "112662366",
+  "artist": "Justin Bieber",
+  "title": "Sorry",
+  "checkedAt": "2026-12-01"
+ },
  "sous influence – Eddy de Pretto": {
   "id": "4250840701",
   "artist": "Eddy de Pretto",
@@ -15699,6 +17965,12 @@
   "artist": "Christophe Willem",
   "title": "Sous mes pas",
   "checkedAt": "2026-10-15"
+ },
+ "Souvenirs souvenirs – Johnny Hallyday": {
+  "id": "571109",
+  "artist": "Johnny Hallyday",
+  "title": "Souvenirs, souvenirs",
+  "checkedAt": "2026-12-01"
  },
  "Soviet Connection – Michael Hunter": {
   "id": "2023250297",
@@ -15754,6 +18026,12 @@
   "title": "Speechless (feat. Erika Sirola)",
   "checkedAt": "2026-11-02"
  },
+ "Speed Demon – Michael Jackson": {
+  "id": "59509441",
+  "artist": "Michael Jackson",
+  "title": "Speed Demon (2012 Remaster)",
+  "checkedAt": "2026-12-01"
+ },
  "Speedway – Space Art": {
   "id": "135320456",
   "artist": "Space Art",
@@ -15789,6 +18067,12 @@
   "artist": "Black Rebel Motorcycle Club",
   "title": "Spread Your Love",
   "checkedAt": "2026-10-15"
+ },
+ "Spread Your Wings – Queen": {
+  "id": "4092312841",
+  "artist": "Queen",
+  "title": "Spread Your Wings",
+  "checkedAt": "2026-12-01"
  },
  "Square Rooms – Al Corley": {
   "id": "124197164",
@@ -15832,6 +18116,12 @@
   "title": "Star Track (feat. De La Soul)",
   "checkedAt": "2026-11-02"
  },
+ "Starboy – The Weeknd": {
+  "id": "136886976",
+  "artist": "The Weeknd",
+  "title": "Starboy",
+  "checkedAt": "2026-12-01"
+ },
  "Stardew Valley Overture – ConcernedApe": {
   "id": "132826014",
   "artist": "ConcernedApe",
@@ -15861,6 +18151,12 @@
   "artist": "歌っちゃ王",
   "title": "STAY (カラオケ)[原曲歌手: The Kid LAROI & Justin Bieber]",
   "checkedAt": "2026-10-15"
+ },
+ "Stay with Me – Sam Smith": {
+  "id": "111780376",
+  "artist": "Sam Smith",
+  "title": "Stay With Me",
+  "checkedAt": "2026-12-01"
  },
  "Stay With Me – Sam Smith": {
   "id": "111780376",
@@ -15975,6 +18271,12 @@
   "explicit": true,
   "checkedAt": "2026-11-02"
  },
+ "Stranger in Moscow – Michael Jackson": {
+  "id": "8164643",
+  "artist": "Michael Jackson",
+  "title": "Stranger in Moscow",
+  "checkedAt": "2026-12-01"
+ },
  "Stranger Things – Kyle Dixon & Michael Stein": {
   "id": "130871168",
   "artist": "Kyle Dixon & Michael Stein",
@@ -15987,6 +18289,12 @@
   "title": "Strapped",
   "explicit": true,
   "checkedAt": "2026-11-02"
+ },
+ "Strawberry Fields Forever – The Beatles": {
+  "id": "116348294",
+  "artist": "The Beatles",
+  "title": "Strawberry Fields Forever (Remastered 2009)",
+  "checkedAt": "2026-12-01"
  },
  "Strawberry Letter 23 – The Brothers Johnson": {
   "id": "2462128",
@@ -16088,6 +18396,12 @@
   "title": "Suicide Commando",
   "checkedAt": "2026-11-02"
  },
+ "Sultans of Swing – Dire Straits": {
+  "id": "2263033",
+  "artist": "Dire Straits",
+  "title": "Sultans Of Swing",
+  "checkedAt": "2026-12-01"
+ },
  "Sultans Of Swing – Dire Straits": {
   "id": "2263033",
   "artist": "Dire Straits",
@@ -16111,6 +18425,18 @@
   "artist": "Kool & The Gang",
   "title": "Summer Madness",
   "checkedAt": "2026-11-02"
+ },
+ "Summer of '69 – Bryan Adams": {
+  "id": "88902741",
+  "artist": "Bryan Adams",
+  "title": "Summer Of '69",
+  "checkedAt": "2026-12-01"
+ },
+ "Summertime – Stromae": {
+  "id": "6297556",
+  "artist": "Stromae",
+  "title": "Summertime",
+  "checkedAt": "2026-12-01"
  },
  "Sunday Bloody Sunday – U2": {
   "id": "1579265",
@@ -16171,6 +18497,12 @@
   "artist": "Eliane Thibault",
   "title": "Supercalifragilistic (De \"Mary Poppins\")",
   "checkedAt": "2026-11-09"
+ },
+ "Superheroes – Daft Punk": {
+  "id": "3135559",
+  "artist": "Daft Punk",
+  "title": "Superheroes",
+  "checkedAt": "2026-12-01"
  },
  "Superlove – Avicii": {
   "id": "56690851",
@@ -16359,6 +18691,12 @@
   "title": "T.N.T.",
   "checkedAt": "2026-10-15"
  },
+ "T'aimer si mal – Johnny Hallyday": {
+  "id": "559286792",
+  "artist": "Johnny Hallyday",
+  "title": "T'aimer si mal (feat.Taj Mahal) (feat. Taj Mahal)",
+  "checkedAt": "2026-12-01"
+ },
  "T'es beau – Pauline Croze": {
   "id": "2532284361",
   "artist": "Pauline Croze",
@@ -16401,6 +18739,12 @@
   "title": "Take It All",
   "checkedAt": "2026-11-02"
  },
+ "Take It Easy – Eagles": {
+  "id": "68116147",
+  "artist": "Eagles",
+  "title": "Take It Easy (2013 Remaster)",
+  "checkedAt": "2026-12-01"
+ },
  "Take Me Home, Country Roads – John Denver": {
   "id": "82697686",
   "artist": "John Denver",
@@ -16418,6 +18762,12 @@
   "artist": "AFROJACK",
   "title": "Take Over Control (feat. Eva Simons) (Radio Edit)",
   "checkedAt": "2026-10-15"
+ },
+ "Taking Chances – Céline Dion": {
+  "id": "14552285",
+  "artist": "Céline Dion",
+  "title": "Taking Chances",
+  "checkedAt": "2026-12-01"
  },
  "Talk To Me, Zara – Robyn": {
   "id": "4152098462",
@@ -16456,6 +18806,12 @@
   "title": "Tata Yoyo",
   "checkedAt": "2026-10-22"
  },
+ "Taxman – The Beatles": {
+  "id": "116348398",
+  "artist": "The Beatles",
+  "title": "Taxman (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "Taxman, Mr. Thief – Cheap Trick": {
   "id": "104760734",
   "artist": "Cheap Trick",
@@ -16472,6 +18828,12 @@
   "title": "Te Mueves",
   "checkedAt": "2026-11-02"
  },
+ "Te quiero – Stromae": {
+  "id": "6297552",
+  "artist": "Stromae",
+  "title": "Te Quiero",
+  "checkedAt": "2026-12-01"
+ },
  "Te Suelto el Pelo – Yandel": {
   "id": "2494328441",
   "artist": "Yandel",
@@ -16484,6 +18846,12 @@
   "title": "Te Toque Sin Querer",
   "checkedAt": "2026-11-02"
  },
+ "Teachers – Daft Punk": {
+  "id": "3129777",
+  "artist": "Daft Punk",
+  "title": "Teachers",
+  "checkedAt": "2026-12-01"
+ },
  "Team BS – Team BS": {
   "id": "75388161",
   "artist": "Team BS",
@@ -16495,6 +18863,12 @@
   "artist": "Massive Attack",
   "title": "Teardrop (Mazaruni Dub One)",
   "checkedAt": "2026-10-15"
+ },
+ "Teardrops on My Guitar – Taylor Swift": {
+  "id": "2282498",
+  "artist": "Taylor Swift",
+  "title": "Teardrops on My Guitar (Pop Version)",
+  "checkedAt": "2026-12-01"
  },
  "Tearin' Up My Heart – *NSYNC": {
   "id": "15492663",
@@ -16520,11 +18894,21 @@
   "title": "Ted Lasso Theme",
   "checkedAt": "2026-11-20"
  },
+ "Television Rules the Nation – Daft Punk": {
+  "id": "3155982",
+  "artist": "Daft Punk",
+  "title": "Television Rules the Nation",
+  "checkedAt": "2026-12-01"
+ },
  "Tell Me Something Good – Rufus": {
   "id": "10202440",
   "artist": "Rufus",
   "title": "Tell Me Something Good",
   "checkedAt": "2026-10-15"
+ },
+ "Tell Me Why – Declan McKenna": {
+  "id": null,
+  "checkedAt": "2026-12-01"
  },
  "Tell Me Why – Supermode": {
   "id": "997537362",
@@ -16677,6 +19061,12 @@
   "title": "The Bitter End",
   "checkedAt": "2026-10-15"
  },
+ "The Blower's Daughter – Damien Rice": {
+  "id": "684038",
+  "artist": "Damien Rice",
+  "title": "The Blower's Daughter",
+  "checkedAt": "2026-12-01"
+ },
  "The Boys Are Back In Town – Thin Lizzy": {
   "id": "1101200",
   "artist": "Thin Lizzy",
@@ -16801,6 +19191,12 @@
   "title": "The First Time",
   "checkedAt": "2026-11-02"
  },
+ "The Game Has Changed – Daft Punk": {
+  "id": "1173629902",
+  "artist": "Daft Punk",
+  "title": "The Game Has Changed",
+  "checkedAt": "2026-12-01"
+ },
  "The Ghetto – Donny Hathaway": {
   "id": "7358665",
   "artist": "Donny Hathaway",
@@ -16859,6 +19255,12 @@
   "title": "The Kill",
   "checkedAt": "2026-11-01"
  },
+ "The Lady in My Life – Michael Jackson": {
+  "id": "831190",
+  "artist": "Michael Jackson",
+  "title": "The Lady in My Life",
+  "checkedAt": "2026-12-01"
+ },
  "The Landscape Listens – Caterina barbieri": {
   "id": "1597385172",
   "artist": "Caterina barbieri",
@@ -16913,6 +19315,12 @@
   "title": "The Lovecats",
   "checkedAt": "2026-11-01"
  },
+ "The Man – Taylor Swift": {
+  "id": "737967312",
+  "artist": "Taylor Swift",
+  "title": "The Man",
+  "checkedAt": "2026-12-01"
+ },
  "The Man in Me – Bob Dylan": {
   "id": "56890761",
   "artist": "Bob Dylan",
@@ -16937,6 +19345,12 @@
   "artist": "Gene Loves Jezebel",
   "title": "The Motion of Love",
   "checkedAt": "2026-11-01"
+ },
+ "The Night We Met – Lord Huron": {
+  "id": "499988832",
+  "artist": "Lord Huron",
+  "title": "The Night We Met",
+  "checkedAt": "2026-12-01"
  },
  "The Nights of Wine and Roses – Japandroids": {
   "id": "1982360747",
@@ -16989,6 +19403,12 @@
   "artist": "White Lies",
   "title": "The Price Of Love",
   "checkedAt": "2026-10-15"
+ },
+ "The Prime Time of Your Life – Daft Punk": {
+  "id": "3155976",
+  "artist": "Daft Punk",
+  "title": "The Prime Time of Your Life",
+  "checkedAt": "2026-12-01"
  },
  "The Projectionist – Sleeping At Last": {
   "id": "79827286",
@@ -17061,6 +19481,12 @@
   "artist": "Doug E. Fresh",
   "title": "The Show",
   "checkedAt": "2026-10-15"
+ },
+ "The Show Must Go On – Queen": {
+  "id": "4092326741",
+  "artist": "Queen",
+  "title": "The Show Must Go On",
+  "checkedAt": "2026-12-01"
  },
  "The Sign – Ace of Base": {
   "id": "93851026",
@@ -17140,6 +19566,18 @@
   "title": "Theme of Laura",
   "checkedAt": "2026-11-20"
  },
+ "These Are the Days of Our Lives – Queen": {
+  "id": "4092325121",
+  "artist": "Queen",
+  "title": "These Are The Days Of Our Lives",
+  "checkedAt": "2026-12-01"
+ },
+ "They Don't Care About Us – Michael Jackson": {
+  "id": "4603398",
+  "artist": "Michael Jackson",
+  "title": "They Don't Care About Us (Remastered Version)",
+  "checkedAt": "2026-12-01"
+ },
  "They Say It's Wonderful – John Coltrane": {
   "id": "1085235",
   "artist": "John Coltrane",
@@ -17218,6 +19656,13 @@
   "title": "Three Little Birds",
   "checkedAt": "2026-11-02"
  },
+ "Thrift Shop – Macklemore & Ryan Lewis": {
+  "id": "61424045",
+  "artist": "Macklemore & Ryan Lewis",
+  "title": "Thrift Shop (feat. Wanz)",
+  "explicit": true,
+  "checkedAt": "2026-12-01"
+ },
  "Thrill – Future Islands": {
   "id": "1020168642",
   "artist": "Future Islands",
@@ -17252,6 +19697,12 @@
   "title": "Tic, tic, tac",
   "checkedAt": "2026-10-15"
  },
+ "Ticket to Ride – The Beatles": {
+  "id": "116348608",
+  "artist": "The Beatles",
+  "title": "Ticket To Ride (Remastered 2015)",
+  "checkedAt": "2026-12-01"
+ },
  "Tie Me Down – Gryffin": {
   "id": "537132502",
   "artist": "Gryffin",
@@ -17275,6 +19726,12 @@
   "artist": "Hans Zimmer",
   "title": "Time",
   "checkedAt": "2026-11-02"
+ },
+ "Time – Pink Floyd": {
+  "id": "116914022",
+  "artist": "Pink Floyd",
+  "title": "Time",
+  "checkedAt": "2026-12-01"
  },
  "Time After Time – Cyndi Lauper": {
   "id": "72194073",
@@ -17390,6 +19847,12 @@
   "title": "Tomorrow",
   "checkedAt": "2026-10-15"
  },
+ "Ton autre chemin – Jean-Jacques Goldman": {
+  "id": "730187102",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Ton autre chemin",
+  "checkedAt": "2026-12-01"
+ },
  "Tonight – Fakear": {
   "id": "468663332",
   "artist": "Fakear",
@@ -17438,12 +19901,24 @@
   "title": "Tonton du bled",
   "checkedAt": "2026-10-15"
  },
+ "Too Long – Daft Punk": {
+  "id": "3135566",
+  "artist": "Daft Punk",
+  "title": "Too Long",
+  "checkedAt": "2026-12-01"
+ },
  "Too Much – Slum Village": {
   "id": "4334975102",
   "artist": "Slum Village",
   "title": "Too Much [feat. Keely]",
   "explicit": true,
   "checkedAt": "2026-11-02"
+ },
+ "Too Much Love Will Kill You – Queen": {
+  "id": "4092326081",
+  "artist": "Queen",
+  "title": "Too Much Love Will Kill You",
+  "checkedAt": "2026-12-01"
  },
  "Too Shy – Kajagoogoo": {
   "id": "3357587",
@@ -17481,6 +19956,12 @@
   "title": "Toss A Coin To Your Witcher",
   "checkedAt": "2026-11-20"
  },
+ "Touch – Daft Punk": {
+  "id": "67238734",
+  "artist": "Daft Punk",
+  "title": "Touch (feat. Paul Williams)",
+  "checkedAt": "2026-12-01"
+ },
  "Toujours Dans Mon Coeur – Frédérique Tirmont": {
   "id": "3118068",
   "artist": "Frédérique Tirmont",
@@ -17500,6 +19981,12 @@
   "title": "Toulouse",
   "checkedAt": "2026-10-15"
  },
+ "Tournent les violons – Jean-Jacques Goldman": {
+  "id": "730231702",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Tournent les violons",
+  "checkedAt": "2026-12-01"
+ },
  "Tourner la page – Zaho": {
   "id": "2243980637",
   "artist": "Zaho",
@@ -17511,6 +19998,12 @@
   "artist": "Les Caméléons",
   "title": "Tous à l'usine",
   "checkedAt": "2026-11-01"
+ },
+ "Tous les blues sont écrits pour toi – Céline Dion": {
+  "id": "627440",
+  "artist": "Céline Dion",
+  "title": "Tous les blues sont écrits pour toi",
+  "checkedAt": "2026-12-01"
  },
  "Tous les cris les S.O.S. – Daniel Balavoine": {
   "id": "886347",
@@ -17529,6 +20022,12 @@
   "artist": "Lara Fabian",
   "title": "Tout",
   "checkedAt": "2026-11-02"
+ },
+ "Tout au bout de nos peines – Johnny Hallyday": {
+  "id": "130949724",
+  "artist": "Johnny Hallyday",
+  "title": "Tout au bout de nos peines",
+  "checkedAt": "2026-12-01"
  },
  "Tout baigne – Ménélik": {
   "id": "2323295",
@@ -17552,6 +20051,12 @@
   "artist": "Sanseverino",
   "title": "Tout est dans mon sac",
   "checkedAt": "2026-10-15"
+ },
+ "Tout était dit – Jean-Jacques Goldman": {
+  "id": "581843",
+  "artist": "Jean-Jacques Goldman",
+  "title": "Tout était dit",
+  "checkedAt": "2026-12-01"
  },
  "Tout le bonheur du monde – Sinsemilia": {
   "id": "1096654652",
@@ -17582,6 +20087,12 @@
   "explicit": true,
   "checkedAt": "2026-11-01"
  },
+ "Toute la musique que j'aime – Johnny Hallyday": {
+  "id": "90602989",
+  "artist": "Johnny Hallyday",
+  "title": "Toute la musique que j'aime",
+  "checkedAt": "2026-12-01"
+ },
  "Toute première fois – Jeanne Mas": {
   "id": "3099813",
   "artist": "Jeanne Mas",
@@ -17610,6 +20121,12 @@
   "title": "Treat 'Em Right",
   "checkedAt": "2026-10-15"
  },
+ "Treat Her Like a Lady – Céline Dion": {
+  "id": "763540142",
+  "artist": "Céline Dion",
+  "title": "Treat Her Like a Lady",
+  "checkedAt": "2026-12-01"
+ },
  "Treat You Better – Shawn Mendes": {
   "id": "351594981",
   "artist": "Shawn Mendes",
@@ -17622,6 +20139,12 @@
   "title": "Tristram",
   "checkedAt": "2026-11-20"
  },
+ "Trois nuits par semaine – Indochine": {
+  "id": "1132215",
+  "artist": "Indochine",
+  "title": "Trois nuits par semaine",
+  "checkedAt": "2026-12-01"
+ },
  "Tron – Foals": {
   "id": "14687260",
   "artist": "Foals",
@@ -17633,6 +20156,12 @@
   "artist": "Spandau Ballet",
   "title": "True (Single Edit)",
   "checkedAt": "2026-10-15"
+ },
+ "Truly Madly Deeply – Savage Garden": {
+  "id": "15177682",
+  "artist": "Savage Garden",
+  "title": "Truly Madly Deeply",
+  "checkedAt": "2026-12-01"
  },
  "Try – P!nk": {
   "id": "60200381",
@@ -17664,6 +20193,12 @@
   "title": "Tsunami",
   "checkedAt": "2026-11-02"
  },
+ "Tsunami – DVBBS": {
+  "id": "463375512",
+  "artist": "DVBBS",
+  "title": "Tsunami",
+  "checkedAt": "2026-12-01"
+ },
  "Tu Es Mon Autre (Duo with Maurane) – Lara Fabian": {
   "id": "80920774",
   "artist": "Lara Fabian",
@@ -17694,6 +20229,12 @@
   "title": "Tu veux ou tu veux pas?",
   "checkedAt": "2026-10-22"
  },
+ "Tubthumping – Chumbawamba": {
+  "id": "3154917",
+  "artist": "Chumbawamba",
+  "title": "Tubthumping",
+  "checkedAt": "2026-12-01"
+ },
  "Tubular Bells – Mike Oldfield": {
   "id": "99930576",
   "artist": "Mike Oldfield",
@@ -17717,6 +20258,12 @@
   "artist": "Kevin Lyttle",
   "title": "Turn Me On",
   "checkedAt": "2026-11-01"
+ },
+ "Twist and Shout – The Beatles": {
+  "id": "116348340",
+  "artist": "The Beatles",
+  "title": "Twist And Shout (Remastered 2009)",
+  "checkedAt": "2026-12-01"
  },
  "Two Princes – Spin Doctors": {
   "id": "831294",
@@ -17759,6 +20306,18 @@
   "title": "Un autre monde",
   "checkedAt": "2026-11-01"
  },
+ "Un dimanche de janvier – Johnny Hallyday": {
+  "id": "565673552",
+  "artist": "Johnny Hallyday",
+  "title": "Un dimanche de janvier",
+  "checkedAt": "2026-12-01"
+ },
+ "Un été français – Indochine": {
+  "id": "402757482",
+  "artist": "Indochine",
+  "title": "Un été français",
+  "checkedAt": "2026-12-01"
+ },
  "Un homme debout – Claudio Capéo": {
   "id": "136216916",
   "artist": "Claudio Capéo",
@@ -17776,6 +20335,12 @@
   "artist": "Florent Marchet",
   "title": "Un jour l'occident",
   "checkedAt": "2026-11-02"
+ },
+ "Un jour viendra – Johnny Hallyday": {
+  "id": "922448",
+  "artist": "Johnny Hallyday",
+  "title": "Un jour viendra",
+  "checkedAt": "2026-12-01"
  },
  "Un jour, mon prince viendra – Rachel Pignot": {
   "id": "4588791",
@@ -17801,11 +20366,21 @@
   "title": "Un seul jour",
   "checkedAt": "2026-10-15"
  },
+ "Un singe en hiver – Indochine": {
+  "id": "870115",
+  "artist": "Indochine",
+  "title": "Un singe en hiver",
+  "checkedAt": "2026-12-01"
+ },
  "Un-Break My Heart – Toni Braxton": {
   "id": "67163992",
   "artist": "Toni Braxton",
   "title": "Un-Break My Heart",
   "checkedAt": "2026-10-15"
+ },
+ "Un, deux, trois – Jean-Jacques Goldman": {
+  "id": null,
+  "checkedAt": "2026-12-01"
  },
  "Una Vaina Loca – Fuego": {
   "id": "1447823602",
@@ -17926,6 +20501,12 @@
   "title": "Unholy",
   "checkedAt": "2026-10-15"
  },
+ "Unisexe – Indochine": {
+  "id": "1058174",
+  "artist": "Indochine",
+  "title": "Unisexe",
+  "checkedAt": "2026-12-01"
+ },
  "Unplugged #4: La nuit – Sopico": {
   "id": "467133042",
   "artist": "Sopico",
@@ -17949,6 +20530,12 @@
   "artist": "Robert Hood",
   "title": "Untitled 4",
   "checkedAt": "2026-11-02"
+ },
+ "Up Saw Liz – Stromae": {
+  "id": "5078975",
+  "artist": "Stromae",
+  "title": "Up Saw Liz",
+  "checkedAt": "2026-12-01"
  },
  "Upgrade (A Baymar College College) – Deltron 3030": {
   "id": "10868211",
@@ -18009,6 +20596,16 @@
   "artist": "Ozuna",
   "title": "Vaina Loca",
   "checkedAt": "2026-11-02"
+ },
+ "Valerie – Amy Winehouse": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
+ "Valerie – Mark Ronson": {
+  "id": "7923756",
+  "artist": "Mark Ronson",
+  "title": "Valerie (feat. Amy Winehouse) (Version Revisited)",
+  "checkedAt": "2026-12-01"
  },
  "Vampire – Olivia Rodrigo": {
   "id": null,
@@ -18161,6 +20758,12 @@
   "title": "Vivre Dans L'Urgence",
   "checkedAt": "2026-10-15"
  },
+ "Vivre pour le meilleur – Johnny Hallyday": {
+  "id": "922465",
+  "artist": "Johnny Hallyday",
+  "title": "Vivre pour le meilleur",
+  "checkedAt": "2026-12-01"
+ },
  "Vogue – Madonna": {
   "id": "723903",
   "artist": "Madonna",
@@ -18190,6 +20793,22 @@
   "artist": "Jean-Louis Aubert",
   "title": "Voilà c'est fini",
   "checkedAt": "2026-10-15"
+ },
+ "Vole – Céline Dion": {
+  "id": "4762944",
+  "artist": "Céline Dion",
+  "title": "Vole",
+  "checkedAt": "2026-12-01"
+ },
+ "Voler – Céline Dion": {
+  "id": null,
+  "checkedAt": "2026-12-01"
+ },
+ "Voyager – Daft Punk": {
+  "id": "3135562",
+  "artist": "Daft Punk",
+  "title": "Voyager",
+  "checkedAt": "2026-12-01"
  },
  "Vue d'en face – Yelle": {
   "id": "992341672",
@@ -18255,11 +20874,23 @@
   "title": "Walking On Sunshine",
   "checkedAt": "2026-10-15"
  },
+ "Walking on Sunshine – Katrina and the Waves": {
+  "id": "3166724",
+  "artist": "Katrina & The Waves",
+  "title": "Walking On Sunshine",
+  "checkedAt": "2026-12-01"
+ },
  "Walt Whitman's Niece – Billy Bragg": {
   "id": "2217004677",
   "artist": "Billy Bragg",
   "title": "Walt Whitman's Niece",
   "checkedAt": "2026-11-01"
+ },
+ "Wanna Be Startin' Somethin' – Michael Jackson": {
+  "id": "831216",
+  "artist": "Michael Jackson",
+  "title": "Wanna Be Startin' Somethin'",
+  "checkedAt": "2026-12-01"
  },
  "Wanna Be Your Baby – Zara Larsson": {
   "id": "87284101",
@@ -18278,6 +20909,12 @@
   "artist": "Bon Jovi",
   "title": "Wanted Dead Or Alive",
   "checkedAt": "2026-11-02"
+ },
+ "Water and a Flame – Céline Dion": {
+  "id": "71917574",
+  "artist": "Céline Dion",
+  "title": "Water and a Flame",
+  "checkedAt": "2026-12-01"
  },
  "Waterfalls – TLC": {
   "id": "1043894",
@@ -18314,6 +20951,12 @@
   "artist": "Jung Jaeil",
   "title": "Way Back then",
   "checkedAt": "2026-11-20"
+ },
+ "We Are Never Ever Getting Back Together – Taylor Swift": {
+  "id": "529117841",
+  "artist": "Taylor Swift",
+  "title": "We Are Never Ever Getting Back Together",
+  "checkedAt": "2026-12-01"
  },
  "We Belong Together – Gavin DeGraw": {
   "id": "13161306",
@@ -18455,6 +21098,12 @@
   "title": "Whatever You Want",
   "checkedAt": "2026-11-02"
  },
+ "When a Man Loves a Woman – Percy Sledge": {
+  "id": "727540",
+  "artist": "Percy Sledge",
+  "title": "When a Man Loves a Woman",
+  "checkedAt": "2026-12-01"
+ },
  "When I Come Around – Green Day": {
   "id": "678053",
   "artist": "Green Day",
@@ -18478,6 +21127,12 @@
   "artist": "Billy Ocean",
   "title": "When the Going Gets Tough, The Tough Get Going",
   "checkedAt": "2026-11-02"
+ },
+ "when the party's over – Billie Eilish": {
+  "id": "655095962",
+  "artist": "Billie Eilish",
+  "title": "when the party's over",
+  "checkedAt": "2026-12-01"
  },
  "When You Told Me You Loved Me – Jessica Simpson": {
   "id": "624373",
@@ -18576,6 +21231,12 @@
   "title": "Who Goes There",
   "checkedAt": "2026-11-02"
  },
+ "Who Is It – Michael Jackson": {
+  "id": "15593567",
+  "artist": "Michael Jackson",
+  "title": "Who Is It",
+  "checkedAt": "2026-12-01"
+ },
  "Who You Callin' Crazy – The Rolling Stones": {
   "id": "4337464042",
   "artist": "The Rolling Stones",
@@ -18640,6 +21301,12 @@
   "title": "Why?",
   "checkedAt": "2026-10-15"
  },
+ "Wicked Game – Chris Isaak": {
+  "id": "788457",
+  "artist": "Chris Isaak",
+  "title": "Wicked Game (Remastered)",
+  "checkedAt": "2026-12-01"
+ },
  "Wild Thing – Tone Loc": {
   "id": "84364029",
   "artist": "Tone-Loc",
@@ -18656,6 +21323,12 @@
   "id": null,
   "checkedAt": "2026-10-15"
  },
+ "Wildest Dreams – Taylor Swift": {
+  "id": "89077561",
+  "artist": "Taylor Swift",
+  "title": "Wildest Dreams",
+  "checkedAt": "2026-12-01"
+ },
  "Wildfire – SBTRKT": {
   "id": "12292186",
   "artist": "SBTRKT",
@@ -18667,6 +21340,12 @@
   "artist": "Billie Eilish",
   "title": "WILDFLOWER",
   "checkedAt": "2026-11-02"
+ },
+ "Will You Be There – Michael Jackson": {
+  "id": "15593569",
+  "artist": "Michael Jackson",
+  "title": "Will You Be There",
+  "checkedAt": "2026-12-01"
  },
  "Wind Of Change – Scorpions": {
   "id": "927900",
@@ -18710,11 +21389,23 @@
   "title": "With A Little Help From My Friends",
   "checkedAt": "2026-11-02"
  },
+ "With a Little Help from My Friends – The Beatles": {
+  "id": "116348672",
+  "artist": "The Beatles",
+  "title": "With A Little Help From My Friends (Remastered 2009)",
+  "checkedAt": "2026-12-01"
+ },
  "With The Ink Of A Ghost – José González": {
   "id": "96049540",
   "artist": "José González",
   "title": "With The Ink Of A Ghost",
   "checkedAt": "2026-11-01"
+ },
+ "Within – Daft Punk": {
+  "id": "67238731",
+  "artist": "Daft Punk",
+  "title": "Within",
+  "checkedAt": "2026-12-01"
  },
  "Without Me – Eminem": {
   "id": "916424",
@@ -18891,6 +21582,12 @@
   "title": "Yes Sir, I Can Boogie",
   "checkedAt": "2026-10-15"
  },
+ "Yesterday – Frank Sinatra": {
+  "id": "70835064",
+  "artist": "Frank Sinatra",
+  "title": "Yesterday",
+  "checkedAt": "2026-12-01"
+ },
  "Yesterday – Loyle Carner": {
   "id": "1130752542",
   "artist": "Loyle Carner",
@@ -18944,6 +21641,18 @@
   "artist": "Diana Ross",
   "title": "You Are Everything",
   "checkedAt": "2026-11-02"
+ },
+ "You Are Not Alone – Michael Jackson": {
+  "id": "8164649",
+  "artist": "Michael Jackson",
+  "title": "You Are Not Alone",
+  "checkedAt": "2026-12-01"
+ },
+ "You Can Leave Your Hat On – Joe Cocker": {
+  "id": "3104719",
+  "artist": "Joe Cocker",
+  "title": "You Can Leave Your Hat On",
+  "checkedAt": "2026-12-01"
  },
  "You Can't Hurry Love – The Supremes": {
   "id": "79621446",
@@ -19024,6 +21733,12 @@
   "title": "You Really Got Me (2015 Remaster)",
   "checkedAt": "2026-10-15"
  },
+ "You Rock My World – Michael Jackson": {
+  "id": "13129211",
+  "artist": "Michael Jackson",
+  "title": "You Rock My World (Radio Edit)",
+  "checkedAt": "2026-12-01"
+ },
  "You Won't Forget Me – La Bouche": {
   "id": "76461375",
   "artist": "La Bouche",
@@ -19041,6 +21756,12 @@
   "artist": "James Blunt",
   "title": "You're Beautiful",
   "checkedAt": "2026-10-15"
+ },
+ "You're My Best Friend – Queen": {
+  "id": "4092338911",
+  "artist": "Queen",
+  "title": "You're My Best Friend",
+  "checkedAt": "2026-12-01"
  },
  "You're The First, The Last, My Everything – Barry White": {
   "id": "537995772",
@@ -19078,6 +21799,12 @@
   "title": "Zdarlight",
   "checkedAt": "2026-10-15"
  },
+ "Ziggy – Céline Dion": {
+  "id": "1073579",
+  "artist": "Céline Dion",
+  "title": "Ziggy (Un garçon pas comme les autres)",
+  "checkedAt": "2026-12-01"
+ },
  "Zobi la mouche – Les Négresses Vertes": {
   "id": "355635601",
   "artist": "Les Négresses Vertes",
@@ -19095,6 +21822,12 @@
   "artist": "Laura Shigihara",
   "title": "Zombies on Your Lawn",
   "checkedAt": "2026-11-20"
+ },
+ "Zone – Orelsan": {
+  "id": "414838192",
+  "artist": "Orelsan",
+  "title": "Zone (feat. Nekfeu & Dizzee Rascal)",
+  "checkedAt": "2026-12-01"
  },
  "Zorro est arrivé – Henri Salvador": {
   "id": "3130426",

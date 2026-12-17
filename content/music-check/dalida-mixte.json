@@ -1,0 +1,567 @@
+{
+  "quizId": "dalida-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "dld-01",
+      "query": {
+        "artist": "Dalida",
+        "title": "Gigi l'amoroso"
+      },
+      "found": {
+        "id": "1149282",
+        "isrc": "FRZ017401250",
+        "title": "Gigi l'amoroso",
+        "artist": "Dalida",
+        "album": "La Legende",
+        "durationS": 447,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1149282",
+        "explicit": false,
+        "rank": 792526
+      },
+      "alternatives": [
+        {
+          "id": "1165859",
+          "title": "Gigi l'amoroso (French Version)",
+          "artist": "Dalida",
+          "album": "Ses Grands Succes",
+          "durationS": 447,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1165859",
+          "explicit": false,
+          "rank": 421322
+        },
+        {
+          "id": "7423583",
+          "title": "Gigi L'Amoroso (Italian Version)",
+          "artist": "Dalida",
+          "album": "Per Sempre (Best of Italien)",
+          "durationS": 458,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/7423583",
+          "explicit": false,
+          "rank": 406326
+        },
+        {
+          "id": "139876325",
+          "title": "Gigi l'amoroso",
+          "artist": "Dalida",
+          "album": "Les 50 plus belles chansons",
+          "durationS": 447,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/139876325",
+          "explicit": false,
+          "rank": 357374
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dld-02",
+      "query": {
+        "artist": "Dalida",
+        "title": "Bambino"
+      },
+      "found": {
+        "id": "139876103",
+        "isrc": "FRZ015700070",
+        "title": "Bambino",
+        "artist": "Dalida",
+        "album": "Les 50 plus belles chansons",
+        "durationS": 211,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/139876103",
+        "explicit": false,
+        "rank": 682374
+      },
+      "alternatives": [
+        {
+          "id": "1107557",
+          "title": "Bambino",
+          "artist": "Dalida",
+          "album": "Bambino Vol 1",
+          "durationS": 211,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1107557",
+          "explicit": false,
+          "rank": 358131
+        },
+        {
+          "id": "1582022",
+          "title": "Bambino",
+          "artist": "Dalida",
+          "album": "40 succès en or",
+          "durationS": 211,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1582022",
+          "explicit": false,
+          "rank": 382701
+        },
+        {
+          "id": "1165860",
+          "title": "Bambino",
+          "artist": "Dalida",
+          "album": "Ses Grands Succes",
+          "durationS": 211,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1165860",
+          "explicit": false,
+          "rank": 312745
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dld-03",
+      "query": {
+        "artist": "Dalida",
+        "title": "Il venait d'avoir 18 ans"
+      },
+      "found": {
+        "id": "1165845",
+        "isrc": "FRZ017301530",
+        "title": "Il venait d'avoir 18 ans",
+        "artist": "Dalida",
+        "album": "Ses Grands Succes",
+        "durationS": 175,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1165845",
+        "explicit": false,
+        "rank": 759144
+      },
+      "alternatives": [
+        {
+          "id": "139876215",
+          "title": "Il venait d'avoir 18 ans",
+          "artist": "Dalida",
+          "album": "Les 50 plus belles chansons",
+          "durationS": 175,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/139876215",
+          "explicit": false,
+          "rank": 390316
+        },
+        {
+          "id": "1582049",
+          "title": "Il venait d'avoir 18 ans",
+          "artist": "Dalida",
+          "album": "40 succès en or",
+          "durationS": 175,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1582049",
+          "explicit": false,
+          "rank": 360229
+        },
+        {
+          "id": "2716145442",
+          "title": "Il venait d'avoir 18 ans",
+          "artist": "Dalida",
+          "album": "Julien",
+          "durationS": 176,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2716145442",
+          "explicit": false,
+          "rank": 185711
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dld-04",
+      "query": {
+        "artist": "Dalida",
+        "title": "Laissez-moi danser"
+      },
+      "found": {
+        "id": "7314746",
+        "isrc": "FRZ019502890",
+        "title": "Laissez-moi danser",
+        "artist": "Dalida",
+        "album": "Comme Si J'Etais La",
+        "durationS": 352,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/7314746",
+        "explicit": false,
+        "rank": 751420
+      },
+      "alternatives": [
+        {
+          "id": "1438390832",
+          "title": "Laissez-moi danser",
+          "artist": "Dalida",
+          "album": "Laissez-moi danser",
+          "durationS": 226,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1438390832",
+          "explicit": false,
+          "rank": 562345
+        },
+        {
+          "id": "597265342",
+          "title": "Laissez-moi danser",
+          "artist": "Dalida",
+          "album": "LES NUMEROS UN DE DALIDA",
+          "durationS": 226,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/597265342",
+          "explicit": false,
+          "rank": 359184
+        },
+        {
+          "id": "1149273",
+          "title": "Monday, Tuesday... Laissez-moi danser",
+          "artist": "Dalida",
+          "album": "La Legende",
+          "durationS": 227,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1149273",
+          "explicit": false,
+          "rank": 815323
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dld-05",
+      "query": {
+        "artist": "Dalida",
+        "title": "Salma ya salama"
+      },
+      "found": {
+        "id": "139876311",
+        "isrc": "FRZ017701370",
+        "title": "Salma Ya Salama",
+        "artist": "Dalida",
+        "album": "Les 50 plus belles chansons",
+        "durationS": 183,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/139876311",
+        "explicit": false,
+        "rank": 745392
+      },
+      "alternatives": [
+        {
+          "id": "71560140",
+          "title": "Salma Ya Salama",
+          "artist": "Dalida",
+          "album": "L'Intégrale Des Enregistrements Orlando",
+          "durationS": 183,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/71560140",
+          "explicit": false,
+          "rank": 543738
+        },
+        {
+          "id": "1582043",
+          "title": "Salma Ya Salama",
+          "artist": "Dalida",
+          "album": "40 succès en or",
+          "durationS": 183,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1582043",
+          "explicit": false,
+          "rank": 483613
+        },
+        {
+          "id": "1140634",
+          "title": "Salma Ya Salama (Arabic Version)",
+          "artist": "Dalida",
+          "album": "Escales Autour Du Monde",
+          "durationS": 188,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1140634",
+          "explicit": false,
+          "rank": 433188
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dld-06",
+      "query": {
+        "artist": "Dalida",
+        "title": "Génération 78"
+      },
+      "found": {
+        "id": "71560144",
+        "isrc": "FRZ017800810",
+        "title": "Génération 78",
+        "artist": "Dalida",
+        "album": "L'Intégrale Des Enregistrements Orlando",
+        "durationS": 405,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/71560144",
+        "explicit": false,
+        "rank": 471149
+      },
+      "alternatives": [
+        {
+          "id": "1149278",
+          "title": "Génération 78",
+          "artist": "Dalida",
+          "album": "La Legende",
+          "durationS": 405,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1149278",
+          "explicit": false,
+          "rank": 289702
+        },
+        {
+          "id": "2716155362",
+          "title": "Génération 78",
+          "artist": "Dalida",
+          "album": "Génération 78",
+          "durationS": 405,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2716155362",
+          "explicit": false,
+          "rank": 159911
+        },
+        {
+          "id": "2716155372",
+          "title": "Voilà pourquoi je chante",
+          "artist": "Dalida",
+          "album": "Génération 78",
+          "durationS": 444,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2716155372",
+          "explicit": false,
+          "rank": 105532
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dld-07",
+      "query": {
+        "artist": "Dalida",
+        "title": "J'attendrai"
+      },
+      "found": {
+        "id": "71560103",
+        "isrc": "FRZ017501370",
+        "title": "J'attendrai",
+        "artist": "Dalida",
+        "album": "L'Intégrale Des Enregistrements Orlando",
+        "durationS": 251,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/71560103",
+        "explicit": false,
+        "rank": 649775
+      },
+      "alternatives": [
+        {
+          "id": "1165851",
+          "title": "J'attendrai",
+          "artist": "Dalida",
+          "album": "Ses Grands Succes",
+          "durationS": 251,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1165851",
+          "explicit": false,
+          "rank": 359054
+        },
+        {
+          "id": "1149270",
+          "title": "J'attendrai",
+          "artist": "Dalida",
+          "album": "La Legende",
+          "durationS": 251,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1149270",
+          "explicit": false,
+          "rank": 183708
+        },
+        {
+          "id": "2716147242",
+          "title": "J'attendrai",
+          "artist": "Dalida",
+          "album": "J'attendrai",
+          "durationS": 252,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2716147242",
+          "explicit": false,
+          "rank": 192217
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dld-08",
+      "query": {
+        "artist": "Dalida",
+        "title": "Je suis malade"
+      },
+      "found": {
+        "id": "139876239",
+        "isrc": "FRZ017301570",
+        "title": "Je suis malade",
+        "artist": "Dalida",
+        "album": "Les 50 plus belles chansons",
+        "durationS": 254,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/139876239",
+        "explicit": false,
+        "rank": 668798
+      },
+      "alternatives": [
+        {
+          "id": "1126325",
+          "title": "Je suis malade",
+          "artist": "Dalida",
+          "album": "Chante Les Grands Auteurs",
+          "durationS": 254,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1126325",
+          "explicit": false,
+          "rank": 256036
+        },
+        {
+          "id": "1182792",
+          "title": "Je suis malade",
+          "artist": "Dalida",
+          "album": "Volume 3",
+          "durationS": 254,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1182792",
+          "explicit": false,
+          "rank": 220885
+        },
+        {
+          "id": "2716145402",
+          "title": "Je suis malade",
+          "artist": "Dalida",
+          "album": "Julien",
+          "durationS": 255,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2716145402",
+          "explicit": false,
+          "rank": 113760
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dld-09",
+      "query": {
+        "artist": "Dalida",
+        "title": "Les enfants du Pirée"
+      },
+      "found": {
+        "id": "139876145",
+        "isrc": "FRZ016000070",
+        "title": "Les enfants du Pirée",
+        "artist": "Dalida",
+        "album": "Les 50 plus belles chansons",
+        "durationS": 153,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/139876145",
+        "explicit": false,
+        "rank": 406996
+      },
+      "alternatives": [
+        {
+          "id": "1582029",
+          "title": "Les enfants du Pirée",
+          "artist": "Dalida",
+          "album": "40 succès en or",
+          "durationS": 153,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1582029",
+          "explicit": false,
+          "rank": 325957
+        },
+        {
+          "id": "6295910",
+          "title": "Les Enfants Du Piree",
+          "artist": "Dalida",
+          "album": "Vintage Music No. 84 - LP: Dalida",
+          "durationS": 145,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/6295910",
+          "explicit": false,
+          "rank": 231602
+        },
+        {
+          "id": "2716227292",
+          "title": "Les enfants du Pirée",
+          "artist": "Dalida",
+          "album": "Les enfants du Pirée",
+          "durationS": 153,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2716227292",
+          "explicit": false,
+          "rank": 98661
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "dld-10",
+      "query": {
+        "artist": "Dalida",
+        "title": "Histoire d'aimer"
+      },
+      "found": {
+        "id": "1182618",
+        "isrc": "FRZ017700780",
+        "title": "Histoire d'aimer",
+        "artist": "Dalida",
+        "album": "Vol. 10 L'An 2005",
+        "durationS": 244,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1182618",
+        "explicit": false,
+        "rank": 39507
+      },
+      "alternatives": [
+        {
+          "id": "2716153342",
+          "title": "Histoire d'aimer",
+          "artist": "Dalida",
+          "album": "Salma Ya Salama",
+          "durationS": 244,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2716153342",
+          "explicit": false,
+          "rank": 32148
+        },
+        {
+          "id": "7509344",
+          "title": "Histoire d'aimer",
+          "artist": "Dalida",
+          "album": "Les Annees Barclay",
+          "durationS": 244,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/7509344",
+          "explicit": false,
+          "rank": 30965
+        },
+        {
+          "id": "139876115",
+          "title": "Histoire d'un amour",
+          "artist": "Dalida",
+          "album": "Les 50 plus belles chansons",
+          "durationS": 185,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/139876115",
+          "explicit": false,
+          "rank": 688760
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

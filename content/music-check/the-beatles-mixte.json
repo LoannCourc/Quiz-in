@@ -1,0 +1,567 @@
+{
+  "quizId": "the-beatles-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "btl-01",
+      "query": {
+        "artist": "The Beatles",
+        "title": "Let It Be"
+      },
+      "found": {
+        "id": "116348656",
+        "isrc": "GBAYE0601713",
+        "title": "Let It Be (Remastered 2009)",
+        "artist": "The Beatles",
+        "album": "Let It Be (Remastered 2009)",
+        "durationS": 243,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/116348656",
+        "explicit": false,
+        "rank": 892844
+      },
+      "alternatives": [
+        {
+          "id": "116348642",
+          "title": "Let It Be (Remastered 2015)",
+          "artist": "The Beatles",
+          "album": "1 (Remastered 2015)",
+          "durationS": 230,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348642",
+          "explicit": false,
+          "rank": 605713
+        },
+        {
+          "id": "475334292",
+          "title": "Let It Be (Naked Version / Remastered 2013)",
+          "artist": "The Beatles",
+          "album": "Let It Be... Naked (Remastered)",
+          "durationS": 234,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/475334292",
+          "explicit": false,
+          "rank": 464216
+        },
+        {
+          "id": "116348134",
+          "title": "Let It Be (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "The Beatles 1967 - 1970 (Remastered 2009)",
+          "durationS": 230,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348134",
+          "explicit": false,
+          "rank": 426104
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "btl-02",
+      "query": {
+        "artist": "The Beatles",
+        "title": "Yesterday"
+      },
+      "found": {
+        "id": "116348612",
+        "isrc": "GBUM71505917",
+        "title": "Yesterday (Remastered 2015)",
+        "artist": "The Beatles",
+        "album": "1 (Remastered 2015)",
+        "durationS": 123,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/116348612",
+        "explicit": false,
+        "rank": 815446
+      },
+      "alternatives": [
+        {
+          "id": "116348366",
+          "title": "Yesterday (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "Help! (Remastered 2009)",
+          "durationS": 123,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348366",
+          "explicit": false,
+          "rank": 651484
+        },
+        {
+          "id": "116348164",
+          "title": "Yesterday (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "The Beatles 1962 - 1966 (Remastered 2009)",
+          "durationS": 123,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348164",
+          "explicit": false,
+          "rank": 439632
+        },
+        {
+          "id": "122171900",
+          "title": "Yesterday (Take 1)",
+          "artist": "The Beatles",
+          "album": "Anthology 2",
+          "durationS": 152,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/122171900",
+          "explicit": false,
+          "rank": 217377
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "btl-03",
+      "query": {
+        "artist": "The Beatles",
+        "title": "Come Together"
+      },
+      "found": {
+        "id": "116348452",
+        "isrc": "GBAYE0601690",
+        "title": "Come Together (Remastered 2009)",
+        "artist": "The Beatles",
+        "album": "Abbey Road (Remastered 2009)",
+        "durationS": 258,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/116348452",
+        "explicit": false,
+        "rank": 841971
+      },
+      "alternatives": [
+        {
+          "id": "116348128",
+          "title": "Come Together (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "The Beatles 1967 - 1970 (Remastered 2009)",
+          "durationS": 258,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348128",
+          "explicit": false,
+          "rank": 456627
+        },
+        {
+          "id": "116348640",
+          "title": "Come Together (Remastered 2015)",
+          "artist": "The Beatles",
+          "album": "1 (Remastered 2015)",
+          "durationS": 258,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348640",
+          "explicit": false,
+          "rank": 480400
+        },
+        {
+          "id": "760429682",
+          "title": "Come Together (Take 5)",
+          "artist": "The Beatles",
+          "album": "Abbey Road (Super Deluxe Edition)",
+          "durationS": 208,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/760429682",
+          "explicit": false,
+          "rank": 191537
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "btl-04",
+      "query": {
+        "artist": "The Beatles",
+        "title": "Here Comes the Sun"
+      },
+      "found": {
+        "id": "116348464",
+        "isrc": "GBAYE0601696",
+        "title": "Here Comes The Sun (Remastered 2009)",
+        "artist": "The Beatles",
+        "album": "Abbey Road (Remastered 2009)",
+        "durationS": 184,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/116348464",
+        "explicit": false,
+        "rank": 886736
+      },
+      "alternatives": [
+        {
+          "id": "116348126",
+          "title": "Here Comes The Sun (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "The Beatles 1967 - 1970 (Remastered 2009)",
+          "durationS": 184,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348126",
+          "explicit": false,
+          "rank": 525885
+        },
+        {
+          "id": "760429662",
+          "title": "Here Comes The Sun (Take 9)",
+          "artist": "The Beatles",
+          "album": "Abbey Road (Super Deluxe Edition)",
+          "durationS": 221,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/760429662",
+          "explicit": false,
+          "rank": 255405
+        },
+        {
+          "id": "3662731072",
+          "title": "Here Comes The Sun (Take 9)",
+          "artist": "The Beatles",
+          "album": "Anthology 4",
+          "durationS": 221,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3662731072",
+          "explicit": false,
+          "rank": 218192
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "btl-05",
+      "query": {
+        "artist": "The Beatles",
+        "title": "Help!"
+      },
+      "found": {
+        "id": "116348610",
+        "isrc": "GBUM71505900",
+        "title": "Help! (Remastered 2015)",
+        "artist": "The Beatles",
+        "album": "1 (Remastered 2015)",
+        "durationS": 137,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/116348610",
+        "explicit": false,
+        "rank": 801707
+      },
+      "alternatives": [
+        {
+          "id": "116348342",
+          "title": "Help! (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "Help! (Remastered 2009)",
+          "durationS": 137,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348342",
+          "explicit": false,
+          "rank": 518063
+        },
+        {
+          "id": "116348166",
+          "title": "Help! (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "The Beatles 1962 - 1966 (Remastered 2009)",
+          "durationS": 137,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348166",
+          "explicit": false,
+          "rank": 446054
+        },
+        {
+          "id": "126848587",
+          "title": "Help!",
+          "artist": "The Beatles",
+          "album": "Love",
+          "durationS": 139,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/126848587",
+          "explicit": false,
+          "rank": 388393
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "btl-06",
+      "query": {
+        "artist": "The Beatles",
+        "title": "Penny Lane"
+      },
+      "found": {
+        "id": "116348624",
+        "isrc": "GBUM71505909",
+        "title": "Penny Lane (Remastered 2015)",
+        "artist": "The Beatles",
+        "album": "1 (Remastered 2015)",
+        "durationS": 179,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/116348624",
+        "explicit": false,
+        "rank": 654575
+      },
+      "alternatives": [
+        {
+          "id": "116348296",
+          "title": "Penny Lane (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "Magical Mystery Tour (Remastered 2009)",
+          "durationS": 179,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348296",
+          "explicit": false,
+          "rank": 483656
+        },
+        {
+          "id": "116348086",
+          "title": "Penny Lane (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "The Beatles 1967 - 1970 (Remastered 2009)",
+          "durationS": 179,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348086",
+          "explicit": false,
+          "rank": 482057
+        },
+        {
+          "id": "363733261",
+          "title": "Penny Lane (Stereo Mix 2017)",
+          "artist": "The Beatles",
+          "album": "Sgt. Pepper's Lonely Hearts Club Band (Deluxe Edition)",
+          "durationS": 181,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/363733261",
+          "explicit": false,
+          "rank": 281227
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "btl-07",
+      "query": {
+        "artist": "The Beatles",
+        "title": "Yellow Submarine"
+      },
+      "found": {
+        "id": "116348724",
+        "isrc": "GBAYE0601677",
+        "title": "Yellow Submarine (Remastered 2009)",
+        "artist": "The Beatles",
+        "album": "Yellow Submarine (Remastered 2009)",
+        "durationS": 158,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/116348724",
+        "explicit": false,
+        "rank": 687116
+      },
+      "alternatives": [
+        {
+          "id": "116348620",
+          "title": "Yellow Submarine (Remastered 2015)",
+          "artist": "The Beatles",
+          "album": "1 (Remastered 2015)",
+          "durationS": 157,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348620",
+          "explicit": false,
+          "rank": 527629
+        },
+        {
+          "id": "116348408",
+          "title": "Yellow Submarine (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "Revolver (Remastered 2009)",
+          "durationS": 157,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348408",
+          "explicit": false,
+          "rank": 466191
+        },
+        {
+          "id": "475334042",
+          "title": "Yellow Submarine",
+          "artist": "The Beatles",
+          "album": "Yellow Submarine Songtrack",
+          "durationS": 158,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/475334042",
+          "explicit": false,
+          "rank": 467123
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "btl-08",
+      "query": {
+        "artist": "The Beatles",
+        "title": "Eleanor Rigby"
+      },
+      "found": {
+        "id": "116348622",
+        "isrc": "GBUM71505894",
+        "title": "Eleanor Rigby (Remastered 2015)",
+        "artist": "The Beatles",
+        "album": "1 (Remastered 2015)",
+        "durationS": 124,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/116348622",
+        "explicit": false,
+        "rank": 729218
+      },
+      "alternatives": [
+        {
+          "id": "116348400",
+          "title": "Eleanor Rigby (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "Revolver (Remastered 2009)",
+          "durationS": 124,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348400",
+          "explicit": false,
+          "rank": 627650
+        },
+        {
+          "id": "475334062",
+          "title": "Eleanor Rigby",
+          "artist": "The Beatles",
+          "album": "Yellow Submarine Songtrack",
+          "durationS": 124,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/475334062",
+          "explicit": false,
+          "rank": 490386
+        },
+        {
+          "id": "116348188",
+          "title": "Eleanor Rigby (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "The Beatles 1962 - 1966 (Remastered 2009)",
+          "durationS": 124,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348188",
+          "explicit": false,
+          "rank": 387242
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "btl-09",
+      "query": {
+        "artist": "The Beatles",
+        "title": "Michelle"
+      },
+      "found": {
+        "id": "116348264",
+        "isrc": "GBAYE0601485",
+        "title": "Michelle (Remastered 2009)",
+        "artist": "The Beatles",
+        "album": "Rubber Soul (Remastered 2009)",
+        "durationS": 161,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/116348264",
+        "explicit": false,
+        "rank": 721978
+      },
+      "alternatives": [
+        {
+          "id": "116348180",
+          "title": "Michelle (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "The Beatles 1962 - 1966 (Remastered 2009)",
+          "durationS": 161,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348180",
+          "explicit": false,
+          "rank": 368953
+        },
+        {
+          "id": "4178471742",
+          "title": "Michelle (Take 1)",
+          "artist": "The Beatles",
+          "album": "Michelle (Take 1)",
+          "durationS": 196,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4178471742",
+          "explicit": false,
+          "rank": 475831
+        },
+        {
+          "id": "4316774892",
+          "title": "Michelle (Mono)",
+          "artist": "The Beatles",
+          "album": "Rubber Soul (Super Deluxe)",
+          "durationS": 158,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4316774892",
+          "explicit": false,
+          "rank": 163601
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "btl-10",
+      "query": {
+        "artist": "The Beatles",
+        "title": "All You Need Is Love"
+      },
+      "found": {
+        "id": "116348626",
+        "isrc": "GBUM71505889",
+        "title": "All You Need Is Love (Remastered 2015)",
+        "artist": "The Beatles",
+        "album": "1 (Remastered 2015)",
+        "durationS": 230,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/116348626",
+        "explicit": false,
+        "rank": 676708
+      },
+      "alternatives": [
+        {
+          "id": "116348300",
+          "title": "All You Need Is Love (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "Magical Mystery Tour (Remastered 2009)",
+          "durationS": 230,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348300",
+          "explicit": false,
+          "rank": 567200
+        },
+        {
+          "id": "116348734",
+          "title": "All You Need Is Love (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "Yellow Submarine (Remastered 2009)",
+          "durationS": 228,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348734",
+          "explicit": false,
+          "rank": 536333
+        },
+        {
+          "id": "116348096",
+          "title": "All You Need Is Love (Remastered 2009)",
+          "artist": "The Beatles",
+          "album": "The Beatles 1967 - 1970 (Remastered 2009)",
+          "durationS": 230,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/116348096",
+          "explicit": false,
+          "rank": 375495
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

@@ -12,7 +12,20 @@ export const WORK_PROMPTS: readonly string[] = [
 
 // Blind test d'un seul artiste (décision du 20 novembre 2026) : toutes les propositions sont des titres de cet
 // artiste, qui y revient donc 40 fois ; les titres restent tous différents.
-export const SINGLE_ARTIST_BLIND_TESTS: Readonly<Record<string, string>> = { 'charles-aznavour-mixte': 'Charles Aznavour' }
+export const SINGLE_ARTIST_BLIND_TESTS: Readonly<Record<string, string>> = {
+  'charles-aznavour-mixte': 'Charles Aznavour',
+  'johnny-hallyday-mixte': 'Johnny Hallyday',
+  'jean-jacques-goldman-mixte': 'Jean-Jacques Goldman',
+  'queen-mixte': 'Queen',
+  'michael-jackson-mixte': 'Michael Jackson',
+  'daft-punk-mixte': 'Daft Punk',
+  'celine-dion-mixte': 'Céline Dion',
+  'indochine-mixte': 'Indochine',
+  'orelsan-mixte': 'Orelsan',
+  'taylor-swift-mixte': 'Taylor Swift',
+  'dalida-mixte': 'Dalida',
+  'the-beatles-mixte': 'The Beatles',
+}
 
 // Seule autre exception (décision du 2 novembre 2026) : les génériques, où un même chanteur a interprété plusieurs
 // génériques cultes (Bernard Minet, Jacques Cardona) ; 2 propositions au plus par artiste dans ce test.

@@ -1,0 +1,217 @@
+{
+  "id": "dalida-mixte",
+  "gameType": "blindTest",
+  "title": "Dalida : mix",
+  "theme": "Musique",
+  "description": "Gigi l'amoroso, Bambino, Laissez-moi danser… dix titres de Dalida.",
+  "audience": "all",
+  "poster": "gold",
+  "icon": "microphone",
+  "genre": "chanson",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "dld-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Mourir sur scène – Dalida",
+        "Besame mucho – Dalida",
+        "Gigi l'amoroso – Dalida",
+        "Darla dirladada – Dalida"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Gigi l'amoroso"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Dalida",
+        "title": "Gigi l'amoroso"
+      }
+    },
+    {
+      "id": "dld-02",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Ciao amore ciao – Dalida",
+        "Bambino – Dalida",
+        "Le temps des fleurs – Dalida",
+        "Gondolier – Dalida"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Bambino"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Dalida",
+        "title": "Bambino"
+      }
+    },
+    {
+      "id": "dld-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Il venait d'avoir 18 ans – Dalida",
+        "La danse de Zorba – Dalida",
+        "Itsi bitsi petit bikini – Dalida",
+        "Pour ne pas vivre seul – Dalida"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Il venait d'avoir 18 ans"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Dalida",
+        "title": "Il venait d'avoir 18 ans"
+      }
+    },
+    {
+      "id": "dld-04",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Du moment qu'on s'aime – Dalida",
+        "Garde-moi la dernière danse – Dalida",
+        "Les gitans – Dalida",
+        "Laissez-moi danser – Dalida"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Laissez-moi danser"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Dalida",
+        "title": "Laissez-moi danser"
+      }
+    },
+    {
+      "id": "dld-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Avec le temps – Dalida",
+        "Il faut danser reggae – Dalida",
+        "Salma ya salama – Dalida",
+        "Come prima – Dalida"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Salma ya salama"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Dalida",
+        "title": "Salma ya salama"
+      }
+    },
+    {
+      "id": "dld-06",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "La Bambola – Dalida",
+        "Génération 78 – Dalida",
+        "Soleil – Dalida",
+        "Comme disait Mistinguett – Dalida"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Génération 78"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Dalida",
+        "title": "Génération 78"
+      }
+    },
+    {
+      "id": "dld-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "J'attendrai – Dalida",
+        "Ciao ciao bambina – Dalida",
+        "Parle plus bas – Dalida",
+        "Kalimba de Luna – Dalida"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "J'attendrai"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Dalida",
+        "title": "J'attendrai"
+      }
+    },
+    {
+      "id": "dld-08",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Il pleut sur Bruxelles – Dalida",
+        "Love in Portofino – Dalida",
+        "Romantica – Dalida",
+        "Je suis malade – Dalida"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Je suis malade"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Dalida",
+        "title": "Je suis malade"
+      }
+    },
+    {
+      "id": "dld-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Amore scusami – Dalida",
+        "Mama – Dalida",
+        "Les enfants du Pirée – Dalida",
+        "Petit homme – Dalida"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Les enfants du Pirée"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Dalida",
+        "title": "Les enfants du Pirée"
+      }
+    },
+    {
+      "id": "dld-10",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Que sont devenues les fleurs – Dalida",
+        "Histoire d'aimer – Dalida",
+        "Il y a toujours une chanson – Dalida",
+        "Gigi in Paradisco – Dalida"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Histoire d'aimer"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Dalida",
+        "title": "Histoire d'aimer"
+      }
+    }
+  ]
+}

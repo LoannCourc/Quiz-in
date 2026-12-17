@@ -1,0 +1,217 @@
+{
+  "id": "celine-dion-mixte",
+  "gameType": "blindTest",
+  "title": "Céline Dion : mix",
+  "theme": "Musique",
+  "description": "La voix du Québec : dix titres de Céline Dion, en français et en anglais.",
+  "audience": "all",
+  "poster": "pink",
+  "icon": "microphone",
+  "genre": "pop",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "cdn-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "I Drove All Night – Céline Dion",
+        "S'il suffisait d'aimer – Céline Dion",
+        "Je sais pas – Céline Dion",
+        "My Heart Will Go On – Céline Dion"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "S'il suffisait d'aimer"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Céline Dion",
+        "title": "S'il suffisait d'aimer"
+      }
+    },
+    {
+      "id": "cdn-02",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "All by Myself – Céline Dion",
+        "Ziggy – Céline Dion",
+        "Vole – Céline Dion",
+        "Je ne vous oublie pas – Céline Dion"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "All by Myself"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Céline Dion",
+        "title": "All by Myself"
+      }
+    },
+    {
+      "id": "cdn-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "D'amour ou d'amitié – Céline Dion",
+        "Le ballet – Céline Dion",
+        "Destin – Céline Dion",
+        "The Power of Love – Céline Dion"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "The Power of Love"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Céline Dion",
+        "title": "The Power of Love"
+      }
+    },
+    {
+      "id": "cdn-04",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Incognito – Céline Dion",
+        "Tous les blues sont écrits pour toi – Céline Dion",
+        "Because You Loved Me – Céline Dion",
+        "L'amour existe encore – Céline Dion"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Because You Loved Me"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Céline Dion",
+        "title": "Because You Loved Me"
+      }
+    },
+    {
+      "id": "cdn-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Ce n'était qu'un rêve – Céline Dion",
+        "Think Twice – Céline Dion",
+        "Mon ami m'a quittée – Céline Dion",
+        "Parler à mon père – Céline Dion"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Think Twice"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Céline Dion",
+        "title": "Think Twice"
+      }
+    },
+    {
+      "id": "cdn-06",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "I'm Alive – Céline Dion",
+        "Encore un soir – Céline Dion",
+        "Les derniers seront les premiers – Céline Dion",
+        "Je crois toi – Céline Dion"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "I'm Alive"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Céline Dion",
+        "title": "I'm Alive"
+      }
+    },
+    {
+      "id": "cdn-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Dans un autre monde – Céline Dion",
+        "Ma chambre – Céline Dion",
+        "Fly – Céline Dion",
+        "A New Day Has Come – Céline Dion"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "A New Day Has Come"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Céline Dion",
+        "title": "A New Day Has Come"
+      }
+    },
+    {
+      "id": "cdn-08",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "River Deep, Mountain High – Céline Dion",
+        "Misled – Céline Dion",
+        "It's All Coming Back to Me Now – Céline Dion",
+        "Only One Road – Céline Dion"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "It's All Coming Back to Me Now"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Céline Dion",
+        "title": "It's All Coming Back to Me Now"
+      }
+    },
+    {
+      "id": "cdn-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Nothing Broken but My Heart – Céline Dion",
+        "Where Does My Heart Beat Now – Céline Dion",
+        "Treat Her Like a Lady – Céline Dion",
+        "Taking Chances – Céline Dion"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Where Does My Heart Beat Now"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Céline Dion",
+        "title": "Where Does My Heart Beat Now"
+      }
+    },
+    {
+      "id": "cdn-10",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "That's the Way It Is – Céline Dion",
+        "Love Can Move Mountains – Céline Dion",
+        "Water and a Flame – Céline Dion",
+        "Loved Me Back to Life – Céline Dion"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "That's the Way It Is"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Céline Dion",
+        "title": "That's the Way It Is"
+      }
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "conquete-spatiale",
+  "title": "La conquête spatiale",
+  "theme": "Sciences et nature",
+  "description": "Spoutnik, Apollo 11, Hubble et l'ISS : dix questions sur la conquête de l'espace, des débuts à aujourd'hui.",
+  "audience": "all",
+  "poster": "violet",
+  "level": "medium",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "spa-01",
+      "text": "Quel cosmonaute a été le premier homme dans l'espace, en 1961 ?",
+      "options": [
+        "Neil Armstrong",
+        "Alan Shepard",
+        "Youri Gagarine",
+        "Buzz Aldrin"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "gagarine",
+        "youri gagarine",
+        "iouri gagarine"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "spa-02",
+      "text": "Quel astronaute a été le premier à marcher sur la Lune ?",
+      "options": [
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "Michael Collins",
+        "Youri Gagarine"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "armstrong",
+        "neil armstrong"
+      ],
+      "difficulty": 1,
+      "explanation": "Il a posé le pied sur la Lune le 21 juillet 1969, suivi par Buzz Aldrin."
+    },
+    {
+      "id": "spa-03",
+      "text": "Quelle mission américaine a emmené les premiers hommes sur la Lune ?",
+      "options": [
+        "Apollo 11",
+        "Gemini 4",
+        "Apollo 13",
+        "Mercury 7"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "apollo 11",
+        "apollo11"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "spa-04",
+      "text": "Quel spationaute français a séjourné à bord de l'ISS en 2016-2017, puis en 2021 ?",
+      "options": [
+        "Jean-François Clervoy",
+        "Michel Tognini",
+        "Patrick Baudry",
+        "Thomas Pesquet"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "pesquet",
+        "thomas pesquet"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "spa-05",
+      "text": "Quelle chienne est devenue le premier être vivant en orbite autour de la Terre ?",
+      "options": [
+        "Belka",
+        "Strelka",
+        "Laïka",
+        "Albina"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "laïka",
+        "laika"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "spa-06",
+      "text": "Comment s'appelle le télescope spatial lancé en 1990 ?",
+      "options": [
+        "James Webb",
+        "Hubble",
+        "Kepler",
+        "Spitzer"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "hubble",
+        "télescope hubble"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "spa-07",
+      "text": "Quelle agence a lancé les fusées Ariane ?",
+      "options": [
+        "L'Agence spatiale européenne",
+        "La NASA",
+        "Roscosmos",
+        "La JAXA"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "agence spatiale européenne",
+        "l'agence spatiale européenne",
+        "esa"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "spa-08",
+      "text": "Comment s'appelait le module d'Apollo 11 qui s'est posé sur la Lune ?",
+      "options": [
+        "Columbia",
+        "Challenger",
+        "Odyssey",
+        "Eagle"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "eagle",
+        "l'aigle"
+      ],
+      "difficulty": 3,
+      "explanation": "Columbia était le module de commande, resté en orbite."
+    },
+    {
+      "id": "spa-09",
+      "text": "Quelle navette spatiale s'est désintégrée à son retour sur Terre en 2003 ?",
+      "options": [
+        "Challenger",
+        "Discovery",
+        "Columbia",
+        "Atlantis"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "columbia"
+      ],
+      "difficulty": 3,
+      "explanation": "Challenger avait explosé au décollage en 1986."
+    },
+    {
+      "id": "spa-10",
+      "text": "Quelle sonde, lancée en 1977, a visité Jupiter et Saturne avant de quitter le système solaire ?",
+      "options": [
+        "Pioneer 10",
+        "Voyager 1",
+        "Cassini",
+        "Galileo"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "voyager 1",
+        "voyager1",
+        "voyager"
+      ],
+      "difficulty": 3
+    }
+  ]
+}

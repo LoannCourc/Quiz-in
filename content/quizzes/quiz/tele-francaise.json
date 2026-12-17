@@ -1,0 +1,174 @@
+{
+  "id": "tele-francaise",
+  "title": "La télé française",
+  "theme": "Cinéma et séries",
+  "description": "Koh-Lanta, Fort Boyard et Questions pour un champion : dix questions sur les émissions qui ont marqué la télé française.",
+  "audience": "all",
+  "poster": "pink",
+  "level": "medium",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "tvf-01",
+      "text": "Quel animateur présente « Koh-Lanta » sur TF1 ?",
+      "options": [
+        "Karine Le Marchand",
+        "Nikos Aliagas",
+        "Cyril Hanouna",
+        "Denis Brogniart"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "brogniart",
+        "denis brogniart"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "tvf-02",
+      "text": "Quel animateur a succédé à Julien Lepers à la tête de « Questions pour un champion » en 2016 ?",
+      "options": [
+        "Nagui",
+        "Jean-Pierre Foucault",
+        "Samuel Etienne",
+        "Laurent Ruquier"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "samuel etienne",
+        "etienne"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "tvf-03",
+      "text": "Sur quelle chaîne passe l'émission « Le Meilleur Pâtissier » ?",
+      "options": [
+        "TF1",
+        "M6",
+        "France 2",
+        "Canal+"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "m6"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "tvf-04",
+      "text": "Quel jeu télévisé propose aux candidats des jokers comme le « 50/50 » et l'appel à un ami ?",
+      "options": [
+        "Qui veut gagner des millions ?",
+        "Le Maillon faible",
+        "Burger Quiz",
+        "Tout le monde veut prendre sa place"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "qui veut gagner des millions",
+        "qui veut gagner des millions ?"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "tvf-05",
+      "text": "Quelle série policière française met en scène le commissaire Moulin ?",
+      "options": [
+        "Navarro",
+        "Julie Lescaut",
+        "Les Cordier, juge et flic",
+        "Commissaire Moulin"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "commissaire moulin",
+        "moulin"
+      ],
+      "difficulty": 2,
+      "explanation": "Le rôle était tenu par Yves Rénier."
+    },
+    {
+      "id": "tvf-06",
+      "text": "Quel personnage barbu garde les clés de Fort Boyard ?",
+      "options": [
+        "Passe-Partout",
+        "Le Maître du temps",
+        "Le Père Fouras",
+        "Boyard"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "père fouras",
+        "le père fouras",
+        "pere fouras"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "tvf-07",
+      "text": "Quelle émission, présentée par Karine Le Marchand, aide des agriculteurs à trouver l'amour ?",
+      "options": [
+        "Mariés au premier regard",
+        "L'amour est dans le pré",
+        "Les Reines du shopping",
+        "Pékin Express"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "l'amour est dans le pré",
+        "amour est dans le pré"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "tvf-08",
+      "text": "Qui est le créateur et l'animateur historique de « Burger Quiz » ?",
+      "options": [
+        "Alain Chabat",
+        "Nagui",
+        "Cyril Hanouna",
+        "Laurent Ruquier"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "alain chabat",
+        "chabat"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "tvf-09",
+      "text": "Quel jeu musical présenté par Nagui consiste à finir les paroles d'une chanson ?",
+      "options": [
+        "The Voice",
+        "Star Academy",
+        "Taratata",
+        "N'oubliez pas les paroles"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "n'oubliez pas les paroles",
+        "noubliez pas les paroles"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "tvf-10",
+      "text": "Sur quelle chaîne a été diffusé « Plus belle la vie » à l'origine ?",
+      "options": [
+        "TF1",
+        "M6",
+        "France 3",
+        "Arte"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "france 3",
+        "france3"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

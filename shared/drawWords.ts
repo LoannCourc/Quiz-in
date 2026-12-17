@@ -95,6 +95,11 @@ export const DRAW_WORDS: readonly DrawWord[] = [
   { word: 'caméléon', category: 'Animal', difficulty: 3 },
   { word: 'castor', category: 'Animal', difficulty: 3 },
 
+  { word: 'autruche', category: 'Animal', difficulty: 2 },
+  { word: 'chenille', category: 'Animal', difficulty: 1 },
+  { word: 'flamant', category: 'Animal', difficulty: 2 },
+  { word: 'crevette', category: 'Animal', difficulty: 2 },
+  { word: 'libellule', category: 'Animal', difficulty: 3 },
   // Nourriture
   { word: 'pomme', category: 'Nourriture', difficulty: 1 },
   { word: 'banane', category: 'Nourriture', difficulty: 1 },
@@ -153,6 +158,11 @@ export const DRAW_WORDS: readonly DrawWord[] = [
   { word: 'miel', category: 'Nourriture', difficulty: 3 },
   { word: 'riz', category: 'Nourriture', difficulty: 3 },
 
+  { word: 'citrouille', category: 'Nourriture', difficulty: 1 },
+  { word: 'brochette', category: 'Nourriture', difficulty: 2 },
+  { word: 'cornichon', category: 'Nourriture', difficulty: 2 },
+  { word: 'meringue', category: 'Nourriture', difficulty: 3 },
+  { word: 'barbe à papa', category: 'Nourriture', difficulty: 1 },
   // Objet
   { word: 'parapluie', category: 'Objet', difficulty: 1, accepts: ['pépin'] },
   { word: 'lunettes', category: 'Objet', difficulty: 1 },
@@ -209,6 +219,11 @@ export const DRAW_WORDS: readonly DrawWord[] = [
   { word: 'boussole', category: 'Objet', difficulty: 3 },
   { word: 'ventilateur', category: 'Objet', difficulty: 3 },
 
+  { word: 'stylo', category: 'Objet', difficulty: 1 },
+  { word: 'parasol', category: 'Objet', difficulty: 1 },
+  { word: 'thermomètre', category: 'Objet', difficulty: 2 },
+  { word: 'verre', category: 'Objet', difficulty: 1 },
+  { word: 'agrafeuse', category: 'Objet', difficulty: 2 },
   // Maison
   { word: 'lit', category: 'Maison', difficulty: 1 },
   { word: 'chaise', category: 'Maison', difficulty: 1 },
@@ -257,6 +272,10 @@ export const DRAW_WORDS: readonly DrawWord[] = [
   { word: 'interrupteur', category: 'Maison', difficulty: 3 },
   { word: 'bouilloire', category: 'Maison', difficulty: 3 },
 
+  { word: 'lavabo', category: 'Maison', difficulty: 1 },
+  { word: 'balcon', category: 'Maison', difficulty: 1 },
+  { word: 'lave-vaisselle', category: 'Maison', difficulty: 2 },
+  { word: 'serrure', category: 'Maison', difficulty: 3 },
   // Nature
   { word: 'soleil', category: 'Nature', difficulty: 1 },
   { word: 'lune', category: 'Nature', difficulty: 1 },
@@ -306,6 +325,10 @@ export const DRAW_WORDS: readonly DrawWord[] = [
   { word: 'ruche', category: 'Nature', difficulty: 2 },
   { word: 'tornade', category: 'Nature', difficulty: 3 },
 
+  { word: 'flaque', category: 'Nature', difficulty: 1 },
+  { word: 'marécage', category: 'Nature', difficulty: 2 },
+  { word: 'fougère', category: 'Nature', difficulty: 1 },
+  { word: 'coquelicot', category: 'Nature', difficulty: 1 },
   // Lieu
   { word: 'château', category: 'Lieu', difficulty: 1 },
   { word: 'pyramide', category: 'Lieu', difficulty: 1 },
@@ -354,6 +377,10 @@ export const DRAW_WORDS: readonly DrawWord[] = [
   { word: 'laboratoire', category: 'Lieu', difficulty: 3 },
   { word: 'station-service', category: 'Lieu', difficulty: 3 },
 
+  { word: 'chalet', category: 'Lieu', difficulty: 1 },
+  { word: 'temple', category: 'Lieu', difficulty: 1 },
+  { word: 'prison', category: 'Lieu', difficulty: 1 },
+  { word: 'chantier', category: 'Lieu', difficulty: 2 },
   // Transport
   { word: 'voiture', category: 'Transport', difficulty: 1, accepts: ['auto', 'bagnole'] },
   { word: 'vélo', category: 'Transport', difficulty: 1, accepts: ['bicyclette', 'bike'] },
@@ -401,6 +428,10 @@ export const DRAW_WORDS: readonly DrawWord[] = [
   { word: 'cargo', category: 'Transport', difficulty: 3 },
   { word: 'navette spatiale', category: 'Transport', difficulty: 3 },
 
+  { word: 'kayak', category: 'Transport', difficulty: 1 },
+  { word: 'dirigeable', category: 'Transport', difficulty: 2 },
+  { word: 'péniche', category: 'Transport', difficulty: 3 },
+  { word: 'monocycle', category: 'Transport', difficulty: 1 },
   // Métier
   { word: 'clown', category: 'Métier', difficulty: 1 },
   { word: 'pilote', category: 'Métier', difficulty: 1 },
@@ -445,6 +476,10 @@ export const DRAW_WORDS: readonly DrawWord[] = [
   { word: 'couturier', category: 'Métier', difficulty: 3 },
   { word: 'architecte', category: 'Métier', difficulty: 3 },
 
+  { word: 'pirate', category: 'Métier', difficulty: 1 },
+  { word: 'chevalier', category: 'Métier', difficulty: 1 },
+  { word: 'pâtissier', category: 'Métier', difficulty: 2 },
+  { word: 'caissier', category: 'Métier', difficulty: 2 },
   // Sport
   { word: 'football', category: 'Sport', difficulty: 1, accepts: ['foot'] },
   { word: 'tennis', category: 'Sport', difficulty: 1 },
@@ -490,6 +525,10 @@ export const DRAW_WORDS: readonly DrawWord[] = [
   { word: 'curling', category: 'Sport', difficulty: 3 },
   { word: 'yoga', category: 'Sport', difficulty: 3 },
 
+  { word: 'course à pied', category: 'Sport', difficulty: 1 },
+  { word: 'water-polo', category: 'Sport', difficulty: 2 },
+  { word: 'aviron', category: 'Sport', difficulty: 2 },
+  { word: 'bobsleigh', category: 'Sport', difficulty: 2 },
   // Loisir
   { word: 'guitare', category: 'Loisir', difficulty: 1 },
   { word: 'tambour', category: 'Loisir', difficulty: 1 },
@@ -537,6 +576,10 @@ export const DRAW_WORDS: readonly DrawWord[] = [
   { word: 'marionnette', category: 'Loisir', difficulty: 3 },
   { word: 'clarinette', category: 'Loisir', difficulty: 3 },
 
+  { word: 'pâte à modeler', category: 'Loisir', difficulty: 1 },
+  { word: 'ukulélé', category: 'Loisir', difficulty: 2 },
+  { word: 'mots croisés', category: 'Loisir', difficulty: 3 },
+  { word: 'bilboquet', category: 'Loisir', difficulty: 2 },
   // Vêtement
   { word: 'chaussette', category: 'Vêtement', difficulty: 1 },
   { word: 'chaussure', category: 'Vêtement', difficulty: 1, accepts: ['soulier'] },
@@ -584,6 +627,10 @@ export const DRAW_WORDS: readonly DrawWord[] = [
   { word: 'turban', category: 'Vêtement', difficulty: 2 },
   { word: 'combinaison', category: 'Vêtement', difficulty: 2 },
 
+  { word: 'toque', category: 'Vêtement', difficulty: 1 },
+  { word: 'moufle', category: 'Vêtement', difficulty: 1 },
+  { word: 'doudoune', category: 'Vêtement', difficulty: 2 },
+  { word: 'bavoir', category: 'Vêtement', difficulty: 1 },
   // Corps
   { word: 'main', category: 'Corps', difficulty: 1 },
   { word: 'pied', category: 'Corps', difficulty: 1 },
@@ -627,6 +674,9 @@ export const DRAW_WORDS: readonly DrawWord[] = [
   { word: 'narine', category: 'Corps', difficulty: 2 },
   { word: 'mollet', category: 'Corps', difficulty: 2 },
   { word: 'poignet', category: 'Corps', difficulty: 2 },
+  { word: 'lèvre', category: 'Corps', difficulty: 1 },
+  { word: 'crâne', category: 'Corps', difficulty: 2 },
+  { word: 'poing', category: 'Corps', difficulty: 1 },
 ]
 
 // Identifiant d'une catégorie (minuscules, sans accent : « Métier » → « metier ») : c'est lui qui est écrit

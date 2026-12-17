@@ -1,0 +1,217 @@
+{
+  "id": "slows-ballades-mixte",
+  "gameType": "blindTest",
+  "title": "Slows et ballades",
+  "theme": "Musique",
+  "description": "Les ballades que tout le monde connaît, pour les moments calmes.",
+  "audience": "all",
+  "poster": "blue",
+  "icon": "headphones",
+  "genre": "pop",
+  "decade": "all",
+  "level": "easy",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "slb-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Nothing Else Matters – Metallica",
+        "Chandelier – Sia",
+        "Imagine – John Lennon",
+        "when the party's over – Billie Eilish"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Imagine"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "John Lennon",
+        "title": "Imagine"
+      }
+    },
+    {
+      "id": "slb-02",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Back to Black – Amy Winehouse",
+        "Hallelujah – Jeff Buckley",
+        "Don't Know Why – Norah Jones",
+        "Nine Million Bicycles – Katie Melua"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Jeff Buckley"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Jeff Buckley",
+        "title": "Hallelujah"
+      }
+    },
+    {
+      "id": "slb-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Tears in Heaven – Eric Clapton",
+        "Somebody That I Used to Know – Gotye",
+        "The Blower's Daughter – Damien Rice",
+        "You're Beautiful – James Blunt"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Tears in Heaven"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Eric Clapton",
+        "title": "Tears in Heaven"
+      }
+    },
+    {
+      "id": "slb-04",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "7 Years – Lukas Graham",
+        "The Night We Met – Lord Huron",
+        "Mad World – Gary Jules",
+        "Hurt – Johnny Cash"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Johnny Cash"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Johnny Cash",
+        "title": "Hurt"
+      }
+    },
+    {
+      "id": "slb-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Everybody Hurts – R.E.M.",
+        "Fields of Gold – Sting",
+        "Dust in the Wind – Kansas",
+        "Skinny Love – Bon Iver"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Dust in the Wind"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Kansas",
+        "title": "Dust in the Wind"
+      }
+    },
+    {
+      "id": "slb-06",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Wish You Were Here – Pink Floyd",
+        "Let Her Go – Passenger",
+        "Angie – The Rolling Stones",
+        "Stairway to Heaven – Led Zeppelin"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Passenger"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Passenger",
+        "title": "Let Her Go"
+      }
+    },
+    {
+      "id": "slb-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Time to Say Goodbye – Andrea Bocelli",
+        "Say Something – A Great Big World",
+        "Heal – Tom Odell",
+        "Hide and Seek – Imogen Heap"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Time to Say Goodbye"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Andrea Bocelli",
+        "title": "Time to Say Goodbye"
+      }
+    },
+    {
+      "id": "slb-08",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Wicked Game – Chris Isaak",
+        "Be Alright – Dean Lewis",
+        "Lose You to Love Me – Selena Gomez",
+        "Fix You – Coldplay"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Coldplay"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Coldplay",
+        "title": "Fix You"
+      }
+    },
+    {
+      "id": "slb-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Drivers License – Olivia Rodrigo",
+        "Yesterday – Frank Sinatra",
+        "Nothing Compares 2 U – Sinéad O'Connor",
+        "Iris – Goo Goo Dolls"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Nothing Compares 2 U"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Sinéad O'Connor",
+        "title": "Nothing Compares 2 U"
+      }
+    },
+    {
+      "id": "slb-10",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Forever Young – Alphaville",
+        "Summertime Sadness – Lana Del Rey",
+        "Angels – Robbie Williams",
+        "Black – Pearl Jam"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Lana Del Rey"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Lana Del Rey",
+        "title": "Summertime Sadness"
+      }
+    }
+  ]
+}

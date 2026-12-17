@@ -11,8 +11,9 @@
   pointer-events: none;
 }
 
-/* Bandeau d'attente et compte à rebours : posés en bas de la scène, hors de la grille de l'écran. */
-.screen > :not(.confetti):not(.host-wait-banner):not(.screen-bottom-line) {
+/* Bandeau d'attente, compte à rebours et carte de l'appli (fin de partie) : posés en bas de la scène, hors de la
+   grille de l'écran. */
+.screen > :not(.confetti):not(.host-wait-banner):not(.screen-bottom-line):not(.end-app-card) {
   position: relative;
   z-index: 1;
 }

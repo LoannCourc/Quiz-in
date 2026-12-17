@@ -1,0 +1,143 @@
+{
+  "id": "bluff-histoire-idees-recues",
+  "gameType": "bluff",
+  "title": "Histoire : idées reçues",
+  "theme": "Histoire",
+  "description": "Brioche, casques à cornes, lapins de Napoléon : dix anecdotes historiques vraies, plus étonnantes que les légendes.",
+  "audience": "all",
+  "poster": "violet",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à relire",
+  "questions": [
+    {
+      "id": "bhs-01",
+      "text": "Comment a-t-on financé la statue de la Liberté, offerte aux États-Unis par la France ?",
+      "answer": "Par une souscription publique, avec des spectacles, des loteries et des objets vendus.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Par un impôt spécial sur les vins français.",
+        "Par un prêt de la banque Rothschild.",
+        "Par la vente de bijoux de la couronne."
+      ],
+      "example": "Par un legs d'un riche industriel lyonnais.",
+      "difficulty": 2
+    },
+    {
+      "id": "bhs-02",
+      "text": "Avant Marie-Antoinette, qui avait écrit la phrase sur la brioche des paysans sans pain ?",
+      "answer": "Rousseau, dans « Les Confessions », qui l'attribue à une « grande princesse ».",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Voltaire, dans une lettre à Frédéric II de Prusse.",
+        "Molière, dans une comédie jouée à Versailles.",
+        "Un boulanger de Paris, cité par un journal de 1788."
+      ],
+      "example": "Diderot, dans l'Encyclopédie, pour se moquer des riches.",
+      "difficulty": 3
+    },
+    {
+      "id": "bhs-03",
+      "text": "Combien de temps la tour Eiffel devait-elle rester debout à l'origine ?",
+      "answer": "Vingt ans : elle a été sauvée grâce à son antenne de radio.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Six mois, le temps de l'Exposition universelle.",
+        "Cent ans, pour fêter le centenaire de la Révolution.",
+        "Un an, avant d'être revendue à une usine."
+      ],
+      "example": "Dix ans, le temps de rembourser l'emprunt de la construction.",
+      "difficulty": 2
+    },
+    {
+      "id": "bhs-04",
+      "text": "Qui a volé la Joconde au Louvre, en 1911 ?",
+      "answer": "Un ancien employé italien, qui voulait la rendre à l'Italie.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Un étudiant en art, pour la copier chez lui.",
+        "Un gardien du musée, qui avait besoin d'argent.",
+        "Un collectionneur américain, via un faux visiteur."
+      ],
+      "example": "Un restaurateur du Louvre, qui l'a cachée dans un tableau.",
+      "difficulty": 2
+    },
+    {
+      "id": "bhs-05",
+      "text": "Qui a construit les pyramides de Gizeh ?",
+      "answer": "Des ouvriers égyptiens payés et nourris, et non des esclaves.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Des prisonniers de guerre venus de Nubie.",
+        "Des soldats de la garde du pharaon, sur ordre royal.",
+        "Des esclaves hébreux, selon les fouilles les plus récentes."
+      ],
+      "example": "Des esclaves venus de Mésopotamie.",
+      "difficulty": 2
+    },
+    {
+      "id": "bhs-06",
+      "text": "D'où vient l'image des Vikings avec des casques à cornes ?",
+      "answer": "De costumes d'un opéra de Richard Wagner, créé en 1876.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "D'un dessin d'un moine irlandais du IXe siècle.",
+        "D'un roman d'aventures de Jules Verne.",
+        "D'une exposition universelle à Paris en 1889."
+      ],
+      "example": "D'une pièce de Shakespeare jouée à Londres en 1599.",
+      "difficulty": 3
+    },
+    {
+      "id": "bhs-07",
+      "text": "Combien d'années Louis XIV a-t-il régné ?",
+      "answer": "72 ans, l'un des plus longs règnes de l'histoire.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "58 ans, de 1657 à sa mort.",
+        "64 ans, de son sacre à sa mort.",
+        "81 ans, avec une régence interminable."
+      ],
+      "example": "61 ans, dont dix de régence.",
+      "difficulty": 2
+    },
+    {
+      "id": "bhs-08",
+      "text": "Quel jour Charlemagne a-t-il été couronné empereur ?",
+      "answer": "À Noël de l'an 800, à Rome, par le pape Léon III.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Le jour de Pâques 814, à Aix-la-Chapelle.",
+        "Le 1er janvier 801, dans la basilique du Latran.",
+        "Le 14 juillet 800, au retour d'une campagne."
+      ],
+      "example": "Le jour de la Saint-Jean 800, à Aix-la-Chapelle.",
+      "difficulty": 3
+    },
+    {
+      "id": "bhs-09",
+      "text": "Pourquoi les vigies du Titanic n'avaient-elles pas de jumelles ?",
+      "answer": "La clé du casier qui les contenait était restée à terre, avec un officier.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Elles avaient été oubliées dans le port de Southampton.",
+        "Le capitaine avait interdit leur usage les nuits sans lune.",
+        "Elles étaient cassées depuis le départ de Belfast."
+      ],
+      "example": "Le casier avait été scellé par la compagnie pour éviter les vols.",
+      "difficulty": 3
+    },
+    {
+      "id": "bhs-10",
+      "text": "Qui a mis Napoléon en fuite lors d'une partie de chasse, en 1807 ?",
+      "answer": "Des centaines de lapins d'élevage, qui ont foncé sur lui.",
+      "acceptedAnswers": [],
+      "decoys": [
+        "Un sanglier lâché par un paysan en colère.",
+        "Des chiens de chasse mal dressés qui l'ont renversé.",
+        "Un essaim d'abeilles sorti d'un arbre creux."
+      ],
+      "example": "Une meute de chiens du tsar Alexandre Ier.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "quizId": "queen-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "qun-01",
+      "query": {
+        "artist": "Queen",
+        "title": "Radio Ga Ga"
+      },
+      "found": {
+        "id": "4092326601",
+        "isrc": "GBUM71029623",
+        "title": "Radio Ga Ga",
+        "artist": "Queen",
+        "album": "Greatest Hits II",
+        "durationS": 347,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4092326601",
+        "explicit": false,
+        "rank": 873744
+      },
+      "alternatives": [
+        {
+          "id": "4092335471",
+          "title": "Radio Ga Ga",
+          "artist": "Queen",
+          "album": "The Works",
+          "durationS": 347,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092335471",
+          "explicit": false,
+          "rank": 401705
+        },
+        {
+          "id": "4092336241",
+          "title": "Radio Ga Ga",
+          "artist": "Queen",
+          "album": "The Platinum Collection",
+          "durationS": 347,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092336241",
+          "explicit": false,
+          "rank": 446936
+        },
+        {
+          "id": "4092318451",
+          "title": "Radio Ga Ga",
+          "artist": "Queen",
+          "album": "The Works (Deluxe Edition)",
+          "durationS": 347,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092318451",
+          "explicit": false,
+          "rank": 272677
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "qun-02",
+      "query": {
+        "artist": "Queen",
+        "title": "We Are the Champions"
+      },
+      "found": {
+        "id": "4092339021",
+        "isrc": "GBUM71029619",
+        "title": "We Are the Champions",
+        "artist": "Queen",
+        "album": "Greatest Hits",
+        "durationS": 181,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4092339021",
+        "explicit": false,
+        "rank": 788332
+      },
+      "alternatives": [
+        {
+          "id": "4092312811",
+          "title": "We Are the Champions",
+          "artist": "Queen",
+          "album": "News Of The World",
+          "durationS": 181,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092312811",
+          "explicit": false,
+          "rank": 406899
+        },
+        {
+          "id": "4092341001",
+          "title": "We Are the Champions",
+          "artist": "Queen",
+          "album": "News Of The World (Deluxe Edition)",
+          "durationS": 181,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092341001",
+          "explicit": false,
+          "rank": 414948
+        },
+        {
+          "id": "4092336201",
+          "title": "We Are the Champions",
+          "artist": "Queen",
+          "album": "The Platinum Collection",
+          "durationS": 181,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092336201",
+          "explicit": false,
+          "rank": 449126
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "qun-03",
+      "query": {
+        "artist": "Queen",
+        "title": "Somebody to Love"
+      },
+      "found": {
+        "id": "4091936611",
+        "isrc": "GBUM71029613",
+        "title": "Somebody To Love",
+        "artist": "Queen",
+        "album": "Bohemian Rhapsody (The Original Soundtrack)",
+        "durationS": 298,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4091936611",
+        "explicit": false,
+        "rank": 832516
+      },
+      "alternatives": [
+        {
+          "id": "4092338951",
+          "title": "Somebody To Love",
+          "artist": "Queen",
+          "album": "Greatest Hits",
+          "durationS": 298,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092338951",
+          "explicit": false,
+          "rank": 485771
+        },
+        {
+          "id": "4092336131",
+          "title": "Somebody To Love",
+          "artist": "Queen",
+          "album": "The Platinum Collection",
+          "durationS": 298,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092336131",
+          "explicit": false,
+          "rank": 452464
+        },
+        {
+          "id": "4091934751",
+          "title": "Somebody To Love",
+          "artist": "Queen",
+          "album": "A Day At The Races (Deluxe Edition)",
+          "durationS": 298,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4091934751",
+          "explicit": false,
+          "rank": 413493
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "qun-04",
+      "query": {
+        "artist": "Queen",
+        "title": "Killer Queen"
+      },
+      "found": {
+        "id": "4091936641",
+        "isrc": "GBUM71029606",
+        "title": "Killer Queen",
+        "artist": "Queen",
+        "album": "Bohemian Rhapsody (The Original Soundtrack)",
+        "durationS": 182,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4091936641",
+        "explicit": false,
+        "rank": 828086
+      },
+      "alternatives": [
+        {
+          "id": "4092338881",
+          "title": "Killer Queen",
+          "artist": "Queen",
+          "album": "Greatest Hits",
+          "durationS": 182,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092338881",
+          "explicit": false,
+          "rank": 483405
+        },
+        {
+          "id": "4092336061",
+          "title": "Killer Queen",
+          "artist": "Queen",
+          "album": "The Platinum Collection",
+          "durationS": 182,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092336061",
+          "explicit": false,
+          "rank": 456298
+        },
+        {
+          "id": "4092333771",
+          "title": "Killer Queen",
+          "artist": "Queen",
+          "album": "Sheer Heart Attack",
+          "durationS": 182,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092333771",
+          "explicit": false,
+          "rank": 397411
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "qun-05",
+      "query": {
+        "artist": "Queen",
+        "title": "A Kind of Magic"
+      },
+      "found": {
+        "id": "4092326581",
+        "isrc": "GBUM71029621",
+        "title": "A Kind of Magic",
+        "artist": "Queen",
+        "album": "Greatest Hits II",
+        "durationS": 263,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4092326581",
+        "explicit": false,
+        "rank": 849006
+      },
+      "alternatives": [
+        {
+          "id": "4091938271",
+          "title": "A Kind of Magic",
+          "artist": "Queen",
+          "album": "A Kind Of Magic (Deluxe Edition)",
+          "durationS": 263,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4091938271",
+          "explicit": false,
+          "rank": 471634
+        },
+        {
+          "id": "4092336221",
+          "title": "A Kind of Magic",
+          "artist": "Queen",
+          "album": "The Platinum Collection",
+          "durationS": 263,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092336221",
+          "explicit": false,
+          "rank": 412648
+        },
+        {
+          "id": "4091934351",
+          "title": "A Kind of Magic",
+          "artist": "Queen",
+          "album": "A Kind Of Magic",
+          "durationS": 263,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4091934351",
+          "explicit": false,
+          "rank": 326092
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "qun-06",
+      "query": {
+        "artist": "Queen",
+        "title": "Who Wants to Live Forever"
+      },
+      "found": {
+        "id": "4092326671",
+        "isrc": "GBUM71029629",
+        "title": "Who Wants To Live Forever",
+        "artist": "Queen",
+        "album": "Greatest Hits II",
+        "durationS": 297,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4092326671",
+        "explicit": false,
+        "rank": 743948
+      },
+      "alternatives": [
+        {
+          "id": "4091936761",
+          "title": "Who Wants to Live Forever",
+          "artist": "Queen",
+          "album": "Bohemian Rhapsody (The Original Soundtrack)",
+          "durationS": 316,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4091936761",
+          "explicit": false,
+          "rank": 738109
+        },
+        {
+          "id": "4092342331",
+          "title": "Who Wants to Live Forever (Live At Wembley Stadium / July 1986)",
+          "artist": "Queen",
+          "album": "Live at Wembley Stadium",
+          "durationS": 316,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092342331",
+          "explicit": false,
+          "rank": 445671
+        },
+        {
+          "id": "4092289911",
+          "title": "Who Wants to Live Forever (Stranger Things Remix)",
+          "artist": "Queen",
+          "album": "Who Wants to Live Forever (Stranger Things Remix)",
+          "durationS": 167,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092289911",
+          "explicit": false,
+          "rank": 404728
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "qun-07",
+      "query": {
+        "artist": "Queen",
+        "title": "Crazy Little Thing Called Love"
+      },
+      "found": {
+        "id": "4091936691",
+        "isrc": "GBUM71029612",
+        "title": "Crazy Little Thing Called Love",
+        "artist": "Queen",
+        "album": "Bohemian Rhapsody (The Original Soundtrack)",
+        "durationS": 164,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4091936691",
+        "explicit": false,
+        "rank": 769459
+      },
+      "alternatives": [
+        {
+          "id": "4092338941",
+          "title": "Crazy Little Thing Called Love",
+          "artist": "Queen",
+          "album": "Greatest Hits",
+          "durationS": 164,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092338941",
+          "explicit": false,
+          "rank": 519320
+        },
+        {
+          "id": "4092322351",
+          "title": "Crazy Little Thing Called Love",
+          "artist": "Queen",
+          "album": "The Game (Deluxe Edition)",
+          "durationS": 164,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092322351",
+          "explicit": false,
+          "rank": 464121
+        },
+        {
+          "id": "4092336121",
+          "title": "Crazy Little Thing Called Love",
+          "artist": "Queen",
+          "album": "The Platinum Collection",
+          "durationS": 164,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092336121",
+          "explicit": false,
+          "rank": 418113
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "qun-08",
+      "query": {
+        "artist": "Queen",
+        "title": "Bicycle Race"
+      },
+      "found": {
+        "id": "4092338901",
+        "isrc": "GBUM71029608",
+        "title": "Bicycle Race",
+        "artist": "Queen",
+        "album": "Greatest Hits",
+        "durationS": 184,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4092338901",
+        "explicit": false,
+        "rank": 687567
+      },
+      "alternatives": [
+        {
+          "id": "4092336081",
+          "title": "Bicycle Race",
+          "artist": "Queen",
+          "album": "The Platinum Collection",
+          "durationS": 184,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092336081",
+          "explicit": false,
+          "rank": 415039
+        },
+        {
+          "id": "4092329641",
+          "title": "Bicycle Race",
+          "artist": "Queen",
+          "album": "Jazz",
+          "durationS": 184,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092329641",
+          "explicit": false,
+          "rank": 327052
+        },
+        {
+          "id": "4092329121",
+          "title": "Bicycle Race",
+          "artist": "Queen",
+          "album": "Jazz (Deluxe Edition)",
+          "durationS": 184,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092329121",
+          "explicit": false,
+          "rank": 330147
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "qun-09",
+      "query": {
+        "artist": "Queen",
+        "title": "Fat Bottomed Girls"
+      },
+      "found": {
+        "id": "4092338891",
+        "isrc": "GBUM71029607",
+        "title": "Fat Bottomed Girls",
+        "artist": "Queen",
+        "album": "Greatest Hits",
+        "durationS": 255,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4092338891",
+        "explicit": false,
+        "rank": 692255
+      },
+      "alternatives": [
+        {
+          "id": "4092329101",
+          "title": "Fat Bottomed Girls",
+          "artist": "Queen",
+          "album": "Jazz (Deluxe Edition)",
+          "durationS": 255,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092329101",
+          "explicit": false,
+          "rank": 406578
+        },
+        {
+          "id": "4092336071",
+          "title": "Fat Bottomed Girls",
+          "artist": "Queen",
+          "album": "The Platinum Collection",
+          "durationS": 255,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092336071",
+          "explicit": false,
+          "rank": 447028
+        },
+        {
+          "id": "4092329621",
+          "title": "Fat Bottomed Girls",
+          "artist": "Queen",
+          "album": "Jazz",
+          "durationS": 255,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092329621",
+          "explicit": false,
+          "rank": 335196
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "qun-10",
+      "query": {
+        "artist": "Queen",
+        "title": "Innuendo"
+      },
+      "found": {
+        "id": "4092326631",
+        "isrc": "GBUM71029626",
+        "title": "Innuendo",
+        "artist": "Queen",
+        "album": "Greatest Hits II",
+        "durationS": 388,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4092326631",
+        "explicit": false,
+        "rank": 609919
+      },
+      "alternatives": [
+        {
+          "id": "4092338631",
+          "title": "Innuendo",
+          "artist": "Queen",
+          "album": "Innuendo",
+          "durationS": 392,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092338631",
+          "explicit": false,
+          "rank": 413578
+        },
+        {
+          "id": "4092331591",
+          "title": "Innuendo",
+          "artist": "Queen",
+          "album": "Innuendo (Deluxe Edition)",
+          "durationS": 392,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092331591",
+          "explicit": false,
+          "rank": 546419
+        },
+        {
+          "id": "4092336271",
+          "title": "Innuendo",
+          "artist": "Queen",
+          "album": "The Platinum Collection",
+          "durationS": 388,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4092336271",
+          "explicit": false,
+          "rank": 400907
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

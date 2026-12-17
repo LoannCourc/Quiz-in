@@ -1,0 +1,176 @@
+{
+  "id": "internet-reseaux-sociaux",
+  "title": "Internet et réseaux sociaux",
+  "theme": "Culture générale",
+  "description": "Mèmes, hashtags et applis : dix questions sur le web et les réseaux que tout le monde utilise au quotidien.",
+  "audience": "all",
+  "poster": "cyan",
+  "level": "easy",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "int-01",
+      "text": "Quel réseau social a pour logo un fantôme sur fond jaune ?",
+      "options": [
+        "TikTok",
+        "Pinterest",
+        "Snapchat",
+        "Twitch"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "snapchat"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "int-02",
+      "text": "Quelle plateforme de vidéos, créée en 2005, appartient à Google ?",
+      "options": [
+        "Dailymotion",
+        "YouTube",
+        "Vimeo",
+        "Twitch"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "youtube",
+        "you tube"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "int-03",
+      "text": "Qu'est-ce qu'une URL ?",
+      "options": [
+        "L'adresse d'une page web",
+        "Un virus informatique",
+        "Un mot de passe",
+        "Un navigateur"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "adresse web",
+        "l'adresse d'une page web",
+        "adresse d'une page web",
+        "adresse"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "int-04",
+      "text": "Quel réseau social a limité ses messages à 140 caractères à ses débuts ?",
+      "options": [
+        "Instagram",
+        "LinkedIn",
+        "Facebook",
+        "Twitter"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "twitter",
+        "x"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "int-05",
+      "text": "Quel moteur de recherche est le plus utilisé dans le monde ?",
+      "options": [
+        "Bing",
+        "Yahoo",
+        "Google",
+        "Qwant"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "google"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "int-06",
+      "text": "Qui a fondé Facebook en 2004 ?",
+      "options": [
+        "Jeff Bezos",
+        "Mark Zuckerberg",
+        "Elon Musk",
+        "Bill Gates"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "zuckerberg",
+        "mark zuckerberg"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "int-07",
+      "text": "Comment appelle-t-on une image ou une vidéo drôle qui se diffuse massivement sur Internet ?",
+      "options": [
+        "Un mème",
+        "Un hashtag",
+        "Un pixel",
+        "Un avatar"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "mème",
+        "un mème",
+        "meme",
+        "un meme"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "int-08",
+      "text": "Quel signe sert à créer un hashtag ?",
+      "options": [
+        "L'arobase (@)",
+        "L'esperluette (&)",
+        "Le dollar ($)",
+        "Le dièse (#)"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "dièse",
+        "le dièse",
+        "hashtag",
+        "#"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "int-09",
+      "text": "Quelle application de messagerie a pour logo un téléphone blanc dans une bulle verte ?",
+      "options": [
+        "Telegram",
+        "Messenger",
+        "WhatsApp",
+        "Signal"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "whatsapp",
+        "whats app"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "int-10",
+      "text": "En quelle année le premier iPhone est-il sorti ?",
+      "options": [
+        "2001",
+        "2007",
+        "2004",
+        "2010"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "2007"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -12,6 +12,11 @@
   column-gap: 3rem;
 }
 
+/* Carte de l'appli en bas à droite (jusqu'à 12 joueurs) : la liste commence en haut de sa colonne. */
+.end.has-app-card .ranking {
+  align-self: start;
+}
+
 /* Beaucoup de joueurs : la liste passe sur deux colonnes compactes ; le podium garde sa taille. */
 .end-body.is-crowded {
   column-gap: 2rem;

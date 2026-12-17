@@ -1,0 +1,567 @@
+{
+  "quizId": "road-trip-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "rtr-01",
+      "query": {
+        "artist": "John Denver",
+        "title": "Take Me Home, Country Roads"
+      },
+      "found": {
+        "id": "82697686",
+        "isrc": "USRC11100481",
+        "title": "Take Me Home, Country Roads (Original Version)",
+        "artist": "John Denver",
+        "album": "Poems, Prayers and Promises",
+        "durationS": 188,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/82697686",
+        "explicit": false,
+        "rank": 849859
+      },
+      "alternatives": [
+        {
+          "id": "769749602",
+          "title": "Take Me Home, Country Roads",
+          "artist": "John Denver",
+          "album": "The John Denver Collection, Vol 1: Take Me Home Country Roads",
+          "durationS": 197,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/769749602",
+          "explicit": false,
+          "rank": 671208
+        },
+        {
+          "id": "2717941472",
+          "title": "Take Me Home, Country Roads (Original Version)",
+          "artist": "John Denver",
+          "album": "70s 80s 90s Summer Roadtrip",
+          "durationS": 188,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2717941472",
+          "explicit": false,
+          "rank": 628592
+        },
+        {
+          "id": "637070552",
+          "title": "Take Me Home, Country Roads (Original Version)",
+          "artist": "John Denver",
+          "album": "John Denver's Greatest Hits",
+          "durationS": 188,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/637070552",
+          "explicit": false,
+          "rank": 332496
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "rtr-02",
+      "query": {
+        "artist": "The Killers",
+        "title": "Mr. Brightside"
+      },
+      "found": {
+        "id": "953097",
+        "isrc": "USIR20400274",
+        "title": "Mr. Brightside",
+        "artist": "The Killers",
+        "album": "Nu Rock",
+        "durationS": 223,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/953097",
+        "explicit": false,
+        "rank": 936416
+      },
+      "alternatives": [
+        {
+          "id": "71955234",
+          "title": "Mr. Brightside",
+          "artist": "The Killers",
+          "album": "Direct Hits",
+          "durationS": 223,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/71955234",
+          "explicit": false,
+          "rank": 711026
+        },
+        {
+          "id": "2947340",
+          "title": "Mr. Brightside",
+          "artist": "The Killers",
+          "album": "Hot Fuss",
+          "durationS": 223,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2947340",
+          "explicit": false,
+          "rank": 765966
+        },
+        {
+          "id": "1041329372",
+          "title": "Mr. Brightside",
+          "artist": "The Killers",
+          "album": "Hot Fuss",
+          "durationS": 223,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1041329372",
+          "explicit": false,
+          "rank": 429348
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "rtr-03",
+      "query": {
+        "artist": "Kings of Leon",
+        "title": "Use Somebody"
+      },
+      "found": {
+        "id": "2924841",
+        "isrc": "USRC10800301",
+        "title": "Use Somebody",
+        "artist": "Kings of Leon",
+        "album": "Use Somebody",
+        "durationS": 231,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2924841",
+        "explicit": false,
+        "rank": 826218
+      },
+      "alternatives": [
+        {
+          "id": "15531171",
+          "title": "Use Somebody",
+          "artist": "Kings of Leon",
+          "album": "Only By The Night",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/15531171",
+          "explicit": false,
+          "rank": 554937
+        },
+        {
+          "id": "2101688",
+          "title": "Use Somebody",
+          "artist": "Kings of Leon",
+          "album": "Only By The Night",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2101688",
+          "explicit": false,
+          "rank": 326934
+        },
+        {
+          "id": "464888602",
+          "title": "Use Somebody",
+          "artist": "Kings of Leon",
+          "album": "Mother's Day Songs",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/464888602",
+          "explicit": false,
+          "rank": 228756
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "rtr-04",
+      "query": {
+        "artist": "Lenny Kravitz",
+        "title": "Fly Away"
+      },
+      "found": {
+        "id": "3156968",
+        "isrc": "USVI29800169",
+        "title": "Fly Away",
+        "artist": "Lenny Kravitz",
+        "album": "5",
+        "durationS": 222,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3156968",
+        "explicit": false,
+        "rank": 800004
+      },
+      "alternatives": [
+        {
+          "id": "3129589",
+          "title": "Fly Away",
+          "artist": "Lenny Kravitz",
+          "album": "Greatest Hits",
+          "durationS": 222,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3129589",
+          "explicit": false,
+          "rank": 668463
+        },
+        {
+          "id": "3157066",
+          "title": "Fly Away",
+          "artist": "Lenny Kravitz",
+          "album": "5",
+          "durationS": 222,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3157066",
+          "explicit": false,
+          "rank": 280919
+        },
+        {
+          "id": "3157680",
+          "title": "Fly Away",
+          "artist": "Lenny Kravitz",
+          "album": "Fly Away",
+          "durationS": 222,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3157680",
+          "explicit": false,
+          "rank": 162663
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "rtr-05",
+      "query": {
+        "artist": "Red Hot Chili Peppers",
+        "title": "Under the Bridge"
+      },
+      "found": {
+        "id": "785176",
+        "isrc": "USWB19901576",
+        "title": "Under the Bridge",
+        "artist": "Red Hot Chili Peppers",
+        "album": "Greatest Hits",
+        "durationS": 264,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/785176",
+        "explicit": false,
+        "rank": 951375
+      },
+      "alternatives": [
+        {
+          "id": "725850",
+          "title": "Under the Bridge",
+          "artist": "Red Hot Chili Peppers",
+          "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+          "durationS": 264,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/725850",
+          "explicit": false,
+          "rank": 690442
+        },
+        {
+          "id": "3599747",
+          "title": "Under the Bridge",
+          "artist": "Red Hot Chili Peppers",
+          "album": "Greatest Hits",
+          "durationS": 264,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3599747",
+          "explicit": false,
+          "rank": 287542
+        },
+        {
+          "id": "91442618",
+          "title": "Under the Bridge",
+          "artist": "Red Hot Chili Peppers",
+          "album": "The Studio Album Collection 1991 - 2011",
+          "durationS": 264,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/91442618",
+          "explicit": false,
+          "rank": 300417
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "rtr-06",
+      "query": {
+        "artist": "Creedence Clearwater Revival",
+        "title": "Fortunate Son"
+      },
+      "found": {
+        "id": "883648",
+        "isrc": "USFI86900065",
+        "title": "Fortunate Son",
+        "artist": "Creedence Clearwater Revival",
+        "album": "Creedence Clearwater Revival - Best Of",
+        "durationS": 138,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/883648",
+        "explicit": false,
+        "rank": 901963
+      },
+      "alternatives": [
+        {
+          "id": "96466138",
+          "title": "Fortunate Son",
+          "artist": "Creedence Clearwater Revival",
+          "album": "Willy And The Poor Boys (Expanded Edition)",
+          "durationS": 139,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/96466138",
+          "explicit": false,
+          "rank": 618810
+        },
+        {
+          "id": "1906208117",
+          "title": "Fortunate Son (At The Royal Albert Hall / London, UK / April 14, 1970)",
+          "artist": "Creedence Clearwater Revival",
+          "album": "At The Royal Albert Hall (At The Royal Albert Hall / London, UK / April 14, 1970)",
+          "durationS": 135,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1906208117",
+          "explicit": false,
+          "rank": 383055
+        },
+        {
+          "id": "3981343",
+          "title": "Fortunate Son",
+          "artist": "Creedence Clearwater Revival",
+          "album": "Chronicle: 20 Greatest Hits",
+          "durationS": 138,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3981343",
+          "explicit": false,
+          "rank": 336574
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "rtr-07",
+      "query": {
+        "artist": "Bruce Springsteen",
+        "title": "Born to Run"
+      },
+      "found": {
+        "id": "2483915",
+        "isrc": "USSM17500423",
+        "title": "Born To Run",
+        "artist": "Bruce Springsteen",
+        "album": "BORN TO RUN",
+        "durationS": 269,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2483915",
+        "explicit": false,
+        "rank": 620839
+      },
+      "alternatives": [
+        {
+          "id": "132635408",
+          "title": "Born to Run",
+          "artist": "Bruce Springsteen",
+          "album": "Chapter and Verse",
+          "durationS": 270,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/132635408",
+          "explicit": false,
+          "rank": 589184
+        },
+        {
+          "id": "71136901",
+          "title": "Born to Run",
+          "artist": "Bruce Springsteen",
+          "album": "Born To Run",
+          "durationS": 269,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/71136901",
+          "explicit": false,
+          "rank": 597131
+        },
+        {
+          "id": "552942232",
+          "title": "Born to Run",
+          "artist": "Bruce Springsteen",
+          "album": "Greatest Hits",
+          "durationS": 270,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/552942232",
+          "explicit": false,
+          "rank": 341039
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "rtr-08",
+      "query": {
+        "artist": "Tom Petty",
+        "title": "Free Fallin'"
+      },
+      "found": {
+        "id": "2303727",
+        "isrc": "USMC18925673",
+        "title": "Free Fallin'",
+        "artist": "Tom Petty",
+        "album": "Full Moon Fever",
+        "durationS": 254,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2303727",
+        "explicit": false,
+        "rank": 682561
+      },
+      "alternatives": [
+        {
+          "id": "588236382",
+          "title": "Free Fallin'",
+          "artist": "Tom Petty",
+          "album": "Greatest Hits",
+          "durationS": 254,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/588236382",
+          "explicit": false,
+          "rank": 329318
+        },
+        {
+          "id": "908355352",
+          "title": "Free Fallin'",
+          "artist": "Tom Petty",
+          "album": "The Best Of Everything - The Definitive Career Spanning Hits Collection 1976-2016",
+          "durationS": 254,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/908355352",
+          "explicit": false,
+          "rank": 167392
+        },
+        {
+          "id": "1024754692",
+          "title": "Free Fallin'",
+          "artist": "Tom Petty",
+          "album": "Dockside",
+          "durationS": 313,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1024754692",
+          "explicit": false,
+          "rank": 24930
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "rtr-09",
+      "query": {
+        "artist": "ZZ Top",
+        "title": "La Grange"
+      },
+      "found": {
+        "id": "694980152",
+        "isrc": "USWB11901049",
+        "title": "La Grange (2019 Remaster)",
+        "artist": "ZZ Top",
+        "album": "Goin' 50",
+        "durationS": 232,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/694980152",
+        "explicit": false,
+        "rank": 846380
+      },
+      "alternatives": [
+        {
+          "id": "3773652852",
+          "title": "La Grange",
+          "artist": "ZZ Top",
+          "album": "La Grange (From \"RAW: That Little Ol' Band From Texas\" Original Soundtrack)",
+          "durationS": 282,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3773652852",
+          "explicit": false,
+          "rank": 524172
+        },
+        {
+          "id": "3788188122",
+          "title": "La Grange (Remastered 2005)",
+          "artist": "ZZ Top",
+          "album": "Tres Hombres (Expanded / Remastered 2006)",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3788188122",
+          "explicit": false,
+          "rank": 339948
+        },
+        {
+          "id": "353395241",
+          "title": "La Grange",
+          "artist": "ZZ Top",
+          "album": "Rock Classics: The Collection",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/353395241",
+          "explicit": false,
+          "rank": 262051
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "rtr-10",
+      "query": {
+        "artist": "The Cars",
+        "title": "Drive"
+      },
+      "found": {
+        "id": "674711",
+        "isrc": "USEE10170491",
+        "title": "Drive",
+        "artist": "The Cars",
+        "album": "Complete Greatest Hits",
+        "durationS": 237,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/674711",
+        "explicit": false,
+        "rank": 832870
+      },
+      "alternatives": [
+        {
+          "id": "474178182",
+          "title": "Drive (2017 Remaster)",
+          "artist": "The Cars",
+          "album": "Heartbeat City (Expanded Edition)",
+          "durationS": 234,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/474178182",
+          "explicit": false,
+          "rank": 593846
+        },
+        {
+          "id": "5094175",
+          "title": "Drive",
+          "artist": "The Cars",
+          "album": "Heartbeat City",
+          "durationS": 234,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/5094175",
+          "explicit": false,
+          "rank": 402974
+        },
+        {
+          "id": "581197202",
+          "title": "Drive (Symphonic Version)",
+          "artist": "The Cars",
+          "album": "Drive (Symphonic Version)",
+          "durationS": 237,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/581197202",
+          "explicit": false,
+          "rank": 367752
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

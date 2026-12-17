@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest'
 
 import { readCastDebug } from '../../shared/cast'
-import { blockingWithin, cpuOf, debugAlertMs, debugChangeNumber, debugLeavesEnd, debugStartsNewStep, decodingWithin, debugEnabledFromUrl, debugPhase, debugPhaseKey, debugWrittenAt, keepDebugEntries, type DebugEntry } from '../../shared/tvDebug'
+import { attributeBlocking, blockedBeforeMs, blockingWithin, cpuOf, debugAlertMs, debugChangeNumber, debugLeavesEnd, debugStartsNewStep, decodingWithin, debugEnabledFromUrl, debugPhase, debugPhaseKey, debugWrittenAt, keepDebugEntries, samplesDuring, type DebugEntry } from '../../shared/tvDebug'
 
 const ended = { status: 'ended', currentIndex: 9, phaseStartedAt: 1_000 } as const
 const choosing = { ...ended, nextGameAt: 5_000 }
@@ -111,6 +111,34 @@ describe('Compteur de ressources de la TV (?debug=1)', () => {
     const long = { totalMs: 1_200, maxMs: 1_200 }
     expect(debugAlertMs({ blockedBetween: none, blockedBefore: none, blockedAfter: none })).toBeNull()
     expect(debugAlertMs({ blockedBetween: long, blockedBefore: none, blockedAfter: none })).toBe(1_200)
+  })
+
+  test('attribution : chaque moment compté une fois, le reste n’a pas de travail noté', () => {
+    const work = [
+      { kind: 'react' as const, from: 100, to: 500 },
+      { kind: 'fit' as const, from: 200, to: 300 },
+      { kind: 'display' as const, from: 450, to: 700 },
+      { kind: 'timer' as const, from: 2_000, to: 3_000 },
+    ]
+    const result = attributeBlocking([{ from: 0, to: 600 }, { from: 50, to: 1_000 }], work, 0, 1_500)
+    expect(result.busy.totalMs).toBe(1_000)
+    expect(result.parts).toEqual([
+      { kind: 'fit', totalMs: 100, maxMs: 100 },
+      { kind: 'react', totalMs: 300, maxMs: 200 },
+      { kind: 'display', totalMs: 200, maxMs: 200 },
+    ])
+    expect(result.rest).toEqual({ totalMs: 400, maxMs: 300 })
+    expect(attributeBlocking([], work, 0, 1_000).busy.totalMs).toBe(0)
+  })
+
+  test('boucle du Worker pendant les blocages et en dehors', () => {
+    const samples = [{ at: 10, ms: 1 }, { at: 150, ms: 4 }, { at: 9_000, ms: 9 }]
+    expect(samplesDuring(samples, [{ from: 100, to: 200 }], 0, 1_000)).toEqual({ during: { minMs: 4, maxMs: 4 }, outside: { minMs: 1, maxMs: 1 } })
+  })
+
+  test('décodage annoncé juste après un blocage', () => {
+    expect(blockedBeforeMs([{ from: 0, to: 4_000 }], 4_010)).toBe(4_000)
+    expect(blockedBeforeMs([{ from: 0, to: 4_000 }], 5_000)).toBe(0)
   })
 
   test('lignes gardées : changements 1, 5, 10 et 15, et les dernières', () => {

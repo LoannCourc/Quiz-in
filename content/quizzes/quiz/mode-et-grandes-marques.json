@@ -1,0 +1,174 @@
+{
+  "id": "mode-et-grandes-marques",
+  "title": "Mode et grandes marques",
+  "theme": "Loisirs",
+  "description": "Chanel, Dior, Lacoste et Levi's : dix questions sur les maisons de couture et les marques qui font la mode.",
+  "audience": "all",
+  "poster": "pink",
+  "level": "medium",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "mod-01",
+      "text": "Quelle maison de luxe française a pour emblème deux « C » entrelacés ?",
+      "options": [
+        "Dior",
+        "Chanel",
+        "Hermès",
+        "Louis Vuitton"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "chanel"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mod-02",
+      "text": "Quel couturier a lancé le « New Look » en 1947 ?",
+      "options": [
+        "Christian Dior",
+        "Yves Saint Laurent",
+        "Pierre Cardin",
+        "Jean Paul Gaultier"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "dior",
+        "christian dior"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mod-03",
+      "text": "Quel créateur de chaussures est célèbre pour ses semelles rouges ?",
+      "options": [
+        "Jimmy Choo",
+        "Manolo Blahnik",
+        "Salvatore Ferragamo",
+        "Christian Louboutin"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "louboutin",
+        "christian louboutin"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mod-04",
+      "text": "Quel sac de la maison Hermès porte le nom de l'actrice et chanteuse Jane Birkin ?",
+      "options": [
+        "Le Kelly",
+        "Le Constance",
+        "Le Birkin",
+        "Le Lindy"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "birkin",
+        "le birkin",
+        "sac birkin"
+      ],
+      "difficulty": 2,
+      "explanation": "Le Kelly porte le nom de l'actrice Grace Kelly."
+    },
+    {
+      "id": "mod-05",
+      "text": "Quelle marque a pour emblème un crocodile ?",
+      "options": [
+        "Fred Perry",
+        "Lacoste",
+        "Ralph Lauren",
+        "Tommy Hilfiger"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "lacoste"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mod-06",
+      "text": "Quelle marque italienne a pour logo deux « G » entrelacés ?",
+      "options": [
+        "Gucci",
+        "Prada",
+        "Versace",
+        "Fendi"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "gucci"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mod-07",
+      "text": "Qui est célèbre pour avoir popularisé la petite robe noire ?",
+      "options": [
+        "Yves Saint Laurent",
+        "Madeleine Vionnet",
+        "Elsa Schiaparelli",
+        "Coco Chanel"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "coco chanel",
+        "chanel"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mod-08",
+      "text": "Quelle marque américaine est célèbre pour ses jeans à rivets, nés à San Francisco ?",
+      "options": [
+        "Lee",
+        "Wrangler",
+        "Levi's",
+        "Calvin Klein"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "levi's",
+        "levis",
+        "levi strauss",
+        "levi's"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mod-09",
+      "text": "Quel créateur a lancé le smoking pour femme en 1966 ?",
+      "options": [
+        "Christian Dior",
+        "Yves Saint Laurent",
+        "Karl Lagerfeld",
+        "Pierre Cardin"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "yves saint laurent",
+        "saint laurent",
+        "ysl"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "mod-10",
+      "text": "Quelle marque a pour logo un joueur de polo à cheval ?",
+      "options": [
+        "Ralph Lauren",
+        "Lacoste",
+        "Burberry",
+        "Hugo Boss"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "ralph lauren"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

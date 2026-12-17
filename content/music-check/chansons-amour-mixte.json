@@ -1,0 +1,567 @@
+{
+  "quizId": "chansons-amour-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "cam-01",
+      "query": {
+        "artist": "Ed Sheeran",
+        "title": "Perfect"
+      },
+      "found": {
+        "id": "142986206",
+        "isrc": "GBAHS1700024",
+        "title": "Perfect",
+        "artist": "Ed Sheeran",
+        "album": "÷ (Deluxe)",
+        "durationS": 263,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/142986206",
+        "explicit": false,
+        "rank": 930170
+      },
+      "alternatives": [
+        {
+          "id": "2991610151",
+          "title": "Perfect",
+          "artist": "Ed Sheeran",
+          "album": "+-=÷× (Tour Collection)",
+          "durationS": 263,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2991610151",
+          "explicit": false,
+          "rank": 238843
+        },
+        {
+          "id": "2987784631",
+          "title": "Perfect",
+          "artist": "Ed Sheeran",
+          "album": "kiss me under the light of a thousand stars",
+          "durationS": 263,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2987784631",
+          "explicit": false,
+          "rank": 33121
+        },
+        {
+          "id": "424036432",
+          "title": "Perfect (Acoustic)",
+          "artist": "Ed Sheeran",
+          "album": "Perfect (Acoustic)",
+          "durationS": 260,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/424036432",
+          "explicit": false,
+          "rank": 715322
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cam-02",
+      "query": {
+        "artist": "Elvis Presley",
+        "title": "Can't Help Falling in Love"
+      },
+      "found": {
+        "id": "551383",
+        "isrc": "USA820700028",
+        "title": "Can't Help Falling In Love",
+        "artist": "Elvis Presley",
+        "album": "Elvis At The Movies",
+        "durationS": 181,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/551383",
+        "explicit": false,
+        "rank": 796010
+      },
+      "alternatives": [
+        {
+          "id": "104952384",
+          "title": "Can't Help Falling In Love (with The Royal Philharmonic Orchestra)",
+          "artist": "Elvis Presley",
+          "album": "If I Can Dream: Elvis Presley with the Royal Philharmonic Orchestra",
+          "durationS": 198,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/104952384",
+          "explicit": false,
+          "rank": 686381
+        },
+        {
+          "id": "1045616",
+          "title": "Can't Help Falling in Love",
+          "artist": "Elvis Presley",
+          "album": "Platinum - A Life In Music",
+          "durationS": 181,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1045616",
+          "explicit": false,
+          "rank": 548809
+        },
+        {
+          "id": "385082891",
+          "title": "Can't Help Falling In Love (with The Royal Philharmonic Orchestra)",
+          "artist": "Elvis Presley",
+          "album": "Elvis symphonique",
+          "durationS": 198,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/385082891",
+          "explicit": false,
+          "rank": 372722
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cam-03",
+      "query": {
+        "artist": "Bruno Mars",
+        "title": "Just the Way You Are"
+      },
+      "found": {
+        "id": "8011850",
+        "isrc": "USAT21001269",
+        "title": "Just the Way You Are",
+        "artist": "Bruno Mars",
+        "album": "Doo-Wops & Hooligans",
+        "durationS": 220,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/8011850",
+        "explicit": false,
+        "rank": 917300
+      },
+      "alternatives": [
+        {
+          "id": "3567616661",
+          "title": "Just the Way You Are",
+          "artist": "Bruno Mars",
+          "album": "Doo-Wops & Hooligans (Deluxe)",
+          "durationS": 220,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3567616661",
+          "explicit": false,
+          "rank": 345784
+        },
+        {
+          "id": "1287641532",
+          "title": "Just the Way You Are",
+          "artist": "Bruno Mars",
+          "album": "Fly Away - Laidback Indie",
+          "durationS": 220,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1287641532",
+          "explicit": false,
+          "rank": 247974
+        },
+        {
+          "id": "3567616781",
+          "title": "Just the Way You Are (feat. Lupe Fiasco) (Remix)",
+          "artist": "Bruno Mars",
+          "album": "Doo-Wops & Hooligans (Deluxe)",
+          "durationS": 238,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3567616781",
+          "explicit": false,
+          "rank": 393618
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cam-04",
+      "query": {
+        "artist": "Joe Dassin",
+        "title": "Et si tu n'existais pas"
+      },
+      "found": {
+        "id": "561686",
+        "isrc": "FRZ087500860",
+        "title": "Et si tu n'existais pas",
+        "artist": "Joe Dassin",
+        "album": "Joe Dassin Éternel...",
+        "durationS": 205,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/561686",
+        "explicit": false,
+        "rank": 890360
+      },
+      "alternatives": [
+        {
+          "id": "1041589",
+          "title": "Et si tu n'existais pas",
+          "artist": "Joe Dassin",
+          "album": "Joe Dassin",
+          "durationS": 205,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1041589",
+          "explicit": false,
+          "rank": 401980
+        },
+        {
+          "id": "1992597927",
+          "title": "Et si tu n'existais pas",
+          "artist": "Joe Dassin",
+          "album": "Joe Dassin Éternel... (Edition deluxe)",
+          "durationS": 205,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1992597927",
+          "explicit": false,
+          "rank": 334371
+        },
+        {
+          "id": "6304811",
+          "title": "Et si tu n'existais pas",
+          "artist": "Joe Dassin",
+          "album": "Les 100 Plus Belles Chansons De Joe Dassin",
+          "durationS": 205,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/6304811",
+          "explicit": false,
+          "rank": 298187
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cam-05",
+      "query": {
+        "artist": "Serge Gainsbourg",
+        "title": "Je t'aime moi non plus"
+      },
+      "found": {
+        "id": "119874134",
+        "isrc": "FRZ036800450",
+        "title": "Je t'aime moi non plus",
+        "artist": "Serge Gainsbourg",
+        "album": "Jane Birkin & Serge Gainsbourg",
+        "durationS": 265,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/119874134",
+        "explicit": false,
+        "rank": 602372
+      },
+      "alternatives": [
+        {
+          "id": "508426692",
+          "title": "Je t'aime moi non plus",
+          "artist": "Serge Gainsbourg",
+          "album": "Comme un boomerang",
+          "durationS": 265,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/508426692",
+          "explicit": false,
+          "rank": 530725
+        },
+        {
+          "id": "514415002",
+          "title": "Je t'aime moi non plus",
+          "artist": "Serge Gainsbourg",
+          "album": "Comic Strip",
+          "durationS": 265,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/514415002",
+          "explicit": false,
+          "rank": 354728
+        },
+        {
+          "id": "5060616",
+          "title": "Je t'aime moi non plus",
+          "artist": "Serge Gainsbourg",
+          "album": "Gainsbourg Vie Héroique (Bof)",
+          "durationS": 265,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/5060616",
+          "explicit": false,
+          "rank": 333225
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cam-06",
+      "query": {
+        "artist": "Christophe",
+        "title": "Aline"
+      },
+      "found": {
+        "id": "3783107532",
+        "isrc": "FR45F6500020",
+        "title": "Aline",
+        "artist": "Christophe",
+        "album": "Aline",
+        "durationS": 171,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/3783107532",
+        "explicit": false,
+        "rank": 853587
+      },
+      "alternatives": [
+        {
+          "id": "95434996",
+          "title": "Aline (Remastered)",
+          "artist": "Christophe",
+          "album": "Aline (Remastered)",
+          "durationS": 173,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/95434996",
+          "explicit": false,
+          "rank": 437180
+        },
+        {
+          "id": "3783361602",
+          "title": "Aline",
+          "artist": "Christophe",
+          "album": "Original Album Classics",
+          "durationS": 171,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3783361602",
+          "explicit": false,
+          "rank": 364992
+        },
+        {
+          "id": "827463682",
+          "title": "Aline",
+          "artist": "Christophe",
+          "album": "Christophe Etc. (Vol. 2)",
+          "durationS": 296,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/827463682",
+          "explicit": false,
+          "rank": 435342
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cam-07",
+      "query": {
+        "artist": "Michel Sardou",
+        "title": "Je vais t'aimer"
+      },
+      "found": {
+        "id": "774810272",
+        "isrc": "FR25F7600080",
+        "title": "Je vais t'aimer",
+        "artist": "Michel Sardou",
+        "album": "L'album de sa vie 50 titres",
+        "durationS": 329,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/774810272",
+        "explicit": false,
+        "rank": 809767
+      },
+      "alternatives": [
+        {
+          "id": "91939334",
+          "title": "Je vais t'aimer",
+          "artist": "Michel Sardou",
+          "album": "La vieille",
+          "durationS": 329,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/91939334",
+          "explicit": false,
+          "rank": 553788
+        },
+        {
+          "id": "774823402",
+          "title": "Je vais t'aimer",
+          "artist": "Michel Sardou",
+          "album": "L'album de sa vie 100 titres",
+          "durationS": 329,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/774823402",
+          "explicit": false,
+          "rank": 408274
+        },
+        {
+          "id": "3243760411",
+          "title": "Je vais t'aimer (Version courte 45T)",
+          "artist": "Michel Sardou",
+          "album": "Les 100 plus belles chansons",
+          "durationS": 236,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3243760411",
+          "explicit": false,
+          "rank": 398581
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cam-08",
+      "query": {
+        "artist": "Daniel Balavoine",
+        "title": "Sauver l'amour"
+      },
+      "found": {
+        "id": "1157007172",
+        "isrc": "FRZ018501000",
+        "title": "Sauver l'amour",
+        "artist": "Daniel Balavoine",
+        "album": "Sauver l'amour (Remastered)",
+        "durationS": 262,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1157007172",
+        "explicit": false,
+        "rank": 803241
+      },
+      "alternatives": [
+        {
+          "id": "3415002311",
+          "title": "Sauver l'amour (Réorchestration Victor Le Masne)",
+          "artist": "Daniel Balavoine",
+          "album": "Sauver l'amour (Réorchestration Victor Le Masne)",
+          "durationS": 293,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3415002311",
+          "explicit": false,
+          "rank": 425765
+        },
+        {
+          "id": "886353",
+          "title": "Sauver l'amour",
+          "artist": "Daniel Balavoine",
+          "album": "Les 50 Plus Belles Chansons",
+          "durationS": 262,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/886353",
+          "explicit": false,
+          "rank": 482463
+        },
+        {
+          "id": "3770991482",
+          "title": "Sauver l'amour",
+          "artist": "Daniel Balavoine",
+          "album": "Le meilleur de Daniel Balavoine 40ème anniversaire",
+          "durationS": 262,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3770991482",
+          "explicit": false,
+          "rank": 281603
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cam-09",
+      "query": {
+        "artist": "Vianney",
+        "title": "Je m'en vais"
+      },
+      "found": {
+        "id": "612486382",
+        "isrc": "FR79W1600600",
+        "title": "Je m'en vais",
+        "artist": "Vianney",
+        "album": "Vianney",
+        "durationS": 198,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/612486382",
+        "explicit": false,
+        "rank": 889024
+      },
+      "alternatives": [
+        {
+          "id": "561251332",
+          "title": "Je m'en vais (Live)",
+          "artist": "Vianney",
+          "album": "Le concert",
+          "durationS": 230,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/561251332",
+          "explicit": false,
+          "rank": 384030
+        },
+        {
+          "id": "612486432",
+          "title": "J'm'en fous",
+          "artist": "Vianney",
+          "album": "Vianney",
+          "durationS": 261,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/612486432",
+          "explicit": false,
+          "rank": 560432
+        },
+        {
+          "id": "1898456037",
+          "title": "Je Men Vais (ENHANCER Remix)",
+          "artist": "Vianney",
+          "album": "Je Men Vais (ENHANCER Remix)",
+          "durationS": 175,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1898456037",
+          "explicit": false,
+          "rank": 217384
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "cam-10",
+      "query": {
+        "artist": "MIKA",
+        "title": "Grace Kelly"
+      },
+      "found": {
+        "id": "953602",
+        "isrc": "USC7R0600006",
+        "title": "Grace Kelly",
+        "artist": "MIKA",
+        "album": "Life In Cartoon Motion (UK eDeluxe Album)",
+        "durationS": 187,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/953602",
+        "explicit": false,
+        "rank": 785837
+      },
+      "alternatives": [
+        {
+          "id": "1153469",
+          "title": "Grace Kelly",
+          "artist": "MIKA",
+          "album": "Life In Cartoon Motion",
+          "durationS": 187,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1153469",
+          "explicit": false,
+          "rank": 576309
+        },
+        {
+          "id": "646870592",
+          "title": "Grace Kelly",
+          "artist": "MIKA",
+          "album": "00s Anthems",
+          "durationS": 188,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/646870592",
+          "explicit": false,
+          "rank": 456777
+        },
+        {
+          "id": "112685336",
+          "title": "Grace Kelly (Orchestra Version)",
+          "artist": "MIKA",
+          "album": "No Place In Heaven (Special Edition)",
+          "durationS": 200,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/112685336",
+          "explicit": false,
+          "rank": 273339
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

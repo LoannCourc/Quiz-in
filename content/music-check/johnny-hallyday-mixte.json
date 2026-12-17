@@ -1,0 +1,567 @@
+{
+  "quizId": "johnny-hallyday-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "jhy-01",
+      "query": {
+        "artist": "Johnny Hallyday",
+        "title": "Que je t'aime"
+      },
+      "found": {
+        "id": "14113667",
+        "isrc": "FRZ036900440",
+        "title": "Que je t'aime",
+        "artist": "Johnny Hallyday",
+        "album": "50 Ans / 50 Standards",
+        "durationS": 202,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/14113667",
+        "explicit": false,
+        "rank": 756499
+      },
+      "alternatives": [
+        {
+          "id": "771039532",
+          "title": "Que je t'aime",
+          "artist": "Johnny Hallyday",
+          "album": "Johnny",
+          "durationS": 232,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/771039532",
+          "explicit": false,
+          "rank": 550069
+        },
+        {
+          "id": "4098084361",
+          "title": "Que je t'aime (Version japonaise)",
+          "artist": "Johnny Hallyday",
+          "album": "Insolitudes (Johnny 73)",
+          "durationS": 210,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4098084361",
+          "explicit": false,
+          "rank": 365579
+        },
+        {
+          "id": "743761362",
+          "title": "Que je t'aime",
+          "artist": "Johnny Hallyday",
+          "album": "Que je t'aime (50ème anniversaire)",
+          "durationS": 207,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/743761362",
+          "explicit": false,
+          "rank": 347846
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jhy-02",
+      "query": {
+        "artist": "Johnny Hallyday",
+        "title": "Gabrielle"
+      },
+      "found": {
+        "id": "2254111",
+        "isrc": "FRZ037600650",
+        "title": "Gabrielle",
+        "artist": "Johnny Hallyday",
+        "album": "Derrière l'amour",
+        "durationS": 174,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2254111",
+        "explicit": false,
+        "rank": 751998
+      },
+      "alternatives": [
+        {
+          "id": "2178563",
+          "title": "Gabrielle",
+          "artist": "Johnny Hallyday",
+          "album": "Anthologie 1975-1984",
+          "durationS": 174,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2178563",
+          "explicit": false,
+          "rank": 305773
+        },
+        {
+          "id": "558520662",
+          "title": "Gabrielle",
+          "artist": "Johnny Hallyday",
+          "album": "L'album de sa vie 100 titres",
+          "durationS": 174,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/558520662",
+          "explicit": false,
+          "rank": 300514
+        },
+        {
+          "id": "14113677",
+          "title": "Gabrielle",
+          "artist": "Johnny Hallyday",
+          "album": "50 Ans / 50 Standards",
+          "durationS": 174,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14113677",
+          "explicit": false,
+          "rank": 261644
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jhy-03",
+      "query": {
+        "artist": "Johnny Hallyday",
+        "title": "Marie"
+      },
+      "found": {
+        "id": "7371095",
+        "isrc": "FRZ030201220",
+        "title": "Marie",
+        "artist": "Johnny Hallyday",
+        "album": "A La Vie A La Mort",
+        "durationS": 238,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/7371095",
+        "explicit": false,
+        "rank": 804757
+      },
+      "alternatives": [
+        {
+          "id": "771039602",
+          "title": "Marie",
+          "artist": "Johnny Hallyday",
+          "album": "Johnny",
+          "durationS": 226,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/771039602",
+          "explicit": false,
+          "rank": 482239
+        },
+        {
+          "id": "4345631832",
+          "title": "Marie (Version 2026)",
+          "artist": "Johnny Hallyday",
+          "album": "L'âme de Johnny",
+          "durationS": 238,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4345631832",
+          "explicit": false,
+          "rank": 404836
+        },
+        {
+          "id": "558520432",
+          "title": "Marie",
+          "artist": "Johnny Hallyday",
+          "album": "L'album de sa vie 100 titres",
+          "durationS": 238,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/558520432",
+          "explicit": false,
+          "rank": 339685
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jhy-04",
+      "query": {
+        "artist": "Johnny Hallyday",
+        "title": "Le pénitencier"
+      },
+      "found": {
+        "id": "2329884",
+        "isrc": "FRZ036400440",
+        "title": "Le pénitencier",
+        "artist": "Johnny Hallyday",
+        "album": "Le pénitencier",
+        "durationS": 240,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2329884",
+        "explicit": false,
+        "rank": 742337
+      },
+      "alternatives": [
+        {
+          "id": "2113118",
+          "title": "Le pénitencier",
+          "artist": "Johnny Hallyday",
+          "album": "Tendres Annees 60",
+          "durationS": 240,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2113118",
+          "explicit": false,
+          "rank": 470716
+        },
+        {
+          "id": "1120509522",
+          "title": "Le pénitencier (Version Single)",
+          "artist": "Johnny Hallyday",
+          "album": "Le pénitencier",
+          "durationS": 244,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1120509522",
+          "explicit": false,
+          "rank": 433525
+        },
+        {
+          "id": "558521182",
+          "title": "Le pénitencier",
+          "artist": "Johnny Hallyday",
+          "album": "L'album de sa vie 100 titres",
+          "durationS": 240,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/558521182",
+          "explicit": false,
+          "rank": 315398
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jhy-05",
+      "query": {
+        "artist": "Johnny Hallyday",
+        "title": "Noir c'est noir"
+      },
+      "found": {
+        "id": "922605",
+        "isrc": "FRZ036600970",
+        "title": "Noir c'est noir",
+        "artist": "Johnny Hallyday",
+        "album": "La génération perdue",
+        "durationS": 193,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/922605",
+        "explicit": false,
+        "rank": 593597
+      },
+      "alternatives": [
+        {
+          "id": "558519862",
+          "title": "Noir c'est noir",
+          "artist": "Johnny Hallyday",
+          "album": "L'album de sa vie 50 titres",
+          "durationS": 193,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/558519862",
+          "explicit": false,
+          "rank": 256782
+        },
+        {
+          "id": "14113662",
+          "title": "Noir c'est noir",
+          "artist": "Johnny Hallyday",
+          "album": "50 Ans / 50 Standards",
+          "durationS": 193,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/14113662",
+          "explicit": false,
+          "rank": 175431
+        },
+        {
+          "id": "2694098852",
+          "title": "Noir c'est noir",
+          "artist": "Johnny Hallyday",
+          "album": "Noir c'est noir",
+          "durationS": 183,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2694098852",
+          "explicit": false,
+          "rank": 215515
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jhy-06",
+      "query": {
+        "artist": "Johnny Hallyday",
+        "title": "Retiens la nuit"
+      },
+      "found": {
+        "id": "2178419",
+        "isrc": "FRZ036101530",
+        "title": "Retiens la nuit",
+        "artist": "Johnny Hallyday",
+        "album": "Anthologie Vol. 1",
+        "durationS": 173,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2178419",
+        "explicit": false,
+        "rank": 643522
+      },
+      "alternatives": [
+        {
+          "id": "2461958",
+          "title": "Retiens la nuit (Bande originale du film \"Les Parisiennes\")",
+          "artist": "Johnny Hallyday",
+          "album": "Retiens La Nuit",
+          "durationS": 173,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2461958",
+          "explicit": false,
+          "rank": 602735
+        },
+        {
+          "id": "2113109",
+          "title": "Retiens la nuit (Bande originale du film \"Les Parisiennes\")",
+          "artist": "Johnny Hallyday",
+          "album": "Tendres Annees 60",
+          "durationS": 173,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2113109",
+          "explicit": false,
+          "rank": 336576
+        },
+        {
+          "id": "2022022837",
+          "title": "Retiens la nuit (Bande originale du film \"Les Parisiennes\")",
+          "artist": "Johnny Hallyday",
+          "album": "Légende - Best Of 40 titres",
+          "durationS": 173,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2022022837",
+          "explicit": false,
+          "rank": 158394
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jhy-07",
+      "query": {
+        "artist": "Johnny Hallyday",
+        "title": "Sang pour sang"
+      },
+      "found": {
+        "id": "922442",
+        "isrc": "FRZ039902260",
+        "title": "Sang pour sang",
+        "artist": "Johnny Hallyday",
+        "album": "Sang pour sang",
+        "durationS": 252,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/922442",
+        "explicit": false,
+        "rank": 783095
+      },
+      "alternatives": [
+        {
+          "id": "771039582",
+          "title": "Sang pour sang",
+          "artist": "Johnny Hallyday",
+          "album": "Johnny",
+          "durationS": 241,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/771039582",
+          "explicit": false,
+          "rank": 387872
+        },
+        {
+          "id": "558520442",
+          "title": "Sang pour sang",
+          "artist": "Johnny Hallyday",
+          "album": "L'album de sa vie 100 titres",
+          "durationS": 252,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/558520442",
+          "explicit": false,
+          "rank": 367506
+        },
+        {
+          "id": "2837547792",
+          "title": "Sang pour sang",
+          "artist": "Johnny Hallyday",
+          "album": "Johnny Symphonique",
+          "durationS": 241,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2837547792",
+          "explicit": false,
+          "rank": 278309
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jhy-08",
+      "query": {
+        "artist": "Johnny Hallyday",
+        "title": "Oh ! ma jolie Sarah"
+      },
+      "found": {
+        "id": "2285469",
+        "isrc": "FRZ037100420",
+        "title": "Oh ! ma jolie Sarah",
+        "artist": "Johnny Hallyday",
+        "album": "Flagrant délit",
+        "durationS": 285,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2285469",
+        "explicit": false,
+        "rank": 535967
+      },
+      "alternatives": [
+        {
+          "id": "2178503",
+          "title": "Oh ! ma jolie Sarah",
+          "artist": "Johnny Hallyday",
+          "album": "Anthologie 1970/1975",
+          "durationS": 285,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2178503",
+          "explicit": false,
+          "rank": 246363
+        },
+        {
+          "id": "84869885",
+          "title": "Oh ! ma jolie Sarah",
+          "artist": "Johnny Hallyday",
+          "album": "Best Of 70",
+          "durationS": 285,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/84869885",
+          "explicit": false,
+          "rank": 275826
+        },
+        {
+          "id": "558521022",
+          "title": "Oh ! ma jolie Sarah",
+          "artist": "Johnny Hallyday",
+          "album": "L'album de sa vie 100 titres",
+          "durationS": 285,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/558521022",
+          "explicit": false,
+          "rank": 232051
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jhy-09",
+      "query": {
+        "artist": "Johnny Hallyday",
+        "title": "Je te promets"
+      },
+      "found": {
+        "id": "2308590",
+        "isrc": "FRZ808680050",
+        "title": "Je te promets",
+        "artist": "Johnny Hallyday",
+        "album": "Gang",
+        "durationS": 276,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/2308590",
+        "explicit": false,
+        "rank": 922454
+      },
+      "alternatives": [
+        {
+          "id": "2178580",
+          "title": "Je te promets",
+          "artist": "Johnny Hallyday",
+          "album": "Anthologie 1985/1997",
+          "durationS": 279,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2178580",
+          "explicit": false,
+          "rank": 495295
+        },
+        {
+          "id": "1419908952",
+          "title": "Je te promets",
+          "artist": "Johnny Hallyday",
+          "album": "Johnny Acte II",
+          "durationS": 260,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1419908952",
+          "explicit": false,
+          "rank": 414448
+        },
+        {
+          "id": "558520512",
+          "title": "Je te promets",
+          "artist": "Johnny Hallyday",
+          "album": "L'album de sa vie 100 titres",
+          "durationS": 279,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/558520512",
+          "explicit": false,
+          "rank": 360076
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "jhy-10",
+      "query": {
+        "artist": "Johnny Hallyday",
+        "title": "Ma gueule"
+      },
+      "found": {
+        "id": "4246272",
+        "isrc": "FRZ037900340",
+        "title": "Ma gueule",
+        "artist": "Johnny Hallyday",
+        "album": "Les N°1",
+        "durationS": 232,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/4246272",
+        "explicit": false,
+        "rank": 640025
+      },
+      "alternatives": [
+        {
+          "id": "2178570",
+          "title": "Ma gueule",
+          "artist": "Johnny Hallyday",
+          "album": "Anthologie 1975-1984",
+          "durationS": 216,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2178570",
+          "explicit": false,
+          "rank": 250216
+        },
+        {
+          "id": "559249172",
+          "title": "Ma gueule (Live au Stade de France 2009)",
+          "artist": "Johnny Hallyday",
+          "album": "Tour 66 (Live au Stade de France 2009)",
+          "durationS": 307,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/559249172",
+          "explicit": false,
+          "rank": 342376
+        },
+        {
+          "id": "438703402",
+          "title": "Ma gueule (Live à la tour Eiffel, Paris / 2000)",
+          "artist": "Johnny Hallyday",
+          "album": "100 % Johnny - Live à la tour Eiffel",
+          "durationS": 225,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/438703402",
+          "explicit": false,
+          "rank": 372375
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

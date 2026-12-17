@@ -1,0 +1,217 @@
+{
+  "id": "road-trip-mixte",
+  "gameType": "blindTest",
+  "title": "Road trip",
+  "theme": "Musique",
+  "description": "Les titres à chanter à pleins poumons sur la route des vacances.",
+  "audience": "all",
+  "poster": "orange",
+  "icon": "sun",
+  "genre": "pop",
+  "decade": "all",
+  "level": "easy",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "rtr-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Take Me Home, Country Roads – John Denver",
+        "Don't Stop Believin' – Journey",
+        "Born to Be Wild – Steppenwolf",
+        "Sweet Home Alabama – Lynyrd Skynyrd"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Take Me Home, Country Roads"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "John Denver",
+        "title": "Take Me Home, Country Roads"
+      }
+    },
+    {
+      "id": "rtr-02",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Night Moves – Bob Seger",
+        "All the Small Things – Blink-182",
+        "Down Under – Men at Work",
+        "Mr. Brightside – The Killers"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "The Killers"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "The Killers",
+        "title": "Mr. Brightside"
+      }
+    },
+    {
+      "id": "rtr-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Everlong – Foo Fighters",
+        "Time – Pink Floyd",
+        "Use Somebody – Kings of Leon",
+        "The Joker – Steve Miller Band"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Use Somebody"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Kings of Leon",
+        "title": "Use Somebody"
+      }
+    },
+    {
+      "id": "rtr-04",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "A-Punk – Vampire Weekend",
+        "Fly Away – Lenny Kravitz",
+        "Don't You (Forget About Me) – Simple Minds",
+        "Carry On Wayward Son – Kansas"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Lenny Kravitz"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Lenny Kravitz",
+        "title": "Fly Away"
+      }
+    },
+    {
+      "id": "rtr-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Under the Bridge – Red Hot Chili Peppers",
+        "Sultans of Swing – Dire Straits",
+        "The Logical Song – Supertramp",
+        "Like a Rolling Stone – Bob Dylan"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Under the Bridge"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Red Hot Chili Peppers",
+        "title": "Under the Bridge"
+      }
+    },
+    {
+      "id": "rtr-06",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Heart of Gold – Neil Young",
+        "Jump – Van Halen",
+        "Keep On Loving You – REO Speedwagon",
+        "Fortunate Son – Creedence Clearwater Revival"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Creedence Clearwater Revival"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Creedence Clearwater Revival",
+        "title": "Fortunate Son"
+      }
+    },
+    {
+      "id": "rtr-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Riders on the Storm – The Doors",
+        "Smooth – Santana",
+        "Born to Run – Bruce Springsteen",
+        "Radar Love – Golden Earring"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Born to Run"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Bruce Springsteen",
+        "title": "Born to Run"
+      }
+    },
+    {
+      "id": "rtr-08",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Walking on Sunshine – Katrina and the Waves",
+        "Free Fallin' – Tom Petty",
+        "Summer of '69 – Bryan Adams",
+        "Brown Eyed Girl – Van Morrison"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Tom Petty"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Tom Petty",
+        "title": "Free Fallin'"
+      }
+    },
+    {
+      "id": "rtr-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "La Grange – ZZ Top",
+        "Mr. Blue Sky – Electric Light Orchestra",
+        "Take It Easy – Eagles",
+        "Ramblin' Man – The Allman Brothers Band"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "La Grange"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "ZZ Top",
+        "title": "La Grange"
+      }
+    },
+    {
+      "id": "rtr-10",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Margaritaville – Jimmy Buffett",
+        "Danger Zone – Kenny Loggins",
+        "Mustang Sally – Wilson Pickett",
+        "Drive – The Cars"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "The Cars"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "The Cars",
+        "title": "Drive"
+      }
+    }
+  ]
+}

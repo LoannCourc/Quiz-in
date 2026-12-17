@@ -1,4 +1,4 @@
-import { downloadStoresFor, storeUrl, type AppStore } from '@shared/appDownload';
+import { APP_LINK_SOURCES, appLinkUrl, downloadStoresFor, type AppStore } from '@shared/appDownload';
 import { Linking, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { ButtonLabel } from '@/components/ui/ButtonLabel';
@@ -18,6 +18,7 @@ export function DownloadAppCard({ showOnNative = false }: { showOnNative?: boole
     <View style={styles.card}>
       <Text style={styles.title}>{texts.title}</Text>
       <Text style={styles.subtitle}>{texts.subtitle}</Text>
+      <Text style={styles.badges}>{texts.badges}</Text>
       {stores.map((store) => (
         <StoreButton key={store} store={store} />
       ))}
@@ -25,11 +26,12 @@ export function DownloadAppCard({ showOnNative = false }: { showOnNative?: boole
   );
 }
 
+// Lien vers la page /app du site, qui ouvre le store avec la source de la carte (mesure).
 function StoreButton({ store }: { store: AppStore }) {
   return (
     <Pressable
       accessibilityRole="link"
-      onPress={() => void Linking.openURL(storeUrl(store)).catch(() => undefined)}
+      onPress={() => void Linking.openURL(appLinkUrl(APP_LINK_SOURCES.phoneEndCard, store)).catch(() => undefined)}
       style={({ pressed }) => [styles.button, pressed && styles.pressed]}>
       <ButtonLabel style={styles.buttonLabel}>{store === 'googlePlay' ? texts.googlePlay : texts.appStore}</ButtonLabel>
     </Pressable>
@@ -53,6 +55,13 @@ const styles = StyleSheet.create({
     color: AppColors.textMuted,
     fontFamily: AppFonts.extraBold,
     fontSize: 14,
+  },
+  // 3e ligne, plus discrète que la phrase principale.
+  badges: {
+    color: AppColors.textMuted,
+    fontFamily: AppFonts.bold,
+    fontSize: 12,
+    opacity: 0.8,
   },
   button: {
     minHeight: 48,

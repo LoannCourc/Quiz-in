@@ -1,0 +1,174 @@
+{
+  "id": "marvel-dc-super-heros",
+  "title": "Super-héros : Marvel et DC",
+  "theme": "Cinéma et séries",
+  "description": "Iron Man, Batman, Thanos et Wakanda : dix questions pour tester vos connaissances sur les super-héros du cinéma.",
+  "audience": "all",
+  "poster": "red",
+  "level": "medium",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "mdc-01",
+      "text": "Quel héros Marvel est un dieu nordique armé d'un marteau ?",
+      "options": [
+        "Hulk",
+        "Thor",
+        "Loki",
+        "Odin"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "thor"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mdc-02",
+      "text": "Quel est le vrai nom de Spider-Man ?",
+      "options": [
+        "Peter Parker",
+        "Bruce Wayne",
+        "Clark Kent",
+        "Matt Murdock"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "peter parker",
+        "parker"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mdc-03",
+      "text": "Quelle ville protège Batman ?",
+      "options": [
+        "Metropolis",
+        "Star City",
+        "Central City",
+        "Gotham City"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "gotham",
+        "gotham city"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mdc-04",
+      "text": "Dans les films Marvel, de quel métal est fait le bouclier de Captain America ?",
+      "options": [
+        "L'adamantium",
+        "Le mithril",
+        "Le vibranium",
+        "L'uru"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "vibranium",
+        "le vibranium"
+      ],
+      "difficulty": 2,
+      "explanation": "L'adamantium est celui des griffes de Wolverine."
+    },
+    {
+      "id": "mdc-05",
+      "text": "Quel est le nom de Superman à sa naissance sur la planète Krypton ?",
+      "options": [
+        "Jor-El",
+        "Kal-El",
+        "Zor-El",
+        "Dru-Zod"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "kal-el",
+        "kal el"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mdc-06",
+      "text": "Quel acteur incarne Iron Man dans les films Marvel ?",
+      "options": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Mark Ruffalo",
+        "Jeremy Renner"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "robert downey jr",
+        "robert downey jr.",
+        "downey jr",
+        "robert downey"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mdc-07",
+      "text": "Quel acteur joue Wolverine dans la plupart des films X-Men ?",
+      "options": [
+        "Ryan Reynolds",
+        "Patrick Stewart",
+        "Chris Hemsworth",
+        "Hugh Jackman"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "hugh jackman",
+        "jackman"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mdc-08",
+      "text": "Comment s'appelle le méchant qui collecte les Pierres d'Infini ?",
+      "options": [
+        "Ultron",
+        "Loki",
+        "Thanos",
+        "Hela"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "thanos"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mdc-09",
+      "text": "Quel royaume fictif africain est dirigé par Black Panther ?",
+      "options": [
+        "Zamunda",
+        "Le Wakanda",
+        "Genovia",
+        "La Latvérie"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "wakanda",
+        "le wakanda"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mdc-10",
+      "text": "Quel acteur joue le Joker dans « The Dark Knight » (2008) ?",
+      "options": [
+        "Heath Ledger",
+        "Joaquin Phoenix",
+        "Jared Leto",
+        "Jack Nicholson"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "heath ledger",
+        "ledger"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

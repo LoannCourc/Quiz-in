@@ -124,6 +124,100 @@ export function blockingWithin(spans: readonly DebugSpan[], from: number, to: nu
   return { totalMs: Math.round(parts.reduce((sum, ms) => sum + ms, 0)), maxMs: Math.round(Math.max(0, ...parts)) }
 }
 
+// Travail noté du fil principal. timer, frame, network : rappels ; react : rendu de la partie jusqu'à la fin de ses
+// effets ; fit : ajustement des textes ; decode : suite d'un décodage ; display : mise en page et peinture.
+export type DebugWorkKind = 'fit' | 'decode' | 'frame' | 'timer' | 'network' | 'react' | 'display'
+
+// Du plus précis au plus large : un travail contenu dans un autre n'est compté qu'une fois.
+export const DEBUG_WORK_KINDS: readonly DebugWorkKind[] = ['fit', 'decode', 'frame', 'timer', 'network', 'react', 'display']
+
+export interface DebugWork extends DebugSpan {
+  kind: DebugWorkKind
+}
+
+export interface DebugAttribution {
+  // Temps occupé ou bloqué ; parts + rest = busy.
+  busy: DebugBlocking
+  parts: { kind: DebugWorkKind; totalMs: number; maxMs: number }[]
+  // Aucun travail noté : attente du système, ramasse-miettes, code non mesuré.
+  rest: DebugBlocking
+}
+
+function mergeSpans(spans: readonly DebugSpan[]): DebugSpan[] {
+  const merged: DebugSpan[] = []
+  for (const span of [...spans].sort((a, b) => a.from - b.from)) {
+    const last = merged[merged.length - 1]
+    if (last && span.from <= last.to) last.to = Math.max(last.to, span.to)
+    else merged.push({ from: span.from, to: span.to })
+  }
+  return merged
+}
+
+// Partage les moments de `spans` (disjoints) selon qu'ils sont couverts ou non.
+function splitSpans(spans: readonly DebugSpan[], cover: readonly DebugSpan[]): { covered: DebugSpan[]; free: DebugSpan[] } {
+  const covered: DebugSpan[] = []
+  const free: DebugSpan[] = []
+  const merged = mergeSpans(cover)
+  for (const span of spans) {
+    let start = span.from
+    for (const part of merged) {
+      if (part.to <= start || part.from >= span.to) continue
+      if (part.from > start) free.push({ from: start, to: part.from })
+      const from = Math.max(start, part.from)
+      const to = Math.min(span.to, part.to)
+      covered.push({ from, to })
+      start = to
+    }
+    if (start < span.to) free.push({ from: start, to: span.to })
+  }
+  return { covered, free }
+}
+
+// À quoi le fil principal a passé ses moments bloqués ou occupés, entre from et to.
+export function attributeBlocking(busySpans: readonly DebugSpan[], work: readonly DebugWork[], from: number, to: number): DebugAttribution {
+  const clipped = busySpans
+    .map((span) => ({ from: Math.max(span.from, from), to: Math.min(span.to, to) }))
+    .filter((span) => span.to > span.from)
+  const busy = mergeSpans(clipped)
+  let free = busy
+  const parts: DebugAttribution['parts'] = []
+  for (const kind of DEBUG_WORK_KINDS) {
+    const split = splitSpans(free, work.filter((span) => span.kind === kind))
+    free = split.free
+    const part = blockingWithin(split.covered, from, to)
+    if (part.totalMs > 0) parts.push({ kind, ...part })
+  }
+  return { busy: blockingWithin(busy, from, to), parts, rest: blockingWithin(free, from, to) }
+}
+
+// Boucle courte répétée dans le Worker : plus courte et plus longue, pendant les blocages et en dehors.
+export interface DebugSample {
+  at: number
+  ms: number
+}
+
+export function samplesDuring(samples: readonly DebugSample[], busySpans: readonly DebugSpan[], from: number, to: number): { during: DebugCpu | null; outside: DebugCpu | null } {
+  const window = samples.filter(({ at }) => at >= from && at <= to)
+  const isBusy = ({ at }: DebugSample) => busySpans.some((span) => at >= span.from && at <= span.to)
+  const of = (kept: DebugSample[]) => cpuOf(kept.map(({ ms }) => ms))
+  return { during: of(window.filter(isBusy)), outside: of(window.filter((sample) => !isBusy(sample))) }
+}
+
+// Blocage qui finit juste avant la fin annoncée d'un décodage : elle attendait le fil principal.
+const DECODE_AFTER_BLOCK_MS = 100
+
+export function blockedBeforeMs(spans: readonly DebugSpan[], at: number): number {
+  const block = spans.filter((span) => span.from < at && at - span.to <= DECODE_AFTER_BLOCK_MS).pop()
+  return block ? Math.round(Math.min(block.to, at) - block.from) : 0
+}
+
+// Images de la page au moment du relevé ; decodeMs null : pas mesuré à temps.
+export interface DebugImages {
+  count: number
+  loading: number
+  decodeMs: number | null
+}
+
 // Chargement d'une musique ; null : étape pas encore finie. decodeMs : vu du fil principal, dont les blocages
 // retardent aussi la fin annoncée.
 export interface DebugMusicLoad {
@@ -135,6 +229,8 @@ export interface DebugMusicLoad {
   decodeMs: number | null
   // Raccord de boucle, calculé sur le fil principal.
   seamMs: number | null
+  // Blocage qui finit juste avant la fin annoncée : il a pu retarder cette annonce (0 : aucun).
+  afterBlockMs: number
 }
 
 // Fichier de musique téléchargé d'avance au salon ; isCached : lu dans le cache du navigateur (null : inconnu).
@@ -176,6 +272,10 @@ export interface DebugEntry {
   // Boucle fixe au moment du relevé, fil principal puis Worker.
   cpu: DebugCpu | null
   workerCpu: DebugCpu | null
+  // Boucle courte du Worker pendant les blocages de la ligne, et en dehors.
+  workerDuring: { during: DebugCpu | null; outside: DebugCpu | null } | null
+  attribution: DebugAttribution
+  images: DebugImages | null
   decoding: { now: number; max: number }
   musicLoads: readonly DebugMusicLoad[]
   downloads: readonly DebugDownload[]

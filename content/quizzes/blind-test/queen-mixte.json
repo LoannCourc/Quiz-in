@@ -1,0 +1,217 @@
+{
+  "id": "queen-mixte",
+  "gameType": "blindTest",
+  "title": "Queen : mix",
+  "theme": "Musique",
+  "description": "Rock, opéra et stades : dix titres du groupe de Freddie Mercury.",
+  "audience": "all",
+  "poster": "gold",
+  "icon": "star",
+  "genre": "rock",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "qun-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "We Will Rock You – Queen",
+        "Under Pressure – Queen",
+        "Radio Ga Ga – Queen",
+        "I Want to Break Free – Queen"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Radio Ga Ga"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Queen",
+        "title": "Radio Ga Ga"
+      }
+    },
+    {
+      "id": "qun-02",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "The Show Must Go On – Queen",
+        "We Are the Champions – Queen",
+        "Hammer to Fall – Queen",
+        "I Want It All – Queen"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "We Are the Champions"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Queen",
+        "title": "We Are the Champions"
+      }
+    },
+    {
+      "id": "qun-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Somebody to Love – Queen",
+        "Flash – Queen",
+        "Seven Seas of Rhye – Queen",
+        "You're My Best Friend – Queen"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Somebody to Love"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Queen",
+        "title": "Somebody to Love"
+      }
+    },
+    {
+      "id": "qun-04",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Love of My Life – Queen",
+        "Save Me – Queen",
+        "Princes of the Universe – Queen",
+        "Killer Queen – Queen"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Killer Queen"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Queen",
+        "title": "Killer Queen"
+      }
+    },
+    {
+      "id": "qun-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "One Vision – Queen",
+        "Breakthru – Queen",
+        "A Kind of Magic – Queen",
+        "These Are the Days of Our Lives – Queen"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "A Kind of Magic"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Queen",
+        "title": "A Kind of Magic"
+      }
+    },
+    {
+      "id": "qun-06",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Too Much Love Will Kill You – Queen",
+        "Who Wants to Live Forever – Queen",
+        "Heaven for Everyone – Queen",
+        "Spread Your Wings – Queen"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Who Wants to Live Forever"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Queen",
+        "title": "Who Wants to Live Forever"
+      }
+    },
+    {
+      "id": "qun-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Crazy Little Thing Called Love – Queen",
+        "Now I'm Here – Queen",
+        "Good Old-Fashioned Lover Boy – Queen",
+        "It's a Hard Life – Queen"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Crazy Little Thing Called Love"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Queen",
+        "title": "Crazy Little Thing Called Love"
+      }
+    },
+    {
+      "id": "qun-08",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Friends Will Be Friends – Queen",
+        "Keep Yourself Alive – Queen",
+        "Play the Game – Queen",
+        "Bicycle Race – Queen"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Bicycle Race"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Queen",
+        "title": "Bicycle Race"
+      }
+    },
+    {
+      "id": "qun-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Las Palabras de Amor – Queen",
+        "Body Language – Queen",
+        "Fat Bottomed Girls – Queen",
+        "Headlong – Queen"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Fat Bottomed Girls"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Queen",
+        "title": "Fat Bottomed Girls"
+      }
+    },
+    {
+      "id": "qun-10",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "I'm Going Slightly Mad – Queen",
+        "Innuendo – Queen",
+        "Made in Heaven – Queen",
+        "Mother Love – Queen"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Innuendo"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Queen",
+        "title": "Innuendo"
+      }
+    }
+  ]
+}

@@ -1069,6 +1069,8 @@ export const strings = withNbspFr({
       message: (code: string) => `Tu pourras revenir avec le code ${code}.`,
       confirm: 'Quitter',
       cancel: 'Rester',
+      // Écrans de fin (partie terminée, supprimée, joueur retiré) : retour à l'accueil, sans confirmation.
+      backToMenu: 'Retour au menu',
     },
     // Site resté ouvert depuis une version plus ancienne que le jeu de la partie.
     outdated: {
@@ -1260,10 +1262,11 @@ export const strings = withNbspFr({
       // Suspense : pendant le roulement de tambour de la TV, avant le classement final.
       suspense: 'Et le grand gagnant est…',
       suspenseTeams: 'Et l’équipe gagnante est…',
-      // Site des joueurs : carte sous le classement final, un bouton par store.
+      // Site des joueurs : carte sous le classement final, un bouton par store (vers la page /app du site).
       downloadCard: {
-        title: 'Ça t’a plu ?',
-        subtitle: 'Installe l’application et débloque les badges',
+        title: 'La prochaine soirée, c’est chez toi ?',
+        subtitle: 'Installe Quiz’in : l’appli affiche le quiz sur ta télé.',
+        badges: 'Et débloque des badges en jouant.',
         googlePlay: 'Télécharger sur Google Play',
         appStore: 'Télécharger sur l’App Store',
       },

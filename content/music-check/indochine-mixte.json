@@ -1,0 +1,567 @@
+{
+  "quizId": "indochine-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "idc-01",
+      "query": {
+        "artist": "Indochine",
+        "title": "Canary Bay"
+      },
+      "found": {
+        "id": "1132016",
+        "isrc": "FRZ058500070",
+        "title": "Canary Bay",
+        "artist": "Indochine",
+        "album": "3",
+        "durationS": 322,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1132016",
+        "explicit": false,
+        "rank": 726535
+      },
+      "alternatives": [
+        {
+          "id": "4403250881",
+          "title": "Canary Bay (Arena Tour, Le Film)",
+          "artist": "Indochine",
+          "album": "Arena Tour, Le Film",
+          "durationS": 225,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4403250881",
+          "explicit": false,
+          "rank": 678351
+        },
+        {
+          "id": "2093656717",
+          "title": "Canary Bay (Central Tour 2022)",
+          "artist": "Indochine",
+          "album": "Central Tour 2022",
+          "durationS": 299,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2093656717",
+          "explicit": false,
+          "rank": 485267
+        },
+        {
+          "id": "1078003",
+          "title": "Canary Bay",
+          "artist": "Indochine",
+          "album": "Le Birthday album",
+          "durationS": 322,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1078003",
+          "explicit": false,
+          "rank": 432914
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "idc-02",
+      "query": {
+        "artist": "Indochine",
+        "title": "3e sexe"
+      },
+      "found": {
+        "id": "1077176",
+        "isrc": "FRZ058500230",
+        "title": "3e sexe",
+        "artist": "Indochine",
+        "album": "Le Birthday album",
+        "durationS": 281,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1077176",
+        "explicit": false,
+        "rank": 695459
+      },
+      "alternatives": [
+        {
+          "id": "4403250801",
+          "title": "3e sexe (Arena Tour, Le Film)",
+          "artist": "Indochine",
+          "album": "Arena Tour, Le Film",
+          "durationS": 93,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4403250801",
+          "explicit": false,
+          "rank": 689258
+        },
+        {
+          "id": "1132204",
+          "title": "3e sexe",
+          "artist": "Indochine",
+          "album": "3",
+          "durationS": 297,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1132204",
+          "explicit": false,
+          "rank": 652658
+        },
+        {
+          "id": "8079228",
+          "title": "3e sexe",
+          "artist": "Indochine",
+          "album": "Putain de stade",
+          "durationS": 231,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/8079228",
+          "explicit": false,
+          "rank": 235662
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "idc-03",
+      "query": {
+        "artist": "Indochine",
+        "title": "Miss Paramount"
+      },
+      "found": {
+        "id": "1082044",
+        "isrc": "FRZ058300440",
+        "title": "Miss Paramount",
+        "artist": "Indochine",
+        "album": "Le péril jaune",
+        "durationS": 181,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1082044",
+        "explicit": false,
+        "rank": 500602
+      },
+      "alternatives": [
+        {
+          "id": "4403250891",
+          "title": "Miss Paramount (Arena Tour, Le Film)",
+          "artist": "Indochine",
+          "album": "Arena Tour, Le Film",
+          "durationS": 221,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4403250891",
+          "explicit": false,
+          "rank": 689177
+        },
+        {
+          "id": "2093656707",
+          "title": "Miss Paramount (Central Tour 2022)",
+          "artist": "Indochine",
+          "album": "Central Tour 2022",
+          "durationS": 221,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2093656707",
+          "explicit": false,
+          "rank": 506145
+        },
+        {
+          "id": "1077171",
+          "title": "Miss Paramount",
+          "artist": "Indochine",
+          "album": "Le Birthday album",
+          "durationS": 181,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1077171",
+          "explicit": false,
+          "rank": 304252
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "idc-04",
+      "query": {
+        "artist": "Indochine",
+        "title": "Tes yeux noirs"
+      },
+      "found": {
+        "id": "1048928",
+        "isrc": "FRZ058500060",
+        "title": "Tes yeux noirs",
+        "artist": "Indochine",
+        "album": "Unita (Best Of)",
+        "durationS": 265,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1048928",
+        "explicit": false,
+        "rank": 681764
+      },
+      "alternatives": [
+        {
+          "id": "4403251091",
+          "title": "Tes yeux noirs (Arena Tour, Le Film)",
+          "artist": "Indochine",
+          "album": "Arena Tour, Le Film",
+          "durationS": 340,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4403251091",
+          "explicit": false,
+          "rank": 590564
+        },
+        {
+          "id": "2093656767",
+          "title": "Tes yeux noirs (Central Tour 2022)",
+          "artist": "Indochine",
+          "album": "Central Tour 2022",
+          "durationS": 320,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2093656767",
+          "explicit": false,
+          "rank": 426544
+        },
+        {
+          "id": "1132218",
+          "title": "Tes yeux noirs",
+          "artist": "Indochine",
+          "album": "3",
+          "durationS": 290,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1132218",
+          "explicit": false,
+          "rank": 455604
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "idc-05",
+      "query": {
+        "artist": "Indochine",
+        "title": "Le dernier jour"
+      },
+      "found": {
+        "id": "6687580",
+        "isrc": "FRZ080900011",
+        "title": "Le dernier jour",
+        "artist": "Indochine",
+        "album": "Le dernier jour",
+        "durationS": 452,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/6687580",
+        "explicit": false,
+        "rank": 207553
+      },
+      "alternatives": [
+        {
+          "id": "4403251141",
+          "title": "Le dernier jour (Arena Tour, Le Film)",
+          "artist": "Indochine",
+          "album": "Arena Tour, Le Film",
+          "durationS": 307,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4403251141",
+          "explicit": false,
+          "rank": 577380
+        },
+        {
+          "id": "60946021",
+          "title": "Le dernier jour (Hidden Track)",
+          "artist": "Indochine",
+          "album": "La république des Meteors",
+          "durationS": 452,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/60946021",
+          "explicit": false,
+          "rank": 309960
+        },
+        {
+          "id": "8079246",
+          "title": "Le dernier jour",
+          "artist": "Indochine",
+          "album": "Putain de stade",
+          "durationS": 416,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/8079246",
+          "explicit": false,
+          "rank": 244720
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "idc-06",
+      "query": {
+        "artist": "Indochine",
+        "title": "Punishment Park"
+      },
+      "found": {
+        "id": "1084026",
+        "isrc": "FRZ059000040",
+        "title": "Punishment Park",
+        "artist": "Indochine",
+        "album": "Le baiser",
+        "durationS": 230,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1084026",
+        "explicit": false,
+        "rank": 457425
+      },
+      "alternatives": [
+        {
+          "id": "2093656727",
+          "title": "Punishment Park (Central Tour 2022)",
+          "artist": "Indochine",
+          "album": "Central Tour 2022",
+          "durationS": 263,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2093656727",
+          "explicit": false,
+          "rank": 501704
+        },
+        {
+          "id": "1077191",
+          "title": "Punishment Park",
+          "artist": "Indochine",
+          "album": "Le Birthday album",
+          "durationS": 230,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1077191",
+          "explicit": false,
+          "rank": 243801
+        },
+        {
+          "id": "1048932",
+          "title": "Punishment Park",
+          "artist": "Indochine",
+          "album": "Unita (Best Of)",
+          "durationS": 230,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1048932",
+          "explicit": false,
+          "rank": 284222
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "idc-07",
+      "query": {
+        "artist": "Indochine",
+        "title": "Station 13"
+      },
+      "found": {
+        "id": "402757422",
+        "isrc": "FRZ051700322",
+        "title": "Station 13",
+        "artist": "Indochine",
+        "album": "13",
+        "durationS": 379,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/402757422",
+        "explicit": false,
+        "rank": 563874
+      },
+      "alternatives": [
+        {
+          "id": "4403250991",
+          "title": "Station 13 (Arena Tour, Le Film)",
+          "artist": "Indochine",
+          "album": "Arena Tour, Le Film",
+          "durationS": 413,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/4403250991",
+          "explicit": false,
+          "rank": 661682
+        },
+        {
+          "id": "2093656687",
+          "title": "Station 13 (Central Tour 2022)",
+          "artist": "Indochine",
+          "album": "Central Tour 2022",
+          "durationS": 380,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2093656687",
+          "explicit": false,
+          "rank": 529010
+        },
+        {
+          "id": "402757552",
+          "title": "Station 13 (Version longue)",
+          "artist": "Indochine",
+          "album": "13",
+          "durationS": 486,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/402757552",
+          "explicit": false,
+          "rank": 378104
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "idc-08",
+      "query": {
+        "artist": "Indochine",
+        "title": "College Boy"
+      },
+      "found": {
+        "id": "64449028",
+        "isrc": "FRZ081200619",
+        "title": "College Boy",
+        "artist": "Indochine",
+        "album": "Black City Parade",
+        "durationS": 287,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/64449028",
+        "explicit": false,
+        "rank": 499893
+      },
+      "alternatives": [
+        {
+          "id": "79543740",
+          "title": "College Boy",
+          "artist": "Indochine",
+          "album": "Black City Parade",
+          "durationS": 287,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/79543740",
+          "explicit": false,
+          "rank": 439847
+        },
+        {
+          "id": "2093656887",
+          "title": "College Boy (Central Tour 2022)",
+          "artist": "Indochine",
+          "album": "Central Tour 2022",
+          "durationS": 523,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2093656887",
+          "explicit": false,
+          "rank": 434870
+        },
+        {
+          "id": "66864018",
+          "title": "College Boy",
+          "artist": "Indochine",
+          "album": "College Boy",
+          "durationS": 291,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/66864018",
+          "explicit": false,
+          "rank": 319450
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "idc-09",
+      "query": {
+        "artist": "Indochine",
+        "title": "Un jour dans notre vie"
+      },
+      "found": {
+        "id": "1081422",
+        "isrc": "FRZ059300810",
+        "title": "Un jour dans notre vie",
+        "artist": "Indochine",
+        "album": "Un jour dans notre vie",
+        "durationS": 241,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1081422",
+        "explicit": false,
+        "rank": 383561
+      },
+      "alternatives": [
+        {
+          "id": "90580011",
+          "title": "Un jour dans notre vie",
+          "artist": "Indochine",
+          "album": "Black City Tour",
+          "durationS": 157,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/90580011",
+          "explicit": false,
+          "rank": 274817
+        },
+        {
+          "id": "114392246",
+          "title": "Un jour dans notre vie",
+          "artist": "Indochine",
+          "album": "Black City concerts",
+          "durationS": 173,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/114392246",
+          "explicit": false,
+          "rank": 269426
+        },
+        {
+          "id": "16631659",
+          "title": "Un jour dans notre vie (Davout Session 2011)",
+          "artist": "Indochine",
+          "album": "Paradize +10 (Davout Session)",
+          "durationS": 204,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/16631659",
+          "explicit": false,
+          "rank": 266565
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "idc-10",
+      "query": {
+        "artist": "Indochine",
+        "title": "Savoure le rouge"
+      },
+      "found": {
+        "id": "1083114",
+        "isrc": "FRZ059300790",
+        "title": "Savoure le rouge",
+        "artist": "Indochine",
+        "album": "Un jour dans notre vie",
+        "durationS": 261,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1083114",
+        "explicit": false,
+        "rank": 419310
+      },
+      "alternatives": [
+        {
+          "id": "1048937",
+          "title": "Savoure le rouge",
+          "artist": "Indochine",
+          "album": "Unita (Best Of)",
+          "durationS": 261,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1048937",
+          "explicit": false,
+          "rank": 248643
+        },
+        {
+          "id": "1151063222",
+          "title": "Savoure le rouge (Mix 2020)",
+          "artist": "Indochine",
+          "album": "Singles Collection (1981-2001)",
+          "durationS": 260,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1151063222",
+          "explicit": false,
+          "rank": 265757
+        },
+        {
+          "id": "1060059",
+          "title": "Savoure le rouge (Live 1994)",
+          "artist": "Indochine",
+          "album": "Radio Indochine",
+          "durationS": 326,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1060059",
+          "explicit": false,
+          "rank": 190506
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "mythologie-nordique-vikings",
+  "title": "Mythologie nordique et Vikings",
+  "theme": "Histoire",
+  "description": "Odin, Thor, Ragnarök et drakkars : dix questions sur les dieux du Nord et les navigateurs vikings.",
+  "audience": "all",
+  "poster": "orange",
+  "level": "medium",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "mno-01",
+      "text": "Quel dieu nordique du tonnerre est armé d'un marteau ?",
+      "options": [
+        "Odin",
+        "Loki",
+        "Freyr",
+        "Thor"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "thor"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mno-02",
+      "text": "Quel dieu nordique, borgne, est le maître des dieux ?",
+      "options": [
+        "Thor",
+        "Baldr",
+        "Odin",
+        "Tyr"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "odin"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mno-03",
+      "text": "Comment s'appelle le palais où vont les guerriers morts au combat ?",
+      "options": [
+        "Asgard",
+        "Le Valhalla",
+        "Midgard",
+        "Niflheim"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "valhalla",
+        "le valhalla",
+        "walhalla",
+        "le walhalla"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mno-04",
+      "text": "Comment s'appelle le loup géant, fils de Loki ?",
+      "options": [
+        "Fenrir",
+        "Sköll",
+        "Hati",
+        "Garm"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "fenrir"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "mno-05",
+      "text": "Comment s'appelle l'arbre immense qui relie les neuf mondes ?",
+      "options": [
+        "Bifröst",
+        "Asgard",
+        "Ragnarök",
+        "Yggdrasil"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "yggdrasil",
+        "ygdrasil"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mno-06",
+      "text": "Comment s'appelle la fin du monde dans la mythologie nordique ?",
+      "options": [
+        "Valhalla",
+        "Bifröst",
+        "Ragnarök",
+        "Midgard"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "ragnarök",
+        "ragnarok"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mno-07",
+      "text": "Quel peuple scandinave a navigué sur des drakkars du VIIIe au XIe siècle ?",
+      "options": [
+        "Les Celtes",
+        "Les Vikings",
+        "Les Huns",
+        "Les Goths"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "vikings",
+        "les vikings"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "mno-08",
+      "text": "Quel navigateur viking a atteint l'Amérique vers l'an 1000 ?",
+      "options": [
+        "Leif Erikson",
+        "Erik le Rouge",
+        "Ragnar Lodbrok",
+        "Harald à la Dent bleue"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "leif erikson",
+        "leif ericson",
+        "leif eriksson",
+        "erikson"
+      ],
+      "difficulty": 2,
+      "explanation": "Son père, Erik le Rouge, avait fondé la colonie du Groenland."
+    },
+    {
+      "id": "mno-09",
+      "text": "Comment s'appelle le pont arc-en-ciel qui relie Asgard à Midgard ?",
+      "options": [
+        "Mjölnir",
+        "Yggdrasil",
+        "Ginnungagap",
+        "Bifröst"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "bifröst",
+        "bifrost"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mno-10",
+      "text": "Comment s'appelle le marteau de Thor ?",
+      "options": [
+        "Gungnir",
+        "Gram",
+        "Mjölnir",
+        "Excalibur"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "mjölnir",
+        "mjolnir",
+        "mjöllnir"
+      ],
+      "difficulty": 1
+    }
+  ]
+}

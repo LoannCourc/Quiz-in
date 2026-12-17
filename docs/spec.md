@@ -672,7 +672,7 @@ Plan et décisions : `docs/plan-dessine-moi.md`. Un joueur dessine un mot secret
 
 **Partie.** 4, 6 ou 8 manches (8 par défaut ; réglage au lot 7), toujours jouées en entier. Les dessinateurs dessinent à tour de rôle, dans un ordre tiré au lancement, plusieurs fois si besoin (écart d'une manche au plus entre deux joueurs) ; en Groupe, les équipes à tour de rôle (écart d'une manche au plus, par exemple 3/3/2 avec 3 équipes et 8 manches), et dans chaque équipe ses joueurs à tour de rôle. L'hôte qui joue (« Je joue aussi ») dessine à son tour comme les autres joueurs (lot C, dessin dans l'app avec react-native-svg) ; l'hôte qui ne joue pas ne dessine jamais. Partie à deux (l'hôte qui joue et un joueur) : ils dessinent chacun leur tour (il faut 2 joueurs pour lancer : il y a donc toujours au moins deux dessinateurs ; l'option de développement « Un seul dessinateur » reste pour les essais). Écran du dessinateur : portrait (maquette E1) ou paysage (E2) selon l'orientation du téléphone ; le reste de l'app reste en portrait. TV obligatoire. Manche de 75 s, puis la réponse (le mot, le dessin final, les points), puis le classement, comme les autres jeux. La série (flamme) n'est pas comptée.
 
-**Mots.** Liste de 569 mots en 12 catégories (`shared/drawWords.ts`, relecture `docs/relecture-dessine-moi.md`), chacun avec un niveau de difficulté à dessiner et ses vrais synonymes acceptés. Mots d'une partie tirés au hasard : pour 8 manches, 4 faciles, 3 moyens, 1 difficile (4 ou 6 manches : sans difficile), la première manche toujours facile.
+**Mots.** Liste de 619 mots en 12 catégories (`shared/drawWords.ts`, relecture `docs/relecture-dessine-moi.md`), chacun avec un niveau de difficulté à dessiner et ses vrais synonymes acceptés. Mots d'une partie tirés au hasard : pour 8 manches, 4 faciles, 3 moyens, 1 difficile (4 ou 6 manches : sans difficile), la première manche toujours facile.
 
 **Dessinateur.** Voit son mot en grand (masquable d'un tap sur l'œil, réaffiché à chaque manche), la catégorie et le temps restant ; peut changer de mot une seule fois, et seulement avant son premier trait (mot de remplacement tiré au hasard, de même niveau, jamais un mot déjà prévu dans la partie ; aucun son). Ni lettres ni chiffres (consigne). Déconnecté à la fin de la manche : manche annulée, sans points pour personne.
 
@@ -756,3 +756,131 @@ Badges uniques :
 **Copie figée du catalogue.** L'étape 2 affiche une copie du catalogue Quiz (`components/onboarding/catalogData.ts`) et met en avant « Châteaux et chevaliers » (quiz `moyen-age`), repris par la fiche de l'étape 3. Elle n'a pas à suivre chaque ajout de quiz, mais **elle est à mettre à jour si « Châteaux et chevaliers » est renommé**.
 
 **Données.** Seule la version vue reste sur le téléphone ; aucune statistique.
+
+## 23. Blur
+
+Spécifié en décembre 2026. Moteur, points, écrans de la TV, téléphones et accueil codés, rien de publié. Plan, mesures sur la box et étapes : `docs/plan-dezoom.md`. « Blur » est seulement le nom de ce jeu dans Quiz'in, écrit à un seul endroit du code (`shared/zoom.ts`) pour pouvoir changer avant la sortie. Identifiant technique : `zoom`.
+
+**Principe.** Une image apparaît en très gros plan sur la TV, puis s'éloigne jusqu'à être entière. Question toujours identique : « Qu'est-ce que c'est ? ». Chaque joueur touche l'une des quatre propositions sur son téléphone. Plus il répond tôt, plus il marque de points. Phrase du jeu : « Trouve l'image avant les autres. »
+
+**Périmètre du lancement.** Choix multiple seulement, en solo ou en équipes, 2 à 20 joueurs. Reportés : saisie libre (30 s), badges propres au jeu, images en hauteur, recherche et tris dans le catalogue.
+
+**Partie.** 10 (par défaut), 15 ou 20 images, tirées dans un ou plusieurs des huit thèmes, ou dans « Mélange » (les huit). Images jamais jouées sur le téléphone de l'hôte d'abord, parts égales entre les thèmes choisis (les images en trop vont à des thèmes pris au hasard), jamais deux fois la même image dans une partie.
+- Un nombre impossible est grisé, avec la raison. Un seul thème de 10 images : « Ce thème n'a que 10 images. Ajoute un thème pour en jouer 15 ou 20. »
+- Si l'hôte retire un thème et que son choix devient impossible, le nombre repasse au plus grand possible à l'écran, avant la création de la partie. Jamais de partie raccourcie en silence, jamais de thème ajouté d'office.
+
+**Déroulé.** Les états de la section 5 : STARTING → QUESTION → REVEAL → SCORES → image suivante, puis END.
+- QUESTION dure 20 s. Elle se termine plus tôt, 2 s après la dernière réponse, quand tous les joueurs connectés ont répondu.
+- **Un seul essai** par joueur et par image : la première lettre touchée est définitive. Le joueur apprend seulement à la révélation si elle est juste, sinon il renseignerait ses voisins.
+- Pas à pas (par défaut), Automatique et Suspense : comme d'habitude (section 5.1). Rapidité et Contrôle sont masqués : les points dépendent déjà du temps, et il n'y a rien à corriger.
+- « Passer » : révélation immédiate ; les réponses déjà données gardent leurs points.
+
+**« Annuler l'image ».** Bouton de l'hôte, pour une image illisible ou une erreur. L'image annulée ne rapporte aucun point, ni aux joueurs ni aux équipes. Elle ne compte ni dans les séries ni dans le nombre d'images.
+- **Réserve** : le tirage prévoit jusqu'à 2 images de plus, si les thèmes choisis en ont assez. Une image de réserve se joue **à la fin** de la partie : l'image suivante, déjà préparée sur la TV, ne change pas. Sans réserve (un thème seul de 10 images, par exemple), la partie compte une image de moins.
+- **Pendant la question** : la réponse s'affiche tout de suite, sans points.
+- **Pendant une pause** : la partie reste en pause, puis reprend sur cette réponse.
+- **Après la révélation ou au classement** : l'écran reste le même ; points, rangs, équipes et séries reviennent à leur valeur d'avant l'image.
+- Possible jusqu'au départ de l'image suivante (3-2-1 compris), une seule fois par image. Après la dernière image, possible tant que sa réponse est affichée.
+- Le numéro affiché ne compte pas les images annulées : « Blur 3/10 » reste 3/10 pour l'image suivante. Un joueur dans une ancienne version de l'app verra « 4/11 ».
+
+**Zoom.**
+- Départ direct à × 6, sans attente, puis recul régulier à l'œil. L'image est entière à 85 % du temps (17 s) et le reste jusqu'à la fin.
+- Grossissement = Z^(1 − avancement), avec avancement = temps ÷ (0,85 × durée), entre 0 et 1. Z est propre à chaque image, de 5 à 6.
+- La position dépend de l'heure du serveur : une TV rechargée reprend au bon endroit.
+- La fenêtre ne sort jamais de l'image. Cadre de 1 122 × 712 px sur un écran de 1 920 × 1 080, sans bande.
+- Technique : deux fichiers de 1 600 px par image, l'image entière et le gros plan, échangés sans que cela se voie (variante 4). Le recul est le jeu : ni le mode allégé de la TV ni « réduire les animations » ne le coupent.
+- Un départ immobile de 0,6 s existe en constante du code, éteint et jamais proposé au joueur.
+
+**Points d'un joueur.**
+
+```
+bonne réponse : points = arrondi(1000 − 900 × temps ÷ durée), jamais moins de 100
+réponse fausse ou absente : 0
+```
+
+| Réponse à | 0 s | 2 s | 5 s | 10 s | 15 s | 20 s |
+|---|---|---|---|---|---|---|
+| Points | 1 000 | 910 | 775 | 550 | 325 | 100 |
+
+- Temps mesuré avec l'heure du serveur, depuis le début de la question.
+- **Pause** : l'image est cachée, et le recul reprend où il en était. Les points des réponses données avant la pause sont figés à ce moment-là : une pause n'en fait jamais gagner.
+
+**Points d'une équipe.** Chaque membre a son propre essai et garde ses points individuels. Pour chaque image, l'équipe garde sa meilleure bonne réponse (la plus rapide). Chaque **mauvaise lettre différente** touchée par l'équipe retire 25 % :
+
+```
+points de l'équipe = arrondi(points de sa meilleure réponse × (1 − 0,25 × mauvaises lettres différentes))
+aucune bonne réponse : 0
+```
+
+| Mauvaises lettres différentes | 0 | 1 | 2 | 3 (maximum) |
+|---|---|---|---|---|
+| Points gardés | 100 % | 75 % | 50 % | 25 % |
+
+- Une même mauvaise lettre touchée par plusieurs coéquipiers compte une fois. L'équipe garde donc au moins 25 %, quel que soit son nombre de joueurs.
+- Toutes les mauvaises lettres comptent, même touchées après la bonne réponse. Ne pas répondre n'est pas une erreur.
+- Une réponse envoyée compte même si son auteur se déconnecte ensuite.
+- Le score de l'équipe est la somme de ses points. Équipes, tirage et lancement : section 6.4.
+- Exemples, bonne réponse B :
+  - B à 5 s (775), B à 8 s, C à 6 s : 775 × 75 % = **581**.
+  - Six joueurs, B à 2 s (910), quatre fois C, une fois D : 910 × 50 % = **455**.
+  - A, B, C et D touchés dès le début : 1 000 × 25 % = **250**.
+- Limite acceptée : quand personne ne sait, se répartir deux ou trois lettres rapporte 375 points en moyenne, contre 250 pour une seule. À observer pendant l'essai en famille.
+
+**Affichage des points.** Jamais pendant une question, ni sur la TV ni sur les téléphones : ni points gagnés, ni points restants, ni score. Ils n'apparaissent que sur l'écran de résultat du téléphone, au classement et à la fin. La TV n'en montre aucun à la révélation. En Suspense, pas de classement avant la fin, comme d'habitude.
+
+**TV.**
+- **Question** : l'image à gauche ; à droite, la question et l'anneau du chrono en secondes, puis les quatre propositions. En bas, les avatars réduits, qui s'allument quand un joueur a répondu, sans dire quoi. En-tête habituel, « Blur 3/10 ».
+- **Révélation** : même disposition, l'image entière, la bonne réponse mise en valeur, le nombre de joueurs par proposition et le crédit de l'image. Pas de points ni de confettis. Image annulée : « Image annulée », « Aucun point pour cette image ». Annonce : « Prochaine image dans 3… ».
+- **Classement et fin** : écrans actuels. En équipes, « points » remplace « pts de moyenne » et la phrase sur la moyenne disparaît : la TV n'explique pas le calcul.
+
+**Téléphone.**
+- **Pendant la question** : « Blur 3/10 », la barre du temps qui rétrécit et les quatre boutons actuels. **Ni secondes ni points** : la barre seule indique le temps. Le lecteur d'écran peut annoncer le temps restant.
+- **Après la réponse** : « Réponse envoyée » et le rappel du choix, sans dire si c'est juste.
+- **Résultat** : juste ou faux, la bonne réponse, les points gagnés. Jamais de rang.
+- **Petit écran ou grande police** : l'écran de résultat se resserre (marges et tailles, jamais le contenu) pour que la bonne réponse reste visible sans défiler.
+- **Résultat en équipes** : dans la pièce, « TA RÉPONSE +775 » (score de la réponse du joueur, avant le frein de l'équipe ; il compte dans son score personnel). Dessous : « Pour l'équipe : +581 (1 mauvaise lettre) », « Pour l'équipe : +455 (2 mauvaises lettres) ». Sans mauvaise lettre : « Pour l'équipe : +775 ». Chacun pour soi : « +775 POINTS ». Espace insécable avant les deux-points.
+- Limite : un joueur dans une ancienne version de l'app verra encore les secondes. Le site des joueurs est toujours à jour.
+
+**Écriture.** Aucun point médian dans les textes de Blur : un tiret entre deux espaces (« Meilleur joueur Léa - 1480 »). Compteur sans espaces autour de la barre oblique, partout : « Blur 3/10 », « Après l'image 3/10 ».
+
+**Série.** Comptée comme au Quiz (section 18) : bonne réponse, +1 ; mauvaise ou absente, retour à 0.
+
+**Badges.** Seuls comptent les badges communs à tous les jeux (section 20). Blur compte pour « Touche-à-tout » seulement quand le jeu est ouvert (interrupteur à `true` ; illisible ou hors ligne : pas compté). Un badge déjà gagné reste. Les badges réservés au Quiz et au Blind test ne changent pas.
+
+**Fiche de la partie.** « 10 images - environ 6 min », sans nombre de joueurs. Règle du jeu : « L'image se dévoile peu à peu. Plus tu réponds vite, plus tu marques. » À partir de trois thèmes choisis, une pastille par thème, trois au plus puis « +2 ». Avec un ou deux, le titre les nomme déjà ; rien pour « Mélange ».
+
+**Thèmes.** Les huit du lancement portent les noms de ceux du Quiz ; d'autres s'ajoutent par le catalogue, sans mise à jour de l'application (30 au plus : « Mélange » les écrit tous dans la partie). Chaque fiche donne l'icône et la couleur de son thème (`themeIcon`, `themeColor`), choisies parmi celles que l'application contient. Icône inconnue : « ? » sur fond rose.
+
+**TV obligatoire.** Le lancement est refusé sans TV présente. Au salon, « Lancer la partie » reste grisé sans TV, sans texte permanent ; le toucher affiche « Affiche d'abord la partie sur la TV. » pendant 4 secondes. L'image suivante est préparée dès la révélation, la première pendant le salon.
+- Image en retard : « L'image arrive… », puis l'image au niveau de zoom du moment. Le chrono continue, le retard étant le même pour tous.
+- Image illisible : deux échecs, ou 10 s sans réponse (8 s si son adresse n'arrive pas). La TV affiche « Image indisponible » et « L'hôte peut la passer depuis son téléphone : « Annuler l'image » ». Elle continue d'essayer : si l'image arrive, elle s'affiche.
+
+**Contenu.**
+- 80 images au lancement, 10 par thème. Tableaux célèbres en Culture générale, personnages historiques en Histoire.
+- Quatre propositions différentes, 40 caractères au plus chacune (32 conseillés), une seule juste. Elles répondent à « Qu'est-ce que c'est ? » : pour un tableau, des titres d'œuvres, jamais des noms de peintres à la place du titre.
+- **Œuvres d'art : l'auteur sous le titre**, plus petit et moins gras, de la même couleur, sur la TV et le téléphone. Nom d'usage (« Van Gogh »), vrai auteur de chaque œuvre. Sur les quatre propositions ou sur aucune : une fiche incomplète est refusée, sinon la bonne réponse se repère. Le titre fait alors 28 caractères au plus, l'auteur 18.
+- **Une seule taille de texte pour les quatre propositions**, calculée sur la plus longue, avec un minimum lisible du canapé ; le rapport entre titre et auteur ne change jamais.
+- Licences : CC0, domaine public ou CC BY seulement. Pas de personne reconnaissable (portraits peints anciens acceptés), de marque ni d'œuvre protégée. Sources et contrôles : plan, parties 7 et 8.
+- Crédit affiché à la révélation sur la TV, sans répéter l'auteur quand il est déjà sous la bonne réponse (sauf en CC BY, dont la licence demande de le nommer), avec un **titre court** facultatif (60 caractères au plus) quand le titre officiel est très long. « Image recadrée » est ajouté en CC BY seulement, qui oblige à signaler les modifications ; même règle dans « Images de Blur ». Un titre court marqué « à vérifier » n'est pas publié tant que Loann ne l'a pas confirmé. Crédit complet de toutes les images dans « À propos et crédits », « Images de Blur », lu dans la base et visible seulement quand le jeu est ouvert.
+- **Taille minimale, après recadrage au format du cadre** :
+
+| Largeur utile | Résultat |
+|---|---|
+| 3 920 × 2 485 px ou plus | Départ à × 6 |
+| À partir de 3 580 × 2 270 px | Départ réduit automatiquement, de × 5,9 à × 5 |
+| En dessous | Refusée : « Image trop petite : 3 200 × 2 028 px après recadrage. Il faut au moins 3 580 × 2 270 px (départ × 5), idéalement 3 920 × 2 485 px (départ × 6). » |
+
+**Sécurité.** Adresses des images, point de zoom et grossissement : lisibles par l'hôte et la TV présente seulement, jamais par un joueur, qui pourrait sinon voir l'image entière. Les noms de fichiers ne contiennent jamais la réponse. Le crédit n'est publié qu'à la révélation. Les règles de la base l'imposent :
+- `tvImages` : écrit par l'hôte, lu par l'hôte et la TV présente. Un compte inscrit comme joueur est refusé, même s'il s'était déclaré TV avant.
+- `cancelledImages` : lu par tous. `streakBefore` : hôte seul.
+- `reveal/image` (crédit) et `reveal/teamErrors` (mauvaises lettres, 0 à 3) : refusés pendant la question.
+- `questionCount` : une image de plus, seulement dans l'écriture qui annule l'image en cours, une fois par image.
+- `settings/images` et le lancement : refusés si `config/zoomEnabled` ne vaut pas `true`.
+
+**Limites connues.** Comme pour les autres jeux, le catalogue `questions/` est lisible par tout compte connecté : un joueur averti pourrait y chercher la réponse et l'adresse de l'image. Un tricheur peut aussi se faire passer pour une TV depuis un second navigateur non inscrit, comme pour l'extrait suivant du blind test. Ces deux limites sont acceptées, à rouvrir seulement si de la triche apparaît (la vraie correction demande l'offre Blaze, exclue). Une réponse arrivée moins d'une seconde après la fin du temps est acceptée, au minimum de points.
+
+**Interrupteur.** `config/zoomEnabled` (console Firebase) : ouvert seulement s'il vaut `true`. Absent, `false` ou autre valeur : « Bientôt », création et lancement refusés. Pendant la lecture ou si elle échoue : dernier état connu, sinon ligne grisée sans étiquette. Le fermer n'interrompt pas une partie en cours, annulation d'image comprise ; la suivante est refusée.
+
+**Statistiques anonymes.** Parties lancées et finies, images vues, bonnes et mauvaises réponses, sans rien sur les joueurs. Une image annulée ne compte pas, ni ses réponses : l'image est donc comptée au moment où la partie la quitte. Détail : `docs/statistiques.md`.
+
+**Accueil.** Cinq lignes : Quiz, Blind test, Bluff, Gribouille, Blur en dernier (lavande, loupe, « Trouve l'image avant les autres. »). Le sous-titre « Choisis un jeu pour commencer. » disparaît. Jamais de défilement, tutoriel compris ; sur un très petit écran ou avec une grande police, les phrases s'effacent et les noms restent. Le tutoriel ne lit rien dans la base : à la toute première ouverture, Blur y est grisé, sans étiquette.

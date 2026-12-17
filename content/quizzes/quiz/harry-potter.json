@@ -1,0 +1,173 @@
+{
+  "id": "harry-potter",
+  "title": "Harry Potter",
+  "theme": "Cinéma et séries",
+  "description": "Poudlard, quidditch et baguettes magiques : dix questions pour les fans de Harry Potter, jeunes sorciers ou non.",
+  "audience": "all",
+  "poster": "gold",
+  "level": "easy",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "hpt-01",
+      "text": "Dans quelle maison de Poudlard Harry est-il envoyé ?",
+      "options": [
+        "Gryffondor",
+        "Serpentard",
+        "Serdaigle",
+        "Poufsouffle"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "gryffondor"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "hpt-02",
+      "text": "Comment s'appelle la chouette blanche de Harry ?",
+      "options": [
+        "Errol",
+        "Coquecigrue",
+        "Fumseck",
+        "Hedwige"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "hedwige"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "hpt-03",
+      "text": "Quel est le nom du directeur de Poudlard dans les premiers tomes ?",
+      "options": [
+        "Severus Rogue",
+        "Minerva McGonagall",
+        "Albus Dumbledore",
+        "Rubeus Hagrid"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "dumbledore",
+        "albus dumbledore"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "hpt-04",
+      "text": "Comment s'appelle le sport pratiqué sur des balais volants dans la saga ?",
+      "options": [
+        "Le balai-ball",
+        "Le quidditch",
+        "Le vol-ball",
+        "Le gobe-ball"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "quidditch",
+        "le quidditch"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "hpt-05",
+      "text": "Quelle petite balle dorée l'attrapeur doit-il saisir pour finir le match ?",
+      "options": [
+        "Le vif d'or",
+        "Le Souaffle",
+        "Le Cognard",
+        "La pomme d'or"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "vif d'or",
+        "le vif d'or"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "hpt-06",
+      "text": "Quel professeur de potions Harry déteste-t-il au début de la saga ?",
+      "options": [
+        "Quirinus Quirrell",
+        "Gilderoy Lockhart",
+        "Remus Lupin",
+        "Severus Rogue"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "rogue",
+        "severus rogue"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "hpt-07",
+      "text": "Comment s'appelle le garde-chasse de Poudlard ?",
+      "options": [
+        "Argus Rusard",
+        "Sirius Black",
+        "Rubeus Hagrid",
+        "Peter Pettigrow"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "hagrid",
+        "rubeus hagrid"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "hpt-08",
+      "text": "De quelle gare londonienne part le Poudlard Express, quai 9 ¾ ?",
+      "options": [
+        "Victoria",
+        "King's Cross",
+        "Waterloo",
+        "Paddington"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "king's cross",
+        "kings cross",
+        "king cross"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "hpt-09",
+      "text": "Quel est le vrai nom de « Celui-Dont-on-ne-doit-pas-prononcer-le-nom » ?",
+      "options": [
+        "Voldemort",
+        "Grindelwald",
+        "Drago Malefoy",
+        "Peter Pettigrow"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "voldemort",
+        "lord voldemort"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "hpt-10",
+      "text": "Quel objet permet à Harry de devenir invisible ?",
+      "options": [
+        "Un chapeau magique",
+        "Une baguette de sureau",
+        "Un balai volant",
+        "Une cape d'invisibilité"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "cape d'invisibilité",
+        "une cape d'invisibilité",
+        "cape"
+      ],
+      "difficulty": 1
+    }
+  ]
+}

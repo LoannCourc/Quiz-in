@@ -3,7 +3,7 @@ import { drawHintText } from '@shared/drawGame'
 import { titleMentionsLevel } from '@shared/quizCatalog'
 import { withNbspFr } from '@shared/typography'
 import type { SoundEngineState } from './lib/sound/soundEngine'
-import { debugAlertMs, type DebugEntry, type DebugPrefetch } from '@shared/tvDebug'
+import { debugAlertMs, type DebugEntry, type DebugPrefetch, type DebugWorkKind } from '@shared/tvDebug'
 import type { EmojiSupport } from './lib/emojiSupport'
 import type { AnswerVerdict, AudioSourceId, BlindTestAsk, Difficulty, DifficultyLevel, GameStatus, TeamId } from '@shared/types'
 
@@ -168,6 +168,12 @@ export const strings = withNbspFr({
     // Suspense : pendant le roulement de tambour, avant le podium.
     suspense: 'Et le grand gagnant est…',
     suspenseTeams: 'Et l’équipe gagnante est…',
+    // Carte en bas à droite, après le podium : QR code vers la page /app du site des joueurs.
+    appCard: {
+      title: 'À vous d’organiser la prochaine soirée !',
+      // Espaces insécables : « Google Play » et « App Store » jamais coupés.
+      stores: 'Quiz’in sur Google\u00a0Play et App\u00a0Store',
+    },
   },
   paused: {
     title: 'Pause',
@@ -289,7 +295,7 @@ export const strings = withNbspFr({
   // Compteur de ressources (?debug=1) : une ligne par étape, à l'écran et dans la console.
   debug: {
     title:
-      'Compteur [debug] · réseau = de l’action de l’hôte au 1er champ reçu · champs = du 1er au dernier · affichage = du dernier à l’image · bloqué = fil principal arrêté (avant / après le 1er champ) · CPU = boucle fixe, du plus court au plus long de 3 passages · écouteurs et minuteurs comptés depuis l’allumage',
+      'Compteur [debug] · réseau = de l’action de l’hôte au 1er champ reçu · champs = du 1er au dernier · affichage = du dernier à l’image · bloqué = fil principal arrêté (avant / après le 1er champ) · CPU = boucle fixe, du plus court au plus long de 3 passages · OCCUPÉ = blocages et tâches longues, RESTE = ni notre code mesuré ni l’affichage · écouteurs et minuteurs comptés depuis l’allumage',
     prefetch: (files: readonly DebugPrefetch[]) =>
       [
         '[debug] salon · musiques téléchargées d’avance',
@@ -300,18 +306,22 @@ export const strings = withNbspFr({
     alerts: (entries: readonly { id: number; ms: number }[]) =>
       `BLOCAGES > 1 s · ${entries.map(({ id, ms }) => `#${id} ${(ms / 1000).toFixed(1)} s`).join(' · ')}`,
     line: (entry: DebugEntry) => {
+      const workNames: Record<DebugWorkKind, string> = { fit: 'ajustement', decode: 'suite décodage', frame: 'rappels image', timer: 'rappels minuteurs', network: 'rappels réseau', react: 'React', display: 'mise en page et peinture' }
       const { id, from, to, change, networkMs, fieldsMs, displayMs, renders, isSkipped, counts } = entry
-      const { blockedBetween, blockedBefore, blockedAfter, longTasks, workerLate, cpu, workerCpu, decoding, musicLoads, downloads } = entry
+      const { blockedBetween, blockedBefore, blockedAfter, longTasks, workerLate, cpu, workerCpu, decoding, musicLoads, downloads, workerDuring, attribution, images } = entry
       const alertMs = debugAlertMs(entry)
       const cpuText = (value: DebugEntry['cpu']) => (value === null ? '–' : `${value.minMs} à ${value.maxMs}`)
       return [
         `[debug] ${alertMs === null ? '' : `BLOCAGE ${(alertMs / 1000).toFixed(1)} s · `}#${id}${change === null ? '' : ` JEU ${change}`} ${from} > ${to}${isSkipped ? ' (jamais affichée)' : ''}`,
         `CPU ${cpuText(cpu)} ms, Worker ${cpuText(workerCpu)} ms, retards Worker ${workerLate === null ? '–' : `${workerLate.totalMs} (max ${workerLate.maxMs})`} ms`,
+        `Worker pendant blocages ${cpuText(workerDuring?.during ?? null)}, sinon ${cpuText(workerDuring?.outside ?? null)} ms`,
+        `OCCUPÉ ${attribution.busy.totalMs} = ${[...attribution.parts.map(({ kind, totalMs, maxMs }) => `${workNames[kind]} ${totalMs} (max ${maxMs})`), `RESTE ${attribution.rest.totalMs} (max ${attribution.rest.maxMs})`].join(' + ')} ms`,
+        `images ${images === null ? '–' : `${images.count} (en chargement ${images.loading}, décodées en ${images.decodeMs ?? '–'} ms)`}`,
         `réseau ${networkMs ?? '–'} champs ${fieldsMs} affichage ${displayMs ?? '–'} ms (${renders} rendus)`,
         `bloqué ${blockedBetween.totalMs > 0 ? `hors étape ${blockedBetween.totalMs} (max ${blockedBetween.maxMs}) ` : ''}avant ${blockedBefore.totalMs} (max ${blockedBefore.maxMs}) après ${blockedAfter.totalMs} (max ${blockedAfter.maxMs}), tâches ${longTasks === null ? '–' : `${longTasks.totalMs} (max ${longTasks.maxMs})`} ms`,
         ...musicLoads.map(
-          ({ track, fileKb, decodedMb, fetchMs, decodeMs, seamMs }) =>
-            `musique ${track} ${fileKb ?? '–'} Ko > ${decodedMb?.toFixed(1) ?? '–'} Mo : fichier ${fetchMs ?? '–'} décodage ${decodeMs ?? 'en cours'} raccord ${seamMs ?? '–'} ms`,
+          ({ track, fileKb, decodedMb, fetchMs, decodeMs, seamMs, afterBlockMs }) =>
+            `musique ${track} ${fileKb ?? '–'} Ko > ${decodedMb?.toFixed(1) ?? '–'} Mo : fichier ${fetchMs ?? '–'} décodage ${decodeMs ?? 'en cours'} raccord ${seamMs ?? '–'} ms${afterBlockMs > 0 ? ` (annoncé après ${afterBlockMs} ms de blocage)` : ''}`,
         ),
         ...downloads.map(({ name, ms }) => `téléch. ${name} ${ms} ms`),
         `abos ${counts.subscriptions}${counts.duplicates > 0 ? ` DOUBLONS ${counts.duplicates}` : ''}`,

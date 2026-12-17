@@ -11,18 +11,18 @@ const MIN_LETTERS = 3
 const MAX_LETTERS = 15
 // Nombre de mots par thème : 30 ajoutés à chacun (novembre 2026), « maison » retiré du thème Maison.
 const WORDS_PER_CATEGORY: Record<(typeof DRAW_CATEGORIES)[number], number> = {
-  Animal: 58,
-  Nourriture: 56,
-  Objet: 54,
-  Maison: 46,
-  Nature: 47,
-  Lieu: 46,
-  Transport: 45,
-  Métier: 42,
-  Sport: 43,
-  Loisir: 45,
-  Vêtement: 45,
-  Corps: 42,
+  Animal: 63,
+  Nourriture: 61,
+  Objet: 59,
+  Maison: 50,
+  Nature: 51,
+  Lieu: 50,
+  Transport: 49,
+  Métier: 46,
+  Sport: 47,
+  Loisir: 49,
+  Vêtement: 49,
+  Corps: 45,
 }
 // Mots de la liste qui ne diffèrent que d'une lettre : l'essai exact de l'un ne vaut jamais pour l'autre.
 const CLOSE_COUPLES = [
@@ -37,8 +37,8 @@ const CLOSE_COUPLES = [
 const key = (text: string) => normalizeAnswer(text).replace(/[\s-]/g, '').replace(/[sx]$/, '')
 
 describe('Dessine-moi : liste des mots', () => {
-  test('569 mots, 12 catégories, le bon nombre de mots par thème', () => {
-    expect(DRAW_WORDS).toHaveLength(569)
+  test('619 mots, 12 catégories, le bon nombre de mots par thème', () => {
+    expect(DRAW_WORDS).toHaveLength(619)
     expect(DRAW_CATEGORIES).toHaveLength(12)
     for (const category of DRAW_CATEGORIES) {
       expect(DRAW_WORDS.filter((entry) => entry.category === category).length, category).toBe(WORDS_PER_CATEGORY[category])

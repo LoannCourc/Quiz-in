@@ -1,0 +1,217 @@
+{
+  "id": "karaoke-mixte",
+  "gameType": "blindTest",
+  "title": "Soirée karaoké",
+  "theme": "Musique",
+  "description": "Les classiques que tout le monde chante faux, mais à fond.",
+  "audience": "all",
+  "poster": "gold",
+  "icon": "microphone",
+  "genre": "pop",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "kar-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Don't You Want Me – The Human League",
+        "Sweet Caroline – Neil Diamond",
+        "I Wanna Dance with Somebody (Who Loves Me) – Whitney Houston",
+        "Sweet Dreams (Are Made of This) – Eurythmics"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Don't You Want Me"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "The Human League",
+        "title": "Don't You Want Me"
+      }
+    },
+    {
+      "id": "kar-02",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Tainted Love – Soft Cell",
+        "Karma Chameleon – Culture Club",
+        "Careless Whisper – George Michael",
+        "Come On Eileen – Dexys Midnight Runners"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Dexys Midnight Runners"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Dexys Midnight Runners",
+        "title": "Come On Eileen"
+      }
+    },
+    {
+      "id": "kar-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Valerie – Mark Ronson",
+        "Hit the Road Jack – Ray Charles",
+        "Video Killed the Radio Star – The Buggles",
+        "Mr. Sandman – The Chordettes"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Video Killed the Radio Star"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "The Buggles",
+        "title": "Video Killed the Radio Star"
+      }
+    },
+    {
+      "id": "kar-04",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Enjoy the Silence – Depeche Mode",
+        "I'm Gonna Be (500 Miles) – The Proclaimers",
+        "Bette Davis Eyes – Kim Carnes",
+        "Hey Ya! – OutKast"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "The Proclaimers"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "The Proclaimers",
+        "title": "I'm Gonna Be (500 Miles)"
+      }
+    },
+    {
+      "id": "kar-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Walk Like an Egyptian – The Bangles",
+        "La Isla Bonita – Madonna",
+        "Let's Dance – David Bowie",
+        "Girls on Film – Duran Duran"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Walk Like an Egyptian"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "The Bangles",
+        "title": "Walk Like an Egyptian"
+      }
+    },
+    {
+      "id": "kar-06",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Rapper's Delight – The Sugarhill Gang",
+        "Rosanna – Toto",
+        "99 Red Balloons – Nena",
+        "Rock Around the Clock – Bill Haley & His Comets"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Bill Haley & His Comets"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Bill Haley & His Comets",
+        "title": "Rock Around the Clock"
+      }
+    },
+    {
+      "id": "kar-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Shout – Tears for Fears",
+        "Sunday Bloody Sunday – U2",
+        "La Bamba – Ritchie Valens",
+        "Dancing in the Dark – Bruce Springsteen"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "La Bamba"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Ritchie Valens",
+        "title": "La Bamba"
+      }
+    },
+    {
+      "id": "kar-08",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Rock DJ – Robbie Williams",
+        "Gimme! Gimme! Gimme! (A Man After Midnight) – ABBA",
+        "Mr. Boombastic – Shaggy",
+        "Torn – Natalie Imbruglia"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "ABBA"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "ABBA",
+        "title": "Gimme! Gimme! Gimme! (A Man After Midnight)"
+      }
+    },
+    {
+      "id": "kar-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Born This Way – Lady Gaga",
+        "Bitter Sweet Symphony – The Verve",
+        "Hey, Soul Sister – Train",
+        "Tubthumping – Chumbawamba"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Born This Way"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Lady Gaga",
+        "title": "Born This Way"
+      }
+    },
+    {
+      "id": "kar-10",
+      "text": "Quel artiste ?",
+      "ask": "artist",
+      "options": [
+        "Oh, Pretty Woman – Roy Orbison",
+        "Johnny B. Goode – Chuck Berry",
+        "Great Balls of Fire – Jerry Lee Lewis",
+        "It's Raining Men – The Weather Girls"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "The Weather Girls"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "The Weather Girls",
+        "title": "It's Raining Men"
+      }
+    }
+  ]
+}

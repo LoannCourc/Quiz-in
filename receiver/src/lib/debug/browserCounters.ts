@@ -1,3 +1,5 @@
+import { timeWork } from './workLog'
+
 // Compteur ?debug=1 : minuteurs, images demandées et écouteurs encore actifs. Remplace ces fonctions du
 // navigateur tant qu'il est allumé, et les remet à l'identique quand on l'éteint : aucun coût éteint.
 // Compté depuis l'allumage (ce qui existait avant n'est pas vu). Écouteurs : window, document et
@@ -49,13 +51,14 @@ function installTimers(): void {
     if (typeof handler !== 'function') return nativeSetTimeout(handler, delayMs, ...args)
     const id = nativeSetTimeout(() => {
       timeouts.delete(id)
-      handler(...args)
+      timeWork('timer', () => handler(...args))
     }, delayMs)
     timeouts.add(id)
     return id
   }
   const setIntervalCounted = (handler: TimerHandler, delayMs?: number, ...args: unknown[]): number => {
-    const id = native.setInterval.call(window, handler, delayMs, ...args)
+    const timed = typeof handler === 'function' ? (...values: unknown[]) => timeWork('timer', () => handler(...values)) : handler
+    const id = native.setInterval.call(window, timed, delayMs, ...args)
     intervals.add(id)
     return id
   }
@@ -72,7 +75,7 @@ function installTimers(): void {
   window.requestAnimationFrame = (callback) => {
     const id = nativeRequestFrame((time) => {
       frames.delete(id)
-      callback(time)
+      timeWork('frame', () => callback(time))
     })
     frames.add(id)
     return id

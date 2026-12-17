@@ -1,0 +1,217 @@
+{
+  "id": "orelsan-mixte",
+  "gameType": "blindTest",
+  "title": "Orelsan : mix",
+  "theme": "Musique",
+  "description": "Dix titres de rap signés Orelsan, de Saint-Aubin à Civilisation.",
+  "audience": "all",
+  "poster": "green",
+  "icon": "microphone",
+  "genre": "rap",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "ors-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "La terre est ronde – Orelsan",
+        "La lumière – Orelsan",
+        "Du propre – Orelsan",
+        "Raelsan – Orelsan"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "La terre est ronde"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Orelsan",
+        "title": "La terre est ronde"
+      }
+    },
+    {
+      "id": "ors-02",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Encore une fois – Orelsan",
+        "Changement – Orelsan",
+        "Mauvaise idée – Orelsan",
+        "Basique – Orelsan"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Basique"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Orelsan",
+        "title": "Basique"
+      }
+    },
+    {
+      "id": "ors-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "La pluie – Orelsan",
+        "Zone – Orelsan",
+        "Suicide social – Orelsan",
+        "Le chant des sirènes – Orelsan"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Suicide social"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Orelsan",
+        "title": "Suicide social"
+      }
+    },
+    {
+      "id": "ors-04",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Boss – Orelsan",
+        "Défaite de famille – Orelsan",
+        "Peur de l'échec – Orelsan",
+        "Ailleurs – Orelsan"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Défaite de famille"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Orelsan",
+        "title": "Défaite de famille"
+      }
+    },
+    {
+      "id": "ors-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "La fête est finie – Orelsan",
+        "Seul avec du monde autour – Orelsan",
+        "Paradis – Orelsan",
+        "Shonen – Orelsan"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "La fête est finie"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Orelsan",
+        "title": "La fête est finie"
+      }
+    },
+    {
+      "id": "ors-06",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Manifeste – Orelsan",
+        "La quête – Orelsan",
+        "Civilisation – Orelsan",
+        "Notes pour trop tard – Orelsan"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Notes pour trop tard"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Orelsan",
+        "title": "Notes pour trop tard"
+      }
+    },
+    {
+      "id": "ors-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Double vie – Orelsan",
+        "Finir mal – Orelsan",
+        "Si seul – Orelsan",
+        "Plus rien ne m'étonne – Orelsan"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Si seul"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Orelsan",
+        "title": "Si seul"
+      }
+    },
+    {
+      "id": "ors-08",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "San – Orelsan",
+        "Christophe – Orelsan",
+        "Soirée ratée – Orelsan",
+        "Courez courez – Orelsan"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Christophe"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Orelsan",
+        "title": "Christophe"
+      }
+    },
+    {
+      "id": "ors-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Tout va bien – Orelsan",
+        "Différent – Orelsan",
+        "Jimmy Punchline – Orelsan",
+        "Athéna – Orelsan"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Tout va bien"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Orelsan",
+        "title": "Tout va bien"
+      }
+    },
+    {
+      "id": "ors-10",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "1990 – Orelsan",
+        "Elle viendra quand même – Orelsan",
+        "Rêves bizarres – Orelsan",
+        "L'odeur de l'essence – Orelsan"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "L'odeur de l'essence"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Orelsan",
+        "title": "L'odeur de l'essence"
+      }
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "quizId": "orelsan-mixte",
+  "source": "deezer",
+  "lookedUpAt": "2026-12-01",
+  "tracks": [
+    {
+      "questionId": "ors-01",
+      "query": {
+        "artist": "Orelsan",
+        "title": "La terre est ronde"
+      },
+      "found": {
+        "id": "13789085",
+        "isrc": "FR6F31101390",
+        "title": "La terre est ronde",
+        "artist": "Orelsan",
+        "album": "Le Chant des sirènes",
+        "durationS": 217,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/13789085",
+        "explicit": false,
+        "rank": 882736
+      },
+      "alternatives": [
+        {
+          "id": "426050412",
+          "title": "La terre est ronde",
+          "artist": "Evan & Marco",
+          "album": "Evan et Marco",
+          "durationS": 197,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/426050412",
+          "explicit": false,
+          "rank": 381216
+        },
+        {
+          "id": "2464743555",
+          "title": "La terre est ronde",
+          "artist": "Felhur x Andro",
+          "album": "Liaisons",
+          "durationS": 141,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2464743555",
+          "explicit": false,
+          "rank": 344174
+        },
+        {
+          "id": "1137961522",
+          "title": "La Terre est ronde (From \"Orelsan\")",
+          "artist": "Anjer",
+          "album": "Orelsan Covers",
+          "durationS": 206,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1137961522",
+          "explicit": false,
+          "rank": 102796
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "ors-02",
+      "query": {
+        "artist": "Orelsan",
+        "title": "Basique"
+      },
+      "found": {
+        "id": "414838122",
+        "isrc": "FR6F31701060",
+        "title": "Basique",
+        "artist": "Orelsan",
+        "album": "La fête est finie",
+        "durationS": 164,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/414838122",
+        "explicit": false,
+        "rank": 871626
+      },
+      "alternatives": [
+        {
+          "id": "585387362",
+          "title": "Basique",
+          "artist": "Orelsan",
+          "album": "La fête est finie - EPILOGUE",
+          "durationS": 164,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/585387362",
+          "explicit": false,
+          "rank": 483212
+        },
+        {
+          "id": "3637839272",
+          "title": "Le pacte",
+          "artist": "Orelsan",
+          "album": "La fuite en avant",
+          "durationS": 268,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3637839272",
+          "explicit": true,
+          "rank": 736781
+        },
+        {
+          "id": "3608977092",
+          "title": "Basique par Emmanuel Macron / la réforme des retraites (parodie OrelSan)",
+          "artist": "Le grand Meaulnes",
+          "album": "Basique par Emmanuel Macron / la réforme des retraites (parodie OrelSan)",
+          "durationS": 131,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3608977092",
+          "explicit": true,
+          "rank": 366648
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "ors-03",
+      "query": {
+        "artist": "Orelsan",
+        "title": "Suicide social"
+      },
+      "found": {
+        "id": "13789090",
+        "isrc": "FR6F31101440",
+        "title": "Suicide social",
+        "artist": "Orelsan",
+        "album": "Le Chant des sirènes",
+        "durationS": 342,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/13789090",
+        "explicit": false,
+        "rank": 736722
+      },
+      "alternatives": [
+        {
+          "id": "2440763175",
+          "title": "ballad of a homeschooled girl",
+          "artist": "Olivia Rodrigo",
+          "album": "GUTS",
+          "durationS": 203,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2440763175",
+          "explicit": false,
+          "rank": 657271
+        },
+        {
+          "id": "2713055001",
+          "title": "ballad of a homeschooled girl",
+          "artist": "Olivia Rodrigo",
+          "album": "GUTS (spilled)",
+          "durationS": 203,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2713055001",
+          "explicit": false,
+          "rank": 574870
+        },
+        {
+          "id": "378293751",
+          "title": "Social Suicide",
+          "artist": "Bad Religion",
+          "album": "The Empire Strikes First",
+          "durationS": 95,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/378293751",
+          "explicit": false,
+          "rank": 352336
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "ors-04",
+      "query": {
+        "artist": "Orelsan",
+        "title": "Défaite de famille"
+      },
+      "found": {
+        "id": "414838142",
+        "isrc": "FR6F31701080",
+        "title": "Défaite de famille",
+        "artist": "Orelsan",
+        "album": "La fête est finie",
+        "durationS": 223,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/414838142",
+        "explicit": false,
+        "rank": 794225
+      },
+      "alternatives": [
+        {
+          "id": "585387382",
+          "title": "Défaite de famille",
+          "artist": "Orelsan",
+          "album": "La fête est finie - EPILOGUE",
+          "durationS": 223,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/585387382",
+          "explicit": false,
+          "rank": 486749
+        },
+        {
+          "id": "3637839362",
+          "title": "Oulalalala (feat. FIFTY FIFTY)",
+          "artist": "Orelsan",
+          "album": "La fuite en avant",
+          "durationS": 163,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3637839362",
+          "explicit": true,
+          "rank": 684175
+        },
+        {
+          "id": "585387252",
+          "title": "La famille, la famille",
+          "artist": "Orelsan",
+          "album": "La fête est finie - EPILOGUE",
+          "durationS": 211,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/585387252",
+          "explicit": false,
+          "rank": 559550
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "ors-05",
+      "query": {
+        "artist": "Orelsan",
+        "title": "La fête est finie"
+      },
+      "found": {
+        "id": "414838112",
+        "isrc": "FR6F31701050",
+        "title": "La fête est finie",
+        "artist": "Orelsan",
+        "album": "La fête est finie",
+        "durationS": 184,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/414838112",
+        "explicit": false,
+        "rank": 681766
+      },
+      "alternatives": [
+        {
+          "id": "585387352",
+          "title": "La fête est finie",
+          "artist": "Orelsan",
+          "album": "La fête est finie - EPILOGUE",
+          "durationS": 184,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/585387352",
+          "explicit": false,
+          "rank": 479304
+        },
+        {
+          "id": "414838102",
+          "title": "San",
+          "artist": "Orelsan",
+          "album": "La fête est finie",
+          "durationS": 241,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/414838102",
+          "explicit": false,
+          "rank": 749962
+        },
+        {
+          "id": "414838122",
+          "title": "Basique",
+          "artist": "Orelsan",
+          "album": "La fête est finie",
+          "durationS": 164,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/414838122",
+          "explicit": false,
+          "rank": 871626
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "ors-06",
+      "query": {
+        "artist": "Orelsan",
+        "title": "Notes pour trop tard"
+      },
+      "found": {
+        "id": "414838232",
+        "isrc": "FR6F31701170",
+        "title": "Notes pour trop tard (feat. Ibeyi)",
+        "artist": "Orelsan",
+        "album": "La fête est finie",
+        "durationS": 454,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/414838232",
+        "explicit": false,
+        "rank": 855366
+      },
+      "alternatives": [
+        {
+          "id": "585387472",
+          "title": "Notes pour trop tard (feat. Ibeyi)",
+          "artist": "Orelsan",
+          "album": "La fête est finie - EPILOGUE",
+          "durationS": 454,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/585387472",
+          "explicit": false,
+          "rank": 501147
+        },
+        {
+          "id": "1544258322",
+          "title": "Du propre",
+          "artist": "Orelsan",
+          "album": "Civilisation",
+          "durationS": 227,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1544258322",
+          "explicit": false,
+          "rank": 809013
+        },
+        {
+          "id": "1969452717",
+          "title": "Du propre",
+          "artist": "Orelsan",
+          "album": "Civilisation Édition Ultime",
+          "durationS": 227,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1969452717",
+          "explicit": false,
+          "rank": 469804
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "ors-07",
+      "query": {
+        "artist": "Orelsan",
+        "title": "Si seul"
+      },
+      "found": {
+        "id": "13789082",
+        "isrc": "FR6F31101360",
+        "title": "Si Seul",
+        "artist": "Orelsan",
+        "album": "Le Chant des sirènes",
+        "durationS": 245,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/13789082",
+        "explicit": false,
+        "rank": 728573
+      },
+      "alternatives": [
+        {
+          "id": "1544258422",
+          "title": "Ensemble",
+          "artist": "Orelsan",
+          "album": "Civilisation",
+          "durationS": 283,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1544258422",
+          "explicit": false,
+          "rank": 716507
+        },
+        {
+          "id": "1916086797",
+          "title": "Ensemble",
+          "artist": "Orelsan",
+          "album": "Ensemble",
+          "durationS": 283,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1916086797",
+          "explicit": false,
+          "rank": 189110
+        },
+        {
+          "id": "1544258312",
+          "title": "La Quête",
+          "artist": "Orelsan",
+          "album": "Civilisation",
+          "durationS": 244,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1544258312",
+          "explicit": false,
+          "rank": 916250
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "ors-08",
+      "query": {
+        "artist": "Orelsan",
+        "title": "Christophe"
+      },
+      "found": {
+        "id": "414838182",
+        "isrc": "FR6F31701110",
+        "title": "Christophe (feat. GIMS)",
+        "artist": "Orelsan",
+        "album": "La fête est finie",
+        "durationS": 166,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/414838182",
+        "explicit": false,
+        "rank": 667255
+      },
+      "alternatives": [
+        {
+          "id": "585387422",
+          "title": "Christophe (feat. GIMS)",
+          "artist": "Orelsan",
+          "album": "La fête est finie - EPILOGUE",
+          "durationS": 166,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/585387422",
+          "explicit": false,
+          "rank": 440650
+        },
+        {
+          "id": "3315004911",
+          "title": "Christophe",
+          "artist": "Orelsan",
+          "album": "Ceinture noire (Décennie)",
+          "durationS": 167,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3315004911",
+          "explicit": true,
+          "rank": 153237
+        },
+        {
+          "id": "488038562",
+          "title": "Christophe (Remix Orelsan)",
+          "artist": "KIK",
+          "album": "Dimanche De Hippie",
+          "durationS": 106,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/488038562",
+          "explicit": false,
+          "rank": 260312
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "ors-09",
+      "query": {
+        "artist": "Orelsan",
+        "title": "Tout va bien"
+      },
+      "found": {
+        "id": "414838132",
+        "isrc": "FR6F31701070",
+        "title": "Tout va bien",
+        "artist": "Orelsan",
+        "album": "La fête est finie",
+        "durationS": 148,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/414838132",
+        "explicit": false,
+        "rank": 768974
+      },
+      "alternatives": [
+        {
+          "id": "585387372",
+          "title": "Tout va bien",
+          "artist": "Orelsan",
+          "album": "La fête est finie - EPILOGUE",
+          "durationS": 148,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/585387372",
+          "explicit": false,
+          "rank": 458402
+        },
+        {
+          "id": "585387272",
+          "title": "Tout va bien (feat. Eugy & Kojo Funds) (Remix)",
+          "artist": "Orelsan",
+          "album": "La fête est finie - EPILOGUE",
+          "durationS": 149,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/585387272",
+          "explicit": false,
+          "rank": 420785
+        },
+        {
+          "id": "1544258382",
+          "title": "Jour meilleur",
+          "artist": "Orelsan",
+          "album": "Civilisation",
+          "durationS": 181,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1544258382",
+          "explicit": false,
+          "rank": 873136
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    },
+    {
+      "questionId": "ors-10",
+      "query": {
+        "artist": "Orelsan",
+        "title": "L'odeur de l'essence"
+      },
+      "found": {
+        "id": "1544258372",
+        "isrc": "FR6F32102420",
+        "title": "L'odeur de l'essence",
+        "artist": "Orelsan",
+        "album": "Civilisation",
+        "durationS": 282,
+        "previewAvailable": true,
+        "link": "https://www.deezer.com/track/1544258372",
+        "explicit": false,
+        "rank": 838187
+      },
+      "alternatives": [
+        {
+          "id": "1969452767",
+          "title": "L'odeur de l'essence",
+          "artist": "Orelsan",
+          "album": "Civilisation Édition Ultime",
+          "durationS": 282,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/1969452767",
+          "explicit": false,
+          "rank": 451430
+        },
+        {
+          "id": "3637839352",
+          "title": "Dans quelques mois",
+          "artist": "Orelsan",
+          "album": "La fuite en avant",
+          "durationS": 208,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/3637839352",
+          "explicit": false,
+          "rank": 683664
+        },
+        {
+          "id": "2219770947",
+          "title": "L'Odeur De l'Essence",
+          "artist": "Drummizer",
+          "album": "Break It",
+          "durationS": 477,
+          "previewAvailable": true,
+          "link": "https://www.deezer.com/track/2219770947",
+          "explicit": false,
+          "rank": 47449
+        }
+      ],
+      "verified": true,
+      "verifiedBy": "auto"
+    }
+  ]
+}

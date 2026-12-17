@@ -1,0 +1,217 @@
+{
+  "id": "taylor-swift-mixte",
+  "gameType": "blindTest",
+  "title": "Taylor Swift : mix",
+  "theme": "Musique",
+  "description": "De la country à la pop : dix titres de Taylor Swift.",
+  "audience": "all",
+  "poster": "pink",
+  "icon": "star",
+  "genre": "pop",
+  "decade": "all",
+  "level": "mixed",
+  "addedAt": "2026-12-01",
+  "reviewStatus": "provisoire, à vérifier",
+  "questions": [
+    {
+      "id": "tsw-01",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Shake It Off – Taylor Swift",
+        "Love Story – Taylor Swift",
+        "Cardigan – Taylor Swift",
+        "Fearless – Taylor Swift"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Love Story"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Taylor Swift",
+        "title": "Love Story"
+      }
+    },
+    {
+      "id": "tsw-02",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Blank Space – Taylor Swift",
+        "Mean – Taylor Swift",
+        "Our Song – Taylor Swift",
+        "Teardrops on My Guitar – Taylor Swift"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Blank Space"
+      ],
+      "difficulty": 1,
+      "music": {
+        "artist": "Taylor Swift",
+        "title": "Blank Space"
+      }
+    },
+    {
+      "id": "tsw-03",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Delicate – Taylor Swift",
+        "Look What You Made Me Do – Taylor Swift",
+        "Wildest Dreams – Taylor Swift",
+        "Anti-Hero – Taylor Swift"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Anti-Hero"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Taylor Swift",
+        "title": "Anti-Hero"
+      }
+    },
+    {
+      "id": "tsw-04",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "I Knew You Were Trouble – Taylor Swift",
+        "We Are Never Ever Getting Back Together – Taylor Swift",
+        "You Belong with Me – Taylor Swift",
+        "22 – Taylor Swift"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "You Belong with Me"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Taylor Swift",
+        "title": "You Belong with Me"
+      }
+    },
+    {
+      "id": "tsw-05",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Red – Taylor Swift",
+        "Bad Blood – Taylor Swift",
+        "Back to December – Taylor Swift",
+        "Mine – Taylor Swift"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "Bad Blood"
+      ],
+      "difficulty": 2,
+      "music": {
+        "artist": "Taylor Swift",
+        "title": "Bad Blood"
+      }
+    },
+    {
+      "id": "tsw-06",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Style – Taylor Swift",
+        "The Man – Taylor Swift",
+        "Karma – Taylor Swift",
+        "Lavender Haze – Taylor Swift"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Style"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Taylor Swift",
+        "title": "Style"
+      }
+    },
+    {
+      "id": "tsw-07",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Bejeweled – Taylor Swift",
+        "Fortnight – Taylor Swift",
+        "Down Bad – Taylor Swift",
+        "Cruel Summer – Taylor Swift"
+      ],
+      "correctIndex": 3,
+      "acceptedAnswers": [
+        "Cruel Summer"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Taylor Swift",
+        "title": "Cruel Summer"
+      }
+    },
+    {
+      "id": "tsw-08",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Cornelia Street – Taylor Swift",
+        "Enchanted – Taylor Swift",
+        "Lover – Taylor Swift",
+        "Begin Again – Taylor Swift"
+      ],
+      "correctIndex": 2,
+      "acceptedAnswers": [
+        "Lover"
+      ],
+      "difficulty": 3,
+      "music": {
+        "artist": "Taylor Swift",
+        "title": "Lover"
+      }
+    },
+    {
+      "id": "tsw-09",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Gorgeous – Taylor Swift",
+        "All Too Well – Taylor Swift",
+        "End Game – Taylor Swift",
+        "Don't Blame Me – Taylor Swift"
+      ],
+      "correctIndex": 1,
+      "acceptedAnswers": [
+        "All Too Well"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Taylor Swift",
+        "title": "All Too Well"
+      }
+    },
+    {
+      "id": "tsw-10",
+      "text": "Quel est ce titre ?",
+      "ask": "title",
+      "options": [
+        "Willow – Taylor Swift",
+        "Betty – Taylor Swift",
+        "August – Taylor Swift",
+        "Champagne Problems – Taylor Swift"
+      ],
+      "correctIndex": 0,
+      "acceptedAnswers": [
+        "Willow"
+      ],
+      "difficulty": 4,
+      "music": {
+        "artist": "Taylor Swift",
+        "title": "Willow"
+      }
+    }
+  ]
+}
