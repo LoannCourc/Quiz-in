@@ -1,7 +1,7 @@
 import type { BadgeId } from '@shared/badges';
 import { PRIVACY_URL } from '@shared/constants';
 import Constants from 'expo-constants';
-import { Redirect } from 'expo-router';
+import { Redirect, router } from 'expo-router';
 import { useState } from 'react';
 import { Linking, StyleSheet, Text, View } from 'react-native';
 
@@ -15,6 +15,7 @@ import { Screen } from '@/components/ui/Screen';
 import { textStyles } from '@/components/ui/textStyles';
 import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
+import { useZoomEnabled } from '@/hooks/useZoomEnabled';
 import { isPublishedWeb } from '@/lib/platform';
 
 // Version de l'app (app.json) ; inconnue si la configuration n'est pas lisible.
@@ -29,6 +30,8 @@ export default function AboutRoute() {
 // « Partager Quiz'in » en haut (maquette G3, badge Partager à l'ouverture), puis version et crédits.
 function AboutScreen() {
   const [unlocked, setUnlocked] = useState<BadgeId[]>([]);
+  // Crédits des images de Blur : seulement quand le jeu est ouvert.
+  const isZoomEnabled = useZoomEnabled() === true;
   return (
     <View style={styles.fill}>
       <Screen>
@@ -57,6 +60,7 @@ function AboutScreen() {
             </Text>
           ))}
         </View>
+        {isZoomEnabled && <BigButton label={strings.about.images.link} variant="secondary" onPress={() => router.push('/image-credits')} />}
         <BigButton label={strings.about.privacyLink} variant="secondary" onPress={() => void Linking.openURL(PRIVACY_URL)} />
         <BigButton label={strings.about.back} variant="secondary" onPress={goBackOrHome} />
       </Screen>

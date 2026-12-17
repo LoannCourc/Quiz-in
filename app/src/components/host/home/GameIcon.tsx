@@ -3,7 +3,7 @@ import { View } from 'react-native';
 
 import { GENRE_DRAWINGS } from '@/components/ui/genreIcons';
 import { IllustratedIcon } from '@/components/ui/IllustratedIcon';
-import { box, dot, GRID, line, type Pen } from '@/components/ui/iconShapes';
+import { box, dot, GRID, line, ring, type Pen } from '@/components/ui/iconShapes';
 import { QuestionMarkIcon } from '@/components/ui/QuestionMarkIcon';
 import { note } from '@/components/ui/ThemeIcon';
 import type { GameType } from '@/constants/strings';
@@ -24,10 +24,23 @@ function bubble(pen: Pen): ReactNode[] {
   ];
 }
 
+// Loupe, une fleur dans le verre (Blur) : secours de l'illustration fournie (zoom.png).
+function magnifier(pen: Pen): ReactNode[] {
+  return [
+    ring(pen, 'glass', 10, 10, 17, 17),
+    line(pen, 'handle', 16.5, 16.5, 21.5, 21.5),
+    ...[0, 1, 2, 3, 4].map((petal) => {
+      const angle = (petal * 2 * Math.PI) / 5 - Math.PI / 2;
+      return dot(pen, `petal${petal}`, 10 + 3.2 * Math.cos(angle), 10 + 3.2 * Math.sin(angle), 3.4);
+    }),
+  ];
+}
+
 const DRAWINGS: Record<Exclude<GameType, 'quiz'>, (pen: Pen) => ReactNode[]> = {
   blindTest: note,
   bluff: bubble,
   draw: GENRE_DRAWINGS.pencil,
+  zoom: magnifier,
 };
 
 // Illustration du jeu (assets/icons/jeux/<GameType>.png, couleurs fixes) ; color ne sert qu'au dessin de

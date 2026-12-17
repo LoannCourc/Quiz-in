@@ -1,0 +1,56 @@
+{
+  "id": "mu-opera-garnier",
+  "theme": "Musique",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "L’Opéra Garnier",
+    "La Scala de Milan",
+    "La Fenice de Venise",
+    "L’Opéra de Vienne"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "L’Opéra Garnier",
+    "Opéra Garnier",
+    "Palais Garnier",
+    "Opéra de Paris"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur les fenêtres de pierre, les dômes verts apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Op%C3%A9ra_Garnier,_Paris_(21535910120).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Op%C3%A9ra_Garnier%2C_Paris_%2821535910120%29.jpg",
+    "title": "Opéra Garnier, Paris (21535910120)",
+    "author": "Jeanne Menjoulet from Paris, France",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "mu-opera-garnier-7559265fad99.jpg",
+    "width": 5184,
+    "height": 3888,
+    "sha256": "7559265fad9969217dbb063b97d31e9f2f6b30d7924eff6de1e0937632993ffd"
+  },
+  "visibleClue": "Dômes de cuivre vert et, tout en haut, la statue d’Apollon qui lève sa lyre.",
+  "shortTitle": "L’Opéra Garnier, à Paris",
+  "crop": {
+    "width": 5184,
+    "x": 0,
+    "y": 200
+  },
+  "focus": {
+    "x": 0.43,
+    "y": 0.75
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "245bcdde20cd0168"
+}

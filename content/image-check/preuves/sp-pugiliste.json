@@ -1,0 +1,27 @@
+{
+  "id": "sp-pugiliste",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Seated_Boxer_(36466552736).jpg",
+  "consultedAt": "2026-12-17T09:02:14.234Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ASeated+Boxer+%2836466552736%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 948112667,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Bradley Weber",
+    "Credit": "Seated Boxer",
+    "DateTimeOriginal": "2017-01-24 17:13",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "sp-pugiliste-page.html",
+  "sha256": "8dc67429cc1bd46c8664d6f6567a345844703b2ea88b0dc99bae82e84660ebeb"
+}

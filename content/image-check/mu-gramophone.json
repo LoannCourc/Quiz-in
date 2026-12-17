@@ -1,0 +1,54 @@
+{
+  "id": "mu-gramophone",
+  "theme": "Musique",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un juke-box",
+    "Une boîte à musique",
+    "Un gramophone",
+    "Un phonographe à cylindre"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Un gramophone",
+    "Gramophone"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur le bois rouge du coffret, le disque puis le pavillon apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Phonograph_-_Bayernhof_Museum_-_DSC06115.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Phonograph_-_Bayernhof_Museum_-_DSC06115.JPG",
+    "title": "Phonograph - Bayernhof Museum - DSC06115",
+    "author": "Daderot",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "mu-gramophone-45830267b3bf.jpg",
+    "width": 4100,
+    "height": 2998,
+    "sha256": "45830267b3bf316b89b2a251076189829fcb8e9c0fabc43ca5bf9dd99accbe8a"
+  },
+  "visibleClue": "Un disque plat est posé sous le bras ; le phonographe à cylindre lit un rouleau.",
+  "shortTitle": "Un gramophone ancien",
+  "crop": {
+    "width": 3920,
+    "x": 180,
+    "y": 126
+  },
+  "focus": {
+    "x": 0.2081,
+    "y": 0.7835
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "33793eb4fd20d708"
+}

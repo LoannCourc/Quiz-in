@@ -1,0 +1,27 @@
+{
+  "id": "ci-salle-cinema",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Seating_(48344084066).jpg",
+  "consultedAt": "2026-12-16T20:28:59.306Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ASeating+%2848344084066%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1317047342,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Sam Howzit",
+    "Credit": "Seating",
+    "DateTimeOriginal": "2019-07-21 17:55",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "ci-salle-cinema-page.html",
+  "sha256": "9d9627cbcb73704c56eb07e3c3c26f7034a8a7677e361211f68491be54b6d803"
+}

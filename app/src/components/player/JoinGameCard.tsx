@@ -24,7 +24,8 @@ export function JoinGameCard({ code, session }: JoinGameCardProps) {
   const host = session.players[session.hostUid];
   const count = connectedPlayerIds(session.players).length;
   const texts = strings.join.gameCard;
-  const details = host ? `${texts.host(host.name)} · ${texts.players(count)}` : texts.players(count);
+  const separator = game === 'zoom' ? '-' : '·';
+  const details = host ? `${texts.host(host.name)} ${separator} ${texts.players(count)}` : texts.players(count);
   return (
     <View style={[styles.card, { backgroundColor: AppColors.gameTiles[game] }]}>
       <GameIcon game={game} size={ICON_SIZE} color={AppColors.onGameTile} />

@@ -1,0 +1,28 @@
+{
+  "id": "ci-praxinoscope",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Praxinoscope.jpg",
+  "consultedAt": "2026-12-16T20:30:28.090Z",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3APraxinoscope.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 4.0",
+  "declared": {
+    "revision": 1214144745,
+    "License": "cc-by-4.0",
+    "LicenseShortName": "CC BY 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "UsageTerms": "Creative Commons Attribution 4.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Gerarus",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2019-03-31 20:00:01",
+    "licenseTemplates": [
+      "Cc-by-4.0",
+      "Cc-by-layout",
+      "Self"
+    ]
+  },
+  "pageCopy": "ci-praxinoscope-page.html",
+  "sha256": "ed5b778cc6ffe58f8ace8247da7638bc7594472c46d87f250fe188a5d1fd071e"
+}

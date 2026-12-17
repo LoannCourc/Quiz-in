@@ -1,0 +1,28 @@
+{
+  "id": "hi-terre-cuite",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Terracotta_Army,_View_of_Pit_1.jpg",
+  "consultedAt": "2026-12-16T16:13:28.362Z",
+  "license": "CC-BY-3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ATerracotta+Army%2C+View+of+Pit+1.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 3.0",
+  "declared": {
+    "revision": 925079187,
+    "License": "cc-by-3.0",
+    "LicenseShortName": "CC BY 3.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "UsageTerms": "Creative Commons Attribution 3.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Jmhullot",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2015-04-19 10:44:47",
+    "licenseTemplates": [
+      "Cc-by-3.0",
+      "Cc-by-layout",
+      "Self"
+    ]
+  },
+  "pageCopy": "hi-terre-cuite-page.html",
+  "sha256": "abbd2be5f67bc825a1765bb3b990b68897153a4ba4c38e38646cf3870b786c23"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "cg-jeune-fille-perle",
+  "theme": "Culture générale",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "La Laitière",
+    "La Jeune Fille à la perle",
+    "La Dame à l’hermine",
+    "La Dentellière"
+  ],
+  "authors": [
+    "Vermeer",
+    "Vermeer",
+    "Léonard de Vinci",
+    "Vermeer"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "La Jeune Fille à la perle",
+    "Jeune fille à la perle"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur le tissu jaune du turban, le visage et la perle arrivent vite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Girl_with_a_Pearl_Earring_-_670_-_Mauritshuis.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Johannes_Vermeer_-_Girl_with_a_Pearl_Earring_-_670_-_Mauritshuis.jpg",
+    "title": "Girl with a Pearl Earring",
+    "author": "Johannes Vermeer",
+    "sourceName": "Wikimedia Commons",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "cg-jeune-fille-perle-e02ca4e2ca5d.jpg",
+    "width": 5068,
+    "height": 6000,
+    "sha256": "e02ca4e2ca5d3a0268dccb95051ff14645358966a766ed154be018780fc3b1d4"
+  },
+  "crop": {
+    "width": 5068,
+    "x": 0,
+    "y": 600
+  },
+  "focus": {
+    "x": 0.79,
+    "y": 0.79
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "shortTitle": "La Jeune Fille à la perle",
+  "note": "",
+  "approvedKey": "b9e998acb88f0b87"
+}

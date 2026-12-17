@@ -1,0 +1,27 @@
+{
+  "id": "ci-projecteur",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Revere_8mm_projector_circa_1941.jpg",
+  "consultedAt": "2026-12-16T20:29:43.640Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ARevere+8mm+projector+circa+1941.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1280259117,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Kevin Stanchfield from Valencia, CA., America",
+    "Credit": "Revere EIGHT - 8mm projector. circa 1941 Uploaded by PDTillman",
+    "DateTimeOriginal": "2009-10-01 02:09",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "ci-projecteur-page.html",
+  "sha256": "5b413f8556e6ce6aac398a1a0be6d15bc0d1dc4ba6f05338aca299113ccbb472"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "hi-freres-wright",
+  "theme": "Histoire",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le 14-bis",
+    "Le Blériot XI",
+    "Le Flyer des frères Wright",
+    "L’Éole de Clément Ader"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Le Flyer des frères Wright",
+    "Flyer",
+    "Wright Flyer",
+    "L’avion des frères Wright"
+  ],
+  "difficulty": 3,
+  "visibleClue": "Biplan blanc avec un homme couché sur l’aile du bas et un rail de lancement au sol ; le Blériot XI n’a qu’une aile, l’Éole a des ailes de chauve-souris.",
+  "reason": "Départ sur le sable, puis le biplan au-dessus du sol. Photo du premier vol, 17 décembre 1903.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:First_flight3.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/First_flight3.jpg",
+    "title": "First flight3",
+    "author": "John T. Daniels",
+    "sourceName": "Wikimedia Commons",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "hi-freres-wright-9a0965c017bb.jpg",
+    "width": 6603,
+    "height": 4280,
+    "sha256": "9a0965c017bb03cd9ed7dd4f525cabebfbef1a7adc0d9846a886f93e7f86ff2e"
+  },
+  "shortTitle": "Le Flyer des frères Wright",
+  "crop": {
+    "width": 4400,
+    "x": 1700,
+    "y": 1000
+  },
+  "focus": {
+    "x": 0.38,
+    "y": 0.66
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "a4758eb863bd8a63"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ge-muraille-chine",
+  "theme": "Géographie",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "La Grande Muraille de Chine",
+    "Le mur d’Hadrien",
+    "Les remparts d’Ávila",
+    "La Cité interdite"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "La Grande Muraille de Chine",
+    "Grande Muraille",
+    "Muraille de Chine"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur une forêt d’automne, la muraille se dévoile peu à peu.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China,_Mutianyu_Section.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Great_Wall_of_China%2C_Mutianyu_Section.jpg",
+    "title": "Great Wall of China, Mutianyu Section",
+    "author": "Francisco Diez",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "ge-muraille-chine-b5748d958a98.jpg",
+    "width": 3867,
+    "height": 2605,
+    "sha256": "b5748d958a98d6fd38866ae15b2e9aae249a3f111dad30a3387a323a2d460866"
+  },
+  "shortTitle": "La Grande Muraille à Mutianyu",
+  "crop": {
+    "width": 3867,
+    "x": 0,
+    "y": 77
+  },
+  "focus": {
+    "x": 0.66,
+    "y": 0.38
+  },
+  "zoom": 5.8,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "4d212466cd5b501e"
+}

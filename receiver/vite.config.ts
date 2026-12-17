@@ -1,6 +1,7 @@
 import react from '@vitejs/plugin-react'
 import { execSync } from 'node:child_process'
-import { existsSync, readdirSync, statSync } from 'node:fs'
+import { cpSync, createReadStream, existsSync, readdirSync, statSync } from 'node:fs'
+import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { defineConfig, type Plugin } from 'vite'
 
@@ -34,6 +35,34 @@ function musicCheck(): Plugin {
   }
 }
 
+// Images d'essai de Blur (receiver/blur-essai/, jamais versionnées) : servies par npm run dev sous /blur-essai/, et
+// copiées dans le build SEULEMENT si VITE_BLUR_ESSAI=1 (canal d'essai). Un build normal n'en contient aucune.
+const isBlurTrial = process.env.VITE_BLUR_ESSAI === '1'
+
+function blurTrialImages(): Plugin {
+  const directory = fileURLToPath(new URL('./blur-essai/', import.meta.url))
+  let outDir = ''
+  return {
+    name: 'quizin-blur-essai',
+    configResolved(config) {
+      outDir = resolve(config.root, config.build.outDir)
+    },
+    configureServer(server) {
+      server.middlewares.use('/blur-essai', (request, response, next) => {
+        const name = (request.url ?? '').split('?')[0].slice(1)
+        if (!/^(questions\.json|images\/[0-9a-f]+\.webp)$/.test(name) || !existsSync(directory + name)) return next()
+        response.setHeader('Content-Type', name.endsWith('.json') ? 'application/json' : 'image/webp')
+        createReadStream(directory + name).pipe(response)
+      })
+    },
+    closeBundle() {
+      if (!isBlurTrial) return
+      if (!existsSync(directory)) throw new Error('Images d’essai absentes : lancer d’abord npm run images:essai dans content/')
+      cpSync(directory, resolve(outDir, 'blur-essai'), { recursive: true })
+    },
+  }
+}
+
 // Version de la TV, affichée par le panneau ?perf=1 : heure de construction et commit (dépôt modifié : « + »).
 // Sert à reconnaître une TV en ligne périmée.
 function buildCommit(): string {
@@ -48,7 +77,7 @@ function buildCommit(): string {
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), musicCheck()],
+  plugins: [react(), musicCheck(), blurTrialImages()],
   define: {
     __BUILD_TIME__: JSON.stringify(new Date().toISOString()),
     __BUILD_COMMIT__: JSON.stringify(buildCommit()),

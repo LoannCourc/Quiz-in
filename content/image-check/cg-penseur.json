@@ -1,0 +1,59 @@
+{
+  "id": "cg-penseur",
+  "theme": "Culture générale",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le Baiser",
+    "L’Âge d’airain",
+    "Le Penseur",
+    "L’Homme qui marche"
+  ],
+  "authors": [
+    "Rodin",
+    "Rodin",
+    "Rodin",
+    "Rodin"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Le Penseur"
+  ],
+  "difficulty": 2,
+  "visibleClue": "Un homme nu assis, seul, le menton sur la main ; les trois autres statues sont debout ou en couple.",
+  "reason": "Départ sur le bronze verdi du dos, la pose du menton sur la main arrive ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Thinker,_Mus%C3%A9e_Rodin,_Paris_September_2013_004.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/The_Thinker%2C_Mus%C3%A9e_Rodin%2C_Paris_September_2013_004.jpg",
+    "title": "The Thinker, Musée Rodin, Paris September 2013 004",
+    "author": "Tammy Lo from New York, NY",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "cg-penseur-bf8c5a99f445.jpg",
+    "width": 3872,
+    "height": 2592,
+    "sha256": "bf8c5a99f445e2f0e87b857c4977ac7e8b11c6fd52fecec651c1b44d310c7e7a"
+  },
+  "crop": {
+    "width": 3872,
+    "x": 0,
+    "y": 10
+  },
+  "focus": {
+    "x": 0.3888,
+    "y": 0.2903
+  },
+  "zoom": 5.8,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "shortTitle": "Le Penseur",
+  "note": "",
+  "approvedKey": "b2247cb1f0d0f64b"
+}

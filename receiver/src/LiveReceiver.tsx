@@ -1,5 +1,6 @@
 import { isHostAway } from '@shared/hostAbsence'
 import type { PublicSession } from '@shared/types'
+import { isImageGame } from '@shared/zoomGame'
 import { useLayoutEffect, type ReactNode } from 'react'
 
 import { AudioUnlockBanner } from './components/AudioUnlockBanner'
@@ -7,6 +8,7 @@ import { ConnectionLostBanner } from './components/ConnectionLostBanner'
 import { DebugPanel } from './components/DebugPanel'
 import { PerfPanel } from './components/PerfPanel'
 import { HostAwayStatus } from './components/HostAwayStatus'
+import { ZoomImagesProvider } from './components/ZoomImagesProvider'
 import { useAbandonedGameCleanup } from './hooks/useAbandonedGameCleanup'
 import { useBlindTestInfo } from './hooks/useBlindTestInfo'
 import { GameAudioStateContext, useGameAudio } from './hooks/useGameAudio'
@@ -17,6 +19,7 @@ import { useNextAudio } from './hooks/useNextAudio'
 import { usePerfEnabled } from './hooks/usePerfEnabled'
 import { usePhaseStale } from './hooks/usePhaseStale'
 import { usePlayedQuizName } from './hooks/usePlayedQuizName'
+import { useTvImages } from './hooks/useTvImages'
 import { useTvMusic } from './hooks/useTvMusic'
 import { useTvPresence } from './hooks/useTvPresence'
 import { useTvSound } from './hooks/useTvSound'
@@ -65,7 +68,9 @@ export function LiveReceiver({ roomCode, isCastMode = false }: LiveReceiverProps
       return (
         <ServerTimeOffsetContext value={serverTimeOffsetMs}>
           <GameAudio session={state.session} roomCode={roomCode} isTvPresent={isTvPresent} serverOffsetMs={serverTimeOffsetMs} isCastMode={isCastMode}>
-            <LiveSessionScreen session={state.session} roomCode={roomCode} />
+            <GameImages session={state.session} roomCode={roomCode} isTvPresent={isTvPresent}>
+              <LiveSessionScreen session={state.session} roomCode={roomCode} />
+            </GameImages>
           </GameAudio>
           {isConnectionLost && <ConnectionLostBanner />}
           {isPerfEnabled && <PerfPanel serverOffsetMs={serverTimeOffsetMs} />}
@@ -103,6 +108,13 @@ function GameAudio({ session, roomCode, isTvPresent, serverOffsetMs, isCastMode,
       {needsUnlock && <AudioUnlockBanner />}
     </GameAudioStateContext>
   )
+}
+
+// Blur : images préparées dès le salon, puis à chaque révélation. Rien à lire pour un autre jeu.
+function GameImages({ session, roomCode, isTvPresent, children }: { session: PublicSession; roomCode: string; isTvPresent: boolean; children: ReactNode }) {
+  const isImages = isImageGame(session.settings)
+  const images = useTvImages(roomCode, isTvPresent && isImages)
+  return <ZoomImagesProvider images={isImages ? images : null}>{children}</ZoomImagesProvider>
 }
 
 // Hôte absent (hostLeftAt, avec le temps avant suppression) en priorité ; sinon, phase bloquée

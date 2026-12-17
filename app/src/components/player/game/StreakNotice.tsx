@@ -7,7 +7,8 @@ import { Spacing } from '@/constants/theme';
 
 // Série (spec 18) sur l'écran de résultat : badge flamme avec le nombre, puis « Série de 4 ! ». Sans son.
 // Le badge arrive avec un petit rebond (transform seulement).
-export function StreakNotice({ streak }: { streak: number }) {
+// compact : Blur sur un petit écran, flamme et texte plus petits.
+export function StreakNotice({ streak, compact }: { streak: number; compact?: { flame: number; maxFontScale: number } }) {
   const [scale] = useState(() => new Animated.Value(0.4));
 
   useEffect(() => {
@@ -19,9 +20,11 @@ export function StreakNotice({ streak }: { streak: number }) {
   return (
     <View style={styles.row} accessible accessibilityLabel={strings.game.streak.badge(streak)}>
       <Animated.View style={{ transform: [{ scale }] }}>
-        <StreakFlame streak={streak} size={FLAME_SIZE} />
+        <StreakFlame streak={streak} size={compact?.flame ?? FLAME_SIZE} />
       </Animated.View>
-      <Text style={styles.text}>{strings.game.streak.notice(streak)}</Text>
+      <Text style={[styles.text, compact && styles.compactText]} maxFontSizeMultiplier={compact?.maxFontScale}>
+        {strings.game.streak.notice(streak)}
+      </Text>
     </View>
   );
 }
@@ -79,5 +82,9 @@ const styles = StyleSheet.create({
     fontFamily: AppFonts.display,
     fontSize: NOTICE_FONT_SIZE,
     lineHeight: Math.round(NOTICE_FONT_SIZE * DISPLAY_LINE_HEIGHT),
+  },
+  compactText: {
+    fontSize: 16,
+    lineHeight: Math.round(16 * DISPLAY_LINE_HEIGHT),
   },
 });

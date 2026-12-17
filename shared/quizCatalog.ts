@@ -103,7 +103,16 @@ export function hasImposedAnswerMode(answerMode: AnswerMode): boolean {
   return answerMode === 'bluff' || answerMode === 'draw'
 }
 
-export function settingsForGameType(settings: SessionSettings, gameType: QuizGameType): SessionSettings {
+// Blur : choix multiple aussi imposé (mêmes réglages masqués que le Bluff).
+export function hasFixedRules(settings: SessionSettings): boolean {
+  return hasImposedAnswerMode(settings.answerMode) || settings.images === true
+}
+
+export function settingsForGameType(previous: SessionSettings, gameType: QuizGameType): SessionSettings {
+  const settings = { ...previous }
+  delete settings.images
+  // Image dézoomée : choix multiple avec une image ; les points dépendent déjà du temps, rien à valider.
+  if (gameType === 'zoom') return { ...settings, answerMode: 'choice', speedBonus: false, control: false, images: true }
   if (gameType === 'bluff') return { ...settings, answerMode: 'bluff', speedBonus: false, control: false }
   // Dessine-moi : sans Rapidité (les points dépendent déjà du temps) ni Contrôle (jugement automatique).
   if (gameType === 'draw') return { ...settings, answerMode: 'draw', speedBonus: false, control: false }
@@ -114,6 +123,13 @@ export function settingsForGameType(settings: SessionSettings, gameType: QuizGam
 export interface GameSwitches {
   blindTest: boolean | null
   draw: boolean | null
+  // Image dézoomée : absent tant que l'app ne lit pas son interrupteur (jeu fermé).
+  zoom?: boolean | null
+}
+
+function switchValue(switches: GameSwitches, game: keyof GameSwitches): boolean | null {
+  const value = switches[game]
+  return value === undefined ? false : value
 }
 
 export type GameAccess = 'open' | 'closed' | 'loading'
@@ -123,13 +139,13 @@ export type GameAccess = 'open' | 'closed' | 'loading'
 // Jeu inconnu : fermé.
 export function gameAccess(game: string | undefined, switches: GameSwitches): GameAccess {
   if (game === 'quiz' || game === 'bluff') return 'open'
-  if (game !== 'blindTest' && game !== 'draw') return 'closed'
-  const value = switches[game]
+  if (game !== 'blindTest' && game !== 'draw' && game !== 'zoom') return 'closed'
+  const value = switchValue(switches, game)
   if (value === null) return 'loading'
   return value ? 'open' : 'closed'
 }
 
-// Interrupteur du blind test : ouvert seulement s'il vaut true. Tant que la valeur n'est pas confirmée (lecture en
+// Interrupteur du blind test (et du jeu d'image dézoomée) : ouvert seulement s'il vaut true. Tant que la valeur n'est pas confirmée (lecture en
 // cours, ou impossible pendant une coupure), le dernier état connu ; null si on n'en a aucun.
 export type SwitchRead = { kind: 'loading' } | { kind: 'error' } | { kind: 'ready'; value: unknown }
 
@@ -137,12 +153,22 @@ export function blindTestSwitch(read: SwitchRead, lastKnown: boolean | null): bo
   return read.kind === 'ready' ? read.value === true : lastKnown
 }
 
+// Jeux ouverts aujourd'hui (badge Touche-à-tout) : Quiz et Bluff toujours ; Dessine-moi sauf s'il est coupé ; blind test
+// et image dézoomée seulement si leur interrupteur vaut true (illisible ou hors ligne : pas comptés).
+export function openGamesOf(values: { blindTest: unknown; draw: unknown; zoom: unknown }): QuizGameType[] {
+  const games: QuizGameType[] = ['quiz', 'bluff']
+  if (values.draw !== false) games.push('draw')
+  if (values.blindTest === true) games.push('blindTest')
+  if (values.zoom === true) games.push('zoom')
+  return games
+}
+
 // Tuile de l'accueil : ouverte, « Bientôt » (coupée, valeur confirmée), ou en attente (grisée, sans « Bientôt »).
 export type GameTileState = 'open' | 'soon' | 'pending'
 
 export function gameTileState(game: string, switches: GameSwitches): GameTileState {
-  if (game !== 'blindTest' && game !== 'draw') return 'open'
-  const value = switches[game]
+  if (game !== 'blindTest' && game !== 'draw' && game !== 'zoom') return 'open'
+  const value = switchValue(switches, game)
   if (value === null) return 'pending'
   return value ? 'open' : 'soon'
 }

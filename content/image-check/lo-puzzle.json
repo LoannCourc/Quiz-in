@@ -1,0 +1,54 @@
+{
+  "id": "lo-puzzle",
+  "theme": "Loisirs",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Une mosaïque",
+    "Un vitrail",
+    "Un puzzle",
+    "Un tapis"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Un puzzle",
+    "Puzzle",
+    "Des pièces de puzzle"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur un aplat rouge, la pièce apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Red_jigsaw_puzzle_piece_on_green_pieces.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Red_jigsaw_puzzle_piece_on_green_pieces.jpg",
+    "title": "Red jigsaw puzzle piece on green pieces",
+    "author": "Profpcde",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "lo-puzzle-6837e6b4d168.jpg",
+    "width": 4032,
+    "height": 3024,
+    "sha256": "6837e6b4d168818aa31ad26622a0fad75922414e3a3f1de9629839f5fc5c673c"
+  },
+  "shortTitle": "Des pièces de puzzle",
+  "crop": {
+    "width": 4032,
+    "x": 0,
+    "y": 234
+  },
+  "focus": {
+    "x": 0.48,
+    "y": 0.47
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "0d2a601b28951023"
+}

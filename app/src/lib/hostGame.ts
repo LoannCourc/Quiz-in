@@ -10,9 +10,10 @@ import {
   type SessionUpdate,
 } from '@shared/hostEngine';
 import { withStoredDefaults } from '@shared/publicFields';
-import { parseBluffQuestions, parseQuestions } from '@shared/quizValidation';
+import { parseBluffQuestions, parseQuestions, parseZoomQuestions } from '@shared/quizValidation';
 import { launchTeamDraw } from '@shared/teams';
-import type { GameQuestion, Session } from '@shared/types';
+import type { GameQuestion, Session, SessionSettings } from '@shared/types';
+import { isImageGame } from '@shared/zoomGame';
 import { get, ref, remove, update } from 'firebase/database';
 
 import { warnIgnoredEntries } from './devLog';
@@ -23,10 +24,19 @@ import { stats } from './stats';
 // ici, seulement la lecture et l'écriture dans Firebase.
 
 // Questions du quiz, validées (les entrées mal formées sont ignorées). Lues par l'hôte seul.
-// isBluff : partie de Bluff (vraie réponse et leurres au lieu de propositions).
-export async function loadQuizQuestions(quizId: string, isBluff: boolean): Promise<GameQuestion[]> {
+// Bluff : vraie réponse et leurres au lieu de propositions ; Blur (zoom) : chaque question a son image.
+export type QuestionKind = 'classic' | 'bluff' | 'zoom';
+
+export function questionKindOf(settings: SessionSettings): QuestionKind {
+  if (isImageGame(settings)) return 'zoom';
+  return settings.answerMode === 'bluff' ? 'bluff' : 'classic';
+}
+
+const PARSERS = { classic: parseQuestions, bluff: parseBluffQuestions, zoom: parseZoomQuestions };
+
+export async function loadQuizQuestions(quizId: string, kind: QuestionKind): Promise<GameQuestion[]> {
   const snapshot = await get(ref(db, `questions/${quizId}`));
-  const { valid, ignoredCount } = isBluff ? parseBluffQuestions(snapshot.val()) : parseQuestions(snapshot.val());
+  const { valid, ignoredCount } = PARSERS[kind](snapshot.val());
   warnIgnoredEntries('Questions du quiz', ignoredCount);
   return valid;
 }
@@ -43,10 +53,12 @@ export async function launchGame(
   audio?: LaunchAudio,
   // Dessine-moi, développement seulement : un seul dessinateur pour toutes les manches.
   singleDrawer = false,
+  // Blur : interrupteur à distance.
+  isZoomEnabled = false,
 ): Promise<LaunchOutcome> {
   // Groupe « Au hasard » sans tirage de l'hôte : équipes tirées d'abord (écrites encore en lobby).
   const draw = launchTeamDraw(session);
-  const result = launchUpdate(draw?.session ?? session, questions, nowServer, limit, audio, Math.random, singleDrawer);
+  const result = launchUpdate(draw?.session ?? session, questions, nowServer, limit, audio, Math.random, singleDrawer, isZoomEnabled);
   if (!result.ok) return result;
   if (draw) await update(ref(db, `sessions/${code}`), draw.update);
   await update(ref(db, `sessions/${code}`), result.update);

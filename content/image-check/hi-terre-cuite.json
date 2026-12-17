@@ -1,0 +1,54 @@
+{
+  "id": "hi-terre-cuite",
+  "theme": "Histoire",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "L’armée de terre cuite",
+    "La Cité interdite",
+    "Les ruines de Pompéi",
+    "La grotte de Lascaux"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "L’armée de terre cuite",
+    "Armée de terre cuite",
+    "Les soldats de terre cuite"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur un mur de terre, les rangs de soldats arrivent vite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Terracotta_Army,_View_of_Pit_1.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Terracotta_Army%2C_View_of_Pit_1.jpg",
+    "title": "Terracotta Army, View of Pit 1",
+    "author": "Jmhullot",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "file": "hi-terre-cuite-abbd2be5f67b.jpg",
+    "width": 5472,
+    "height": 3648,
+    "sha256": "abbd2be5f67bc825a1765bb3b990b68897153a4ba4c38e38646cf3870b786c23"
+  },
+  "shortTitle": "L’armée de terre cuite",
+  "crop": {
+    "width": 4700,
+    "x": 386,
+    "y": 668
+  },
+  "focus": {
+    "x": 0.27,
+    "y": 0.88
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "002c34fccc203751"
+}

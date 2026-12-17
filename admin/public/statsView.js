@@ -1,7 +1,7 @@
 // Calculs de la page des statistiques à partir de /stats (docs/statistiques.md). Module pur, sans Firebase ni
 // DOM : testé par tests/unit/adminStatsView.test.ts.
 
-export const MODE_LABELS = { quiz: 'Quiz', bluff: 'Bluff', draw: 'Gribouille' }
+export const MODE_LABELS = { quiz: 'Quiz', bluff: 'Bluff', draw: 'Gribouille', zoom: 'Blur' }
 export const POOL_LABELS = { themes: 'Quiz par thèmes', mix: 'Mélange de Bluff' }
 export const DEFAULT_MIN_ANSWERS = 20
 const RANKING_SIZE = 10
@@ -43,6 +43,13 @@ export function modeRows(stats) {
       return { id: mode, label: MODE_LABELS[mode], started, completed, rate: rate(completed, started) }
     })
     .sort((a, b) => b.started - a.started)
+}
+
+// Blur : images vues, bonnes et mauvaises réponses (une image annulée n'est jamais comptée) ; null sans partie.
+export function imageStats(stats) {
+  const zoom = stats?.modes?.zoom
+  const [seen, correct, wrong] = [count(zoom?.images), count(zoom?.correct), count(zoom?.wrong)]
+  return seen + correct + wrong + count(zoom?.started) > 0 ? { seen, correct, wrong, rate: rate(correct, correct + wrong) } : null
 }
 
 // Quiz (et ensembles tirés) les plus joués ; titles : titre de chaque quiz lu dans /quizzes.

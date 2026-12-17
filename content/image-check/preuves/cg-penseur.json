@@ -1,0 +1,27 @@
+{
+  "id": "cg-penseur",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Thinker,_Mus%C3%A9e_Rodin,_Paris_September_2013_004.jpg",
+  "consultedAt": "2026-12-16T15:37:49.053Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThe+Thinker%2C+Mus%C3%A9e+Rodin%2C+Paris+September+2013+004.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1028150445,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Tammy Lo from New York, NY",
+    "Credit": "The Thinker - Musée Rodin",
+    "DateTimeOriginal": "2013-09-21 10:31",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "cg-penseur-page.html",
+  "sha256": "bf8c5a99f445e2f0e87b857c4977ac7e8b11c6fd52fecec651c1b44d310c7e7a"
+}

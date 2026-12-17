@@ -20,7 +20,7 @@ function sampleState(): BadgeState {
     winStreak: 2,
     bestWinStreak: 4,
     maxPlayers: 12,
-    perGame: { quiz: 100, blindTest: 0, bluff: 6, draw: 6 },
+    perGame: { quiz: 100, blindTest: 0, bluff: 6, draw: 6, zoom: 0 },
     maxQuizQuestions: 10,
     fastestCorrectMs: 4100,
     bluffFooled: 14,

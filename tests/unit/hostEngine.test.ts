@@ -641,12 +641,12 @@ describe('hostControls', () => {
       awaitingNext: null,
       canValidate: false,
       canCloseVote: false,
-      canCancelDraw: false,
+      canCancelDraw: false, canCancelImage: false,
     })
   })
 
   test('LOBBY : aucun contrôle ; END : seulement Changer de jeu et Quitter', () => {
-    const none = { skip: null, canPause: false, canResume: false, canEnd: false, awaitingNext: null, canValidate: false, canCloseVote: false, canCancelDraw: false }
+    const none = { skip: null, canPause: false, canResume: false, canEnd: false, awaitingNext: null, canValidate: false, canCloseVote: false, canCancelDraw: false, canCancelImage: false }
     expect(hostControls(makeSession({ status: 'lobby' }))).toEqual({ ...none, canChangeGame: false })
     expect(hostControls(makeSession({ status: 'ended' }))).toEqual({ ...none, canChangeGame: true })
   })

@@ -1,0 +1,27 @@
+{
+  "id": "sn-tete-de-cheval",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:A_reproduction_of_a_composite_colour_image_of_the_Horsehead_Nebula_and_its_immediate_surroundings_-_Eso0202a.jpg",
+  "consultedAt": "2026-12-16T16:41:52.994Z",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AA+reproduction+of+a+composite+colour+image+of+the+Horsehead+Nebula+and+its+immediate+surroundings+-+Eso0202a.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 4.0",
+  "declared": {
+    "revision": 1160841588,
+    "License": "cc-by-4.0",
+    "LicenseShortName": "CC BY 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "UsageTerms": "Creative Commons Attribution 4.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "European Southern Observatory",
+    "Credit": "https://www.eso.org/public/images/archive/top100/ ; see also https://www.eso.org/public/images/eso0202a/",
+    "DateTimeOriginal": "2002-01-25",
+    "licenseTemplates": [
+      "Cc-by-4.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "sn-tete-de-cheval-page.html",
+  "sha256": "e6c040bb88826d542dda1171c8d664b63aa89b6eecf588f57cb86153809c48aa"
+}

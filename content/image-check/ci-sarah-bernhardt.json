@@ -1,0 +1,54 @@
+{
+  "id": "ci-sarah-bernhardt",
+  "theme": "Cinéma et séries",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Réjane",
+    "Sarah Bernhardt",
+    "Eleonora Duse",
+    "Ellen Terry"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Sarah Bernhardt",
+    "Bernhardt"
+  ],
+  "difficulty": 3,
+  "reason": "Départ dans les cheveux frisés, le profil apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portret_van_Sarah_Bernhardt,_RP-F-00-844.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Portret_van_Sarah_Bernhardt%2C_RP-F-00-844.jpg",
+    "title": "Portret van Sarah Bernhardt, RP-F-00-844",
+    "author": "Rijksmuseum",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "ci-sarah-bernhardt-9de31948b58d.jpg",
+    "width": 4142,
+    "height": 5814,
+    "sha256": "9de31948b58deaa45dc803e7d02d4850981936997fba986e301079942c251b18"
+  },
+  "visibleClue": "Profil au nez fort et cheveux frisés en désordre, relevés haut : son allure la plus connue.",
+  "shortTitle": "Sarah Bernhardt, photo attribuée à Paul Nadar",
+  "crop": {
+    "width": 4020,
+    "x": 60,
+    "y": 850
+  },
+  "focus": {
+    "x": 0.68,
+    "y": 0.3
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "48080c7692fc62c4"
+}

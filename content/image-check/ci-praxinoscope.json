@@ -1,0 +1,54 @@
+{
+  "id": "ci-praxinoscope",
+  "theme": "Cinéma et séries",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le praxinoscope",
+    "Le zootrope",
+    "Le phénakistiscope",
+    "Le kinétoscope"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Le praxinoscope",
+    "Praxinoscope"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur un cavalier noir, les miroirs apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Praxinoscope.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Praxinoscope.jpg",
+    "title": "Praxinoscope",
+    "author": "Gerarus",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "file": "ci-praxinoscope-ed5b778cc6ff.jpg",
+    "width": 4288,
+    "height": 2848,
+    "sha256": "ed5b778cc6ffe58f8ace8247da7638bc7594472c46d87f250fe188a5d1fd071e"
+  },
+  "visibleClue": "Des miroirs au centre reflètent la bande de cavaliers ; le zootrope a des fentes, sans miroirs.",
+  "shortTitle": "Un praxinoscope",
+  "crop": {
+    "width": 4288,
+    "x": 0,
+    "y": 65
+  },
+  "focus": {
+    "x": 0.2227,
+    "y": 0.5335
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "fd2a8daedbaf3a98"
+}

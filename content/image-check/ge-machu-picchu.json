@@ -1,0 +1,54 @@
+{
+  "id": "ge-machu-picchu",
+  "theme": "Géographie",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Machu Picchu",
+    "Ollantaytambo",
+    "Tikal",
+    "Chichén Itzá"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Machu Picchu",
+    "Le Machu Picchu"
+  ],
+  "difficulty": 2,
+  "visibleClue": "Ruines et terrasses sur une crête, pic pointu juste derrière, rivière tout en bas ; aucune pyramide.",
+  "reason": "Le départ ne montre que des pierres et de l'herbe ; la montagne connue arrive à la fin.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Lascar_Machu_Picchu,_the_Urubamba_river_and_Huayna_Picchu_(4548173955).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Lascar_Machu_Picchu%2C_the_Urubamba_river_and_Huayna_Picchu_%284548173955%29.jpg",
+    "title": "Lascar Machu Picchu, the Urubamba river and Huayna Picchu (4548173955)",
+    "author": "Jorge Láscar from Australia",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "ge-machu-picchu-957a4e6ee591.jpg",
+    "width": 4288,
+    "height": 2848,
+    "sha256": "957a4e6ee5918743dbc012f305adf39f3349bac624ce0fbb87cd4bc1c166017c"
+  },
+  "shortTitle": "Machu Picchu",
+  "crop": {
+    "width": 4288,
+    "x": 0,
+    "y": 65
+  },
+  "focus": {
+    "x": 0.2998,
+    "y": 0.9075
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "cd2a0a1d46d66f7b"
+}

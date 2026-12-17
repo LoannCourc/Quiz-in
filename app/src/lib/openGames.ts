@@ -1,6 +1,7 @@
 import type { BadgeGame } from '@shared/badges';
-import { BLIND_TEST_ENABLED_PATH, DRAW_ENABLED_PATH } from '@shared/constants';
+import { BLIND_TEST_ENABLED_PATH, DRAW_ENABLED_PATH, ZOOM_ENABLED_PATH } from '@shared/constants';
 import { withTimeout } from '@shared/gameCreation';
+import { openGamesOf } from '@shared/quizCatalog';
 import { get, ref } from 'firebase/database';
 
 import { db } from './firebase';
@@ -16,12 +17,8 @@ async function readSwitch(path: string): Promise<unknown> {
   }
 }
 
-// Jeux ouverts aujourd'hui (badge Touche-à-tout), mêmes règles que l'accueil : Quiz et Bluff toujours ;
-// Dessine-moi sauf si config/drawEnabled vaut false ; le jeu musical seulement si son interrupteur vaut true.
+// Jeux ouverts aujourd'hui (badge Touche-à-tout), mêmes règles que l'accueil.
 export async function readOpenGames(): Promise<BadgeGame[]> {
-  const [blindTest, draw] = await Promise.all([readSwitch(BLIND_TEST_ENABLED_PATH), readSwitch(DRAW_ENABLED_PATH)]);
-  const games: BadgeGame[] = ['quiz', 'bluff'];
-  if (draw !== false) games.push('draw');
-  if (blindTest === true) games.push('blindTest');
-  return games;
+  const [blindTest, draw, zoom] = await Promise.all([BLIND_TEST_ENABLED_PATH, DRAW_ENABLED_PATH, ZOOM_ENABLED_PATH].map(readSwitch));
+  return openGamesOf({ blindTest, draw, zoom });
 }

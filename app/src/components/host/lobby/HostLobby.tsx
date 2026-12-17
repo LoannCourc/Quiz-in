@@ -15,11 +15,15 @@ import {
   type TeamRefusal,
 } from '@shared/teams';
 import { soundSettingsOf } from '@shared/sound';
+import { gameQuestionCount } from '@shared/questionPool';
+import { isTvPresent } from '@shared/tvPresence';
+import { isImageGame } from '@shared/zoomGame';
 import type { Session, SoundSettings } from '@shared/types';
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { router, useFocusEffect } from 'expo-router';
 import { Linking, Platform, StyleSheet, Text, View } from 'react-native';
 
+import { CastIcon } from '@/components/onboarding/CastIcon';
 import { SoundQuickAccess } from '@/components/host/settings/SoundQuickAccess';
 import { BackButton } from '@/components/ui/BackButton';
 import { BigButton } from '@/components/ui/BigButton';
@@ -37,6 +41,7 @@ import { markQuestionsPlayed } from '@/lib/playedQuestions';
 import { saveSoundPreferences } from '@/lib/soundPreferences';
 import { loadHostProfile, type HostProfile } from '@/lib/hostProfile';
 import { getJoinRefusal, registerPlayer } from '@/lib/joinGame';
+import { IS_TEST_APP } from '@/lib/siteUrls';
 import { consumeTvRetry } from '@/lib/tvRetry';
 
 import { LobbyCodeHero } from './LobbyCodeHero';
@@ -48,6 +53,7 @@ import { TeamsPage } from './TeamsPage';
 import { DisplayOptionsSheet, type DisplayOption } from './DisplayOptionsSheet';
 import { HostProfileSheet } from './HostProfileSheet';
 import { InviteSheet } from './InviteSheet';
+import { LaunchNotice } from './LaunchNotice';
 import { LocalNetworkSheet } from './LocalNetworkSheet';
 import { NoTvFoundSheet, type NoTvFoundAction } from './NoTvFoundSheet';
 import { PlayAlsoCard } from './PlayAlsoCard';
@@ -69,6 +75,8 @@ interface HostLobbyProps {
   initialSettingsOpen?: boolean;
   // Blind test : interrupteur et adresses des extraits (absent : quiz classique, démo).
   audio?: LobbyAudio;
+  // Blur : interrupteur à distance.
+  isZoomEnabled?: boolean;
   // Démo : actions du salon (équipes) appliquées localement au lieu d'écrire dans la base.
   applyUpdate?: (build: LobbyUpdate) => void;
 }
@@ -84,7 +92,7 @@ const NO_AUDIO: LobbyAudio = { urls: {}, status: 'none', retry: () => undefined,
 // en bas, toujours visible. TV connectée : le bloc du code devient la barre « TV connectée ». La page
 // défile s'il le faut (grande police) ; au-delà de 8 joueurs, la grille défile dans sa propre zone.
 export function HostLobby(props: HostLobbyProps) {
-  const { code, session, questions, serverOffsetMs, cast, header, initialDisplayOptionsOpen = false, audio = NO_AUDIO, applyUpdate } = props;
+  const { code, session, questions, serverOffsetMs, cast, header, initialDisplayOptionsOpen = false, audio = NO_AUDIO, isZoomEnabled = false, applyUpdate } = props;
   const { initialTeamsOpen = false, initialSettingsOpen = false, initialInviteOpen = false, initialProfileOpen = false } = props;
   // L'hôte joue aussi (spec 4.1) : son uid de joueur est celui de l'hôte.
   const uid = session.hostUid;
@@ -96,9 +104,11 @@ export function HostLobby(props: HostLobbyProps) {
   const [isLocalNetworkSheetOpen, setIsLocalNetworkSheetOpen] = useState(false);
   const isTvPickerAfterSheet = useRef(false);
   const openTvPicker = useCallback(() => {
-    if (needsLocalNetworkExplanation) setIsLocalNetworkSheetOpen(true);
+    // APK d'essai : le Cast ouvrirait la TV de production, où la partie de test n'existe pas.
+    if (IS_TEST_APP) router.push({ pathname: '/tv-computer', params: { code } });
+    else if (needsLocalNetworkExplanation) setIsLocalNetworkSheetOpen(true);
     else showTvPicker();
-  }, [needsLocalNetworkExplanation, showTvPicker]);
+  }, [code, needsLocalNetworkExplanation, showTvPicker]);
 
   // iOS, « Aucune TV trouvée » : l'action part une fois la feuille disparue. Réglages : la recherche reprend
   // au retour dans l'app, puis la liste s'ouvre si une TV est vue.
@@ -184,13 +194,20 @@ export function HostLobby(props: HostLobbyProps) {
   const [isSingleDrawer, setIsSingleDrawer] = useState(false);
   const [isLaunching, setIsLaunching] = useState(false);
   const [launchError, setLaunchError] = useState<string | null>(null);
+  // Blur sans TV : message temporaire au toucher du bouton grisé ; un nouveau toucher le relance.
+  const [tvNotice, setTvNotice] = useState(0);
+  const showTvNotice = () => setTvNotice((count) => count + 1);
+  const hideTvNotice = useCallback(() => setTvNotice(0), []);
 
   // Un hôte qui ne s'inscrit pas peut quand même lancer : seuls les joueurs connectés comptent.
   const hasEnoughPlayers = canLaunchGame(players);
   // Groupe : lancement possible seulement avec des équipes valides, ou tirées au lancement « Au
   // hasard » (le moteur vérifie aussi).
   const teamRefusal = lobbyTeamRefusal(session);
-  const canLaunch = hasEnoughPlayers && teamRefusal === null && questions.kind === 'ready' && audio.status !== 'loading' && !isLaunching;
+  // Blur : c'est la TV qui montre les images, pas de partie sans elle (le moteur vérifie aussi).
+  const isImages = isImageGame(session.settings);
+  const isTvMissing = isImages && !isTvPresent(session);
+  const canLaunch = hasEnoughPlayers && !isTvMissing && teamRefusal === null && questions.kind === 'ready' && audio.status !== 'loading' && !isLaunching;
 
   // Actions du salon (équipes, son de la TV) : même chemin que les contrôles de l'hôte (relire, calculer,
   // un update).
@@ -231,11 +248,12 @@ export function HostLobby(props: HostLobbyProps) {
       const limit = isShortGame ? DEV_SHORT_GAME_QUESTIONS : undefined;
       const launchAudio = { enabled: audio.isEnabled, urls: audio.urls };
       const singleDrawer = __DEV__ && isSingleDrawer;
-      const outcome = await launchGame(code, session, questions.questions, Date.now() + serverOffsetMs, limit, launchAudio, singleDrawer);
-      if (!outcome.ok) setLaunchError(strings.hostLobby.launchRefusals[outcome.reason]);
+      const outcome = await launchGame(code, session, questions.questions, Date.now() + serverOffsetMs, limit, launchAudio, singleDrawer, isZoomEnabled);
+      if (!outcome.ok && outcome.reason === 'tvMissing') showTvNotice();
+      else if (!outcome.ok) setLaunchError(strings.hostLobby.launchRefusals[outcome.reason]);
       // Questions jouées (tirages suivants) : dès le lancement. Le repère « déjà fait » d'un quiz attend la fin de
-      // la partie (useBadgeTracking).
-      if (outcome.ok) void markQuestionsPlayed(questions.refs);
+      // la partie (useBadgeTracking). Blur : sans les images de réserve, marquées seulement si elles servent.
+      if (outcome.ok) void markQuestionsPlayed(questions.refs.slice(0, isImages ? gameQuestionCount(session.settings) : undefined));
       // Extrait manquant : nouvel essai tout de suite, l'hôte pourra relancer dans un instant.
       if (!outcome.ok && outcome.reason === 'audioUnavailable') audio.retry();
     } catch (error) {
@@ -252,6 +270,7 @@ export function HostLobby(props: HostLobbyProps) {
     <View style={styles.footer}>
       <LaunchHint
         questions={questions}
+        isImages={isImages}
         hasEnoughPlayers={hasEnoughPlayers}
         teamRefusal={teamRefusal}
         unassignedCount={teamAssignment(session).unassigned}
@@ -262,7 +281,9 @@ export function HostLobby(props: HostLobbyProps) {
         label={isLaunching ? strings.hostLobby.launching : strings.hostLobby.launchButton}
         onPress={launch}
         disabled={!canLaunch}
+        onDisabledPress={isTvMissing ? showTvNotice : undefined}
       />
+      {isTvMissing && tvNotice > 0 && <LaunchNotice key={tvNotice} text={strings.hostLobby.launchRefusals.tvMissing} onHide={hideTvNotice} />}
     </View>
   );
 
@@ -297,7 +318,7 @@ export function HostLobby(props: HostLobbyProps) {
         ) : (
           <>
             <LobbyCodeHero code={code} />
-            {cast.isAvailable && <TvCastPill onPress={openTvPicker} isSearching={cast.isSearchingTv} />}
+            {cast.isAvailable && <TvCastPill onPress={openTvPicker} isSearching={cast.isSearchingTv} castIcon={IS_TEST_APP ? <CastIcon isAnimated={false} /> : undefined} />}
             <DisplayOptionsLink onPress={() => setIsDisplayOptionsOpen(true)} />
           </>
         )}
@@ -317,7 +338,7 @@ export function HostLobby(props: HostLobbyProps) {
       {/* « Je joue aussi » puis « Réglages » : en bas de la zone qui défile quand la place le permet ; sur un
           petit écran, ils défilent avec les joueurs, jamais cachés par le pied fixe. */}
       <View style={styles.playAlso}>
-        <PlayAlsoCard player={hostPlayer} onToggle={togglePlayAlso} onEdit={() => openProfileSheet()} isBusy={isJoiningAsPlayer} />
+        <PlayAlsoCard player={hostPlayer} onToggle={togglePlayAlso} onEdit={() => openProfileSheet()} isBusy={isJoiningAsPlayer} isImages={isImages} />
         <LobbySettingsRow session={session} onPress={() => setIsSettingsOpen(true)} />
       </View>
       <LobbySettingsSheet
@@ -388,6 +409,8 @@ export function HostLobby(props: HostLobbyProps) {
 
 interface LaunchHintProps {
   questions: GameQuestionsState;
+  // Blur : textes sur les images.
+  isImages: boolean;
   hasEnoughPlayers: boolean;
   teamRefusal: TeamRefusal | null;
   // Joueurs sans équipe (nombre exact, dans le motif du refus).
@@ -400,10 +423,10 @@ interface LaunchHintProps {
 // Ce qui empêche le lancement, ou l'erreur du dernier essai.
 
 function LaunchHint(props: LaunchHintProps) {
-  const { questions, hasEnoughPlayers, teamRefusal, unassignedCount, error, audioStatus } = props;
+  const { questions, isImages, hasEnoughPlayers, teamRefusal, unassignedCount, error, audioStatus } = props;
   if (error) return <Text style={[textStyles.error, styles.centered]}>{error}</Text>;
   if (questions.kind === 'error') {
-    return <Text style={[textStyles.error, styles.centered]}>{strings.hostLobby.questionsError}</Text>;
+    return <Text style={[textStyles.error, styles.centered]}>{isImages ? strings.hostLobby.imagesError : strings.hostLobby.questionsError}</Text>;
   }
   if (audioStatus === 'loading') {
     return <Text style={[styles.hint, styles.centered]}>{strings.hostLobby.preparingAudio}</Text>;
@@ -412,7 +435,7 @@ function LaunchHint(props: LaunchHintProps) {
     return <Text style={[textStyles.error, styles.centered]}>{strings.hostLobby.launchRefusals.audioUnavailable}</Text>;
   }
   if (questions.kind === 'loading') {
-    return <Text style={[styles.hint, styles.centered]}>{strings.hostLobby.loadingQuestions}</Text>;
+    return <Text style={[styles.hint, styles.centered]}>{isImages ? strings.hostLobby.loadingImages : strings.hostLobby.loadingQuestions}</Text>;
   }
   // Pas assez de joueurs (personne compris) : le bouton grisé suffit, sans texte au-dessus.
   if (!hasEnoughPlayers) return null;

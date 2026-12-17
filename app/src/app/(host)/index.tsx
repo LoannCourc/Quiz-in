@@ -23,6 +23,7 @@ import { useBlindTestEnabled } from '@/hooks/useBlindTestEnabled';
 import { useDrawEnabled } from '@/hooks/useDrawEnabled';
 import { useHomeFit } from '@/hooks/useHomeFit';
 import { useResumableGame } from '@/hooks/useResumableGame';
+import { useZoomEnabled } from '@/hooks/useZoomEnabled';
 import { getOnboardingStatus, resolveOnboarding, subscribeOnboarding } from '@/lib/onboardingStore';
 import { isPublishedWeb } from '@/lib/platform';
 
@@ -53,6 +54,7 @@ function HomeScreen() {
   const resumableCode = useResumableGame();
   const isBlindTestEnabled = useBlindTestEnabled();
   const isDrawEnabled = useDrawEnabled();
+  const isZoomEnabled = useZoomEnabled();
   const [isSupportOpen, setIsSupportOpen] = useState(false);
   const [unlocked, setUnlocked] = useState<BadgeId[]>([]);
   const [badgesReloadKey, setBadgesReloadKey] = useState(0);
@@ -80,6 +82,7 @@ function HomeScreen() {
           banner={room ? <RoomBanner code={room} /> : resumeButton}
           isBlindTestEnabled={isBlindTestEnabled}
           isDrawEnabled={isDrawEnabled !== false}
+          isZoomEnabled={isZoomEnabled}
           fit={fit}
           headerAction={
             <View style={styles.headerButtons}>

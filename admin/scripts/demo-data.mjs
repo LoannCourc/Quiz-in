@@ -73,7 +73,7 @@ const between = (min, max) => min + Math.floor(random() * (max - min + 1))
 
 function demoStats({ ids, questions }) {
   const stats = { modes: {}, quizzes: {}, pools: {}, playerCounts: {}, questions: {}, daily: {} }
-  const modes = { quiz: [180, 10], bluff: [60, 10], draw: [45, 8] }
+  const modes = { quiz: [180, 10], bluff: [60, 10], draw: [45, 8], zoom: [38, 10] }
   for (const [mode, [started, length]] of Object.entries(modes)) {
     const reached = []
     let games = started
@@ -83,6 +83,8 @@ function demoStats({ ids, questions }) {
     }
     stats.modes[mode] = { started, completed: Math.round(games * 0.97), reached }
   }
+  Object.assign(stats.modes.zoom, { images: 341, correct: 902, wrong: 417 })
+  stats.questions['demo-blur'] = { 'cg-01': { answered: 96, correct: 31 }, 'sn-02': { answered: 88, correct: 84 } }
   for (const id of ids.slice(0, 15)) {
     const started = between(2, 40)
     stats.quizzes[id] = { started, completed: Math.round(started * (0.7 + random() * 0.3)) }
@@ -111,6 +113,11 @@ try {
   const data = catalog()
   await put('quizzes', data.quizzes)
   await put('questions', data.questions)
+  await put('quizzes/demo-blur', { title: 'Blur : images de démonstration' })
+  await put('questions/demo-blur', [
+    { id: 'cg-01', text: 'Qu’est-ce que c’est ?', options: ['Tour', 'Phare', 'Moulin', 'Pont'], correctIndex: 1, image: { full: 'demo' } },
+    { id: 'sn-02', text: 'Qu’est-ce que c’est ?', options: ['Paon', 'Coq', 'Dindon', 'Faisan'], correctIndex: 0, image: { full: 'demo' } },
+  ])
   await put('admins', { [adminUid]: true })
   await put('stats', demoStats(data))
   console.log(`Données de démonstration écrites dans l'émulateur (${data.source}).`)

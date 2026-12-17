@@ -1,0 +1,27 @@
+{
+  "id": "sn-amethyste",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Amethyst_geode_(Serra_Geral_Formation,_Lower_Cretaceous;_southeastern_Brazil)_3_(32905093352).jpg",
+  "consultedAt": "2026-12-16T16:41:30.080Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AAmethyst+geode+%28Serra+Geral+Formation%2C+Lower+Cretaceous%3B+southeastern+Brazil%29+3+%2832905093352%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1024387518,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "James St. John",
+    "Credit": "Amethyst geode (Serra Geral Formation, Lower Cretaceous; southeastern Brazil) 3",
+    "DateTimeOriginal": "2010-08-11 11:41",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "sn-amethyste-page.html",
+  "sha256": "4cc95dc0c91e33b2c7d9da3fcff42817dbb7d2aec284133605c105540cca9534"
+}

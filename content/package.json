@@ -11,7 +11,12 @@
     "music:review": "tsx scripts/musicReview.ts",
     "music:isrc": "tsx scripts/musicIsrc.ts",
     "music:decoys": "tsx scripts/musicDecoys.ts",
-    "bluff:examples": "tsx scripts/bluffExamples.ts"
+    "bluff:examples": "tsx scripts/bluffExamples.ts",
+    "images:add": "tsx scripts/images/add.ts",
+    "images:review": "tsx --no-warnings scripts/images/review.ts",
+    "images:build": "tsx scripts/images/build.ts",
+    "images:essai": "tsx scripts/images/build.ts --essai",
+    "images:check": "tsx scripts/images/check.ts"
   },
   "devDependencies": {
     "tsx": "^4.23.15"

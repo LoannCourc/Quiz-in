@@ -1,0 +1,56 @@
+{
+  "id": "sn-tete-de-cheval",
+  "theme": "Sciences et nature",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Une galaxie",
+    "Une nébuleuse",
+    "Un amas d’étoiles",
+    "Une comète"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Une nébuleuse",
+    "Nébuleuse",
+    "La nébuleuse de la Tête de Cheval",
+    "Tête de Cheval"
+  ],
+  "difficulty": 2,
+  "reason": "Départ au bord du nuage, la tête apparaît à la fin.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_reproduction_of_a_composite_colour_image_of_the_Horsehead_Nebula_and_its_immediate_surroundings_-_Eso0202a.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/A_reproduction_of_a_composite_colour_image_of_the_Horsehead_Nebula_and_its_immediate_surroundings_-_Eso0202a.jpg",
+    "title": "A reproduction of a composite colour image of the Horsehead Nebula and its immediate surroundings - Eso0202a",
+    "author": "ESO",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "file": "sn-tete-de-cheval-e6c040bb8882.jpg",
+    "width": 4961,
+    "height": 5105,
+    "sha256": "e6c040bb88826d542dda1171c8d664b63aa89b6eecf588f57cb86153809c48aa"
+  },
+  "visibleClue": "Silhouette sombre en forme de tête de cheval sur un fond rouge rosé ; ni spirale, ni étoiles serrées, ni longue queue.",
+  "shortTitle": "La nébuleuse de la Tête de Cheval",
+  "crop": {
+    "width": 4961,
+    "x": 0,
+    "y": 400
+  },
+  "focus": {
+    "x": 0.83,
+    "y": 0.5
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "e948abee48ec32e1"
+}

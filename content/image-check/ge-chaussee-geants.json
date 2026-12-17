@@ -1,0 +1,53 @@
+{
+  "id": "ge-chaussee-geants",
+  "theme": "Géographie",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "La grotte de Fingal",
+    "Les falaises de Moher",
+    "La Chaussée des Géants",
+    "La plage de Reynisfjara"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "La Chaussée des Géants"
+  ],
+  "difficulty": 3,
+  "visibleClue": "Pavage de pierres hexagonales à ciel ouvert qui descend dans la mer, collines vertes au fond ; ni grotte, ni sable noir.",
+  "reason": "Départ sur une pierre sombre, puis les dalles à six côtés et la mer.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Giant%27s_Causeway_landscape.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/The_Giant%27s_Causeway_landscape.jpg",
+    "title": "The Giant's Causeway landscape",
+    "author": "Yujin",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "ge-chaussee-geants-1e77ef54be66.jpg",
+    "width": 4640,
+    "height": 3472,
+    "sha256": "1e77ef54be66d5eb33b92847103e2b36fa11794cc99682bb9d565a7bbf5d8da4"
+  },
+  "shortTitle": "La Chaussée des Géants",
+  "crop": {
+    "width": 4640,
+    "x": 0,
+    "y": 430
+  },
+  "focus": {
+    "x": 0.607,
+    "y": 0.2338
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "a44e506e0346258c"
+}

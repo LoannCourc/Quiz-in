@@ -1,0 +1,10 @@
+{
+  "Cinéma et séries": { "icon": "clapper", "color": "blue" },
+  "Culture générale": { "icon": "bulb", "color": "pink" },
+  "Géographie": { "icon": "globe", "color": "green" },
+  "Histoire": { "icon": "columns", "color": "orange" },
+  "Loisirs": { "icon": "gamepad", "color": "rose" },
+  "Musique": { "icon": "note", "color": "cyan" },
+  "Sciences et nature": { "icon": "flask", "color": "violet" },
+  "Sport": { "icon": "football", "color": "pink" }
+}

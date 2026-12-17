@@ -1,0 +1,54 @@
+{
+  "id": "hi-sphinx",
+  "theme": "Histoire",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "La Pyramide de Khéops",
+    "Le Sphinx de Gizeh",
+    "Le mont Rushmore",
+    "Le Lion de Belfort"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Le Sphinx de Gizeh",
+    "Le Sphinx",
+    "Sphinx"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur la pierre usée du corps, la tête et la pyramide arrivent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Giza,_GG,_EGY_(47113266434).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/The_Great_Sphinx%2C_Giza%2C_GG%2C_EGY_%2847113266434%29.jpg",
+    "title": "The Great Sphinx, Giza, GG, EGY (47113266434)",
+    "author": "Warren LeMay from Chicago, IL, United States",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "hi-sphinx-f4e8d2af85f9.jpg",
+    "width": 4032,
+    "height": 3024,
+    "sha256": "f4e8d2af85f9e988514800e2e88b302aaa7e9160fe0f30102c975be7c03bf092"
+  },
+  "shortTitle": "Le Sphinx de Gizeh",
+  "crop": {
+    "width": 4032,
+    "x": 0,
+    "y": 200
+  },
+  "focus": {
+    "x": 0.2,
+    "y": 0.52
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "f41bce20d7c9d61c"
+}

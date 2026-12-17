@@ -1,0 +1,53 @@
+{
+  "id": "ge-ile-de-paques",
+  "theme": "Géographie",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Île de la Réunion",
+    "Madagascar",
+    "Île de Pâques",
+    "Islande"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "L'île de Pâques",
+    "Île de Pâques"
+  ],
+  "difficulty": 1,
+  "reason": "Statues reconnaissables une fois entières. Départ sur de la pierre nue. Original un peu petit : départ réduit.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Moai_at_Rano_Raraku_-_Easter_Island_(5956405378).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Moai_at_Rano_Raraku_-_Easter_Island_%285956405378%29.jpg",
+    "title": "Moai at Rano Raraku - Easter Island (5956405378)",
+    "author": "TravelingOtter",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "ge-ile-de-paques-eec81f0ce14f.jpg",
+    "width": 3888,
+    "height": 2592,
+    "sha256": "eec81f0ce14ff3fba17ff7f54d2aafd46e9b162e5968a6d8cc8f21acdbc21787"
+  },
+  "shortTitle": "Moaï de Rano Raraku",
+  "crop": {
+    "width": 3888,
+    "x": 0,
+    "y": 64
+  },
+  "focus": {
+    "x": 0.62,
+    "y": 0.85
+  },
+  "zoom": 5.9,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "ff72c1949d0e68a3"
+}

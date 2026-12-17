@@ -1,0 +1,28 @@
+{
+  "id": "mu-balafon",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:African_Balafon_in_Museu_Oscar_Niemeyer.jpg",
+  "consultedAt": "2026-12-17T08:31:33.558Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AAfrican+Balafon+in+Museu+Oscar+Niemeyer.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1318463491,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Wilfredo Rodríguez (Wilfredor)",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2025-09-28 09:24:55",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero",
+      "Self"
+    ]
+  },
+  "pageCopy": "mu-balafon-page.html",
+  "sha256": "93de4591b5f4c1ca097ba4cbfe57906449645113e0e376d37cdaac2ee243ec83"
+}

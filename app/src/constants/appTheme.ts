@@ -1,3 +1,4 @@
+import type { ImageThemeColor } from '@shared/imageThemes';
 import type { ThemeIconName } from '@shared/themeIcons';
 import type { DrawCategory } from '@shared/drawWords';
 import type { BlindTestGenre, PosterPalette, TeamId } from '@shared/types';
@@ -15,6 +16,8 @@ const Palette = {
   pinkLight: '#ff6fa8',
   // Rose adouci (octobre 2026) : moins agressif que pink ; texte encre dessus (7,8:1).
   pinkSoft: '#f58aae',
+  // Tuile de Blur (accueil).
+  zoomLavender: '#b79bff',
   // Violet des panneaux pleins du salon (ligne « Réglages », maquette N2).
   violetPanel: '#2a1460',
   cyan: '#3fe9ff',
@@ -207,7 +210,7 @@ export const AppColors = {
   // Icônes de thème (maquette I2) : traits blancs, ombre bleu nuit ; pastille de couleur fixe par thème
   // dans les puces de filtre (Culture générale, ou thème inconnu, sur « ? »).
   // Accueil (maquette H1) : couleur de chaque tuile de jeu, texte encre dessus, bord blanc.
-  gameTiles: { quiz: Palette.pinkSoft, blindTest: Palette.cyan, bluff: Palette.green, draw: Palette.gold } satisfies Record<GameType, string>,
+  gameTiles: { quiz: Palette.pinkSoft, blindTest: Palette.cyan, bluff: Palette.green, draw: Palette.gold, zoom: Palette.zoomLavender } satisfies Record<GameType, string>,
   // Gribouille, cases des catégories : dégradé vertical [haut, bas] entre deux couleurs voisines (esprit des
   // affiches du Quiz), libellé blanc avec une ombre dure (drawLabelShadow) ; illustrations en couleurs fixes.
   // Cases claires (Maison, Nature, Loisir, Corps) : bas foncé, même teinte, pour un contraste du blanc d'au moins
@@ -249,6 +252,22 @@ export const AppColors = {
     flask: '#9b5cff',
     ball: Palette.pink,
   } satisfies Record<ThemeIconName, string>,
+  // Thèmes de Blur : couleurs que le catalogue peut choisir (shared/imageThemes.ts). Au moins 3:1 sur la tuile sombre,
+  // et 4,5:1 pour le texte encre des pastilles.
+  imageThemeColors: {
+    pink: Palette.pink,
+    rose: Palette.pinkLight,
+    red: '#ff5a5a',
+    orange: '#ff9a3d',
+    gold: Palette.gold,
+    lime: '#b6e84a',
+    green: '#22b573',
+    turquoise: '#2fd9c0',
+    cyan: Palette.cyan,
+    blue: '#3a9cff',
+    lavender: Palette.zoomLavender,
+    violet: '#9b5cff',
+  } satisfies Record<ImageThemeColor, string>,
   // Blind test (maquette BT5) : accent de chaque tuile (quart de disque et libellé), dans l'ordre des tuiles.
   blindTestTiles: [Palette.pinkLight, PosterColors.orange[0], Palette.pink, PosterColors.blue[0], PosterColors.green[0], PosterColors.violet[0], Palette.cyan, Palette.gold],
   // Carré de l'icône d'une ligne de la liste, selon le genre.

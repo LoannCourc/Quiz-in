@@ -1,0 +1,28 @@
+{
+  "id": "mu-gramophone",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Phonograph_-_Bayernhof_Museum_-_DSC06115.JPG",
+  "consultedAt": "2026-12-17T08:55:23.445Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3APhonograph+-+Bayernhof+Museum+-+DSC06115.JPG&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1186349889,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Daderot",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2013-05-18 14:58:22",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero",
+      "Self"
+    ]
+  },
+  "pageCopy": "mu-gramophone-page.html",
+  "sha256": "45830267b3bf316b89b2a251076189829fcb8e9c0fabc43ca5bf9dd99accbe8a"
+}

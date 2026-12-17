@@ -1,0 +1,17 @@
+/* Cadre de l'image qui recule : fond encre autour d'une image plus étroite que lui. */
+.zoom-frame {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--ink-surface);
+}
+
+.zoom-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: none;
+  transform-origin: 0 0;
+}

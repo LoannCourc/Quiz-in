@@ -1,0 +1,36 @@
+{
+  "id": "cg-jeune-fille-perle",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Girl_with_a_Pearl_Earring_-_670_-_Mauritshuis.jpg",
+  "consultedAt": "2026-12-16T15:38:55.799Z",
+  "license": "PDM-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AJohannes+Vermeer+-+Girl+with+a+Pearl+Earring+-+670+-+Mauritshuis.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Public domain",
+  "declared": {
+    "revision": 635507418,
+    "License": "pd",
+    "LicenseShortName": "Public domain",
+    "LicenseUrl": "",
+    "UsageTerms": "Public domain",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Johannes Vermeer",
+    "Credit": "Mauritshuis",
+    "DateTimeOriginal": "1665",
+    "licenseTemplates": [
+      "Cc-pd-mark-footer",
+      "PD-Art",
+      "PD-Art/en",
+      "PD-Art/layout",
+      "PD-Layout",
+      "PD-US-expired-text",
+      "PD-art-category",
+      "PD-art-category/core",
+      "PD-old-X-expired",
+      "PD-old-auto-expired",
+      "PD-old-text"
+    ]
+  },
+  "pageCopy": "cg-jeune-fille-perle-page.html",
+  "sha256": "e02ca4e2ca5d3a0268dccb95051ff14645358966a766ed154be018780fc3b1d4"
+}

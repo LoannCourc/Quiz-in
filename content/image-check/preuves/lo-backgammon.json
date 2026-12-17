@@ -1,0 +1,28 @@
+{
+  "id": "lo-backgammon",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Tavli_Board_with_slots_C.jpg",
+  "consultedAt": "2026-12-17T08:16:41.615Z",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ATavli+Board+with+slots+C.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 4.0",
+  "declared": {
+    "revision": 1243005809,
+    "License": "cc-by-4.0",
+    "LicenseShortName": "CC BY 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "UsageTerms": "Creative Commons Attribution 4.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Nikos Kitsakis",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2024-09-15 08:03:45",
+    "licenseTemplates": [
+      "Cc-by-4.0",
+      "Cc-by-layout",
+      "Self"
+    ]
+  },
+  "pageCopy": "lo-backgammon-page.html",
+  "sha256": "686bc328e639cea91cf9478105e22b8f0a15c38c2a4ac4d7270bec0c69fad9ef"
+}

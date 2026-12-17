@@ -1,0 +1,28 @@
+{
+  "id": "ge-mont-saint-michel",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_-_Beauvoir,_France_-_August_14,_2018.jpg",
+  "consultedAt": "2026-12-15T15:17:50.815Z",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AMont-Saint-Michel+-+Beauvoir%2C+France+-+August+14%2C+2018.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 4.0",
+  "declared": {
+    "revision": 1035154136,
+    "License": "cc-by-4.0",
+    "LicenseShortName": "CC BY 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "UsageTerms": "Creative Commons Attribution 4.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Giorgio Galeotti",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2018-08-14 12:26:06",
+    "licenseTemplates": [
+      "Cc-by-4.0",
+      "Cc-by-layout",
+      "Self"
+    ]
+  },
+  "pageCopy": "ge-mont-saint-michel-page.html",
+  "sha256": "67cccfb4d7ff28392315bfa5d4bac3db6a9ec80105f78b838169bd3603210d2b"
+}

@@ -1,5 +1,5 @@
 import type { HideableBluff } from '@shared/bluff';
-import type { HostControls as AvailableControls } from '@shared/hostEngine';
+import type { AwaitingNext, HostControls as AvailableControls, SkipTarget } from '@shared/hostEngine';
 import type { SoundSettings } from '@shared/types';
 import { nbspFr } from '@shared/typography';
 import { useState } from 'react';
@@ -47,6 +47,15 @@ export function HostNextButton({ label, onPress, celebrates = false }: { label: 
   );
 }
 
+// Nom du bouton « passer à la suite », d'après sa destination. Blur : « image » au lieu de « question ».
+export function nextLabel(target: AwaitingNext, isImages: boolean): string {
+  return (isImages && strings.hostControls.imageTargets[target]) || strings.hostControls.next[target];
+}
+
+function skipLabel(target: SkipTarget, isImages: boolean): string {
+  return (isImages && strings.hostControls.imageTargets[target]) || strings.hostControls.skip[target];
+}
+
 export interface HostActions {
   skip: () => void;
   pause: () => void;
@@ -56,11 +65,14 @@ export interface HostActions {
   quit: () => void;
   showTv: () => void;
   cancelDraw: () => void;
+  cancelImage: () => void;
 }
 
 interface HostControlsPanelProps {
   controls: AvailableControls;
   actions: HostActions;
+  // Blur : textes sur les images.
+  isImages?: boolean;
   // Faux sur le web : pas de Cast.
   canShowTv: boolean;
   // Son de la TV, réglable à tout moment (le panneau reste ouvert).
@@ -76,7 +88,7 @@ interface HostControlsPanelProps {
 // en fin de partie, Changer de jeu / Quitter ; Afficher sur la TV (reconnexion du Cast) ; son de la TV. Chaque action ferme le
 // panneau, sauf les réglages du son. Appui en dehors : fermeture sans action. Le contenu défile sur un petit écran.
 export function HostControlsPanel(props: HostControlsPanelProps) {
-  const { controls, actions, canShowTv, sound, onSoundChange, hideableBluffs = [], onToggleBluff, onClose } = props;
+  const { controls, actions, isImages = false, canShowTv, sound, onSoundChange, hideableBluffs = [], onToggleBluff, onClose } = props;
   const run = (action: () => void) => () => {
     onClose();
     action();
@@ -89,14 +101,15 @@ export function HostControlsPanel(props: HostControlsPanelProps) {
         <Text style={[textStyles.label, styles.centered]}>{strings.hostControls.title}</Text>
         {controls.skip && (
           <BigButton
-            label={
-              controls.awaitingNext ? strings.hostControls.next[controls.awaitingNext] : strings.hostControls.skip[controls.skip]
-            }
+            label={controls.awaitingNext ? nextLabel(controls.awaitingNext, isImages) : skipLabel(controls.skip, isImages)}
             onPress={run(actions.skip)}
           />
         )}
         {controls.canCancelDraw && (
           <BigButton label={strings.hostControls.cancelDraw} variant="secondary" onPress={run(actions.cancelDraw)} />
+        )}
+        {controls.canCancelImage && (
+          <BigButton label={strings.hostControls.cancelImage} variant="secondary" onPress={run(actions.cancelImage)} />
         )}
         {controls.canPause && <BigButton label={strings.hostControls.pause} variant="secondary" onPress={run(actions.pause)} />}
         {controls.canResume && <BigButton label={strings.hostControls.resume} onPress={run(actions.resume)} />}

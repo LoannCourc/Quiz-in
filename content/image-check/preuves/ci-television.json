@@ -1,0 +1,27 @@
+{
+  "id": "ci-television",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:CRT_(23624689029).jpg",
+  "consultedAt": "2026-12-16T20:29:21.925Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ACRT+%2823624689029%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 894459728,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Robert Anders from Hamburg, Germany",
+    "Credit": "CRT",
+    "DateTimeOriginal": "2015-12-27 01:43",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "ci-television-page.html",
+  "sha256": "cf385a7279cd973653d4f390ae02e0b04068d308bf153121013f4274a9e01703"
+}

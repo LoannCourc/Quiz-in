@@ -10,6 +10,8 @@ interface PlayAlsoCardProps {
   onToggle: (isOn: boolean) => void;
   onEdit: () => void;
   isBusy?: boolean;
+  // Blur : tiret au lieu du point médian.
+  isImages?: boolean;
 }
 
 const texts = strings.hostLobby.playAlso;
@@ -19,7 +21,7 @@ const WEB_ACTIVE_THUMB: object = Platform.OS === 'web' ? { activeThumbColor: App
 
 // « Je joue aussi » (maquette « Salon · Je joue aussi bien visible ») : carte au-dessus de « Réglages »,
 // interrupteur à droite, bordure jaune quand l'hôte joue ; « Tu joues en tant que 🦊 Loann · Modifier ».
-export function PlayAlsoCard({ player, onToggle, onEdit, isBusy = false }: PlayAlsoCardProps) {
+export function PlayAlsoCard({ player, onToggle, onEdit, isBusy = false, isImages = false }: PlayAlsoCardProps) {
   const isOn = player !== undefined;
   return (
     <View style={[styles.card, isOn && styles.cardOn]}>
@@ -33,7 +35,7 @@ export function PlayAlsoCard({ player, onToggle, onEdit, isBusy = false }: PlayA
         <Text style={styles.title}>{texts.title}</Text>
         {player && (
           <Text style={styles.hint}>
-            {`${texts.playingAs(player.avatar, player.name)} · `}
+            {`${texts.playingAs(player.avatar, player.name)} ${isImages ? '-' : '·'} `}
             <Text style={styles.edit}>{texts.edit}</Text>
           </Text>
         )}

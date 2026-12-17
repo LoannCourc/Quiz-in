@@ -1,0 +1,55 @@
+{
+  "id": "sn-amethyste",
+  "theme": "Sciences et nature",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "L’améthyste",
+    "La citrine",
+    "Le quartz rose",
+    "La fluorine"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "L’améthyste",
+    "Améthyste",
+    "Une géode d’améthyste"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur les cristaux, la géode entière apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Amethyst_geode_(Serra_Geral_Formation,_Lower_Cretaceous;_southeastern_Brazil)_3_(32905093352).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Amethyst_geode_%28Serra_Geral_Formation%2C_Lower_Cretaceous%3B_southeastern_Brazil%29_3_%2832905093352%29.jpg",
+    "title": "Amethyst geode (Serra Geral Formation, Lower Cretaceous; southeastern Brazil) 3 (32905093352)",
+    "author": "James St. John",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "sn-amethyste-4cc95dc0c91e.jpg",
+    "width": 3768,
+    "height": 2612,
+    "sha256": "4cc95dc0c91e33b2c7d9da3fcff42817dbb7d2aec284133605c105540cca9534"
+  },
+  "visibleClue": "Cristaux violets en pointe ; la citrine est jaune, le quartz rose est rose et la fluorine forme des cubes.",
+  "shortTitle": "Une géode d’améthyste",
+  "crop": {
+    "width": 3768,
+    "x": 0,
+    "y": 112
+  },
+  "focus": {
+    "x": 0.35,
+    "y": 0.55
+  },
+  "zoom": 5.5,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "be0839014465d9b7"
+}

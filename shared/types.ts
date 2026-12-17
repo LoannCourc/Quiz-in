@@ -1,4 +1,5 @@
 // Types communs à l'app hôte, au client joueur et au récepteur TV (spec, sections 5, 7 et 8).
+import type { ImageThemeColor, ImageThemeIcon } from './imageThemes';
 import type { QuizIconName } from './themeIcons';
 
 export type GameStatus =
@@ -37,7 +38,8 @@ export type BlindTestDecade = 1960 | 1970 | 1980 | 1990 | 2000 | 2010 | 2020 | '
 
 // Type de jeu d'un quiz : questions classiques, blind test (extraits musicaux joués par la TV), ou
 // Bluff (fausses réponses inventées par les joueurs, spec 16).
-export type QuizGameType = 'quiz' | 'blindTest' | 'bluff' | 'draw';
+// zoom : image dézoomée (spec 23), dont le nom affiché est dans shared/zoom.ts.
+export type QuizGameType = 'quiz' | 'blindTest' | 'bluff' | 'draw' | 'zoom';
 
 // Source des extraits audio (interchangeable : seule l'app de l'hôte sait l'interroger).
 export type AudioSourceId = 'deezer';
@@ -79,6 +81,9 @@ export interface QuizSummary {
   // Blind test dont au moins un morceau est marqué « paroles explicites » par Deezer (build, d'après music-check) :
   // pastille « Paroles explicites » sur la fiche.
   explicitLyrics?: true;
+  // Blur : icône et couleur de son thème (shared/imageThemes.ts) ; inconnues de cette version : absentes.
+  themeIcon?: ImageThemeIcon;
+  themeColor?: ImageThemeColor;
 }
 
 export type ChoiceOptions = [string, string, string, string];
@@ -101,6 +106,47 @@ export interface Question {
   music?: MusicTrack;
   // Blind test : ce que la question demande (obligatoire dans content/ pour un blind test).
   ask?: BlindTestAsk;
+  // Image dézoomée (spec 23) : image montrée par la TV seule pendant la question.
+  image?: ZoomImage;
+}
+
+// Zone d'une image, en parts de l'image entière (0 à 1).
+export interface ZoomArea {
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+}
+
+// Auteur et licence d'une image, affichés à la révélation.
+export interface ImageCredit {
+  title: string;
+  // Titre officiel trop long pour la TV : elle affiche celui-ci à la place.
+  shortTitle?: string;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  sourceName: string;
+  sourceUrl: string;
+  // Image recadrée ou réduite (mention exigée par certaines licences).
+  modified?: true;
+}
+
+// Ce que la TV doit savoir pour montrer une image : jamais son titre ni son auteur.
+export interface TvImage {
+  // Adresses de l'image entière et du gros plan (noms de fichiers sans rapport avec la réponse).
+  full: string;
+  detail: string;
+  // Point de zoom, et partie de l'image couverte par le gros plan.
+  focusX: number;
+  focusY: number;
+  detailArea: ZoomArea;
+  // Grossissement de départ, de 5 à 6.
+  zoom: number;
+}
+
+export interface ZoomImage extends TvImage {
+  credit: ImageCredit;
 }
 
 // Question de Bluff (spec 16), lisible uniquement par l'hôte : réponse courte, ses autres écritures
@@ -248,6 +294,9 @@ export interface Reveal {
   explanation?: string;
   // Blind test : titre et artiste, affichés à la révélation avec la mention de la source.
   music?: RevealMusic;
+  // Image dézoomée : crédit de l'image ; en équipes, mauvaises lettres différentes de chaque équipe (0 à 3).
+  image?: ImageCredit;
+  teamErrors?: Partial<Record<TeamId, number>>;
   stats: RevealStats;
   // Résultat de chaque joueur ayant répondu ; un joueur absent n'a pas répondu (0 point).
   results?: Record<PlayerId, PlayerResult>;
@@ -296,6 +345,8 @@ export interface SessionSettings {
   quizIds?: string[];
   questionCount?: number;
   levels?: QuestionLevel[];
+  // Image dézoomée (spec 23) : la TV montre une image, les points dépendent du temps. Absent : autre jeu.
+  images?: true;
 }
 
 // Groupe : 4 équipes fixes (Rose, Cyan, Or, Vert), chacune avec un symbole dessiné (étoile, rond,
@@ -411,6 +462,8 @@ export interface PublicSession {
   // Fin de partie, « Changer de jeu » : heure (serveur) à laquelle l'hôte a ouvert le catalogue ; la TV et
   // les joueurs affichent « L'hôte choisit le prochain jeu… ». Effacé au choix (retour au salon) ou à l'annulation.
   nextGameAt?: number;
+  // Image dézoomée (spec 23) : images annulées par l'hôte, par numéro.
+  cancelledImages?: Record<number, true>;
 }
 
 // Son de la TV : musique d'ambiance et effets activés ou non, volume général de 0 à 100.
@@ -426,6 +479,10 @@ export interface Session extends PublicSession {
   // précharge pendant le classement ; effacé au début de la question suivante. Lisible par la TV présente
   // (tvPresence) et l'hôte seulement, jamais par les joueurs (ils pourraient écouter le morceau en avance).
   nextAudio?: PublicAudio | null;
+  // Image dézoomée (spec 23). tvImages : image en cours et suivante, par numéro, pour l'hôte et la TV présente
+  // seulement (TV_SESSION_FIELDS). streakBefore : séries d'avant la dernière révélation, à rendre si l'image est annulée après coup.
+  tvImages?: Record<number, TvImage>;
+  streakBefore?: Record<PlayerId, number>;
   // Heure du serveur à la création, jamais modifiée : le nettoyage planifié supprime les parties de plus de 24 h
   // (scripts/cleanup-sessions.mjs). Absente des parties créées par une ancienne version de l'app.
   createdAt?: number;

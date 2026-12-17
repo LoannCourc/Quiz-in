@@ -1,0 +1,57 @@
+{
+  "id": "lo-backgammon",
+  "theme": "Loisirs",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le jeu de dames",
+    "Le jeu de go",
+    "Le jeu du moulin",
+    "Le backgammon"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "Le backgammon",
+    "Backgammon",
+    "Tavli",
+    "Jacquet",
+    "Trictrac"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur les pions rouges, les flèches apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Tavli_Board_with_slots_C.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Tavli_Board_with_slots_C.jpg",
+    "title": "Tavli Board with slots C",
+    "author": "Nikos Kitsakis",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "file": "lo-backgammon-686bc328e639.jpg",
+    "width": 6245,
+    "height": 4499,
+    "sha256": "686bc328e639cea91cf9478105e22b8f0a15c38c2a4ac4d7270bec0c69fad9ef"
+  },
+  "visibleClue": "Plateau en deux moitiés, avec de longues flèches de deux couleurs.",
+  "shortTitle": "Un plateau de backgammon",
+  "crop": {
+    "width": 6245,
+    "x": 0,
+    "y": 271
+  },
+  "focus": {
+    "x": 0.4306,
+    "y": 0.4896
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "49060a3aa7a0e984"
+}

@@ -19,7 +19,7 @@ export default function UpdateDemoScreen() {
   if (kind === 'required') return <UpdateRequiredScreen storeUrl={DEMO_STORE_URL} openStore={openStore} />;
   return (
     <Screen>
-      <HomeView onOpenGame={() => undefined} onJoinWithCode={() => undefined} isBlindTestEnabled={false} isDrawEnabled />
+      <HomeView onOpenGame={() => undefined} onJoinWithCode={() => undefined} isBlindTestEnabled={false} isDrawEnabled isZoomEnabled={false} />
       <UpdateSheet isOpen storeUrl={DEMO_STORE_URL} onClose={() => undefined} openStore={openStore} />
     </Screen>
   );

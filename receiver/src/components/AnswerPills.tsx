@@ -9,8 +9,9 @@ export interface AnswerPill {
   key: string
   letter: string
   isCorrect: boolean
-  // Joueurs qui ont choisi cette proposition, et leur part parmi ceux qui ont répondu (0 à 1).
-  count: number
+  // Joueurs qui ont choisi cette proposition (absent : image de Blur annulée, pas de nombre), et leur part parmi
+  // ceux qui ont répondu (0 à 1).
+  count?: number
   share: number
   // Bluff : « Bluff de Lola », « La vraie réponse ».
   label?: string
@@ -40,7 +41,7 @@ export function AnswerPills({ pills, sizeClass = '' }: AnswerPillsProps) {
             {pill.label && <span className="answer-label">{pill.label}</span>}
             {pill.text}
           </span>
-          <span className="answer-count">{pill.count}</span>
+          {pill.count !== undefined && <span className="answer-count">{pill.count}</span>}
         </li>
       ))}
     </ol>

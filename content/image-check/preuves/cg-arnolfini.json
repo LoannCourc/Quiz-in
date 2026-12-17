@@ -1,0 +1,36 @@
+{
+  "id": "cg-arnolfini",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
+  "consultedAt": "2026-12-16T15:38:33.154Z",
+  "license": "PDM-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AVan+Eyck+-+Arnolfini+Portrait.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Public domain",
+  "declared": {
+    "revision": 1251437087,
+    "License": "pd",
+    "LicenseShortName": "Public domain",
+    "LicenseUrl": "",
+    "UsageTerms": "Public domain",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Jan van Eyck",
+    "Credit": "Web site of National Gallery, London",
+    "DateTimeOriginal": "1434",
+    "licenseTemplates": [
+      "Cc-pd-mark-footer",
+      "PD-Art",
+      "PD-Art/en",
+      "PD-Art/layout",
+      "PD-Layout",
+      "PD-US-expired-text",
+      "PD-art-category",
+      "PD-art-category/core",
+      "PD-old-100-expired",
+      "PD-old-X-expired",
+      "PD-old-text"
+    ]
+  },
+  "pageCopy": "cg-arnolfini-page.html",
+  "sha256": "8f36d6ec3f9c7355d74d8136d401dec704a0067797dee809c9dda485486bfed5"
+}

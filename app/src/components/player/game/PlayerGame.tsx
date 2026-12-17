@@ -9,8 +9,11 @@ import { revealStreak } from '@shared/streak';
 import { bestPlayerByTeam, rankInTeam, teamRanking } from '@shared/teams';
 import { isTvPresent } from '@shared/tvPresence';
 import type { PlayerId, PlayerResult, PublicSession } from '@shared/types';
+import { isImageCancelled, isImageGame, nextImageProgress, progressUnitOf } from '@shared/zoomGame';
+import { zoomRevealSizes, type ZoomRevealSizes } from '@shared/zoomRevealFit';
 import { useState, type ReactNode } from 'react';
 import { StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { FittedLine } from '@/components/ui/FittedLine';
 import { Screen } from '@/components/ui/Screen';
@@ -21,6 +24,7 @@ import { Spacing } from '@/constants/theme';
 import { useDelayPassed } from '@/hooks/useDelayPassed';
 import type { PlayerBluff } from '@/lib/playerBluff';
 import type { PlayerDraw } from '@/lib/playerDraw';
+import { progressText } from '@/lib/progressText';
 import {
   correctChoiceIndex,
   effectiveAnswer,
@@ -40,7 +44,7 @@ import { FreeQuestionView } from './FreeQuestionView';
 import type { PhaseTiming } from './phaseTiming';
 import { QuestionHeader } from './QuestionHeader';
 import { QuestionView } from './QuestionView';
-import { RevealView, type FreeRevealInfo } from './RevealView';
+import { CancelledImageView, RevealView, type FreeRevealInfo } from './RevealView';
 import { CelebrationPieces, CelebrationRays, type CoinCenter } from './RevealCelebration';
 import { DrawerTopBar, DrawerView, DrawGuessView, DrawRevealView, DrawSpectatorView, isDrawerLandscape, type DrawerTopBarProps } from './DrawViews';
 import { EndView, OutdatedView, PausedView, StartingView, WaitingView } from './StatusViews';
@@ -104,6 +108,7 @@ function PlayerGameScreen(props: PlayerGameProps) {
   // Dessinateur pendant sa manche : la page ne défile pas (le doigt dessine). En paysage (E2), son en-tête
   // est dans le panneau de droite et l'écran prend toute la largeur.
   const isDrawing = isDrawerNow(props);
+  const zoomSizes = useZoomRevealSizes({ ...props, session });
   const window = useWindowDimensions();
   const isDrawingLandscape = isDrawing && isDrawerLandscape(window.width, window.height);
   return (
@@ -121,7 +126,7 @@ function PlayerGameScreen(props: PlayerGameProps) {
         {isEndShown && session.status === 'ended' && props.quizName && (
           <FittedLine text={props.quizName} style={styles.quizName} minSize={QUIZ_NAME_MIN_SIZE} />
         )}
-        {isEndShown ? renderView(props, setCoinCenter) : <SuspenseEndView isTeams={session.settings.teams} />}
+        {isEndShown ? renderView(props, setCoinCenter, zoomSizes) : <SuspenseEndView isTeams={session.settings.teams} />}
       </Screen>
       {celebration && <CelebrationPieces key={session.phaseStartedAt} center={celebration} />}
       {showConfetti && <Confetti key={`${session.status}-${session.phaseStartedAt}`} />}
@@ -167,9 +172,8 @@ function questionTopBar(props: PlayerGameProps): ReactNode {
   const votes = isVote ? voteProgress(session) : undefined;
   return (
     <QuestionHeader
-      index={session.currentIndex}
-      questionCount={session.questionCount}
-      isRound={session.settings.answerMode === 'draw'}
+      progress={progressText(session)}
+      hidesSeconds={isImageGame(session.settings)}
       timing={votes ? undefined : timing}
       votes={votes}
     />
@@ -219,7 +223,55 @@ function freeRevealInfo(session: PublicSession, result: PlayerResult | undefined
 function teamInfoOf(session: PublicSession, uid: PlayerId): TeamGameInfo | undefined {
   const team = session.players[uid]?.team;
   if (!session.settings.teams || !team) return undefined;
-  return { team, rows: teamRanking(session), inTeam: rankInTeam(session.players, uid) };
+  return { team, rows: teamRanking(session), inTeam: rankInTeam(session.players, uid), isImages: isImageGame(session.settings) };
+}
+
+// Blur, en équipes : points de l'équipe du joueur pour cette image, et mauvaises lettres différentes touchées.
+function zoomTeamResult(session: PublicSession, team: TeamGameInfo | undefined): string | null {
+  if (!team?.isImages) return null;
+  const points = session.teamPoints?.[session.currentIndex]?.[team.team];
+  return points === undefined ? null : strings.game.zoom.teamResult(points, session.reveal?.teamErrors?.[team.team] ?? 0);
+}
+
+// Hauteur du pied fixe : lien « Quitter la partie », ou boutons de l'hôte qui joue.
+const QUIT_FOOTER_HEIGHT = 68;
+const HOST_FOOTER_HEIGHT = 140;
+
+// Blur : tailles du résultat pour que la bonne réponse se voie sans défiler ; null : tailles habituelles (toujours
+// dans les autres jeux).
+function useZoomRevealSizes(props: PlayerGameProps): ZoomRevealSizes | null {
+  const { width, height, fontScale } = useWindowDimensions();
+  const insets = useSafeAreaInsets();
+  const { session, uid, quitLink, footer } = props;
+  if (session.status !== 'reveal' || !isImageGame(session.settings) || !session.reveal) return null;
+  const footerHeight = footer ? HOST_FOOTER_HEIGHT : quitLink ? QUIT_FOOTER_HEIGHT : 0;
+  const outcome = revealOutcome(myResult(session, uid));
+  const team = teamInfoOf(session, uid);
+  const isCancelled = isImageCancelled(session);
+  return zoomRevealSizes(
+    {
+      title: isCancelled ? strings.game.zoom.cancelledTitle : strings.game.reveal.titles[outcome],
+      hasTeam: team !== undefined,
+      line: isCancelled ? strings.game.zoom.cancelledNote : zoomTeamResult(session, team),
+      hasCoin: !isCancelled,
+      hasStreak: !isCancelled && revealStreak(session, uid) !== null,
+      hasAnswerLabel: isCancelled || outcome !== 'correct',
+      answer: session.reveal.correctAnswer,
+    },
+    { width, height: height - insets.top - insets.bottom - footerHeight, fontScale },
+  );
+}
+
+// Blocs du résultat : ceux de l'écran directement, ou resserrés ensemble (Blur, petit écran).
+function RevealStack({ sizes, children }: { sizes: ZoomRevealSizes | null; children: ReactNode }) {
+  return sizes ? <View style={{ flexGrow: 1, gap: sizes.gap }}>{children}</View> : <>{children}</>;
+}
+
+// Numéro et total annoncés pour la question suivante ; null après la dernière.
+function upcomingProgress(session: PublicSession): { number: number; total: number } | null {
+  const number = upcomingQuestionNumber(session);
+  if (number === null || session.questionCount === undefined) return null;
+  return isImageGame(session.settings) ? nextImageProgress(session) : { number, total: session.questionCount };
 }
 
 // Bluff : joueurs connectés, allumés quand ils ont fini (proposition acceptée, ou vote).
@@ -234,7 +286,7 @@ function otherTeamRound(session: PublicSession, uid: PlayerId): string | null {
   return strings.teams.names[drawerTeam];
 }
 
-function renderView(props: PlayerGameProps, onCoinCenter: (center: CoinCenter) => void): ReactNode {
+function renderView(props: PlayerGameProps, onCoinCenter: (center: CoinCenter) => void, zoomSizes: ZoomRevealSizes | null): ReactNode {
   const { session, uid, serverOffsetMs, answer, onAnswer, bluff, draw } = props;
   if (!isKnownAnswerMode(session.settings.answerMode)) return <OutdatedView />;
   const timing: PhaseTiming = {
@@ -243,18 +295,18 @@ function renderView(props: PlayerGameProps, onCoinCenter: (center: CoinCenter) =
     serverOffsetMs,
   };
   const ranked = rankedPlayers(session.players);
-  const { currentIndex: index, questionCount } = session;
+  const { currentIndex: index } = session;
   const countdown = nextQuestionCountdown(session);
   const team = teamInfoOf(session, uid);
   const wait: WaitInfo | null = countdown && {
     timing: { phaseStartedAt: countdown.startsAt, phaseEndsAt: countdown.endsAt, serverOffsetMs },
     isLastQuestion: countdown.isLastQuestion,
-    isRound: session.settings.answerMode === 'draw',
+    unit: progressUnitOf(session),
   };
 
   switch (session.status) {
     case 'starting':
-      return <StartingView timing={timing} />;
+      return <StartingView timing={timing} isImages={isImageGame(session.settings)} />;
     case 'question': {
       const question = session.currentQuestion;
       if (!question) return <WaitingView />;
@@ -319,9 +371,24 @@ function renderView(props: PlayerGameProps, onCoinCenter: (center: CoinCenter) =
           </>
         );
       }
+      if (isImageGame(session.settings) && isImageCancelled(session)) {
+        return (
+          <RevealStack sizes={zoomSizes}>
+            {wait && <WaitHeader step={0} wait={wait} withRanking={hasRankingStep(session)} compact={zoomSizes ?? undefined} />}
+            <CancelledImageView
+              correctAnswer={session.reveal.correctAnswer}
+              correctChoice={correctChoiceIndex(session)}
+              options={session.currentQuestion?.options}
+              team={team?.team}
+              sizes={zoomSizes}
+            />
+            {isAwaitingHost(session) && uid !== session.hostUid && <Text style={[textStyles.muted, styles.notice]}>{strings.game.awaitingHost}</Text>}
+          </RevealStack>
+        );
+      }
       return (
-        <>
-          {wait && <WaitHeader step={0} wait={wait} withRanking={hasRankingStep(session)} />}
+        <RevealStack sizes={zoomSizes}>
+          {wait && <WaitHeader step={0} wait={wait} withRanking={hasRankingStep(session)} compact={zoomSizes ?? undefined} />}
           <RevealView
             outcome={revealOutcome(result)}
             points={result?.points ?? 0}
@@ -331,19 +398,21 @@ function renderView(props: PlayerGameProps, onCoinCenter: (center: CoinCenter) =
             options={session.currentQuestion?.options}
             free={freeRevealInfo(session, result, answer)}
             team={team?.team}
+            teamResult={zoomTeamResult(session, team)}
             streak={revealStreak(session, uid)}
             onCoinCenter={onCoinCenter}
+            sizes={zoomSizes}
           />
           {/* Pas à pas : l'hôte passera à la suite (aussi après une reconnexion pendant l'attente). L'hôte qui joue a le bouton. */}
           {isAwaitingHost(session) && uid !== session.hostUid && (
             <Text style={[textStyles.muted, styles.notice]}>{strings.game.awaitingHost}</Text>
           )}
-        </>
+        </RevealStack>
       );
     }
     case 'scores':
       // Pas à pas : classement en attente de l'hôte (aussi après une reconnexion).
-      if (isAwaitingHost(session)) return <AwaitingScoresPhase session={session} uid={uid} team={team} isRound={session.settings.answerMode === 'draw'} />;
+      if (isAwaitingHost(session)) return <AwaitingScoresPhase session={session} uid={uid} team={team} />;
       if (!wait) return <WaitingView />;
       return (
         <ScoresPhase
@@ -351,9 +420,8 @@ function renderView(props: PlayerGameProps, onCoinCenter: (center: CoinCenter) =
           session={session}
           uid={uid}
           phase={timing}
-          isRound={wait.isRound}
-          upcoming={upcomingQuestionNumber(session)}
-          questionCount={questionCount}
+          unit={wait.unit}
+          upcoming={upcomingProgress(session)}
           team={team}
         />
       );

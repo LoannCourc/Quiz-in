@@ -1,0 +1,56 @@
+{
+  "id": "lo-toupie",
+  "theme": "Loisirs",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le yo-yo",
+    "Le diabolo",
+    "La toupie",
+    "Le bilboquet"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "La toupie",
+    "Une toupie",
+    "Toupie",
+    "Des toupies"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur les rayures du bois, la pointe et la ficelle apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bengaluru_Jatre_2026-9-mount_carmel_college-bengaluru-India.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bengaluru_Jatre_2026-9-mount_carmel_college-bengaluru-India.jpg",
+    "title": "Bengaluru Jatre 2026-9-mount carmel college-bengaluru-India",
+    "author": "Yercaud-elango",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "file": "lo-toupie-8d956f0e2f9b.jpg",
+    "width": 4608,
+    "height": 3456,
+    "sha256": "8d956f0e2f9ba18abbd11c3a52195c5863420f468f0b3c8c9df6f6eee06f27b5"
+  },
+  "visibleClue": "Pointe de métal sous le corps en bois rayé, et ficelle détachée à enrouler autour.",
+  "shortTitle": "Deux toupies à lancer et leur ficelle",
+  "crop": {
+    "width": 3940,
+    "x": 400,
+    "y": 400
+  },
+  "focus": {
+    "x": 0.5044,
+    "y": 0.653
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "fc721d55999981cd"
+}

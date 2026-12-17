@@ -1,0 +1,36 @@
+{
+  "id": "hi-bayeux",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_32-33_comet_Halley_Harold.jpg",
+  "consultedAt": "2026-12-16T16:14:59.877Z",
+  "license": "PDM-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ABayeux+Tapestry+32-33+comet+Halley+Harold.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Public domain",
+  "declared": {
+    "revision": 1302117584,
+    "License": "pd",
+    "LicenseShortName": "Public domain",
+    "LicenseUrl": "",
+    "UsageTerms": "Public domain",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Myrabella",
+    "Credit": "Own work",
+    "DateTimeOriginal": "1070s date QS:P,+1070-00-00T00:00:00Z/8 - Photograph: 2013-03-07",
+    "licenseTemplates": [
+      "CC-Layout",
+      "CC-zero",
+      "Cc-pd-mark-footer",
+      "Cc-zero",
+      "PD-Layout",
+      "PD-US-expired-text",
+      "PD-art-category",
+      "PD-art-category/core",
+      "PD-old-100-expired",
+      "PD-old-X-expired",
+      "PD-old-text"
+    ]
+  },
+  "pageCopy": "hi-bayeux-page.html",
+  "sha256": "d2abc81fa3eceabf90ff0bf74b2f4e407e05389caf0e1a01f47abdaa3e752576"
+}

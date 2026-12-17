@@ -7,6 +7,8 @@ import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
 
 interface QuestionCountBarProps {
+  // Blur : « Nombre d'images » au lieu de « Nombre de questions ».
+  labels?: { title: string; option: (count: number) => string };
   // Choix proposés (Quiz : 10 / 20 / 30 ; Bluff : 10 / 15 / 20) et ceux que l'ensemble permet.
   options: readonly number[];
   available: readonly number[];
@@ -25,13 +27,13 @@ interface QuestionCountBarProps {
 // Barre fixe en bas du catalogue (maquette Q1, Quiz et Bluff) : « NOMBRE DE QUESTIONS », contrôle segmenté
 // (options impossibles grisées) et CONTINUER. Compacte : environ 130 de haut sans ligne d'explication.
 export function QuestionCountBar(props: QuestionCountBarProps) {
-  const { options, available, value, onChange, summary, note, onShowSummary, onContinue, isContinueDisabled = false } = props;
+  const { labels = strings.catalog.questionCount, options, available, value, onChange, summary, note, onShowSummary, onContinue, isContinueDisabled = false } = props;
   const texts = strings.catalog.questionCount;
   return (
     <View style={styles.bar}>
       <View style={styles.header}>
         <Text style={styles.title} numberOfLines={1}>
-          {texts.title}
+          {labels.title}
         </Text>
         <View style={styles.summaryRow}>
           <Text style={styles.summary} numberOfLines={1}>
@@ -52,7 +54,7 @@ export function QuestionCountBar(props: QuestionCountBarProps) {
             <Pressable
               key={count}
               accessibilityRole="radio"
-              accessibilityLabel={texts.option(count)}
+              accessibilityLabel={labels.option(count)}
               accessibilityState={{ selected: isSelected, disabled: !isAvailable }}
               disabled={!isAvailable}
               onPress={() => onChange(count)}

@@ -18,12 +18,13 @@ import { isValidRoomCode, normalizeRoomCode } from '@shared/roomCode';
 import { soundSettingsOf } from '@shared/sound';
 import type { GameQuestion, Question, Session, SoundSettings } from '@shared/types';
 import { expectedAnswer, reviewCounts, reviewGroups, type ReviewGroup } from '@shared/validationReview';
+import { isImageGame } from '@shared/zoomGame';
 import { useKeepAwake } from 'expo-keep-awake';
 import { router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { HostControlsBar, HostControlsPanel, HostNextButton, type HostActions } from '@/components/host/HostControls';
+import { HostControlsBar, HostControlsPanel, HostNextButton, nextLabel, type HostActions } from '@/components/host/HostControls';
 import { HostLobby } from '@/components/host/lobby/HostLobby';
 import { TvCastButton } from '@/components/host/TvCastButton';
 import { HostValidation } from '@/components/host/validation/HostValidation';
@@ -37,6 +38,8 @@ import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
 import { useAnswer } from '@/hooks/useAnswer';
 import { useBluff } from '@/hooks/useBluff';
+import { useZoomEnabled } from '@/hooks/useZoomEnabled';
+import { markQuestionsPlayed } from '@/lib/playedQuestions';
 import { useDraw } from '@/hooks/useDraw';
 import { useAudioUrls } from '@/hooks/useAudioUrls';
 import { useBadgeTracking } from '@/hooks/useBadgeTracking';
@@ -151,6 +154,7 @@ function HostGame({ code, session }: { code: string; session: Session }) {
   const gameQuestions = questions.kind === 'ready' ? questions.questions : null;
   // Blind test : adresses des extraits, récupérées dès le salon et renouvelées avant expiration.
   const isBlindTestEnabled = useBlindTestEnabled() === true;
+  const isZoomEnabled = useZoomEnabled() === true;
   const audioSourceSetting = useAudioSourceSetting();
   const audio = useAudioUrls(gameQuestions, isBlindTestEnabled, audioSourceSetting);
   const engine = useHostEngine({
@@ -161,6 +165,12 @@ function HostGame({ code, session }: { code: string; session: Session }) {
     canWrite: connection.canWrite,
     audioUrls: audio.urls,
   });
+  // Blur : l'image annulée est remplacée par la première image de réserve encore libre, jouée à la fin.
+  function cancelImage() {
+    const replacement = questions.kind === 'ready' ? questions.refs[session.questionCount ?? 0] : undefined;
+    if (replacement) void markQuestionsPlayed([replacement]);
+    engine.cancelImage();
+  }
   // Même présence que les autres joueurs : il compte dans les joueurs connectés.
   usePresence(code, isRegistered ? uid : null);
   const cast = useCastGame(code, session, connection.canWrite, serverOffsetMs);
@@ -207,6 +217,7 @@ function HostGame({ code, session }: { code: string; session: Session }) {
           serverOffsetMs={serverOffsetMs}
           cast={cast}
           audio={{ ...audio, isEnabled: isBlindTestEnabled }}
+          isZoomEnabled={isZoomEnabled}
         />
       ) : (
         <HostInGame
@@ -217,6 +228,7 @@ function HostGame({ code, session }: { code: string; session: Session }) {
           question={classicQuestion(gameQuestions?.[session.currentIndex])}
           onSkip={engine.skip}
           onCancelDraw={engine.cancelDrawRound}
+          onCancelImage={cancelImage}
           isWriteRefused={engine.isWriteRefused}
           connection={connection}
           cast={cast}
@@ -244,6 +256,8 @@ interface HostInGameProps {
   onSkip: (decisions?: ValidationDecisions) => void;
   // Dessine-moi : « Annuler la manche » (après confirmation).
   onCancelDraw: () => void;
+  // Blur : « Annuler l'image » (après confirmation).
+  onCancelImage: () => void;
   // Écriture de l'hôte refusée par les règles de la base.
   isWriteRefused: boolean;
   connection: HostConnection;
@@ -252,7 +266,7 @@ interface HostInGameProps {
 
 // Pendant la partie, l'hôte inscrit joue comme les autres. Ses contrôles sont dans le pied
 // d'écran (bouton « Hôte » et panneau ; Reprendre en pause ; Changer de jeu / Quitter à la fin).
-function HostInGame({ code, session, serverOffsetMs, isRegistered, question, onSkip, onCancelDraw, isWriteRefused, connection, cast }: HostInGameProps) {
+function HostInGame({ code, session, serverOffsetMs, isRegistered, question, onSkip, onCancelDraw, onCancelImage, isWriteRefused, connection, cast }: HostInGameProps) {
   const { answer, onAnswer } = useAnswer(code, session.hostUid, session);
   const bluff = useBluff(code, session.hostUid, session);
   // Dessine-moi : l'hôte qui joue ne dessine jamais (D1), il regarde la TV.
@@ -346,6 +360,7 @@ function HostInGame({ code, session, serverOffsetMs, isRegistered, question, onS
     quit,
     showTv: cast.showTvPicker,
     cancelDraw: () => confirmAction(strings.hostControls.cancelDrawConfirm, onCancelDraw),
+    cancelImage: () => confirmAction(strings.hostControls.cancelImageConfirm, onCancelImage),
   };
 
   // Hors ligne : seulement le message, aucun contrôle (rien ne doit partir en file d'attente).
@@ -354,6 +369,7 @@ function HostInGame({ code, session, serverOffsetMs, isRegistered, question, onS
   ) : (
     <HostFooter
       status={session.status}
+      isImages={isImageGame(session.settings)}
       error={actionError}
       notice={hostNotice(session.status, connection, cast, isWriteRefused)}
       showCastButton={cast.isAvailable}
@@ -385,6 +401,7 @@ function HostInGame({ code, session, serverOffsetMs, isRegistered, question, onS
   const overlay = isPanelOpen && !connection.isOffline ? (
     <HostControlsPanel
       controls={hostControls(session)}
+      isImages={isImageGame(session.settings)}
       actions={actions}
       canShowTv={cast.isAvailable}
       sound={soundSettingsOf(session)}
@@ -459,6 +476,8 @@ function ConnectionLostNotice() {
 
 interface HostFooterProps {
   status: Session['status'];
+  // Blur : « Image suivante ».
+  isImages: boolean;
   error: string | null;
   notice: string | null;
   showCastButton: boolean;
@@ -483,6 +502,7 @@ interface HostFooterProps {
 // (panneau), précédée de Reprendre en pause, et de Changer de jeu / Quitter en fin de partie.
 function HostFooter({
   status,
+  isImages,
   error,
   notice,
   showCastButton,
@@ -502,7 +522,7 @@ function HostFooter({
       {notice && <Text style={[textStyles.body, styles.centered]}>{notice}</Text>}
       {error && <Text style={[textStyles.error, styles.centered]}>{error}</Text>}
       {status === 'paused' && <BigButton label={strings.hostControls.resume} onPress={onResume} />}
-      {awaitingNext && <HostNextButton key={awaitingNext} label={strings.hostControls.next[awaitingNext]} onPress={onNext} celebrates={celebrates} />}
+      {awaitingNext && <HostNextButton key={awaitingNext} label={nextLabel(awaitingNext, isImages)} onPress={onNext} celebrates={celebrates} />}
       {validation && (
         <>
           <Text style={[textStyles.muted, styles.centered]}>{strings.hostValidation.counts(validation.counts)}</Text>

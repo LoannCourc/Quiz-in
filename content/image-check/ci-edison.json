@@ -1,0 +1,55 @@
+{
+  "id": "ci-edison",
+  "theme": "Cinéma et séries",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Thomas Edison",
+    "Louis Lumière",
+    "Georges Méliès",
+    "Émile Reynaud"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Thomas Edison",
+    "Edison",
+    "Thomas Alva Edison"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur la table, le visage et le phonographe apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Alva_Edison_by_Abraham_Archibald_Anderson,_1890,_oil_on_canvas,_from_the_National_Portrait_Gallery_-_NPG-NPG_65_23Edison_d1.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Thomas_Alva_Edison_by_Abraham_Archibald_Anderson%2C_1890%2C_oil_on_canvas%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_65_23Edison_d1.jpg",
+    "title": "Thomas Alva Edison by Abraham Archibald Anderson, 1890, oil on canvas, from the National Portrait Gallery - NPG-NPG 65 23Edison d1",
+    "author": "Abraham Archibald Anderson",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "ci-edison-3ac557b46644.jpg",
+    "width": 7041,
+    "height": 5750,
+    "sha256": "3ac557b46644024c0b23a96807e19e133a30f5f6295193fe66e977eab0504136"
+  },
+  "visibleClue": "Un phonographe à cylindre de cire, son invention, est posé devant lui sur la table.",
+  "shortTitle": "Thomas Edison et son phonographe, 1890",
+  "crop": {
+    "width": 7041,
+    "x": 0,
+    "y": 750
+  },
+  "focus": {
+    "x": 0.4,
+    "y": 0.85
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "f2aa86c8e0ddf0a3"
+}

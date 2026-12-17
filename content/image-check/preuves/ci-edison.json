@@ -1,0 +1,27 @@
+{
+  "id": "ci-edison",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Alva_Edison_by_Abraham_Archibald_Anderson,_1890,_oil_on_canvas,_from_the_National_Portrait_Gallery_-_NPG-NPG_65_23Edison_d1.jpg",
+  "consultedAt": "2026-12-16T20:32:02.893Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThomas+Alva+Edison+by+Abraham+Archibald+Anderson%2C+1890%2C+oil+on+canvas%2C+from+the+National+Portrait+Gallery+-+NPG-NPG+65+23Edison+d1.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1307390668,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Abraham Archibald Anderson",
+    "Credit": "National Portrait Gallery",
+    "DateTimeOriginal": "1890",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero"
+    ]
+  },
+  "pageCopy": "ci-edison-page.html",
+  "sha256": "3ac557b46644024c0b23a96807e19e133a30f5f6295193fe66e977eab0504136"
+}

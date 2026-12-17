@@ -1,0 +1,54 @@
+{
+  "id": "lo-montgolfiere",
+  "theme": "Loisirs",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un cerf-volant",
+    "Un parachute",
+    "Un ballon de plage",
+    "Une montgolfière"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "Une montgolfière",
+    "Montgolfière",
+    "Des montgolfières"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur les bandes de couleur, le ballon et le ciel apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hot_air_ballon_-_36985563375.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Hot_air_ballon_-_36985563375.jpg",
+    "title": "Hot air ballon - 36985563375",
+    "author": "Bob Haarmans",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "lo-montgolfiere-443c2dc252ab.jpg",
+    "width": 5436,
+    "height": 3629,
+    "sha256": "443c2dc252ab6bf48fa47943e34e929d765057265eff31c70c6a30f208ec0742"
+  },
+  "shortTitle": "Des montgolfières en vol",
+  "crop": {
+    "width": 5436,
+    "x": 0,
+    "y": 0
+  },
+  "focus": {
+    "x": 0.6841,
+    "y": 0.5213
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "9eebd079ca1fc11f"
+}

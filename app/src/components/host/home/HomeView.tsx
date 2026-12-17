@@ -1,20 +1,19 @@
-import { HOME_ROWS_GAP, HOME_TILE_MAX_HEIGHT, type HomeTileDensity } from '@shared/homeLayout';
+import { HOME_ROWS_GAP, type HomeTileDensity } from '@shared/homeLayout';
 import { gameTileState } from '@shared/quizCatalog';
 import type { ReactNode } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 
 import { Logo } from '@/components/ui/Logo';
 import { ButtonLabel } from '@/components/ui/ButtonLabel';
 import { KeyboardIcon } from '@/components/ui/KeyboardIcon';
 import type { MeasureTarget } from '@/components/ui/measureTarget';
-import { textStyles } from '@/components/ui/textStyles';
 import { AppColors, AppFonts, AppSizes, DISPLAY_LINE_HEIGHT } from '@/constants/appTheme';
 import { strings, type GameType } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
 
 import { GameTile } from './GameTile';
 
-const GAMES: readonly GameType[] = ['quiz', 'blindTest', 'bluff', 'draw'];
+const GAMES: readonly GameType[] = ['quiz', 'blindTest', 'bluff', 'draw', 'zoom'];
 const TITLE_SIZE = 28;
 const TITLE_SIZE_COMPACT = 22;
 const JOIN_HEIGHT_COMPACT = 48;
@@ -22,18 +21,19 @@ const JOIN_ICON_SIZE = 22;
 
 interface HomeViewProps {
   onOpenGame: (game: GameType) => void;
-  // Bandeau en haut (« Reprendre la partie », choix du prochain jeu) ; il remplace « À quoi on joue ? » et
-  // son sous-titre, pour que les tuiles tiennent sans défilement.
+  // Bandeau en haut (« Reprendre la partie », choix du prochain jeu) ; il remplace « À quoi on joue ? », pour que
+  // les lignes tiennent sans défilement.
   banner?: ReactNode;
   // Interrupteurs à distance : la tuile reste visible mais « Bientôt » si son jeu est coupé.
   // null : pas encore confirmé (tuile grisée, jamais « Bientôt »).
   isBlindTestEnabled: boolean | null;
   isDrawEnabled: boolean;
+  isZoomEnabled: boolean | null;
   // Maquette J1 : rejoindre la partie d'un autre hôte avec son code (absent : pas de bouton).
   onJoinWithCode?: () => void;
-  // Sans défilement : les tuiles prennent la hauteur restante (deux rangées, densité donnée), les blocs sont
+  // Sans défilement : les lignes prennent la hauteur restante (densité donnée), les blocs sont
   // espacés de gap ; la hauteur de leur zone est mesurée (onGridHeight) pour choisir la densité.
-  // isCompact : écran bas (sous-titre effacé, logo, titre et bouton plus petits).
+  // isCompact : écran bas (logo, titre et bouton plus petits).
   fit?: { density: HomeTileDensity; gap: number; isCompact: boolean; onGridHeight: (height: number) => void };
   // À droite du logo (maquette G3 : trophée des badges).
   headerAction?: ReactNode;
@@ -41,15 +41,15 @@ interface HomeViewProps {
   tileTargets?: Partial<Record<GameType, MeasureTarget>>;
 }
 
-// Accueil de l'hôte (maquette H1, « grille 2 × 2 ») : logo, « À quoi on joue ? », une tuile par jeu, qui
+// Accueil de l'hôte (maquette C, « liste de cinq lignes ») : logo, « À quoi on joue ? », une ligne par jeu, qui
 // ouvre le catalogue de ce jeu. Pas de recherche ici : elle reste dans chaque catalogue.
-export function HomeView({ onOpenGame, banner, isBlindTestEnabled, isDrawEnabled, onJoinWithCode, fit, headerAction, tileTargets }: HomeViewProps) {
+export function HomeView({ onOpenGame, banner, isBlindTestEnabled, isDrawEnabled, isZoomEnabled, onJoinWithCode, fit, headerAction, tileTargets }: HomeViewProps) {
   const isCompact = fit?.isCompact ?? false;
   const tile = (game: GameType) => (
     <GameTile
       key={game}
       game={game}
-      state={gameTileState(game, { blindTest: isBlindTestEnabled, draw: isDrawEnabled })}
+      state={gameTileState(game, { blindTest: isBlindTestEnabled, draw: isDrawEnabled, zoom: isZoomEnabled })}
       onPress={() => onOpenGame(game)}
       density={fit?.density}
       fill={fit !== undefined}
@@ -63,18 +63,13 @@ export function HomeView({ onOpenGame, banner, isBlindTestEnabled, isDrawEnabled
         {headerAction}
       </View>
       {banner ?? (
-        <View style={styles.titles}>
-          <Text style={[styles.title, isCompact && styles.titleCompact]}>{strings.home.title}</Text>
-          {!isCompact && <Text style={[textStyles.body, styles.subtitle]}>{strings.home.subtitle}</Text>}
-        </View>
+        <ButtonLabel maxLines={1} style={[styles.title, isCompact && styles.titleCompact]}>
+          {strings.home.title}
+        </ButtonLabel>
       )}
       {fit ? (
         <View style={styles.fitGrid} onLayout={(event) => fit.onGridHeight(event.nativeEvent.layout.height)}>
-          {[GAMES.slice(0, 2), GAMES.slice(2)].map((row) => (
-            <View key={row.join()} style={styles.fitRow}>
-              {row.map(tile)}
-            </View>
-          ))}
+          {GAMES.map(tile)}
         </View>
       ) : (
         <View style={styles.grid}>{GAMES.map(tile)}</View>
@@ -123,36 +118,23 @@ const styles = StyleSheet.create({
     fontFamily: AppFonts.black,
     fontSize: 14,
   },
-  titles: {
-    gap: Spacing.one,
-  },
   title: {
     color: AppColors.text,
     fontFamily: AppFonts.display,
     fontSize: TITLE_SIZE,
     lineHeight: Math.round(TITLE_SIZE * DISPLAY_LINE_HEIGHT),
+    textAlign: 'left',
     textTransform: 'uppercase',
   },
-  subtitle: {
-    color: AppColors.textMuted,
-  },
   grid: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: Spacing.three,
+    gap: HOME_ROWS_GAP,
   },
-  // Sans défilement : la zone des tuiles prend la place restante ; deux rangées, plafonnées sur grand écran.
+  // Sans défilement : la zone des lignes prend la place restante.
   fitGrid: {
     flex: 1,
     minHeight: 0,
     justifyContent: 'center',
     gap: HOME_ROWS_GAP,
-  },
-  fitRow: {
-    flex: 1,
-    maxHeight: HOME_TILE_MAX_HEIGHT,
-    flexDirection: 'row',
-    gap: Spacing.three,
   },
   titleCompact: {
     fontSize: TITLE_SIZE_COMPACT,

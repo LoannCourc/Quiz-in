@@ -1,0 +1,28 @@
+{
+  "id": "sn-oeil-humain",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Human_eye_iris_3.jpg",
+  "consultedAt": "2026-12-16T16:41:07.158Z",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AHuman+eye+iris+3.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 4.0",
+  "declared": {
+    "revision": 938975233,
+    "License": "cc-by-4.0",
+    "LicenseShortName": "CC BY 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "UsageTerms": "Creative Commons Attribution 4.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Kamil Saitov",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2018-05-04 14:56:56",
+    "licenseTemplates": [
+      "Cc-by-4.0",
+      "Cc-by-layout",
+      "Self"
+    ]
+  },
+  "pageCopy": "sn-oeil-humain-page.html",
+  "sha256": "4075c8c834eda57feeda2a05191e7ce404ef5fc8fd0131c3bca41f52d6a5fd74"
+}

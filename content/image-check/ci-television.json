@@ -1,0 +1,56 @@
+{
+  "id": "ci-television",
+  "theme": "Cinéma et séries",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un aquarium",
+    "Un radar",
+    "Un four",
+    "Une vieille télévision"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "Une vieille télévision",
+    "Télévision",
+    "Une télévision",
+    "Une télé",
+    "Téléviseur"
+  ],
+  "difficulty": 1,
+  "reason": "Départ dans la neige de l’écran, le poste apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:CRT_(23624689029).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/CRT_%2823624689029%29.jpg",
+    "title": "CRT (23624689029)",
+    "author": "Robert Anders from Hamburg, Germany",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "ci-television-cf385a7279cd.jpg",
+    "width": 5269,
+    "height": 3537,
+    "sha256": "cf385a7279cd973653d4f390ae02e0b04068d308bf153121013f4274a9e01703"
+  },
+  "shortTitle": "Une vieille télévision à tube",
+  "crop": {
+    "width": 4184,
+    "x": 429,
+    "y": 415
+  },
+  "focus": {
+    "x": 0.4879,
+    "y": 0.4062
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "d42cfb0284585b34"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "sp-panier-basket",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Basketball_Hoop_(45655562422).jpg",
+  "consultedAt": "2026-12-17T08:42:23.388Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ABasketball+Hoop+%2845655562422%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1065991420,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Tony Webster from Minneapolis, Minnesota, United States",
+    "Credit": "Basketball Hoop",
+    "DateTimeOriginal": "2016-08-23 14:02",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "sp-panier-basket-page.html",
+  "sha256": "64d22952d48046a8534012ce076b20e23e245b7ed8ef7a386587451680d02585"
+}

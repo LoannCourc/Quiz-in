@@ -1,0 +1,36 @@
+{
+  "id": "mu-beethoven",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg",
+  "consultedAt": "2026-12-17T08:29:20.537Z",
+  "license": "PDM-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AJoseph+Karl+Stieler%27s+Beethoven+mit+dem+Manuskript+der+Missa+solemnis.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Public domain",
+  "declared": {
+    "revision": 1304217892,
+    "License": "pd",
+    "LicenseShortName": "Public domain",
+    "LicenseUrl": "",
+    "UsageTerms": "Public domain",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Joseph Karl Stieler",
+    "Credit": "Google Arts & Culture , rotated and cropped to remove the potentially copyrighted photo of the frame.",
+    "DateTimeOriginal": "1820 date QS:P571,+1820-00-00T00:00:00Z/9",
+    "licenseTemplates": [
+      "Cc-pd-mark-footer",
+      "PD-Art",
+      "PD-Art/en",
+      "PD-Art/layout",
+      "PD-Layout",
+      "PD-US-expired-text",
+      "PD-art-category",
+      "PD-art-category/core",
+      "PD-old-100-expired",
+      "PD-old-X-expired",
+      "PD-old-text"
+    ]
+  },
+  "pageCopy": "mu-beethoven-page.html",
+  "sha256": "e2ea7b33dfdf1e95e6675cca16338a35faccd2214f93add03fbae7a5d3020ee8"
+}

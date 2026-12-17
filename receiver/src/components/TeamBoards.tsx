@@ -1,15 +1,23 @@
 import { teamRanking, teamsInGame, type TeamRow } from '@shared/teams'
 import type { Player, PlayerId, PublicSession } from '@shared/types'
+import { isImageGame } from '@shared/zoomGame'
 
+import { useFitScale } from '../hooks/useFitScale'
 import { Avatar } from './Avatar'
 import { AvatarGlyph } from './AvatarGlyph'
 import { hasAnswered, sortByRank, type RankedPlayer } from '../lib/players'
-import { strings } from '../strings'
+import { separatorOf, strings } from '../strings'
 import { StreakBadge } from './StreakBadge'
 import { TeamSymbol, TeamTile } from './TeamSymbol'
 import './TeamBoards.css'
 
 // Groupe : composants de la TV pendant la partie (maquettes G2 et G3). Points d'équipe arrondis.
+
+// Textes des meilleurs joueurs (pseudos longs) : réduits ensemble seulement si l'un d'eux ne tient pas sur sa ligne.
+const BEST_NAMES_FIT = { variables: ['--best-scale'], boxes: '.team-best-texts', texts: '.team-best-name' }
+const BEST_CHIPS_FIT = { variables: ['--best-scale'], boxes: '.team-best-chip', texts: '.team-best-line' }
+// Fin : marches moins hautes seulement si l'écran déborde (équipe gagnante sur deux rangées d'avatars).
+const PODIUM_FIT = { variables: ['--podium-scale'], boxes: '.team-best-chip', includeRoot: true }
 
 // Pendant la question : avatars regroupés par équipe (symbole à la couleur de l'équipe), allumés
 // quand le joueur a répondu ; jamais ce qu'il a répondu.
@@ -33,7 +41,7 @@ export function TeamAvatarGroups({ session, players }: { session: PublicSession;
 }
 
 // streak : classement en cours de partie (spec 18), série du meilleur joueur à montrer en badge flamme.
-function BestPlayer({ player, streak, delay }: { player: Player | undefined; streak?: number; delay?: string }) {
+function BestPlayer({ player, separator, streak, delay }: { player: Player | undefined; separator: string; streak?: number; delay?: string }) {
   if (!player) return <span />
   return (
     <span className="team-best">
@@ -42,7 +50,7 @@ function BestPlayer({ player, streak, delay }: { player: Player | undefined; str
       </span>
       <span className="team-best-texts">
         <span className="team-best-label">{strings.teams.bestPlayer}</span>
-        <span className="team-best-name">{strings.teams.bestPlayerScore(player.name, player.score ?? 0)}</span>
+        <span className="team-best-name">{strings.teams.bestPlayerScore(player.name, player.score ?? 0, separator)}</span>
       </span>
       {streak !== undefined && <StreakBadge streak={streak} delay={delay} />}
     </span>
@@ -63,9 +71,19 @@ export function TeamRankingBoard({
 }) {
   const rows = teamRanking(session)
   const maxScore = Math.max(1, ...rows.map((row) => row.score))
+  // Blur : meilleure réponse de l'équipe, pas une moyenne (spec 23).
+  const isImages = isImageGame(session.settings)
+  const separator = separatorOf(isImages)
+  const bestKey = rows
+    .map(({ bestPlayerId }) => {
+      const player = bestPlayerId ? session.players[bestPlayerId] : undefined
+      return player && strings.teams.bestPlayerScore(player.name, player.score ?? 0, separator) + (streaks?.[bestPlayerId as PlayerId] ?? '')
+    })
+    .join('|')
+  const bestRef = useFitScale(bestKey, BEST_NAMES_FIT)
   return (
     // 3 équipes et plus : lignes resserrées, pour que le compte à rebours et « Aussi en série » tiennent dessous.
-    <div className={rows.length >= COMPACT_TEAM_COUNT ? 'team-board is-compact' : 'team-board'}>
+    <div className={rows.length >= COMPACT_TEAM_COUNT ? 'team-board is-compact' : 'team-board'} ref={bestRef}>
       <ol className="team-rows">
         {rows.map((row, position) => (
           <li key={row.team} className={`team-row team-${row.team}`} style={{ animationDelay: delays?.[position] }}>
@@ -75,7 +93,7 @@ export function TeamRankingBoard({
               <span className="team-row-top">
                 <span className="team-row-name">{strings.teams.names[row.team]}</span>
                 <span className="team-row-score">
-                  {Math.round(row.score)} <span className="team-row-unit">{strings.teams.averageUnit}</span>
+                  {Math.round(row.score)} <span className="team-row-unit">{isImages ? strings.zoom.teamUnit(Math.round(row.score)) : strings.teams.averageUnit}</span>
                 </span>
               </span>
               <span className="team-row-track">
@@ -84,13 +102,14 @@ export function TeamRankingBoard({
             </span>
             <BestPlayer
               player={row.bestPlayerId ? session.players[row.bestPlayerId] : undefined}
+              separator={separator}
               streak={row.bestPlayerId ? streaks?.[row.bestPlayerId] : undefined}
               delay={delays?.[position]}
             />
           </li>
         ))}
       </ol>
-      <p className="team-board-note">{strings.teams.averageNote}</p>
+      {!isImages && <p className="team-board-note">{strings.teams.averageNote}</p>}
     </div>
   )
 }
@@ -109,8 +128,13 @@ export function TeamPodium({ session, delays, dance = false }: { session: Public
   const rows = teamRanking(session)
   const winners = rows[0] ? sortByRank(session.players).filter((player) => player.team === rows[0].team) : []
   const best = sortByRank(session.players).slice(0, BEST_PLAYERS_COUNT)
+  const separator = separatorOf(isImageGame(session.settings))
+  const bestTexts = best.map((player) => strings.teams.bestPlayerRank(player.rank, player.name, player.score, separator))
+  const bestKey = bestTexts.join('|')
+  const bestRef = useFitScale(bestKey, BEST_CHIPS_FIT)
+  const podiumRef = useFitScale(`${bestKey}|${winners.length}|${rows.length}`, PODIUM_FIT)
   return (
-    <div className="team-final">
+    <div className="team-final" ref={podiumRef}>
       <div className={dance ? 'team-podium is-dancing' : 'team-podium'}>
         {PODIUM_ORDER.map((position) => {
           const row: TeamRow | undefined = rows[position]
@@ -131,22 +155,24 @@ export function TeamPodium({ session, delays, dance = false }: { session: Public
                 </span>
               )}
               <span className="team-podium-name">{strings.teams.names[row.team]}</span>
-              <span className="team-podium-score">{strings.teams.averagePoints(Math.round(row.score))}</span>
+              <span className="team-podium-score">{(isImageGame(session.settings) ? strings.zoom.teamPoints : strings.teams.averagePoints)(Math.round(row.score))}</span>
               <span className="team-podium-block">{row.rank}</span>
             </div>
           )
         })}
       </div>
-      <div className="team-best-players">
-        <span className="team-best-players-label">{strings.teams.bestPlayers}</span>
-        {best.map((player) => (
-          <span key={player.id} className="team-best-chip">
-            <span className="team-best-avatar">
-        <AvatarGlyph emoji={player.avatar} />
-      </span>
-            {strings.teams.bestPlayerRank(player.rank, player.name, player.score)}
-          </span>
-        ))}
+      <div className="team-best-players" ref={bestRef}>
+        <div className="team-best-line">
+          <span className="team-best-players-label">{strings.teams.bestPlayers}</span>
+          {best.map((player, index) => (
+            <span key={player.id} className="team-best-chip">
+              <span className="team-best-avatar">
+                <AvatarGlyph emoji={player.avatar} />
+              </span>
+              {bestTexts[index]}
+            </span>
+          ))}
+        </div>
       </div>
     </div>
   )

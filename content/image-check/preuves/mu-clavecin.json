@@ -1,0 +1,27 @@
+{
+  "id": "mu-clavecin",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Wiki_loves_Music_-_Hamburg-5419.jpg",
+  "consultedAt": "2026-12-17T08:29:43.270Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AWiki+loves+Music+-+Hamburg-5419.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 939230835,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Johann Daniel Dulcken",
+    "Credit": "Rainer Halama",
+    "DateTimeOriginal": "1755 date QS:P571,+1755-00-00T00:00:00Z/9",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero"
+    ]
+  },
+  "pageCopy": "mu-clavecin-page.html",
+  "sha256": "70a88258d4d9d60add221f04c62305657c15b4a78c015c4e70f1d1a95ba087c2"
+}

@@ -17,17 +17,27 @@ import {
 import type { CatalogRowId, CatalogSortId } from '@shared/catalogRows';
 import type { QuizSortId } from '@shared/quizFilters';
 import type { AwaitingNext, LaunchRefusal, SkipTarget } from '@shared/hostEngine';
+import { ZOOM_GAME_NAME } from '@shared/zoom';
+import type { ProgressUnit } from '@shared/zoomGame';
+import type { ZoomShortage } from '@shared/zoomChoice';
 import type { GameOption } from '@shared/quizCatalog';
 import type { ReviewBadge } from '@shared/validationReview';
 import type { BluffSortId } from '@shared/bluffCatalog';
 import type { CreateGameFailure } from '@shared/gameCreation';
-import type { AnswerMode, BlindTestAsk, BluffVerdict, DifficultyLevel, QuestionLevel, QuizAudience, TeamId, TeamMode } from '@shared/types';
+import type { AnswerMode, BlindTestAsk, BluffVerdict, DifficultyLevel, QuestionLevel, QuizAudience, TeamId, TeamMode, QuizGameType } from '@shared/types';
 
 import type { JoinRefusal } from '@/lib/joinGame';
 import type { AnswerRefusal, RevealOutcome } from '@/lib/playerGame';
 
 // Types de jeu de l'accueil (une tuile chacun).
-export type GameType = 'quiz' | 'blindTest' | 'bluff' | 'draw';
+export type GameType = QuizGameType;
+
+// « 15 ou 20 », « 10, 15 ou 20 ».
+function orList(values: readonly number[]): string {
+  return values.length > 1 ? `${values.slice(0, -1).join(', ')} ou ${values.at(-1)}` : String(values[0] ?? '');
+}
+
+const imageCount = (count: number) => `${count} image${count > 1 ? 's' : ''}`;
 
 // Textes affichés à l'écran, regroupés ici pour faciliter la traduction.
 // « 1 victoire », « 9 victoires » (0 et 1 au singulier).
@@ -54,7 +64,7 @@ export const strings = withNbspFr({
     finish: 'C’est parti !',
     chooseGame: {
       title: 'Choisis ton jeu',
-      text: 'Touche celui auquel vous allez jouer ce soir : Quiz, Blind test, Bluff ou Gribouille.',
+      text: 'Clique sur celui auquel vous allez jouer ce soir.',
     },
     // Étape 3, un texte par temps.
     configureQuiz: [
@@ -153,6 +163,15 @@ export const strings = withNbspFr({
       'Jingle de fin de partie : Bomb Sound (Pixabay).',
       'Effets sonores : créés pour Quiz’in.',
     ],
+    // Blur : liste des images (elle dévoile les réponses).
+    images: {
+      link: 'Images de Blur',
+      title: 'Images de Blur',
+      spoiler: 'Attention : cette liste donne les réponses.',
+      loading: 'Chargement…',
+      error: 'Impossible de charger les crédits. Vérifie ta connexion.',
+      modified: 'Image recadrée.',
+    },
     back: 'Retour au catalogue',
     privacyLink: 'Politique de confidentialité',
   },
@@ -503,6 +522,29 @@ export const strings = withNbspFr({
       continue: 'Continuer',
       show: 'Voir',
     },
+    // Blur : « Mélange » ou des thèmes, puis le nombre d'images.
+    zoomChoice: {
+      title: 'Quelles images ?',
+      subtitle: 'Choisis un ou plusieurs thèmes.',
+      mix: 'Mélange',
+      mixHint: 'Tous les thèmes',
+      empty: 'Aucune image pour le moment.',
+      shortNames: { 'Cinéma et séries': 'Cinéma', 'Culture générale': 'Culture', 'Sciences et nature': 'Sciences' } as Record<string, string>,
+      themeCount: (count: number) => `${count} thèmes`,
+      images: imageCount,
+      countBar: { title: 'Nombre d’images', option: imageCount },
+      shortage: ({ scope, total, missing }: ZoomShortage) => {
+        const counts = orList(missing);
+        if (scope === 'all') return `Il n’y a que ${imageCount(total)} pour le moment : impossible d’en jouer ${counts}.`;
+        return `${scope === 'one' ? 'Ce thème n’a' : 'Ces thèmes n’ont'} que ${imageCount(total)}. Ajoute un thème pour en jouer ${counts}.`;
+      },
+      // Fiche de la partie.
+      unavailable: 'Cette partie n’est plus possible. Choisis à nouveau les images.',
+      // Pastilles des thèmes, lues par le lecteur d’écran.
+      themesLine: (themes: readonly string[]) => `${themes.length > 1 ? 'Thèmes' : 'Thème'} : ${themes.join(', ')}`,
+      moreThemes: (count: number) => `+${count}`,
+      description: 'L’image se dévoile peu à peu. Plus tu réponds vite, plus tu marques.',
+    },
     // Dessine-moi : catégories des mots de la partie.
     drawCategories: {
       title: 'Quels mots dessiner ?',
@@ -555,7 +597,7 @@ export const strings = withNbspFr({
     played: 'Déjà fait',
     playedLabel: (title: string) => `${title}, déjà fait`,
     withLevel: (label: string, level: string) => `${label}, difficulté : ${level}`,
-    gameTypes: { quiz: 'Quiz', blindTest: 'Blind test', bluff: 'Bluff', draw: 'Gribouille' } satisfies Record<GameType, string>,
+    gameTypes: { quiz: 'Quiz', blindTest: 'Blind test', bluff: 'Bluff', draw: 'Gribouille', zoom: ZOOM_GAME_NAME } satisfies Record<QuizGameType, string>,
     // Fiche d'un blind test dont un morceau est marqué explicite par Deezer.
     explicitLyrics: 'Paroles explicites',
     soon: 'bientôt',
@@ -608,6 +650,8 @@ export const strings = withNbspFr({
     } satisfies Record<GameOption, { title: string; hint: string }>,
     comingSoon: 'bientôt',
     incompatible: 'incompatible avec ces réglages',
+    automaticImagesHint: 'Les images s’enchaînent seules',
+    zoomMeta: (images: number, minutes: number) => `${imageCount(images)} - environ ${minutes} min`,
     // isRound : Dessine-moi (des manches, pas des questions).
     meta: (questionCount: number, minutes: number, isRound = false) =>
       `${questionCount} ${isRound ? 'manches' : 'questions'} · environ ${minutes} min · jusqu’à ${MAX_PLAYERS} joueurs`,
@@ -655,7 +699,7 @@ export const strings = withNbspFr({
     row: {
       title: 'Équipes',
       teamCount: (count: number) => `${count} équipes`,
-      summary: (parts: string[]) => parts.join(' · '),
+      summary: (parts: string[], separator: string) => parts.join(` ${separator} `),
       drawAtLaunch: 'tirage au lancement',
       ready: 'équipes prêtes',
       incomplete: 'à compléter',
@@ -669,7 +713,7 @@ export const strings = withNbspFr({
       drawing: 'Tirage en cours…',
       // Joueurs placés et sans équipe, toujours visibles en tête de page.
       toAssign: (count: number) => `${count} joueur${count > 1 ? 's' : ''} à répartir`,
-      assignment: (placed: number, unassigned: number) => `${placed} placé${placed > 1 ? 's' : ''} · ${unassigned} sans équipe`,
+      assignment: (placed: number, unassigned: number, separator: string) => `${placed} placé${placed > 1 ? 's' : ''} ${separator} ${unassigned} sans équipe`,
       unassignedAlert: (count: number) =>
         `${count} joueur${count > 1 ? 's n’ont' : ' n’a'} pas d’équipe : impossible de lancer la partie tant qu’ils ne sont pas placés.`,
       redrawNow: 'Refaire le tirage',
@@ -705,12 +749,14 @@ export const strings = withNbspFr({
       outOf: (size: number) => `sur ${size}`,
       rankingTitle: 'Classement des équipes',
       mine: ' · ton équipe',
+      // Blur : aucun point médian.
+      mineImages: ' - ton équipe',
       points: (points: number) => formatNumber(Math.round(points)),
       endWinner: 'Votre équipe gagne !',
       endPlace: (place: string) => `Votre équipe est ${place} !`,
       you: 'Toi',
       bestOfTeam: 'Meilleur joueur de ton équipe',
-      playerDetail: (total: number, points: number) => `sur ${total} · ${formatNumber(points)} pts`,
+      playerDetail: (total: number, points: number, separator: string) => `sur ${total} ${separator} ${formatNumber(points)} pts`,
       showPlayers: 'Classement des joueurs',
       showTeams: 'Classement des équipes',
     },
@@ -760,6 +806,7 @@ export const strings = withNbspFr({
     },
     noPlayersShort: 'Aucun joueur pour l’instant',
     // Dessine-moi : des manches, pas des questions.
+    imagesMeta: (images: number, minutes: number) => `${imageCount(images)} - environ ${minutes} min`,
     roundsMeta: (roundCount: number, minutes: number) => `${roundCount} manches · environ ${minutes} min`,
     // Carte « Je joue aussi » au-dessus de « Réglages », et la feuille du prénom et de l'avatar de l'hôte.
     playAlso: {
@@ -790,6 +837,8 @@ export const strings = withNbspFr({
       roundsChoice: (rounds: number) => `${rounds} manches`,
       teamsTitle: 'Jouer en équipes',
       teamsHint: 'Le score d’une équipe est la moyenne de ses joueurs.',
+      // Blur : la meilleure réponse de l'équipe, pas une moyenne.
+      teamsImagesHint: 'L’équipe garde sa meilleure réponse à chaque image.',
       // Bloc réservé au développement (absent de l'app publiée).
       devTitle: 'Développement',
       devHint: 'Partie courte, un seul dessinateur. Absent de l’app publiée.',
@@ -807,6 +856,8 @@ export const strings = withNbspFr({
     launchButton: 'Lancer la partie',
     launching: 'Lancement…',
     loadingQuestions: 'Chargement des questions…',
+    loadingImages: 'Préparation des images…',
+    imagesError: 'Impossible de charger les images. Vérifie ta connexion.',
     preparingAudio: 'Préparation des extraits audio…',
     questionsError: 'Impossible de charger les questions du quiz. Vérifie ta connexion.',
     launchFailed: 'Le lancement a échoué. Réessaie dans un instant.',
@@ -819,6 +870,9 @@ export const strings = withNbspFr({
       noQuestions: 'Ce quiz n’a pas de question jouable.',
       blindTestDisabled: 'Le blind test n’est pas disponible pour le moment.',
       audioUnavailable: 'Extraits audio indisponibles. Vérifie ta connexion, puis réessaie.',
+      zoomDisabled: `${ZOOM_GAME_NAME} n’est pas disponible pour le moment.`,
+      tvMissing: 'Affiche d’abord la partie sur la TV.',
+      notEnoughImages: 'Il manque des images pour cette partie. Choisis à nouveau le jeu.',
       teamsTooFewPlayers: `Il faut au moins ${MIN_TEAM_GAME_PLAYERS} joueurs pour jouer par équipes.`,
       teamsUnassigned: 'Chaque joueur doit être dans une équipe.',
       teamTooSmall: `Il faut au moins ${MIN_TEAM_SIZE} joueurs par équipe.`,
@@ -856,7 +910,7 @@ export const strings = withNbspFr({
     stillOffline: 'Toujours pas de réseau',
     openSettings: 'Ouvrir les réglages',
     // Pendant une partie : bandeau en haut, à la place du panneau.
-    banner: 'Connexion perdue · reconnexion…',
+    banner: 'Connexion perdue - reconnexion…',
   },
   // Partie impossible à ouvrir (« Reprendre la partie », lien, code) : hôte et joueurs.
   gameUnavailable: {
@@ -978,6 +1032,8 @@ export const strings = withNbspFr({
       nextQuestion: 'Question suivante',
       finalRanking: 'Voir le classement final',
     } satisfies Record<SkipTarget, string>,
+    // Blur : des images, pas des questions (mêmes actions).
+    imageTargets: { firstQuestion: 'Passer à l’image 1', nextQuestion: 'Image suivante' } as Partial<Record<SkipTarget | AwaitingNext, string>>,
     // Pas à pas : gros bouton pendant l'attente, nommé d'après sa destination (même action que Passer).
     // Contrôle : gros bouton de la validation (avec les coches de l'hôte).
     validate: 'Valider les réponses',
@@ -1014,6 +1070,14 @@ export const strings = withNbspFr({
       title: 'Annuler la manche ?',
       message: 'Le mot sera donné et personne ne marquera de point pour cette manche.',
       confirm: 'Annuler la manche',
+      cancel: 'Continuer',
+    },
+    // Blur : image illisible ou erreur ; remplacée à la fin de la partie s'il reste une image de réserve.
+    cancelImage: 'Annuler l’image',
+    cancelImageConfirm: {
+      title: 'Annuler l’image ?',
+      message: 'La réponse sera donnée et personne ne marquera de point pour cette image.',
+      confirm: 'Annuler l’image',
       cancel: 'Continuer',
     },
     pause: 'Pause',
@@ -1088,6 +1152,8 @@ export const strings = withNbspFr({
     // En-tête des questions (maquette S1) : « Question 3 / 10 » à gauche, « 18 s » à droite.
     questionProgress: (index: number, count: number | undefined, isRound: boolean) =>
       `${isRound ? 'Manche' : 'Question'} ${index + 1}${count ? ` / ${count}` : ''}`,
+    // Blur : « Blur 3/10 », même écriture que sur la TV.
+    imageProgress: (number: number, total: number) => `${ZOOM_GAME_NAME} ${number}/${total}`,
     secondsShort: (seconds: number) => `${seconds} s`,
     secondsLeft: (seconds: number) => `${seconds} seconde${seconds > 1 ? 's' : ''} restante${seconds > 1 ? 's' : ''}`,
     points: (points: number) => `${formatNumber(points)} point${points > 1 ? 's' : ''}`,
@@ -1096,6 +1162,7 @@ export const strings = withNbspFr({
     starting: {
       title: 'Prêt ?',
       subtitle: 'Les questions s’affichent sur la télé',
+      imagesSubtitle: 'Les images s’affichent sur la télé',
       // Fin du 3-2-1 (même instant que sur la TV).
       go: 'GO !',
     },
@@ -1126,16 +1193,25 @@ export const strings = withNbspFr({
     },
     // Attente entre deux questions : étapes, compte à rebours et annonce de la question suivante.
     transition: {
-      steps: ['Réponse', 'Classement', 'Question suivante'],
+      // Question ; Dessine-moi : manche ; Blur : image.
+      steps: {
+        question: ['Réponse', 'Classement', 'Question suivante'],
+        round: ['Réponse', 'Classement', 'Manche suivante'],
+        image: ['Réponse', 'Classement', 'Image suivante'],
+      } satisfies Record<ProgressUnit, readonly string[]>,
       // Dernière question : la révélation mène directement au classement final.
       finalStep: 'Classement final',
-      nextQuestionIn: (seconds: number) => `Prochaine question dans ${seconds} s`,
-      // Dessine-moi : manches au lieu de questions.
-      roundSteps: ['Réponse', 'Classement', 'Manche suivante'],
-      nextRoundIn: (seconds: number) => `Prochaine manche dans ${seconds} s`,
-      announceRound: (roundNumber: number, roundCount: number) => `Manche ${roundNumber}/${roundCount}`,
+      nextIn: {
+        question: (seconds: number) => `Prochaine question dans ${seconds} s`,
+        round: (seconds: number) => `Prochaine manche dans ${seconds} s`,
+        image: (seconds: number) => `Prochaine image dans ${seconds} s`,
+      } satisfies Record<ProgressUnit, (seconds: number) => string>,
       finalRankingIn: (seconds: number) => `Classement final dans ${seconds} s`,
-      announce: (questionNumber: number, questionCount: number) => `Question ${questionNumber}/${questionCount}`,
+      announce: {
+        question: (number: number, total: number) => `Question ${number}/${total}`,
+        round: (number: number, total: number) => `Manche ${number}/${total}`,
+        image: (number: number, total: number) => `${ZOOM_GAME_NAME} ${number}/${total}`,
+      } satisfies Record<ProgressUnit, (number: number, total: number) => string>,
       announceHint: 'Prépare-toi !',
     },
     // Bluff (maquettes B1, B2, B3) : écrire une fausse réponse, attendre, voter, résultat.
@@ -1212,6 +1288,19 @@ export const strings = withNbspFr({
       notice: (count: number) => `Série de ${count} !`,
       badge: (count: number) => `Série de ${count}`,
     },
+    // Blur : résultat de l'équipe sous celui du joueur, et image annulée par l'hôte (mêmes mots que la TV).
+    zoom: {
+      // Pièce : score de la réponse du joueur, avant le frein de l'équipe (« TA RÉPONSE +775 »).
+      answerLabel: 'Ta réponse',
+      // « Pour l’équipe : +581 (1 mauvaise lettre) » ; sans mauvaise lettre, les points seuls.
+      teamResult: (points: number, wrongLetters: number) => {
+        const plural = wrongLetters > 1 ? 's' : '';
+        const letters = wrongLetters > 0 ? ` (${wrongLetters}\u00a0mauvaise${plural}\u00a0lettre${plural})` : '';
+        return `Pour l’équipe : +${formatNumber(points)}${letters}`;
+      },
+      cancelledTitle: 'Image annulée',
+      cancelledNote: 'Aucun point pour cette image',
+    },
     reveal: {
       titles: {
         correct: 'Bonne réponse !',
@@ -1285,7 +1374,6 @@ export const strings = withNbspFr({
     // Changer de jeu : accueil ouvert depuis la fin d'une partie, le salon reste ouvert.
     roomBanner: (code: string) => `Partie ${code} : choisis le prochain jeu. Les joueurs restent connectés.`,
     roomCancel: 'Annuler, revenir à la partie',
-    subtitle: 'Choisis un jeu pour commencer.',
     // Maquette J1 : rejoindre la partie d'un autre hôte avec son code.
     joinWithCode: 'J’ai un code : rejoindre une partie',
     games: {
@@ -1293,7 +1381,8 @@ export const strings = withNbspFr({
       blindTest: { name: 'Blind test', hint: 'Titre et artiste, à l’oreille.' },
       bluff: { name: 'Bluff', hint: 'Invente la fausse réponse.' },
       draw: { name: 'Gribouille', hint: 'Dessine, les autres devinent.' },
-    } satisfies Record<GameType, { name: string; hint: string }>,
+      zoom: { name: ZOOM_GAME_NAME, hint: 'Trouve l’image avant les autres.' },
+    } satisfies Record<QuizGameType, { name: string; hint: string }>,
     soonBadge: 'Bientôt',
     back: 'Retour à l’accueil',
   },

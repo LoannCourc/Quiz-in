@@ -1,0 +1,55 @@
+{
+  "id": "lo-hanafuda",
+  "theme": "Loisirs",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Les cartes uta-garuta",
+    "Les cartes ganjifa",
+    "Les cartes hanafuda",
+    "Les cartes de tarot"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Les cartes hanafuda",
+    "Hanafuda",
+    "Cartes hanafuda"
+  ],
+  "difficulty": 3,
+  "reason": "Départ sur une fleur, les cartes apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hanafuda_Koi-Koi_Setup_2.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Hanafuda_Koi-Koi_Setup_2.jpg",
+    "title": "Hanafuda Koi-Koi Setup 2",
+    "author": "Marcus Richert",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "lo-hanafuda-b025e88c45d8.jpg",
+    "width": 4938,
+    "height": 3294,
+    "sha256": "b025e88c45d8610832688e5a4d111a4256a0dba9a132f4ab1b6c5096a04c748d"
+  },
+  "visibleClue": "Petites cartes à bord noir illustrées de fleurs et de feuillages, sans chiffre ni texte.",
+  "shortTitle": "Cartes japonaises hanafuda",
+  "crop": {
+    "width": 4938,
+    "x": 0,
+    "y": 82
+  },
+  "focus": {
+    "x": 0.42,
+    "y": 0.47
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "d028eb6ef2b04627"
+}

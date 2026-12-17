@@ -11,6 +11,12 @@ interface ImportMetaEnv {
   readonly VITE_FIREBASE_APP_ID?: string
   // Développement : « 1 » branche la TV sur les émulateurs locaux (lib/firebase.ts).
   readonly VITE_FIREBASE_EMULATOR?: string
+  // Canal d'essai de Blur : « 1 » ajoute au build la partie d'essai et ses images (vite.config.ts, ZoomTrialSlot).
+  readonly VITE_BLUR_ESSAI?: string
+  // TV d'essai du projet de test : « 1 », écrit par scripts/test-project/blur.mjs (shared/testSites.ts).
+  readonly VITE_TEST_SITES?: string
+  // Développement : site des joueurs servi par le PC (src/config.ts).
+  readonly VITE_PLAYERS_SITE_URL?: string
 }
 
 // Version de la TV (vite.config.ts) : heure de construction (ISO) et commit.

@@ -1,0 +1,27 @@
+{
+  "id": "sp-aviron",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Sculler_(34910923461).jpg",
+  "consultedAt": "2026-12-17T10:29:14.597Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ASculler+%2834910923461%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1191439603,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Ed Dunens",
+    "Credit": "Sculler",
+    "DateTimeOriginal": "2017-06-02 08:32",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "sp-aviron-page.html",
+  "sha256": "02165a71d2896d3a4729253d921ecc012c0131e90a76a62c199ab705b32c82ea"
+}

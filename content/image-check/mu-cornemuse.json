@@ -1,0 +1,57 @@
+{
+  "id": "mu-cornemuse",
+  "theme": "Musique",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un hautbois",
+    "Une cornemuse",
+    "Une bombarde",
+    "Un accordéon"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Une cornemuse",
+    "Cornemuse",
+    "Une musette",
+    "Musette de cour"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur le tissu de la poche, les tuyaux apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Musette_de_Cour_MET_DP167857.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Musette_de_Cour_MET_DP167857.jpg",
+    "title": "Musette de Cour",
+    "author": "Auteur inconnu",
+    "pageAuthor": "Unknown author Unknown author",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "mu-cornemuse-e9f13868705a.jpg",
+    "width": 4000,
+    "height": 3000,
+    "sha256": "e9f13868705acabaeec6dcc10b08eee7ee8bda8cf92888ad05b25cabf5b0e25e"
+  },
+  "visibleClue": "Une poche de tissu reliée à des tuyaux percés de trous ; un petit soufflet la remplit d’air.",
+  "shortTitle": "Une musette de cour, cornemuse française",
+  "crop": {
+    "width": 4000,
+    "x": 0,
+    "y": 232
+  },
+  "focus": {
+    "x": 0.55,
+    "y": 0.3
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "af73b3ecf90800b7"
+}

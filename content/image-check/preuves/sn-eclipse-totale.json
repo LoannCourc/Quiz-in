@@ -1,0 +1,27 @@
+{
+  "id": "sn-eclipse-totale",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:The_total_solar_eclipse_of_21_August_2017_(eso1822i).jpg",
+  "consultedAt": "2026-12-16T16:42:15.330Z",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThe+total+solar+eclipse+of+21+August+2017+%28eso1822i%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 4.0",
+  "declared": {
+    "revision": 1269377626,
+    "License": "cc-by-4.0",
+    "LicenseShortName": "CC BY 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "UsageTerms": "Creative Commons Attribution 4.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "ESO/ P. Horálek / Solar Wind Sherpas project",
+    "Credit": "This media was produced by the European Southern Observatory (ESO), under the identifier eso1822i This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .",
+    "DateTimeOriginal": "4 July 2018 (upload date)",
+    "licenseTemplates": [
+      "Cc-by-4.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "sn-eclipse-totale-page.html",
+  "sha256": "3899446f13b5c684117b017a35926ec62f613c27f50618e7568baad44f520b87"
+}

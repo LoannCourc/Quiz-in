@@ -1,0 +1,38 @@
+{
+  "id": "ci-arroseur-arrose",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Cin%C3%A9matographe_Lumi%C3%A8re_-_affiche_-_Marcellin_Auzolle_-_btv1b9005853r.jpg",
+  "consultedAt": "2026-12-16T20:31:11.909Z",
+  "license": "PDM-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ACin%C3%A9matographe+Lumi%C3%A8re+-+affiche+-+Marcellin+Auzolle+-+btv1b9005853r.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Public domain",
+  "declared": {
+    "revision": 1113563779,
+    "License": "pd",
+    "LicenseShortName": "Public domain",
+    "LicenseUrl": "",
+    "UsageTerms": "Public domain",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Auzolle, Marcellin (1842-1942). Illustrateur",
+    "Credit": "Bibliothèque nationale de France",
+    "DateTimeOriginal": "1896 date QS:P571,+1896-00-00T00:00:00Z/9",
+    "licenseTemplates": [
+      "Cc-pd-mark-footer",
+      "PD-France",
+      "PD-France/en",
+      "PD-France/lang",
+      "PD-France/layout",
+      "PD-Layout",
+      "PD-US-expired",
+      "PD-US-expired-text",
+      "PD-US-expired/en",
+      "PD-US-expired/layout",
+      "PD-old-X-expired",
+      "PD-old-auto-expired",
+      "PD-old-text"
+    ]
+  },
+  "pageCopy": "ci-arroseur-arrose-page.html",
+  "sha256": "bf6c8face7a18e06b2808fbfbf174d7c7d2e2c4cf59814dcf13f43d577e02a4e"
+}

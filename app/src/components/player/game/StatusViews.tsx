@@ -17,13 +17,13 @@ import { Ranking } from './RankingList';
 
 const STARTING_RING_SIZE = 200;
 
-export function StartingView({ timing }: { timing: PhaseTiming }) {
+export function StartingView({ timing, isImages }: { timing: PhaseTiming; isImages: boolean }) {
   const step = useStartingStep(timing);
   return (
     <View style={styles.centeredBlock}>
       <Text style={textStyles.hero}>{strings.game.starting.title}</Text>
       <Countdown {...timing} size={STARTING_RING_SIZE} label={step === 'go' ? strings.game.starting.go : String(step)} />
-      <Text style={[textStyles.label, styles.centered]}>{strings.game.starting.subtitle}</Text>
+      <Text style={[textStyles.label, styles.centered]}>{isImages ? strings.game.starting.imagesSubtitle : strings.game.starting.subtitle}</Text>
     </View>
   );
 }

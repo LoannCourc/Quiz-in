@@ -1,6 +1,6 @@
-import { HOME_TILE_METRICS, showsTileHint, type HomeTileDensity } from '@shared/homeLayout';
+import { homeHintSize, HOME_MAX_FONT_SCALE, HOME_TILE_LINE_HEIGHT, HOME_TILE_MAX_HEIGHT, HOME_TILE_METRICS, showsTileHint, type HomeTileDensity } from '@shared/homeLayout';
 import type { GameTileState } from '@shared/quizCatalog';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 
 import { ButtonLabel } from '@/components/ui/ButtonLabel';
 import type { MeasureTarget } from '@/components/ui/measureTarget';
@@ -11,29 +11,38 @@ import { Spacing } from '@/constants/theme';
 import { GameIcon } from './GameIcon';
 
 const BORDER = 4;
+const LONGEST_HINT = Math.max(...Object.values(strings.home.games).map((game) => game.hint.length));
+// Étiquette « Bientôt », à côté du nom : elle laisse la largeur à la phrase du jeu.
+const BADGE_MAX_FONT_SCALE = 1.2;
+
+function lineOf(fontSize: number) {
+  return { fontSize, lineHeight: Math.round(fontSize * HOME_TILE_LINE_HEIGHT) };
+}
 
 interface GameTileProps {
   game: GameType;
   onPress: () => void;
-  // soon : jeu coupé à distance, étiquette « Bientôt » en haut à droite, tuile éteinte, non cliquable.
+  // soon : jeu coupé à distance, étiquette « Bientôt » à côté du nom, ligne éteinte, non cliquable.
   // pending : interrupteur pas encore confirmé, tuile éteinte, non cliquable, sans étiquette.
   state?: GameTileState;
   // Accueil sans défilement : densité choisie d'après la hauteur disponible (shared/homeLayout.ts), et la
-  // tuile remplit sa rangée.
+  // ligne prend sa part de la hauteur.
   density?: HomeTileDensity;
   fill?: boolean;
   // Tutoriel d'accueil : tuile mesurée pour la mettre en avant.
   target?: MeasureTarget;
 }
 
-// Tuile d'un jeu de l'accueil (maquette H1) : fond de la couleur du jeu, bord blanc, ombre dure encre,
-// illustration du jeu posée sur la couleur de la tuile (son cerne bleu nuit la détache), nom et phrase en
-// encre (ButtonLabel : jamais coupés). Une tuile « Bientôt » (jeu coupé à distance) reste visible mais ne
+// Ligne d'un jeu de l'accueil (maquette C) : fond de la couleur du jeu, bord blanc, ombre dure encre ; à gauche
+// l'illustration du jeu posée sur la couleur (son cerne bleu nuit la détache), puis le nom et la phrase en encre,
+// une ligne chacun, jamais coupés. Une ligne « Bientôt » (jeu coupé à distance) reste visible mais ne
 // s'ouvre pas.
 export function GameTile({ game, onPress, state = 'open', density = 'normal', fill = false, target }: GameTileProps) {
   const color = AppColors.gameTiles[game];
   const isOff = state !== 'open';
-  const { icon, padding, gap } = HOME_TILE_METRICS[density];
+  const { icon, padding, name: nameSize } = HOME_TILE_METRICS[density];
+  const { width, fontScale } = useWindowDimensions();
+  const hintSize = homeHintSize(density, LONGEST_HINT, width, fontScale);
   const { name, hint } = strings.home.games[game];
   return (
     <Pressable
@@ -46,37 +55,54 @@ export function GameTile({ game, onPress, state = 'open', density = 'normal', fi
       style={({ pressed }) => [
         styles.tile,
         fill && styles.fill,
-        { backgroundColor: color, paddingVertical: padding, gap },
+        { backgroundColor: color, paddingVertical: padding },
         pressed && styles.pressed,
         isOff && styles.soon,
       ]}>
-      {state === 'soon' && (
-        <View style={styles.badge}>
-          <Text style={styles.badgeText}>{strings.home.soonBadge}</Text>
-        </View>
-      )}
       <GameIcon game={game} size={icon} color={AppColors.onGameTile} />
-      <ButtonLabel style={styles.name}>{name}</ButtonLabel>
-      {showsTileHint(density) && <ButtonLabel style={styles.hint}>{hint}</ButtonLabel>}
+      <View style={styles.texts}>
+        <View style={styles.nameRow}>
+          <ButtonLabel inRow maxLines={1} style={[styles.name, lineOf(nameSize)]}>
+            {name}
+          </ButtonLabel>
+          {state === 'soon' && (
+            <View style={styles.badge}>
+              <Text style={styles.badgeText} maxFontSizeMultiplier={BADGE_MAX_FONT_SCALE}>
+                {strings.home.soonBadge}
+              </Text>
+            </View>
+          )}
+        </View>
+        {showsTileHint(density) && (
+          <Text numberOfLines={1} maxFontSizeMultiplier={HOME_MAX_FONT_SCALE} style={[styles.hint, lineOf(hintSize)]}>
+            {hint}
+          </Text>
+        )}
+      </View>
     </Pressable>
   );
 }
 
 const styles = StyleSheet.create({
   tile: {
-    flexBasis: '47%',
-    flexGrow: 1,
+    flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'center',
-    paddingHorizontal: Spacing.two,
+    gap: Spacing.three,
+    paddingHorizontal: Spacing.three,
     borderRadius: AppSizes.radiusCard,
     borderWidth: BORDER,
     borderColor: AppColors.gameTileBorder,
     boxShadow: AppShadows.hardInk,
   },
-  // Rangée de l'accueil sans défilement : la tuile en prend la moitié et toute la hauteur.
+  // Accueil sans défilement : les lignes se partagent la hauteur, plafonnées sur un grand écran.
   fill: {
-    flexBasis: 0,
+    flex: 1,
+    minHeight: 0,
+    maxHeight: HOME_TILE_MAX_HEIGHT,
+  },
+  texts: {
+    flex: 1,
+    minWidth: 0,
   },
   pressed: {
     transform: [{ translateY: 4 }],
@@ -85,20 +111,22 @@ const styles = StyleSheet.create({
   soon: {
     opacity: 0.5,
   },
+  nameRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: Spacing.two,
+  },
   name: {
     color: AppColors.onGameTile,
     fontFamily: AppFonts.black,
-    fontSize: 20,
+    textAlign: 'left',
   },
   hint: {
     color: AppColors.onGameTile,
     fontFamily: AppFonts.bold,
-    fontSize: 14,
+    textAlign: 'left',
   },
   badge: {
-    position: 'absolute',
-    top: Spacing.two,
-    right: Spacing.two,
     paddingHorizontal: Spacing.two,
     paddingVertical: 2,
     borderRadius: AppSizes.radiusPill,

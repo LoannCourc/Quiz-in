@@ -1,0 +1,27 @@
+{
+  "id": "lo-hanafuda",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Hanafuda_Koi-Koi_Setup_2.jpg",
+  "consultedAt": "2026-12-17T08:18:09.240Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AHanafuda+Koi-Koi+Setup+2.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1291543641,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Marcus Richert",
+    "Credit": "This image includes elements from this file:",
+    "DateTimeOriginal": "2021-02-22",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "lo-hanafuda-page.html",
+  "sha256": "b025e88c45d8610832688e5a4d111a4256a0dba9a132f4ab1b6c5096a04c748d"
+}

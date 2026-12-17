@@ -1,0 +1,27 @@
+{
+  "id": "sn-cameleon",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Blue-legged_Chameleon_(Calumma_crypticum),_Ranomafana_National_Park,_Madagascar_(11389223796).jpg",
+  "consultedAt": "2026-12-16T16:40:20.832Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ABlue-legged+Chameleon+%28Calumma+crypticum%29%2C+Ranomafana+National+Park%2C+Madagascar+%2811389223796%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1142961774,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Frank Vassen from Brussels, Belgium",
+    "Credit": "Blue-legged Chameleon (Calumma crypticum), Ranomafana National Park, Madagascar",
+    "DateTimeOriginal": "2013-12-07 18:54",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "sn-cameleon-page.html",
+  "sha256": "4b287b4901e82dc34518d72f6bdbb212aadf24017a25c5c73a0a622098134ecb"
+}

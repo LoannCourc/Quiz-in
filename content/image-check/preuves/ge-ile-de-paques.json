@@ -1,0 +1,27 @@
+{
+  "id": "ge-ile-de-paques",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Moai_at_Rano_Raraku_-_Easter_Island_(5956405378).jpg",
+  "consultedAt": "2026-12-15T15:17:59.594Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AMoai+at+Rano+Raraku+-+Easter+Island+%285956405378%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1171054905,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "TravelingOtter",
+    "Credit": "Moai at Rano Raraku - Easter Island",
+    "DateTimeOriginal": "Taken on 30 December 2010, 17:20",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "ge-ile-de-paques-page.html",
+  "sha256": "eec81f0ce14ff3fba17ff7f54d2aafd46e9b162e5968a6d8cc8f21acdbc21787"
+}

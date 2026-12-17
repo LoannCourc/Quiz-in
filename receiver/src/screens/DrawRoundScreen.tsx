@@ -96,7 +96,7 @@ export function DrawRevealScreen({ session, roomCode }: { session: PublicSession
           </h1>
           {drawerName && <p className="draw-reveal-by">{strings.draw.drawnBy(drawerName)}</p>}
           {isCancelled && <p className="draw-reveal-cancelled">{strings.draw.cancelled}</p>}
-          {countdown && <NextQuestionLine countdown={countdown} isRound />}
+          {countdown && <NextQuestionLine countdown={countdown} unit="round" />}
         </aside>
       </div>
       <HostWaitBanner session={session} />

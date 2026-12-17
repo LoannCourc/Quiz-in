@@ -1,0 +1,54 @@
+{
+  "id": "sn-paon",
+  "theme": "Sciences et nature",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un perroquet",
+    "Un martin-pêcheur",
+    "Un paon",
+    "Un faisan"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Un paon",
+    "Paon",
+    "Paon bleu"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur des plumes bleues qui évoquent plusieurs oiseaux ; l'aigrette de la tête donne la réponse. Remplace une coccinelle trop petite dans sa photo.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pavo_Real_Venezolano.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Pavo_Real_Venezolano.jpg",
+    "title": "Pavo Real Venezolano",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "sn-paon-d2cbcad76211.jpg",
+    "width": 3819,
+    "height": 2848,
+    "sha256": "d2cbcad76211be9c9eacc61c77dd7d85341137fde8b5ebaef388a506b241c6ab"
+  },
+  "shortTitle": "Paon bleu",
+  "crop": {
+    "width": 3819,
+    "x": 0,
+    "y": 214
+  },
+  "focus": {
+    "x": 0.4093,
+    "y": 0.8832
+  },
+  "zoom": 5.6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "2ff7310e851c6b63"
+}

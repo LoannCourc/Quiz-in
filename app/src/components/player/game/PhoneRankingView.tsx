@@ -8,6 +8,7 @@ import { CountUpText, popScale, useEntrance, useLoop, useReduceMotion } from '@/
 import { AppColors, AppFonts, AppShadows, AppSizes, DISPLAY_LINE_HEIGHT, RankCardGradient, TEXT_FIT_SAFETY } from '@/constants/appTheme';
 import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
+import { progressText } from '@/lib/progressText';
 
 const texts = strings.game.ranking;
 
@@ -34,7 +35,7 @@ const ROW_GAP_TIGHT = 3;
 const SMALL_SCREEN_HEIGHT = 700;
 
 // Classement du téléphone après chaque question : ta place en vedette, puis le top 5.
-export function PhoneRankingView({ session, uid, isRound }: { session: PublicSession; uid: PlayerId; isRound: boolean }) {
+export function PhoneRankingView({ session, uid }: { session: PublicSession; uid: PlayerId }) {
   const ranking = phoneRanking(session, uid);
   const isAnimated = !useReduceMotion();
   const isSmall = useWindowDimensions().height < SMALL_SCREEN_HEIGHT;
@@ -56,7 +57,7 @@ export function PhoneRankingView({ session, uid, isRound }: { session: PublicSes
           {texts.title}
         </Text>
         <Text style={styles.progress} numberOfLines={1}>
-          {strings.game.questionProgress(session.currentIndex, session.questionCount, isRound)}
+          {progressText(session)}
         </Text>
       </View>
       {ranking.me && <PlaceCard me={ranking.me} isAnimated={isAnimated} isSmall={isSmall} />}

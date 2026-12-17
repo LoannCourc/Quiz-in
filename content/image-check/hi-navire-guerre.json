@@ -1,0 +1,56 @@
+{
+  "id": "hi-navire-guerre",
+  "theme": "Histoire",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un baleinier",
+    "Un navire de guerre",
+    "Un navire marchand",
+    "Un bateau de pêche"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Un navire de guerre",
+    "Vaisseau de guerre",
+    "Bateau de guerre",
+    "Navire de guerre à voiles"
+  ],
+  "difficulty": 2,
+  "visibleClue": "Deux rangées de canons sur toute la longueur de la coque.",
+  "reason": "Maquette ancienne d'un vaisseau de guerre. Départ sur la coque et ses canons : sans doute la plus facile dès le début, à juger dans la page.",
+  "source": {
+    "kind": "rijksmuseum",
+    "pageUrl": "https://www.rijksmuseum.nl/en/collection/NG-MC-651",
+    "imageUrl": "https://iiif.micr.io/BsWYL/full/max/0/default.jpg",
+    "title": "Model of the William Rex",
+    "author": "Cornelis Moerman, Adriaen de Vriend, Adriaen Davidsen",
+    "sourceName": "Rijksmuseum",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "hi-navire-guerre-0b97bdb2b2dc.jpg",
+    "width": 6462,
+    "height": 5874,
+    "sha256": "0b97bdb2b2dc760238f847358c545607110f2f3d10ee78493915e8cacf48d6ca"
+  },
+  "shortTitle": "Maquette du William Rex",
+  "crop": {
+    "width": 6462,
+    "x": 0,
+    "y": 1700
+  },
+  "focus": {
+    "x": 0.7987,
+    "y": 0.6248
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "509e396600db4cd2"
+}

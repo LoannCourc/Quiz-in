@@ -11,7 +11,7 @@ const OUT = join(import.meta.dirname, '..', 'src', 'components', 'ui', 'iconAsse
 
 // Ensembles connus : toujours présents dans la table (vides si le dossier manque), pour que le typage des
 // écrans ne dépende pas des fichiers livrés.
-const SETS = ['jeux', 'themes', 'blind-test', 'genres', 'gribouille', 'reseaux']
+const SETS = ['jeux', 'themes', 'blind-test', 'genres', 'gribouille', 'blur', 'reseaux']
 
 // Identifiant utilisable tel quel dans le code et comme nom de fichier.
 const ID_PATTERN = /^[A-Za-z][A-Za-z0-9-]*$/

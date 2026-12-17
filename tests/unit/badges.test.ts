@@ -19,6 +19,7 @@ import {
   type FinishedGame,
   type PlayerGameOutcome,
 } from '../../shared/badges'
+import { openGamesOf } from '../../shared/quizCatalog'
 
 const OPEN: readonly BadgeGame[] = ['quiz', 'bluff', 'draw']
 const NOW = 1_000
@@ -164,6 +165,18 @@ describe('Badges : Touche-à-tout (jeux ouverts)', () => {
     expect(later.state.unlocked['allRounder.1']).toBe(NOW)
     expect(later.unlocked).not.toContain('allRounder.2')
     expect(tierReached(later.state.counters, 'allRounder', OPEN)).toBe(2)
+  })
+
+  test('Blur : compté seulement quand il est ouvert ; un badge déjà gagné reste', () => {
+    const open = (zoom: unknown) => openGamesOf({ blindTest: null, draw: null, zoom })
+    const three = each(['quiz', 'bluff', 'draw'])
+    const closed = play(three, open(false))
+    expect(closed.unlocked).toContain('allRounder.1')
+    expect(play(three, open(null)).unlocked).toContain('allRounder.1')
+    const waiting = play(three, open(true))
+    expect(waiting.unlocked).not.toContain('allRounder.1')
+    expect(play(each(['zoom']), open(true), waiting.state).unlocked).toContain('allRounder.1')
+    expect(play([game()], open(true), closed.state).state.unlocked['allRounder.1']).toBe(NOW)
   })
 })
 

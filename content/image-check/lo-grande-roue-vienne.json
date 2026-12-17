@@ -1,0 +1,57 @@
+{
+  "id": "lo-grande-roue-vienne",
+  "theme": "Loisirs",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "La Grande Roue de Vienne",
+    "La Grande Roue de Paris",
+    "Le London Eye",
+    "La Grande Roue de Blackpool"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "La Grande Roue de Vienne",
+    "Grande Roue de Vienne",
+    "Wiener Riesenrad",
+    "La Grande Roue du Prater",
+    "Prater"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur les poutres de fer, la roue et ses wagons apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Wiener_Riesenrad_(7815691412).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Wiener_Riesenrad_%287815691412%29.jpg",
+    "title": "Wiener Riesenrad (7815691412)",
+    "author": "Miguel Mendez from Malahide, Ireland",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "lo-grande-roue-vienne-73a014d2e8f5.jpg",
+    "width": 5312,
+    "height": 4000,
+    "sha256": "73a014d2e8f58faf8097ab052138b9a527fcad806b5a675bc909023253bef88f"
+  },
+  "visibleClue": "Grandes cabines rouges en forme de wagon, peu nombreuses, sur une roue de fer ancienne.",
+  "shortTitle": "La Grande Roue du Prater, à Vienne",
+  "crop": {
+    "width": 5312,
+    "x": 0,
+    "y": 40
+  },
+  "focus": {
+    "x": 0.4,
+    "y": 0.65
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "3e5bfa92a8f092c9"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "cg-grande-vague",
+  "pageUrl": "https://www.metmuseum.org/art/collection/search/39799",
+  "consultedAt": "2026-12-15T15:21:53.717Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39799",
+  "licenseText": "isPublicDomain = true : « indicates an artwork in the Public Domain ». Documentation de l’API du Met (https://metmuseum.github.io/) : « gives access to all of The Met’s Open Access data and to corresponding high resolution images (JPEG format) that are in the public domain ». Open Access du Met : Creative Commons Zero (CC0), signalé par une icône sur la page de l’œuvre (https://github.com/metmuseum/openaccess).",
+  "declared": {
+    "objectID": 39799,
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP141042.jpg",
+    "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), or The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+    "artistDisplayName": "Katsushika Hokusai",
+    "artistEndDate": "1849",
+    "objectDate": "ca. 1830–32",
+    "creditLine": "The Howard Mansfield Collection, Purchase, Rogers Fund, 1936",
+    "rightsAndReproduction": ""
+  },
+  "pageCopy": null,
+  "sha256": "377ae80ab5641ede69922f2efd7b475385d65eef6c0eacc55fd204c91f84d94d"
+}

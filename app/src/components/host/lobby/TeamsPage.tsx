@@ -1,6 +1,7 @@
 import { teamDrawTimeline } from '@shared/teamDraw';
 import { drawsAtLaunch, lobbyTeamRefusal, teamAssignment, teamModeOf } from '@shared/teams';
 import type { PlayerId, Session, TeamId, TeamMode } from '@shared/types';
+import { isImageGame } from '@shared/zoomGame';
 import { useEffect } from 'react';
 import { BackHandler, Pressable, StyleSheet, Text, View } from 'react-native';
 
@@ -109,7 +110,7 @@ export function TeamsPage({ session, onMode, onCount, onAssign, onDraw, onClose,
         <Text style={styles.title}>{composer.title}</Text>
         <Text style={styles.count}>{strings.teams.playerCount(playerCount)}</Text>
       </View>
-      <Text style={styles.assignment}>{hasTeams ? page.assignment(placed, unassigned) : page.toAssign(playerCount)}</Text>
+      <Text style={styles.assignment}>{hasTeams ? page.assignment(placed, unassigned, isImageGame(session.settings) ? '-' : '·') : page.toAssign(playerCount)}</Text>
       {hasTeams && unassigned > 0 && (
         <View style={styles.alert}>
           <Text style={styles.alertText}>{page.unassignedAlert(unassigned)}</Text>

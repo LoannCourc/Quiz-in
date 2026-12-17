@@ -13,6 +13,8 @@ import { groupFreeAnswers, publicFreeAnswerGroups } from '@shared/freeAnswers'
 import { revealDurationS } from '@shared/gameFlow'
 import { computeRanks } from '@shared/ranking'
 import { activeTeams } from '@shared/teams'
+import { ZOOM_CHOICE_MS } from '@shared/zoom'
+import { zoomPoints } from '@shared/zoomGame'
 import type {
   Answer,
   AnswerMode,
@@ -458,4 +460,36 @@ export function withLongNames(session: PublicSession): PublicSession {
     Object.entries(session.players).map(([id, player], index) => [id, { ...player, name: LONG_NAMES[index % LONG_NAMES.length] }]),
   )
   return { ...session, players }
+}
+
+// Blur (&mode=zoom) : une image d'essai (demo/zoomTrialImages.ts) à la place de la question du Quiz. answeredCount
+// joueurs ont répondu, un sur trois à côté ; isCancelled : image annulée par l'hôte.
+export function withDemoZoom(session: PublicSession, question: Question, answeredCount: number, isCancelled: boolean): PublicSession {
+  const index = session.currentIndex
+  const answered = Object.keys(session.players).slice(0, answeredCount)
+  const choices = answered.map((id, position) => ({ id, choice: position % 3 === 2 ? (question.correctIndex + 1 + (position % 2)) % 4 : question.correctIndex, at: 2_500 + position * 900 }))
+  const results = Object.fromEntries(
+    choices.map(({ id, choice, at }) => {
+      const correct = choice === question.correctIndex
+      return [id, { correct, points: correct ? zoomPoints(at, ZOOM_CHOICE_MS) : 0 }]
+    }),
+  )
+  const hasReveal = session.status === 'reveal' || session.status === 'scores'
+  const { text, options, difficulty, image } = question
+  return {
+    ...session,
+    settings: { ...session.settings, answerMode: 'choice', images: true, speedBonus: false },
+    phaseEndsAt: session.status === 'question' ? session.phaseStartedAt + ZOOM_CHOICE_MS : session.phaseEndsAt,
+    currentQuestion: { text, options, difficulty, timeLimit: ZOOM_CHOICE_MS / 1000 },
+    answeredBy: isCancelled ? undefined : { [index]: Object.fromEntries(answered.map((id) => [id, true as const])) },
+    cancelledImages: isCancelled ? { [index]: true } : undefined,
+    reveal: hasReveal
+      ? {
+          correctAnswer: options[question.correctIndex],
+          image: image?.credit,
+          stats: isCancelled ? {} : { choiceCounts: options.map((_, option) => choices.filter(({ choice }) => choice === option).length) },
+          results: isCancelled ? {} : results,
+        }
+      : undefined,
+  }
 }

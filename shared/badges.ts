@@ -130,7 +130,7 @@ export function emptyBadgeState(): BadgeState {
       winStreak: 0,
       bestWinStreak: 0,
       maxPlayers: 0,
-      perGame: { quiz: 0, blindTest: 0, bluff: 0, draw: 0 },
+      perGame: { quiz: 0, blindTest: 0, bluff: 0, draw: 0, zoom: 0 },
       maxQuizQuestions: 0,
       fastestCorrectMs: null,
       bluffFooled: 0,
@@ -305,7 +305,7 @@ export function parseBadgeState(raw: unknown): ParsedBadgeState {
         .filter((key) => typeof empty.counters[key] === 'number')
         .map((key) => [key, count(source[key])]),
     ),
-    perGame: { quiz: count(perGame.quiz), blindTest: count(perGame.blindTest), bluff: count(perGame.bluff), draw: count(perGame.draw) },
+    perGame: { quiz: count(perGame.quiz), blindTest: count(perGame.blindTest), bluff: count(perGame.bluff), draw: count(perGame.draw), zoom: count(perGame.zoom) },
     fastestCorrectMs: typeof fastest === 'number' && Number.isFinite(fastest) && fastest >= 0 ? fastest : null,
     playedDays: [...new Set(strings(source.playedDays).filter((day) => /^\d{4}-\d{2}-\d{2}$/.test(day)))].slice(0, LOYAL_DAYS_KEPT),
   }

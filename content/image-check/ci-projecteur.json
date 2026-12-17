@@ -1,0 +1,55 @@
+{
+  "id": "ci-projecteur",
+  "theme": "Cinéma et séries",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un projecteur de cinéma",
+    "Une machine à coudre",
+    "Un microphone",
+    "Une moto"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Un projecteur de cinéma",
+    "Projecteur de cinéma",
+    "Un projecteur",
+    "Projecteur de films"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur les ailettes de métal, les bobines apparaissent à la fin.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Revere_8mm_projector_circa_1941.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Revere_8mm_projector_circa_1941.jpg",
+    "title": "Revere 8mm projector circa 1941",
+    "author": "Kevin Stanchfield from Valencia, CA., America",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "ci-projecteur-5b413f8556e6.jpg",
+    "width": 3648,
+    "height": 2736,
+    "sha256": "5b413f8556e6ce6aac398a1a0be6d15bc0d1dc4ba6f05338aca299113ccbb472"
+  },
+  "shortTitle": "Un projecteur de films des années 1940",
+  "crop": {
+    "width": 3648,
+    "x": 0,
+    "y": 212
+  },
+  "focus": {
+    "x": 0.2,
+    "y": 0.45
+  },
+  "zoom": 5.1,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "7012f0f00b796eca"
+}

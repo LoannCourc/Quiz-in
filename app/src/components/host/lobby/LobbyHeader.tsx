@@ -4,6 +4,7 @@ import { gameQuestionCount, poolOf } from '@shared/questionPool';
 import { estimateGameMinutes, playedQuizName } from '@shared/quizCatalog';
 import { parseQuizSummary } from '@shared/quizValidation';
 import type { QuizSummary, SessionSettings } from '@shared/types';
+import { isImageGame } from '@shared/zoomGame';
 import { useMemo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
@@ -26,6 +27,9 @@ export function LobbyHeader({ quizId, drawRounds, settings }: { quizId: string; 
   const pool = poolOf(settings);
   if (pool) {
     const count = gameQuestionCount(settings);
+    if (isImageGame(settings)) {
+      return <LobbyTitle title={strings.home.games.zoom.name} meta={strings.hostLobby.imagesMeta(count, estimateGameMinutes(count, settings))} />;
+    }
     const gameType = pool.kind === 'themes' ? 'quiz' : 'bluff';
     return <LobbyTitle title={strings.home.games[gameType].name} meta={strings.hostLobby.quizMeta(count, estimateGameMinutes(count, settings))} />;
   }

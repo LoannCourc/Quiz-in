@@ -3,6 +3,7 @@ import type { PublicSession } from '@shared/types'
 import { useEffect, useState } from 'react'
 
 import { RingArcs } from '../components/Countdown'
+import { headerProgress, progressUnitOf } from '../lib/answerLayout'
 import { phaseAnimation } from '../lib/phaseAnimation'
 import { estimateServerNow, useServerTimeOffset } from '../lib/serverTime'
 import { strings } from '../strings'
@@ -32,10 +33,10 @@ export function StartingScreen({ session }: { session: PublicSession }) {
 
 // Début de partie : « La première question arrive… » ; Pas à pas, avant la question suivante : son numéro.
 function startingHint(session: PublicSession): string {
-  if (session.currentIndex === 0) return strings.starting.firstQuestion
-  const number = session.currentIndex + 1
-  const total = session.questionCount ?? number
-  return session.settings.answerMode === 'draw' ? strings.starting.nextRound(number, total) : strings.starting.nextQuestion(number, total)
+  if (session.currentIndex === 0) return progressUnitOf(session) === 'image' ? strings.starting.firstImage : strings.starting.firstQuestion
+  const { questionIndex, questionCount } = headerProgress(session)
+  const number = questionIndex + 1
+  return strings.starting.next[progressUnitOf(session)](number, questionCount ?? number)
 }
 
 function remainingMs(phaseEndsAt: number, offsetMs: number): number {

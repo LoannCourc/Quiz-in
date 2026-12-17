@@ -1,0 +1,27 @@
+{
+  "id": "sn-pissenlit",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:When_I_was_a_child_-_Flickr_-_jeannie_debs.jpg",
+  "consultedAt": "2026-12-16T16:39:58.364Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AWhen+I+was+a+child+-+Flickr+-+jeannie+debs.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 902211726,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "jeannie debs",
+    "Credit": "When I was a child",
+    "DateTimeOriginal": "Taken on 6 May 2016, 13:49",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "sn-pissenlit-page.html",
+  "sha256": "6cee4bbc37f21d06704bfde9f22e433ffd5dab473205d37c09eef92056d4e0af"
+}

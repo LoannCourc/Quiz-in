@@ -1,0 +1,27 @@
+{
+  "id": "lo-grande-roue-vienne",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Wiener_Riesenrad_(7815691412).jpg",
+  "consultedAt": "2026-12-17T08:17:04.330Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AWiener+Riesenrad+%287815691412%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1158194865,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Miguel Mendez from Malahide, Ireland",
+    "Credit": "Wiener Riesenrad",
+    "DateTimeOriginal": "2012-08-16 17:43",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "lo-grande-roue-vienne-page.html",
+  "sha256": "73a014d2e8f58faf8097ab052138b9a527fcad806b5a675bc909023253bef88f"
+}

@@ -19,18 +19,13 @@ import { strings } from '@/constants/strings';
 import { useLiveValue } from '@/hooks/useLiveValue';
 import { useSoundPreferences } from '@/hooks/useSoundPreferences';
 import { useStartGame } from '@/hooks/useStartGame';
+import { useZoomEnabled } from '@/hooks/useZoomEnabled';
 import { databaseQuestionSource } from '@/lib/themeGameDraw';
-
-interface MixGame {
-  pool: QuestionPool;
-  questionCount: number;
-  quizzes: QuizEntry[];
-  summary: QuizSummary;
-}
+import { zoomGame, type ChosenImageTheme, type DrawnGame, type ZoomGame } from '@/lib/zoomGame';
 
 // Bluff, « Mon mélange » : quiz choisis (identifiants séparés par « , ») et nombre de questions possible ;
 // null si rien de jouable.
-function mixGame(entries: QuizEntry[], quizIdsParam: string, countParam: string | undefined): MixGame | null {
+function mixGame(entries: QuizEntry[], quizIdsParam: string, countParam: string | undefined): DrawnGame | null {
   const bluffIds = new Set(filterByGameType(entries, 'bluff').map((entry) => entry.id));
   const quizIds = quizIdsParam.split(',').filter((id) => bluffIds.has(id));
   if (quizIds.length === 0) return null;
@@ -57,9 +52,10 @@ function mixGame(entries: QuizEntry[], quizIdsParam: string, countParam: string 
 }
 
 // Fiche d'une partie tirée dans un ensemble : thèmes du Quiz (maquette QN1-F, ?themes=Histoire|Sport&count=20 :
-// tirage sur la fiche) ou « Mon mélange » du Bluff (?quizIds=a,b&count=15 : tirage au salon).
+// tirage sur la fiche), « Mon mélange » du Bluff (?quizIds=a,b&count=15) ou Blur (?game=zoom&themes=…&count=15) :
+// tirage au salon.
 export default function PoolGameRoute() {
-  const { themes, quizIds, count, room } = useLocalSearchParams<{ themes?: string; quizIds?: string; count?: string; room?: string }>();
+  const { game, themes, quizIds, count, room } = useLocalSearchParams<{ game?: string; themes?: string; quizIds?: string; count?: string; room?: string }>();
   const catalog = useLiveValue<unknown>('quizzes');
   const entries = useMemo(() => (catalog.kind === 'ready' ? parseQuizCatalog(catalog.value).valid : []), [catalog]);
   const roomCode = room && isValidRoomCode(room) ? room : undefined;
@@ -70,13 +66,16 @@ export default function PoolGameRoute() {
       </Screen>
     );
   }
-  const choice = themes ? themeGameChoice(entries, themes.split('|'), Number(count)) : null;
+  const isZoom = game === 'zoom';
+  const zoom = isZoom ? zoomGame(entries, themes ?? '', count) : null;
+  if (zoom) return <ZoomGameScreen game={zoom} room={roomCode} />;
+  const choice = themes && !isZoom ? themeGameChoice(entries, themes.split('|'), Number(count)) : null;
   if (choice) return <ThemeGameRoute entries={entries} themes={choice.themes} count={choice.count} room={roomCode} />;
-  const mix = quizIds ? mixGame(entries, quizIds, count) : null;
-  if (mix) return <MixGameScreen game={mix} room={roomCode} />;
+  const mix = quizIds && !isZoom ? mixGame(entries, quizIds, count) : null;
+  if (mix) return <DrawnGameScreen game={mix} gameType="bluff" room={roomCode} />;
   return (
     <Screen>
-      <Text style={textStyles.error}>{strings.catalog.themesGame.unavailable}</Text>
+      <Text style={textStyles.error}>{isZoom ? strings.catalog.zoomChoice.unavailable : strings.catalog.themesGame.unavailable}</Text>
       <BigButton label={strings.quizSetup.backToCatalog} variant="secondary" onPress={() => router.back()} />
     </Screen>
   );
@@ -98,23 +97,46 @@ function ThemeGameRoute({ entries, themes, count, room }: { entries: QuizEntry[]
   );
 }
 
-// Bluff, Mon mélange : même fiche qu'un quiz (réglages du Bluff imposés), questions tirées au salon.
-function MixGameScreen({ game, room }: { game: MixGame; room?: string }) {
+// Blur fermé à distance entre-temps : création bloquée, avec la raison.
+function ZoomGameScreen({ game, room }: { game: ZoomGame; room?: string }) {
+  const isEnabled = useZoomEnabled();
+  return (
+    <DrawnGameScreen
+      game={game}
+      gameType="zoom"
+      imageThemes={game.chosenThemes}
+      room={room}
+      unavailableReason={isEnabled === false ? strings.hostLobby.launchRefusals.zoomDisabled : undefined}
+    />
+  );
+}
+
+interface DrawnGameScreenProps {
+  game: DrawnGame;
+  gameType: 'bluff' | 'zoom';
+  imageThemes?: ChosenImageTheme[];
+  room?: string;
+  unavailableReason?: string;
+}
+
+// Bluff (Mon mélange) et Blur : même fiche qu'un quiz (réglages du jeu imposés), questions tirées au salon.
+function DrawnGameScreen({ game, gameType, imageThemes, room, unavailableReason }: DrawnGameScreenProps) {
   const [chosenSettings, setSettings] = useState<SessionSettings>(DEFAULT_SESSION_SETTINGS);
-  // Bluff : mode bluff imposé, sans Contrôle ni Rapidité (spec 16).
-  const settings = withPool(settingsForGameType(chosenSettings, 'bluff'), game.pool, game.questionCount);
+  // Mode de réponse imposé, sans Contrôle ni Rapidité (spec 16 et 23).
+  const settings = withPool(settingsForGameType(chosenSettings, gameType), game.pool, game.questionCount);
   const [sound, setSound] = useSoundPreferences();
   const starter = useStartGame(room);
 
   function choose() {
     if (!areSettingsCompatible(settings)) return;
-    // quizId : le premier quiz du mélange (type du jeu pour la TV et les joueurs ; les questions viennent du tirage).
+    // quizId : le premier quiz de l’ensemble (type du jeu pour la TV et les joueurs ; les questions viennent du tirage).
     void starter.start(game.quizzes[0].id, settings, sound);
   }
 
   return (
     <QuizDetails
       quiz={game.summary}
+      imageThemes={imageThemes}
       settings={settings}
       onSettingsChange={setSettings}
       sound={sound}
@@ -123,6 +145,7 @@ function MixGameScreen({ game, room }: { game: MixGame; room?: string }) {
       isCreating={starter.isStarting}
       error={starter.error}
       errorReference={starter.errorReference}
+      unavailableReason={unavailableReason}
     />
   );
 }

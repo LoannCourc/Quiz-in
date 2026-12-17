@@ -1,0 +1,27 @@
+{
+  "id": "lo-jeu-royal-ur",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Ur_Royal_Cemetery_Game_Pieces.jpg",
+  "consultedAt": "2026-12-17T08:17:47.502Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AUr+Royal+Cemetery+Game+Pieces.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1312890374,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Gary Todd",
+    "Credit": "https://www.flickr.com/photos/101561334@N08/36391118482/",
+    "DateTimeOriginal": "2017-08-01 22:56:30",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero"
+    ]
+  },
+  "pageCopy": "lo-jeu-royal-ur-page.html",
+  "sha256": "bd1a3962b269403755aa22abf72126a8e0cf2f880e21874e5262fa332874f13b"
+}

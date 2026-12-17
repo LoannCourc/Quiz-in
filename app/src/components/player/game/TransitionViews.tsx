@@ -1,5 +1,6 @@
 import { NEXT_QUESTION_ANNOUNCE_MS } from '@shared/constants';
 import type { PlayerId, PublicSession } from '@shared/types';
+import type { ProgressUnit } from '@shared/zoomGame';
 import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
@@ -18,37 +19,41 @@ import { TransitionSteps, type TransitionStep } from './TransitionSteps';
 export interface WaitInfo {
   timing: PhaseTiming;
   isLastQuestion: boolean;
-  // Dessine-moi : « manche » au lieu de « question ».
-  isRound: boolean;
+  // Dessine-moi : « manche » ; Blur : « image ».
+  unit: ProgressUnit;
 }
 
-const stepLabels = (isRound: boolean) => (isRound ? strings.game.transition.roundSteps : strings.game.transition.steps);
-
 // En haut des écrans de transition : l'étape en cours et le temps avant la question suivante.
-export function WaitHeader({ step, wait, withRanking = true }: { step: TransitionStep; wait: WaitInfo; withRanking?: boolean }) {
+// compact : Blur sur un petit écran, blocs resserrés.
+export function WaitHeader({ step, wait, withRanking = true, compact }: { step: TransitionStep; wait: WaitInfo; withRanking?: boolean; compact?: { gap: number; maxFontScale: number } }) {
   return (
-    <View style={styles.header}>
-      <TransitionSteps active={step} withRanking={withRanking} isLastQuestion={wait.isLastQuestion} labels={stepLabels(wait.isRound)} />
-      <NextQuestionBar timing={wait.timing} isLastQuestion={wait.isLastQuestion} isRound={wait.isRound} />
+    <View style={[styles.header, compact && { gap: compact.gap }]}>
+      <TransitionSteps
+        active={step}
+        withRanking={withRanking}
+        isLastQuestion={wait.isLastQuestion}
+        labels={strings.game.transition.steps[wait.unit]}
+        maxFontScale={compact?.maxFontScale}
+      />
+      <NextQuestionBar timing={wait.timing} isLastQuestion={wait.isLastQuestion} unit={wait.unit} maxFontScale={compact?.maxFontScale} />
     </View>
   );
 }
 
 // Classement de la phase : ta place et le top 5 ; celui des équipes en Groupe. Ni onglets, ni temps, ni texte d'attente.
-function PhaseRanking({ session, uid, team, isRound }: { session: PublicSession; uid: PlayerId; team?: TeamGameInfo; isRound: boolean }) {
-  return team ? <TeamScoresView info={team} /> : <PhoneRankingView session={session} uid={uid} isRound={isRound} />;
+function PhaseRanking({ session, uid, team }: { session: PublicSession; uid: PlayerId; team?: TeamGameInfo }) {
+  return team ? <TeamScoresView info={team} /> : <PhoneRankingView session={session} uid={uid} />;
 }
 
 interface AwaitingScoresPhaseProps {
   session: PublicSession;
   uid: PlayerId;
   team?: TeamGameInfo;
-  isRound: boolean;
 }
 
 // Pas à pas : jusqu'à l'action de l'hôte.
-export function AwaitingScoresPhase({ session, uid, team, isRound }: AwaitingScoresPhaseProps) {
-  return <PhaseRanking session={session} uid={uid} team={team} isRound={isRound} />;
+export function AwaitingScoresPhase({ session, uid, team }: AwaitingScoresPhaseProps) {
+  return <PhaseRanking session={session} uid={uid} team={team} />;
 }
 
 interface ScoresPhaseProps {
@@ -56,32 +61,29 @@ interface ScoresPhaseProps {
   uid: PlayerId;
   // Phase de classement elle-même (pour l'annonce de fin de phase).
   phase: PhaseTiming;
-  isRound: boolean;
-  // Numéro de la question suivante, null après la dernière ; nombre de questions de la partie.
-  upcoming: number | null;
-  questionCount?: number;
+  unit: ProgressUnit;
+  // Question suivante (numéro et total affichés), null après la dernière.
+  upcoming: { number: number; total: number } | null;
   // Groupe : classement des équipes.
   team?: TeamGameInfo;
 }
 
 // Classement, puis annonce plein écran « QUESTION n/N » pendant les NEXT_QUESTION_ANNOUNCE_MS
 // dernières millisecondes de la phase (sans l'allonger). À monter avec une clé par phase.
-export function ScoresPhase({ session, uid, phase: phaseProps, isRound, upcoming, questionCount, team }: ScoresPhaseProps) {
+export function ScoresPhase({ session, uid, phase: phaseProps, unit, upcoming, team }: ScoresPhaseProps) {
   // Objet stable : le minuteur ne redémarre pas à chaque rendu du parent.
   const [phase] = useState(phaseProps);
   const isEndOfPhase = useRemainingBelow(phase, NEXT_QUESTION_ANNOUNCE_MS);
-  const isAnnouncing = upcoming !== null && questionCount !== undefined && isEndOfPhase;
 
-  if (isAnnouncing) return <AnnounceView questionNumber={upcoming} questionCount={questionCount} isRound={isRound} />;
-  return <PhaseRanking session={session} uid={uid} team={team} isRound={isRound} />;
+  if (upcoming !== null && isEndOfPhase) return <AnnounceView text={strings.game.transition.announce[unit](upcoming.number, upcoming.total)} />;
+  return <PhaseRanking session={session} uid={uid} team={team} />;
 }
 
-function AnnounceView({ questionNumber, questionCount, isRound }: { questionNumber: number; questionCount: number; isRound: boolean }) {
-  const { announce, announceRound } = strings.game.transition;
+function AnnounceView({ text }: { text: string }) {
   return (
     <View style={styles.announce}>
       <View style={styles.announceCenter}>
-        <Text style={[textStyles.hero, styles.announceText]}>{(isRound ? announceRound : announce)(questionNumber, questionCount)}</Text>
+        <Text style={[textStyles.hero, styles.announceText]}>{text}</Text>
         <Text style={[textStyles.label, styles.centered]}>{strings.game.transition.announceHint}</Text>
       </View>
     </View>

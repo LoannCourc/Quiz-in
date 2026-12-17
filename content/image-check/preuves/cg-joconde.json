@@ -1,0 +1,41 @@
+{
+  "id": "cg-joconde",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+  "consultedAt": "2026-12-16T15:39:51.725Z",
+  "license": "PDM-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AMona+Lisa%2C+by+Leonardo+da+Vinci%2C+from+C2RMF+retouched.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Public domain",
+  "declared": {
+    "revision": 1259378186,
+    "License": "pd",
+    "LicenseShortName": "Public domain",
+    "LicenseUrl": "",
+    "UsageTerms": "Public domain",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Leonardo da Vinci",
+    "Credit": "Cropped and relevelled from File:Mona Lisa, by Leonardo da Vinci, from C2RMF.jpg . Originally C2RMF: Galerie de tableaux en très haute définition : image page",
+    "DateTimeOriginal": "between 1503 and 1506 date QS:P,+1503-00-00T00:00:00Z/8,P1319,+1503-00-00T00:00:00Z/9,P1326,+1506-00-00T00:00:00Z/9",
+    "licenseTemplates": [
+      "Cc-pd-mark-footer",
+      "PD-Art",
+      "PD-Art/en",
+      "PD-Art/layout",
+      "PD-Layout",
+      "PD-US-expired-text",
+      "PD-art",
+      "PD-art-category",
+      "PD-art-category/core",
+      "PD-generic/layout",
+      "PD-old-100-expired",
+      "PD-old-X-expired",
+      "PD-old-text",
+      "PD-retouched-user",
+      "PD-retouched-user/en",
+      "PD-retouched-user/layout"
+    ]
+  },
+  "pageCopy": "cg-joconde-page.html",
+  "sha256": "393ba286ba82c9633117314a393e0641e47cfa214af5663e2323a20af52306de"
+}

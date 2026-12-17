@@ -1,0 +1,55 @@
+{
+  "id": "lo-jeu-royal-ur",
+  "theme": "Loisirs",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le senet",
+    "Le jeu royal d’Ur",
+    "Le mehen",
+    "Le jeu des 58 trous"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Le jeu royal d’Ur",
+    "Jeu royal d’Ur",
+    "Jeu d’Ur"
+  ],
+  "difficulty": 3,
+  "reason": "Départ sur les rosettes, la forme du plateau apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ur_Royal_Cemetery_Game_Pieces.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Ur_Royal_Cemetery_Game_Pieces.jpg",
+    "title": "Ur Royal Cemetery Game Pieces",
+    "author": "Gary Todd",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "lo-jeu-royal-ur-bd1a3962b269.jpg",
+    "width": 5184,
+    "height": 3456,
+    "sha256": "bd1a3962b269403755aa22abf72126a8e0cf2f880e21874e5262fa332874f13b"
+  },
+  "visibleClue": "Plateau en deux blocs reliés par un petit pont, avec des rosettes sur certaines cases.",
+  "shortTitle": "Le jeu royal d’Ur, British Museum",
+  "crop": {
+    "width": 4000,
+    "x": 700,
+    "y": 486
+  },
+  "focus": {
+    "x": 0.6,
+    "y": 0.3
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "c89b201b184bd009"
+}

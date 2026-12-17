@@ -1,0 +1,28 @@
+{
+  "id": "hi-colisee",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome,_Italy.jpg",
+  "consultedAt": "2026-12-16T16:13:52.657Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AColosseum+of+Rome%2C+Italy.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1308712966,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Wilfredo Rodríguez (Wilfredor)",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2024-02-08 11:53:11",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero",
+      "Self"
+    ]
+  },
+  "pageCopy": "hi-colisee-page.html",
+  "sha256": "2b785217a9daa645e67a08445a69002ff2a9cf741ad65f9edc42e7af5d4131fe"
+}

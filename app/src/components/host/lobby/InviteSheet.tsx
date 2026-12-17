@@ -1,4 +1,3 @@
-import { PLAYERS_SITE_URL } from '@shared/constants';
 import * as Clipboard from 'expo-clipboard';
 import { useState } from 'react';
 import { Pressable, Share, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
@@ -10,6 +9,7 @@ import { AppColors, AppFonts, AppShadows, AppSizes } from '@/constants/appTheme'
 import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
 import { joinUrl } from '@/lib/createGame';
+import { SITE_URLS } from '@/lib/siteUrls';
 
 import { RoomCode } from './LobbyCodeHero';
 import { QrCode } from './QrCode';
@@ -23,7 +23,7 @@ interface InviteSheetProps {
 type CopyStatus = 'idle' | 'copied' | 'failed';
 
 const texts = strings.hostLobby.invite;
-const PLAYERS_HOST = PLAYERS_SITE_URL.replace(/^https:\/\//, '');
+const PLAYERS_HOST = SITE_URLS.players.replace(/^https:\/\//, '');
 // QR code : au plus QR_MAX, et toujours la largeur de la feuille moins ses marges.
 const QR_MAX = 236;
 const SHEET_SIDE = 2 * Spacing.four;

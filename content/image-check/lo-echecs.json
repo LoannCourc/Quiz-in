@@ -1,0 +1,55 @@
+{
+  "id": "lo-echecs",
+  "theme": "Loisirs",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le jeu d’échecs",
+    "Le jeu de l’oie",
+    "Les petits chevaux",
+    "Le solitaire"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Le jeu d’échecs",
+    "Les échecs",
+    "Échecs",
+    "Jeu d’échecs"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur une pièce de bois, l’échiquier apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Chess_game_Staunton_No._6_perfil_view_8.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Chess_game_Staunton_No._6_perfil_view_8.jpg",
+    "title": "Chess game Staunton No. 6 perfil view 8",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "lo-echecs-2f4dcff23ee0.jpg",
+    "width": 7118,
+    "height": 4671,
+    "sha256": "2f4dcff23ee0d0029494c2dd2e68c7e40824295db460316db6afe22648cbc282"
+  },
+  "shortTitle": "Un jeu d’échecs prêt à jouer",
+  "crop": {
+    "width": 7118,
+    "x": 0,
+    "y": 0
+  },
+  "focus": {
+    "x": 0.7104,
+    "y": 0.7551
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "47bc9020a9375b0d"
+}

@@ -137,7 +137,7 @@
 }
 
 .team-board.is-compact .team-best-name {
-  font-size: 1rem;
+  font-size: calc(1rem * var(--best-scale, 1));
 }
 
 /* Barre animée en largeur par transform (animation légère, sans recalcul de la mise en page). */
@@ -190,7 +190,7 @@
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
-  font-size: 1.1rem;
+  font-size: calc(1.1rem * var(--best-scale, 1));
   font-weight: 900;
 }
 
@@ -201,14 +201,19 @@
   color: var(--color-text-muted);
 }
 
-/* Fin de partie : podium des équipes, puis meilleurs joueurs. */
+/* Fin de partie : podium des équipes, puis meilleurs joueurs, posés en bas. min-height 0 et marge automatique : un
+   débordement se mesure (useFitScale) au lieu de pousser les meilleurs joueurs hors de l'écran. */
 .team-final {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   row-gap: 0.8rem;
-  align-content: end;
+  min-width: 0;
+  min-height: 0;
 }
 
 .team-podium {
+  flex: none;
+  margin-top: auto;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   align-items: end;
@@ -250,27 +255,36 @@
 }
 
 .team-podium-step.place-1 .team-podium-block {
-  height: 11rem;
+  height: calc(11rem * var(--podium-scale, 1));
 }
 
 .team-podium-step.place-2 .team-podium-block {
-  height: 8rem;
+  height: calc(8rem * var(--podium-scale, 1));
 }
 
 .team-podium-step.place-3 .team-podium-block {
-  height: 6rem;
+  height: calc(6rem * var(--podium-scale, 1));
 }
 
 .team-best-players {
   display: flex;
-  flex-wrap: wrap;
+  flex: none;
   justify-content: center;
+}
+
+/* Toujours une seule ligne : plus petite si les pseudos sont longs (--best-scale). */
+.team-best-line {
+  display: flex;
   align-items: center;
-  gap: 0.6rem 1rem;
+  column-gap: 1rem;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
 }
 
 .team-best-players-label {
-  font-size: 1rem;
+  flex: none;
+  font-size: calc(1rem * var(--best-scale, 1));
   font-weight: 900;
   letter-spacing: 0.1em;
   color: var(--color-text-muted);
@@ -279,12 +293,13 @@
 
 .team-best-chip {
   display: flex;
+  flex: none;
   align-items: center;
   column-gap: 0.5rem;
   padding: 0.25rem 0.9rem 0.25rem 0.3rem;
   border-radius: var(--radius-pill);
   background: var(--ink-surface);
-  font-size: 1.1rem;
+  font-size: calc(1.1rem * var(--best-scale, 1));
   font-weight: 900;
 }
 

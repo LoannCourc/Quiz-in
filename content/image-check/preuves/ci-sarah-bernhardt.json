@@ -1,0 +1,28 @@
+{
+  "id": "ci-sarah-bernhardt",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Portret_van_Sarah_Bernhardt,_RP-F-00-844.jpg",
+  "consultedAt": "2026-12-16T20:30:49.639Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3APortret+van+Sarah+Bernhardt%2C+RP-F-00-844.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1304365716,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Rijksmuseum",
+    "Credit": "http://hdl.handle.net/10934/RM0001.COLLECT.63792",
+    "DateTimeOriginal": "between 1880 and 1927 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1880-00-00T00:00:00Z/9,P1326,+1927-00-00T00:00:00Z/9",
+    "licenseTemplates": [
+      "CC-Layout",
+      "CC-zero",
+      "Cc-zero"
+    ]
+  },
+  "pageCopy": "ci-sarah-bernhardt-page.html",
+  "sha256": "9de31948b58deaa45dc803e7d02d4850981936997fba986e301079942c251b18"
+}

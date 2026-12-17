@@ -1,0 +1,54 @@
+{
+  "id": "ge-santorin",
+  "theme": "Géographie",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Santorin",
+    "Mykonos",
+    "Capri",
+    "Malte"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Santorin",
+    "Île de Santorin"
+  ],
+  "difficulty": 2,
+  "visibleClue": "Église blanche au dôme bleu, perchée très haut au-dessus de la mer ; Mykonos est basse, Capri et Malte n’ont pas ce style.",
+  "reason": "Départ sur une porte bleue et un mur blanc ; le dôme d’Oia et la falaise arrivent à la fin.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Blue_Domed_Church_-_Oia,_Santorini,_Greece_-_20_July_2008.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Blue_Domed_Church_-_Oia%2C_Santorini%2C_Greece_-_20_July_2008.jpg",
+    "title": "Blue Domed Church - Oia, Santorini, Greece - 20 July 2008",
+    "author": "George M. Groutas from Dali, Nicosia, Cyprus",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "ge-santorin-caf3d8302dc6.jpg",
+    "width": 3872,
+    "height": 2592,
+    "sha256": "caf3d8302dc6df6c2aa3065115bef4f3e6b7bc709761f489299e0e82cf9285fe"
+  },
+  "shortTitle": "Église à dôme bleu, Santorin",
+  "crop": {
+    "width": 3872,
+    "x": 0,
+    "y": 69
+  },
+  "focus": {
+    "x": 0.3983,
+    "y": 0.7967
+  },
+  "zoom": 5.8,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "8202deb994d5d5f5"
+}

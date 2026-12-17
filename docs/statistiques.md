@@ -17,9 +17,11 @@ Chaque feuille est un nombre, augmenté de 1 à la fois.
 
 ```
 /stats
-  modes/{quiz|bluff|draw}/started              parties démarrées
-  modes/{quiz|bluff|draw}/completed            parties terminées (fin normale, après la dernière question)
-  modes/{quiz|bluff|draw}/reached/{0..29}      parties arrivées à la question (ou manche) i
+  modes/{quiz|bluff|draw|zoom}/started              parties démarrées
+  modes/{quiz|bluff|draw|zoom}/completed            parties terminées (fin normale, après la dernière question)
+  modes/{quiz|bluff|draw|zoom}/reached/{0..29}      parties arrivées à la question (ou manche) i
+  modes/zoom/images                            Blur : images jouées jusqu'au bout (jamais une image annulée)
+  modes/zoom/correct, wrong                    Blur : bonnes et mauvaises réponses à ces images
   quizzes/{quizId}/started, completed          quiz fixe (quizId doit exister dans /quizzes)
   pools/{themes|mix}/started, completed        partie tirée dans des thèmes (Quiz) ou un mélange (Bluff)
   playerCounts/{1..20}                         parties lancées avec N joueurs connectés (hôte compris s'il joue)
@@ -37,11 +39,16 @@ Taille : environ 50 Ko pour 1 200 questions, quelques Ko pour le reste, environ 
 | Lancement | `modes/{jeu}/started`, `daily/{jour}/started`, `playerCounts/{N}` ; à part : `quizzes/{quizId}/started` ou `pools/{themes\|mix}/started` (Dessine-moi : ni l'un ni l'autre) |
 | Question ou manche n° i affichée | `modes/{jeu}/reached/{i}` |
 | Révélation (Quiz, Bluff) | une écriture par réponse donnée : `questions/{quizId}/{questionId}/answered`, et `…/correct` si elle est bonne. Bluff : réponse = vote, bonne = vote pour la vraie réponse. Partie tirée : la question compte dans son vrai quiz. |
+| Blur : la partie quitte une image (image suivante ou fin normale) | `modes/zoom/images` ; puis une écriture par réponse donnée : `modes/zoom/correct` ou `wrong`, avec `questions/{quizId}/{questionId}/answered` (et `correct`) |
 | Fin normale | `modes/{jeu}/completed`, `daily/{jour}/completed` ; à part : `quizzes/{quizId}/completed` ou `pools/{…}/completed` |
 
 - **Jamais** : uid, prénom, avatar, code de partie, identifiant d'appareil, texte d'une réponse, heure précise.
   L'adresse IP et le jeton anonyme accompagnent la requête comme toute écriture de l'app ; ils ne sont pas stockés.
 - **Blind test** : jamais compté.
+- **Blur** : une image compte seulement quand la partie la quitte, car l'hôte peut l'annuler jusque-là et un compteur ne
+  redescend jamais. Image annulée : ni l'image, ni ses réponses. « Terminer la partie » ou partie abandonnée : l'image en
+  cours n'est pas comptée. Ne pas répondre n'est pas une mauvaise réponse. Dans la courbe `reached`, l'image qui remplace
+  une image annulée garde son numéro. Les thèmes choisis ne sont pas comptés.
 - **Abandons** : aucune écriture au départ de l'hôte. Les parties abandonnées se lisent dans la courbe `reached`
   (arrivées à la question i moins arrivées à la question i + 1). « Terminer la partie » avant la fin compte donc
   comme un abandon. Le nettoyage planifié ne compte rien.
@@ -87,6 +94,8 @@ compte ne lit rien (la page affiche « Accès refusé »). Retirer un accès : s
   `/__/firebase/init.json` (servie par Firebase Hosting pour le projet ; aucune clé dans le dépôt).
 - Lecture : `/stats`, puis le titre des quiz concernés (`quizzes/{id}/title`) et les questions des quiz affichés
   dans les classements de questions. Rien n'est écrit.
+- Carte « Blur » (cachée sans partie) : images vues, bonnes et mauvaises réponses, taux. Dans les classements de questions,
+  une image est nommée par sa bonne réponse.
 - Contenu : totaux et taux de parties terminées, jeux et quiz les plus joués, courbe d'abandon par jeu, nombre de
   joueurs, questions les plus dures et les plus faciles (au moins 20 réponses, réglable), tendance des 30 derniers
   jours (UTC).

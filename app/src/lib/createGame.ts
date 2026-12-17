@@ -1,10 +1,11 @@
-import { AUTH_RETRY_DELAY_MS, CREATE_GAME_TIMEOUT_MS, PLAYERS_SITE_URL, RECEIVER_CODE_PARAM, RECEIVER_SITE_URL } from '@shared/constants';
+import { AUTH_RETRY_DELAY_MS, CREATE_GAME_TIMEOUT_MS, RECEIVER_CODE_PARAM } from '@shared/constants';
 import { claimRoomCode, createGameFailureOf, createGameReference, withTimeout, type CreateGameFailure, type CreateGameProblem } from '@shared/gameCreation';
 import { generateRoomCode } from '@shared/roomCode';
 import type { SessionSettings, SoundSettings } from '@shared/types';
 import { get, ref, serverTimestamp, set } from 'firebase/database';
 
 import { auth, db, ensureSignedIn } from './firebase';
+import { SITE_URLS } from './siteUrls';
 
 // Échec de la création, avec sa cause (useStartGame choisit le message) et sa ligne « Réf. » (étape et code
 // technique, jamais l'uid ni le code de la partie).
@@ -73,10 +74,10 @@ export async function createGame(quizId: string, settings: SessionSettings, soun
 
 // Adresse à ouvrir sur la TV (ou un navigateur) pour afficher la partie.
 export function receiverUrl(code: string): string {
-  return `${RECEIVER_SITE_URL}/?${RECEIVER_CODE_PARAM}=${code}`;
+  return `${SITE_URLS.receiver}/?${RECEIVER_CODE_PARAM}=${code}`;
 }
 
 // Adresse pour rejoindre la partie depuis un téléphone : la même que le QR code de la TV (spec 6.6).
 export function joinUrl(code: string): string {
-  return `${PLAYERS_SITE_URL}/join/${code}`;
+  return `${SITE_URLS.players}/join/${code}`;
 }

@@ -1,0 +1,58 @@
+{
+  "id": "cg-cri",
+  "theme": "Culture générale",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le Cri",
+    "La Nuit étoilée",
+    "Le Désespéré",
+    "Anxiété"
+  ],
+  "authors": [
+    "Munch",
+    "Van Gogh",
+    "Courbet",
+    "Munch"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Le Cri"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur les vagues de couleur du paysage, le personnage arrive ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "title": "The Scream",
+    "author": "Edvard Munch",
+    "sourceName": "Wikimedia Commons",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "cg-cri-a822bce9558b.jpg",
+    "width": 6703,
+    "height": 8322,
+    "sha256": "a822bce9558bb02b36db10d4fa5e533c077feeb267798bce57c61fe3bc8d534d"
+  },
+  "crop": {
+    "width": 6250,
+    "x": 30,
+    "y": 2317
+  },
+  "focus": {
+    "x": 0.85,
+    "y": 0.67
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "shortTitle": "Le Cri",
+  "note": "",
+  "approvedKey": "7dc8bd3cb38b9c11"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ge-monument-valley",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Monument_Valley_(Explored)_-_Flickr_-_M_McBey.jpg",
+  "consultedAt": "2026-12-16T14:58:34.764Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AMonument+Valley+%28Explored%29+-+Flickr+-+M+McBey.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1164248178,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Mike McBey",
+    "Credit": "Monument Valley (Explored)",
+    "DateTimeOriginal": "Taken on 27 September 2013, 10:06",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "ge-monument-valley-page.html",
+  "sha256": "66a3f032453414e62e2916d320501ade1a3bab22236e1e2c631558d575396739"
+}

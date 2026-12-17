@@ -1,3 +1,4 @@
+import type { ProgressUnit } from '@shared/zoomGame';
 import { useState } from 'react';
 import { Animated, StyleSheet, Text, View } from 'react-native';
 
@@ -11,8 +12,10 @@ interface NextQuestionBarProps {
   // Attente totale jusqu'à la question suivante (révélation + classement), heure serveur.
   timing: PhaseTiming;
   isLastQuestion: boolean;
-  // Dessine-moi : « Prochaine manche dans N s ».
-  isRound?: boolean;
+  // Dessine-moi : « Prochaine manche dans N s » ; Blur : « Prochaine image ».
+  unit?: ProgressUnit;
+  // Blur, petit écran.
+  maxFontScale?: number;
 }
 
 // « Prochaine question dans N… » et une fine barre qui se vide (animation native).
@@ -22,16 +25,18 @@ export function NextQuestionBar(props: NextQuestionBarProps) {
   return <WaitLine key={`${phaseStartedAt}-${phaseEndsAt}`} {...props} />;
 }
 
-function WaitLine({ timing: timingProps, isLastQuestion, isRound = false }: NextQuestionBarProps) {
+function WaitLine({ timing: timingProps, isLastQuestion, unit = 'question', maxFontScale }: NextQuestionBarProps) {
   // Objet stable : les effets ne redémarrent pas à chaque rendu du parent.
   const [timing] = useState<PhaseTiming>(timingProps);
   const seconds = useSecondsLeft(timing);
   const fraction = useRemainingFraction(timing);
-  const { nextQuestionIn, nextRoundIn, finalRankingIn } = strings.game.transition;
+  const { nextIn, finalRankingIn } = strings.game.transition;
 
   return (
     <View style={styles.container}>
-      <Text style={styles.label}>{isLastQuestion ? finalRankingIn(seconds) : (isRound ? nextRoundIn : nextQuestionIn)(seconds)}</Text>
+      <Text style={styles.label} maxFontSizeMultiplier={maxFontScale}>
+        {isLastQuestion ? finalRankingIn(seconds) : nextIn[unit](seconds)}
+      </Text>
       <View style={styles.track}>
         <Animated.View style={[styles.fill, { transform: [{ scaleX: fraction }] }]} />
       </View>

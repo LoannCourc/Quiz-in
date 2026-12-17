@@ -1,0 +1,55 @@
+{
+  "id": "ci-clap",
+  "theme": "Cinéma et séries",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Une ardoise d’écolier",
+    "Un jeu de dominos",
+    "Un clap de cinéma",
+    "Un passage piéton"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Un clap de cinéma",
+    "Clap de cinéma",
+    "Un clap",
+    "Clap"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur les bandes noires et blanches, le clap apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Filmklappe_(13989560635).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Filmklappe_%2813989560635%29.jpg",
+    "title": "Filmklappe (13989560635)",
+    "author": "Tim Reckmann from Hamm, Deutschland",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "ci-clap-664026c9a7fd.jpg",
+    "width": 4849,
+    "height": 3233,
+    "sha256": "664026c9a7fdae1b04009f2a5450e00bd9f5e3437681e197dcf93018ec1764c0"
+  },
+  "shortTitle": "Un clap de cinéma",
+  "crop": {
+    "width": 4849,
+    "x": 0,
+    "y": 80
+  },
+  "focus": {
+    "x": 0.5945,
+    "y": 0.4396
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "e9493f38c6522daa"
+}

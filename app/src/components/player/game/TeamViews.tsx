@@ -23,6 +23,8 @@ export interface TeamGameInfo {
   team: TeamId;
   rows: TeamRow[];
   inTeam: { rank: number; size: number } | null;
+  // Blur : score d'équipe qui n'est pas une moyenne, aucun point médian.
+  isImages: boolean;
 }
 
 export function teamRankOf(info: TeamGameInfo): number {
@@ -30,11 +32,13 @@ export function teamRankOf(info: TeamGameInfo): number {
 }
 
 // « ★ ÉQUIPE ROSE » : pastille à la couleur de l'équipe, en haut des écrans de partie.
-export function TeamChip({ team }: { team: TeamId }) {
+export function TeamChip({ team, maxFontScale }: { team: TeamId; maxFontScale?: number }) {
   return (
     <View style={[styles.chip, { backgroundColor: AppColors.teams[team] }]}>
       <TeamSymbol team={team} size={14} color={AppColors.onTeam} />
-      <Text style={styles.chipText}>{strings.teams.teamLabel(strings.teams.names[team])}</Text>
+      <Text style={styles.chipText} maxFontSizeMultiplier={maxFontScale}>
+        {strings.teams.teamLabel(strings.teams.names[team])}
+      </Text>
     </View>
   );
 }
@@ -51,7 +55,7 @@ function TeamRows({ info }: { info: TeamGameInfo }) {
             <TeamTile team={row.team} size={32} />
             <Text style={styles.rowName} numberOfLines={1}>
               {strings.teams.names[row.team]}
-              {isMine && <Text style={styles.rowMine}>{strings.teams.game.mine}</Text>}
+              {isMine && <Text style={styles.rowMine}>{info.isImages ? strings.teams.game.mineImages : strings.teams.game.mine}</Text>}
             </Text>
             <Text style={styles.rowScore}>{strings.teams.game.points(row.score)}</Text>
           </View>
@@ -70,7 +74,7 @@ export function TeamScoresView({ info }: { info: TeamGameInfo }) {
       <TeamChip team={info.team} />
       <Text style={styles.sectionTitle}>{game.rankingTitle}</Text>
       <TeamRows info={info} />
-      <Text style={styles.note}>{strings.teams.averageNote}</Text>
+      {!info.isImages && <Text style={styles.note}>{strings.teams.averageNote}</Text>}
       {info.inTeam && (
         <View style={styles.youBlock}>
           <Text style={styles.sectionLabel}>{game.you}</Text>
@@ -112,7 +116,7 @@ export function TeamEndView({ info, me, playerCount, isBestOfTeam, onShowPlayers
             </View>
             <View style={styles.meRank}>
               <Text style={styles.meRankValue}>{strings.game.ordinal(me.rank)}</Text>
-              <Text style={styles.note}>{game.playerDetail(playerCount, me.score)}</Text>
+              <Text style={styles.note}>{game.playerDetail(playerCount, me.score, info.isImages ? '-' : '·')}</Text>
             </View>
           </View>
         </>

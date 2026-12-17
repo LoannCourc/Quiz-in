@@ -33,6 +33,7 @@ const PUBLIC_FIELD_SET: Record<keyof PublicSession, true> = {
   drawing: true,
   drawFound: true,
   nextGameAt: true,
+  cancelledImages: true,
 }
 
 export type PublicField = keyof PublicSession
@@ -42,7 +43,7 @@ export const PUBLIC_SESSION_FIELDS = Object.keys(PUBLIC_FIELD_SET) as readonly P
 // Champs lus par la TV seule, en plus des champs publics : réservés par les règles à la TV présente
 // (sessions/{code}/tvPresence/{uid}) et à l'hôte. La TV ne s'y abonne qu'après avoir écrit sa présence, et
 // ignore un refus (règles pas encore déployées, présence perdue) : ces champs sont des bonus.
-export const TV_SESSION_FIELDS = ['nextAudio'] as const satisfies readonly (keyof Session)[]
+export const TV_SESSION_FIELDS = ['nextAudio', 'tvImages'] as const satisfies readonly (keyof Session)[]
 
 // La base ne stocke pas les objets vides : players (personne n'a rejoint) et reveal.stats (Dessine-moi,
 // Réponse libre sans réponse…) manquent à la lecture. Toute session lue dans la base (TV, joueurs, hôte,

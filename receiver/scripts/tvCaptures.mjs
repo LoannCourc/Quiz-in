@@ -48,6 +48,25 @@ const SCREENS = [
   ['draw-reveal-long', 'status=reveal&mode=draw&word=ornithorynque'],
   ['draw-scores', 'status=scores&mode=draw'],
   ['draw-ended', 'status=ended&mode=draw'],
+  // Blur : images d'essai à fabriquer d'abord (npm run images:essai dans content/).
+  ['blur-question-start', 'status=question&mode=zoom&image=2'],
+  ['blur-question-2', 'status=question&mode=zoom&image=1&players=2&elapsed=6'],
+  ['blur-question-8', 'status=question&mode=zoom&image=3&players=8&elapsed=8'],
+  ['blur-question-20', 'status=question&mode=zoom&image=4&players=20&elapsed=13'],
+  ['blur-question-20-long', 'status=question&mode=zoom&image=2&players=20&elapsed=9&options=Les Noces de Cana par le peintre Véronèse|Le Radeau de la Méduse, de T. Géricault|La Liberté guidant le peuple (Delacroix)|Champ de blé avec cyprès'],
+  ['blur-question-teams-20', 'status=question&mode=zoom&image=5&players=20&elapsed=10&teams=1&teamcount=4'],
+  ['blur-question-missing', 'status=question&mode=zoom&img=missing'],
+  ['blur-question-broken', 'status=question&mode=zoom&img=broken'],
+  ['blur-reveal-8', 'status=reveal&mode=zoom&image=3&players=8'],
+  ['blur-reveal-20-wait', 'status=reveal&mode=zoom&image=1&players=20&step=1&elapsed=25'],
+  ['blur-reveal-long', 'status=reveal&mode=zoom&image=2&players=20&options=Les Noces de Cana par le peintre Véronèse|Le Radeau de la Méduse, de T. Géricault|La Liberté guidant le peuple (Delacroix)|La Grande Vague'],
+  ['blur-reveal-cancelled', 'status=reveal&mode=zoom&image=6&cancelled=1&step=1'],
+  ['blur-reveal-broken', 'status=reveal&mode=zoom&img=broken&cancelled=1&step=1'],
+  ['blur-scores', 'status=scores&mode=zoom&players=8'],
+  ['blur-scores-teams', 'status=scores&mode=zoom&players=12&teams=1&teamcount=3&step=1'],
+  ['blur-ended-teams', 'status=ended&mode=zoom&players=12&teams=1&teamcount=3'],
+  ['blur-starting', 'status=starting&mode=zoom&step=1'],
+  ['blur-paused', 'status=paused&mode=zoom'],
 ]
 const DEFAULT_SIZES = ['1280x720', '1366x768', '1920x1080', '3840x2160']
 const DEFAULT_SCALES = ['1', '2.5']

@@ -29,6 +29,14 @@ describe('Page des statistiques : calculs à partir de /stats', () => {
     expect(view.formatRate(null)).toBe('–')
   })
 
+  test('Blur : images vues, bonnes et mauvaises réponses ; rien à montrer sans partie', () => {
+    expect(view.imageStats(STATS)).toBeNull()
+    expect(view.imageStats({ modes: { zoom: { started: 1 } } })).toEqual({ seen: 0, correct: 0, wrong: 0, rate: null })
+    const zoom = { started: 3, completed: 2, images: 28, correct: 60, wrong: 20, reached: [3, 3, 2] }
+    expect(view.imageStats({ modes: { zoom } })).toEqual({ seen: 28, correct: 60, wrong: 20, rate: 0.75 })
+    expect(view.modeRows({ modes: { zoom } })).toEqual([{ id: 'zoom', label: 'Blur', started: 3, completed: 2, rate: 2 / 3 }])
+  })
+
   test('quiz et ensembles les plus joués, avec leurs titres ; ensemble inconnu ignoré', () => {
     const rows = view.topGames(STATS, { 'histoire-1': 'Histoire de France' })
     expect(rows.map((row: { label: string; started: number }) => [row.label, row.started])).toEqual([

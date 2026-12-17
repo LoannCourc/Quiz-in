@@ -1,0 +1,27 @@
+{
+  "id": "ci-clap",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Filmklappe_(13989560635).jpg",
+  "consultedAt": "2026-12-16T20:28:36.675Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AFilmklappe+%2813989560635%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1186593533,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Tim Reckmann from Hamm, Deutschland",
+    "Credit": "Filmklappe",
+    "DateTimeOriginal": "2014-04-23 23:40",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "ci-clap-page.html",
+  "sha256": "664026c9a7fdae1b04009f2a5450e00bd9f5e3437681e197dcf93018ec1764c0"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "mu-violon",
+  "theme": "Musique",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un violon",
+    "Une guitare",
+    "Une harpe",
+    "Un banjo"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Un violon",
+    "Violon"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur le bois verni, l’archet et les cordes apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Violin_001.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Violin_001.jpg",
+    "title": "Violin 001",
+    "author": "mark.drummer",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "mu-violon-2218f1c3363e.jpg",
+    "width": 5554,
+    "height": 3703,
+    "sha256": "2218f1c3363e246efc114a9f2b586b131381ae1e8d8682edc54bd6c0dd673c5f"
+  },
+  "shortTitle": "Un violon et son archet",
+  "crop": {
+    "width": 5554,
+    "x": 0,
+    "y": 91
+  },
+  "focus": {
+    "x": 0.24,
+    "y": 0.5
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "4303ef6acf8e6b60"
+}

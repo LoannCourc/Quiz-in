@@ -1,3 +1,5 @@
 node_modules/
 # Fichiers d'import générés par npm run build
 import/
+# Catalogue de lancement (npm run images:build) : autres jeux et Blur
+import-lancement/

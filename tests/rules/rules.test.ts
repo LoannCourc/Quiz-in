@@ -721,6 +721,24 @@ describe('Partie tirée dans des thèmes (« Ta partie », maquette QN1-G)', () 
     await assertFails(db(HOST).ref(`${settingsPath}/themes`).set([...eightThemes, 'Thème 9', 'Thème 10', 'Thème 11']))
   })
 
+  // Blur : « Mélange » écrit tous les thèmes du catalogue dans la partie.
+  test('settings.themes : jusqu’à 30 thèmes pour une partie de Blur, toujours 10 pour les autres jeux', async () => {
+    const settings = (count: number, images: boolean) => ({
+      answerMode: 'choice', control: false, speedBonus: false, teams: false, questionCount: 10,
+      themes: Array.from({ length: count }, (_, index) => `Thème ${index + 1}`),
+      ...(images && { images: true }),
+    })
+    const change = (count: number, images: boolean) => db(HOST).ref(settingsPath).set(settings(count, images))
+    await seedSession({ status: 'lobby' })
+    await env.withSecurityRulesDisabled((admin) => admin.database().ref('config/zoomEnabled').set(true))
+    await assertSucceeds(change(10, true))
+    await assertSucceeds(change(11, true))
+    await assertSucceeds(change(30, true))
+    await assertFails(change(31, true))
+    await assertSucceeds(change(10, false))
+    await assertFails(change(11, false))
+  })
+
   // Réglages tels que les écrivent les versions de l'appli d'avant « Ta partie » (sans levels, 10 / 20 / 30
   // questions, « Tous les thèmes ») : toujours acceptés.
   test('création par une ancienne version de l’appli acceptée', async () => {

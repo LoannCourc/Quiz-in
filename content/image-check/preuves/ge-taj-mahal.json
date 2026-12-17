@@ -1,0 +1,28 @@
+{
+  "id": "ge-taj-mahal",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_2018.jpg",
+  "consultedAt": "2026-12-16T15:10:33.943Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ATaj+Mahal+2018.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1315916554,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Almbauer",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2018-11",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero",
+      "Self"
+    ]
+  },
+  "pageCopy": "ge-taj-mahal-page.html",
+  "sha256": "be175c4d2bcf7acccab0c152a0d9c54fe2d910555d3cae99c3e706c412042d73"
+}

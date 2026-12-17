@@ -1,0 +1,35 @@
+{
+  "id": "cg-cri",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "consultedAt": "2026-12-16T15:39:18.366Z",
+  "license": "PDM-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AEdvard+Munch+-+The+Scream+-+NG.M.00939+-+National+Museum+of+Art%2C+Architecture+and+Design.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Public domain",
+  "declared": {
+    "revision": 1224300082,
+    "License": "pd",
+    "LicenseShortName": "Public domain",
+    "LicenseUrl": "",
+    "UsageTerms": "Public domain",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Edvard Munch",
+    "Credit": "National Museum of Art, Architecture and Design",
+    "DateTimeOriginal": "1893",
+    "licenseTemplates": [
+      "Cc-by-4.0",
+      "Cc-by-layout",
+      "Cc-pd-mark-footer",
+      "PD-Layout",
+      "PD-US-expired-text",
+      "PD-art-category",
+      "PD-art-category/core",
+      "PD-old-X-expired",
+      "PD-old-auto-expired",
+      "PD-old-text"
+    ]
+  },
+  "pageCopy": "cg-cri-page.html",
+  "sha256": "a822bce9558bb02b36db10d4fa5e533c077feeb267798bce57c61fe3bc8d534d"
+}

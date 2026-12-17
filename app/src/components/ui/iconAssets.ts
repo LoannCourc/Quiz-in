@@ -1,7 +1,7 @@
 // Généré par scripts/iconAssets.mjs depuis assets/icons/ : ne pas modifier à la main.
 import type { ImageSourcePropType } from 'react-native';
 
-export type IconSet = 'jeux' | 'themes' | 'blind-test' | 'genres' | 'gribouille' | 'reseaux';
+export type IconSet = 'jeux' | 'themes' | 'blind-test' | 'genres' | 'gribouille' | 'blur' | 'reseaux';
 
 export const ICON_ASSETS: Readonly<Record<IconSet, Readonly<Record<string, ImageSourcePropType>>>> = {
   "jeux": {
@@ -9,6 +9,7 @@ export const ICON_ASSETS: Readonly<Record<IconSet, Readonly<Record<string, Image
     "bluff": require('../../../assets/icons/jeux/bluff.png'),
     "draw": require('../../../assets/icons/jeux/draw.png'),
     "quiz": require('../../../assets/icons/jeux/quiz.png'),
+    "zoom": require('../../../assets/icons/jeux/zoom.png'),
   },
   "themes": {
     "cinema-et-series": require('../../../assets/icons/themes/cinema-et-series.png'),
@@ -57,6 +58,28 @@ export const ICON_ASSETS: Readonly<Record<IconSet, Readonly<Record<string, Image
     "sport": require('../../../assets/icons/gribouille/sport.png'),
     "transport": require('../../../assets/icons/gribouille/transport.png'),
     "vetement": require('../../../assets/icons/gribouille/vetement.png'),
+  },
+  "blur": {
+    "bird": require('../../../assets/icons/blur/bird.png'),
+    "book": require('../../../assets/icons/blur/book.png'),
+    "burger": require('../../../assets/icons/blur/burger.png'),
+    "butterfly": require('../../../assets/icons/blur/butterfly.png'),
+    "cake": require('../../../assets/icons/blur/cake.png'),
+    "camera": require('../../../assets/icons/blur/camera.png'),
+    "castle": require('../../../assets/icons/blur/castle.png'),
+    "crown": require('../../../assets/icons/blur/crown.png'),
+    "dog": require('../../../assets/icons/blur/dog.png'),
+    "fish": require('../../../assets/icons/blur/fish.png'),
+    "flower": require('../../../assets/icons/blur/flower.png'),
+    "mountain": require('../../../assets/icons/blur/mountain.png'),
+    "painting": require('../../../assets/icons/blur/painting.png'),
+    "palette": require('../../../assets/icons/blur/palette.png'),
+    "paw": require('../../../assets/icons/blur/paw.png'),
+    "plane": require('../../../assets/icons/blur/plane.png'),
+    "planet": require('../../../assets/icons/blur/planet.png'),
+    "rocket": require('../../../assets/icons/blur/rocket.png'),
+    "trophy": require('../../../assets/icons/blur/trophy.png'),
+    "wave": require('../../../assets/icons/blur/wave.png'),
   },
   "reseaux": {
     "instagram": require('../../../assets/icons/reseaux/instagram.png'),

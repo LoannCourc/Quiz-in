@@ -1,0 +1,53 @@
+{
+  "id": "ge-petra",
+  "theme": "Géographie",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Abou Simbel",
+    "Pétra",
+    "Hégra",
+    "Palmyre"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Pétra"
+  ],
+  "difficulty": 2,
+  "visibleClue": "Façade à colonnes sur deux étages, taillée dans la falaise, avec un petit pavillon rond en haut ; ni statues géantes, ni ruines en plein désert.",
+  "reason": "Départ sur la falaise nue, la façade taillée dans la roche arrive ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Khazneh_(The_Treasury)_(12302239423).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Al_Khazneh_%28The_Treasury%29_%2812302239423%29.jpg",
+    "title": "Al Khazneh (The Treasury) (12302239423)",
+    "author": "Jorge Láscar from Australia",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "ge-petra-03f6cd50566a.jpg",
+    "width": 4288,
+    "height": 2848,
+    "sha256": "03f6cd50566adf63652e2a70f6fc3319c4300ceea478253cb9eef9dcbb4b2abc"
+  },
+  "shortTitle": "Le Trésor de Pétra",
+  "crop": {
+    "width": 4288,
+    "x": 0,
+    "y": 60
+  },
+  "focus": {
+    "x": 0.14,
+    "y": 0.6
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "b1573cd81d999e7d"
+}

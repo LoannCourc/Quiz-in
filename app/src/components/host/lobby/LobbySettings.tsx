@@ -2,6 +2,7 @@ import { DRAW_ROUND_CHOICES, drawRoundsOf } from '@shared/drawGame';
 import { connectedPlayerIds } from '@shared/players';
 import { canOfferTeams } from '@shared/teams';
 import type { Session } from '@shared/types';
+import { isImageGame } from '@shared/zoomGame';
 import { useState, type ReactNode } from 'react';
 import { Pressable, StyleSheet, Switch, Text, View } from 'react-native';
 
@@ -28,7 +29,9 @@ function settingsSummary(session: Session): string[] {
 
 // Masquée tant que la feuille n'a rien à proposer (en développement, elle garde le bloc « Développement »).
 export function LobbySettingsRow({ session, onPress }: { session: Session; onPress: () => void }) {
-  const summary = settingsSummary(session).join(' · ');
+  // Blur : aucun point médian.
+  const separator = isImageGame(session.settings) ? ' - ' : ' · ';
+  const summary = settingsSummary(session).join(separator);
   if (summary === '' && !__DEV__) return null;
   return (
     <Pressable
@@ -38,7 +41,7 @@ export function LobbySettingsRow({ session, onPress }: { session: Session; onPre
       style={({ pressed }) => [styles.entryRow, pressed && styles.pressed]}>
       <Text style={styles.entryText}>
         <Text style={styles.entryTitle}>{texts.title}</Text>
-        {summary !== '' && <Text style={styles.entrySummary}>{` · ${summary}`}</Text>}
+        {summary !== '' && <Text style={styles.entrySummary}>{`${separator}${summary}`}</Text>}
       </Text>
       <SettingsIcon name="chevron" color={AppColors.text} />
     </Pressable>
@@ -88,7 +91,7 @@ export function LobbySettingsSheet(props: LobbySettingsSheetProps) {
         <SettingRow
           icon={<SettingsIcon name="group" color={AppColors.accent} />}
           title={texts.teamsTitle}
-          hint={texts.teamsHint}
+          hint={isImageGame(session.settings) ? texts.teamsImagesHint : texts.teamsHint}
           right={<Toggle value={isTeams} onChange={onTeamsEnabled} label={texts.teamsTitle} />}>
           {isTeams && <TeamsSummaryRow session={session} onPress={closeThen(onOpenTeams)} />}
         </SettingRow>

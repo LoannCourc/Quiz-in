@@ -1,0 +1,53 @@
+{
+  "id": "mu-beethoven",
+  "theme": "Musique",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Mozart",
+    "Bach",
+    "Vivaldi",
+    "Beethoven"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "Beethoven",
+    "Ludwig van Beethoven"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur le foulard rouge, les cheveux et le regard apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg",
+    "title": "Beethoven with the manuscript of the Missa solemnis",
+    "author": "Joseph Karl Stieler",
+    "sourceName": "Wikimedia Commons",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "mu-beethoven-e2ea7b33dfdf.jpg",
+    "width": 4330,
+    "height": 5389,
+    "sha256": "e2ea7b33dfdf1e95e6675cca16338a35faccd2214f93add03fbae7a5d3020ee8"
+  },
+  "shortTitle": "Beethoven, par Joseph Karl Stieler, 1820",
+  "crop": {
+    "width": 4330,
+    "x": 0,
+    "y": 80
+  },
+  "focus": {
+    "x": 0.5,
+    "y": 0.9
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "1b3622da81d7c12e"
+}

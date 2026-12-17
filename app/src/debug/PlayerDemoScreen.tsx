@@ -2,6 +2,7 @@ import { DRAW_GUESS_MIN_INTERVAL_MS } from '@shared/constants';
 import { judgeDrawGuess } from '@shared/drawGuess';
 import { isAwaitingHost } from '@shared/gameFlow';
 import type { PublicSession } from '@shared/types';
+import { isImageGame } from '@shared/zoomGame';
 import { useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
@@ -13,7 +14,7 @@ import type { PhaseTiming } from '@/components/player/game/phaseTiming';
 import { QuestionHeader } from '@/components/player/game/QuestionHeader';
 import { PlaceBand } from '@/components/player/game/PlaceBand';
 import { TransitionSteps } from '@/components/player/game/TransitionSteps';
-import { HostControlsBar, HostNextButton } from '@/components/host/HostControls';
+import { HostControlsBar, HostNextButton, nextLabel } from '@/components/host/HostControls';
 import { JoinHeader } from '@/components/player/JoinHeader';
 import { PlayerLobby } from '@/components/player/PlayerLobby';
 import { PlayerQuitLink } from '@/components/player/PlayerQuitLink';
@@ -242,7 +243,7 @@ function PlaceBandGallery() {
   return (
     <Screen>
       <View style={styles.gallery}>
-        <QuestionHeader index={2} questionCount={10} timing={countdown} />
+        <QuestionHeader progress={strings.game.questionProgress(2, 10, false)} timing={countdown} />
         <TransitionSteps active={0} />
         <TransitionSteps active={1} />
         <TransitionSteps active={0} withRanking={false} />
@@ -324,7 +325,7 @@ const styles = StyleSheet.create({
 
 // Démo de l'hôte qui joue : même pied d'écran que la vraie partie, sans action.
 function HostDemoFooter({ session }: { session: PublicSession }) {
-  const next = isAwaitingHost(session) ? (session.status === 'reveal' ? strings.hostControls.next.ranking : strings.hostControls.next.nextQuestion) : null;
+  const next = isAwaitingHost(session) ? nextLabel(session.status === 'reveal' ? 'ranking' : 'nextQuestion', isImageGame(session.settings)) : null;
   return (
     <View style={styles.hostFooter}>
       {next && <HostNextButton label={next} onPress={() => {}} celebrates={session.status === 'reveal' && session.reveal?.results?.[DEMO_UID]?.correct === true} />}

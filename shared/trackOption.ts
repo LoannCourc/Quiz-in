@@ -1,6 +1,6 @@
 // Blind test en choix multiples : chaque proposition est « Titre – Artiste » (tiret demi-cadratin entouré
-// d'espaces), affichée titre en gros et artiste en plus petit dessous, sur le téléphone et la TV. Le
-// séparateur est réservé aux blind tests (le build le refuse dans les autres quiz).
+// d'espaces), affichée titre en gros et artiste en plus petit dessous, sur le téléphone et la TV. Même forme
+// « Titre – Auteur » pour les œuvres d'art de Blur (zoomOption). Séparateur refusé par le build dans les autres quiz.
 export const TRACK_OPTION_SEPARATOR = ' – '
 
 export interface TrackOptionParts {

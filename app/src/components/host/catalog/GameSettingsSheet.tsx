@@ -3,7 +3,7 @@ import {
   AVAILABLE_OPTIONS,
   BLUFF_HIDDEN_OPTIONS,
   canEnableOption,
-  hasImposedAnswerMode,
+  hasFixedRules,
   withAnswerMode,
   type GameOption,
 } from '@shared/quizCatalog';
@@ -53,7 +53,7 @@ interface GameSettingsSheetProps {
 // Feuille des réglages de la partie (maquette R2) : tuiles à toucher, « Terminé » fixé en bas (seules
 // les tuiles défilent sur un petit écran). Fermeture aussi par un appui à côté ou le bouton retour.
 // Changer de mode coupe les options devenues incompatibles (withAnswerMode).
-// Bluff et Dessine-moi : ni mode de réponse ni options (Contrôle, Rapidité), seulement le rythme.
+// Bluff, Dessine-moi et Blur : ni mode de réponse ni options (Contrôle, Rapidité), seulement le rythme.
 export function GameSettingsSheet({ visible, settings, onChange, sound, onSoundChange, onClose }: GameSettingsSheetProps) {
   return (
     <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
@@ -74,15 +74,15 @@ interface GameSettingsPanelProps extends Omit<GameSettingsSheetProps, 'visible'>
 
 // Contenu de la feuille, sans sa fenêtre.
 export function GameSettingsPanel({ settings, onChange, sound, onSoundChange, onClose, targets, answerModesOpacity, doneOffset = 0 }: GameSettingsPanelProps) {
-  const isBluff = hasImposedAnswerMode(settings.answerMode);
-  const options = isBluff ? OPTIONS.filter(({ option }) => !BLUFF_HIDDEN_OPTIONS.includes(option)) : OPTIONS;
+  const isFixed = hasFixedRules(settings);
+  const options = isFixed ? OPTIONS.filter(({ option }) => !BLUFF_HIDDEN_OPTIONS.includes(option)) : OPTIONS;
   return (
         <View style={styles.sheet}>
           <View style={styles.handle} />
           <Text style={styles.title}>{strings.quizSetup.settingsTitle}</Text>
 
           <ScrollView style={styles.scroll} contentContainerStyle={styles.sections}>
-            {!isBluff && (
+            {!isFixed && (
               <>
                 <Text style={styles.sectionLabel}>{strings.quizSetup.answerModeLabel}</Text>
                 <View {...targets?.answerModes}>
@@ -131,7 +131,7 @@ export function GameSettingsPanel({ settings, onChange, sound, onSoundChange, on
               <SettingTile
                 icon="next"
                 title={strings.quizSetup.automatic.title}
-                hint={strings.quizSetup.automatic.hint}
+                hint={settings.images ? strings.quizSetup.automaticImagesHint : strings.quizSetup.automatic.hint}
                 state={settings.stepByStep ? 'idle' : 'active'}
                 role="checkbox"
                 onPress={() => onChange({ ...settings, stepByStep: !settings.stepByStep })}

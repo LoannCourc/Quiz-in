@@ -1,0 +1,54 @@
+{
+  "id": "hi-waterloo",
+  "theme": "Histoire",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Austerlitz",
+    "Wagram",
+    "Waterloo",
+    "Iéna"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Waterloo",
+    "Bataille de Waterloo"
+  ],
+  "difficulty": 3,
+  "visibleClue": "Soldats britanniques en veste rouge et Wellington à cheval au centre ; les Britanniques n’étaient pas aux trois autres batailles.",
+  "reason": "Scène remplie de détails. Départ sur un tambour abandonné ; les uniformes mettent sur la piste.",
+  "source": {
+    "kind": "rijksmuseum",
+    "pageUrl": "https://www.rijksmuseum.nl/en/collection/SK-A-1115",
+    "imageUrl": "https://iiif.micr.io/GebpD/full/max/0/default.jpg",
+    "title": "The Battle of Waterloo",
+    "author": "Jan Willem Pieneman",
+    "sourceName": "Rijksmuseum",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "hi-waterloo-64f1fdbbf242.jpg",
+    "width": 7964,
+    "height": 5304,
+    "sha256": "64f1fdbbf2422ffff0805ac0092263b2c1146510ba54e7e4f22a0b00984015c8"
+  },
+  "shortTitle": "La Bataille de Waterloo",
+  "crop": {
+    "width": 7964,
+    "x": 0,
+    "y": 128
+  },
+  "focus": {
+    "x": 0.13,
+    "y": 0.9
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "51449a14ff1ef701"
+}

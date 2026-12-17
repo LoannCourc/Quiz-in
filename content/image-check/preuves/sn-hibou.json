@@ -1,0 +1,28 @@
+{
+  "id": "sn-hibou",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:0_Bubo_virginianus_-_Grand-duc_d%27Am%C3%A9rique_(1).JPG",
+  "consultedAt": "2026-12-15T15:18:07.236Z",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3A0+Bubo+virginianus+-+Grand-duc+d%27Am%C3%A9rique+%281%29.JPG&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 4.0",
+  "declared": {
+    "revision": 795985558,
+    "License": "cc-by-4.0",
+    "LicenseShortName": "CC BY 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "UsageTerms": "Creative Commons Attribution 4.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Jean-Pol GRANDMONT",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2013-08-28",
+    "licenseTemplates": [
+      "Cc-by-4.0",
+      "Cc-by-layout",
+      "Self"
+    ]
+  },
+  "pageCopy": "sn-hibou-page.html",
+  "sha256": "0dc54593751ec5ff96292fe0b7f48edc3becb120ea114e1db811978a43e78c1e"
+}

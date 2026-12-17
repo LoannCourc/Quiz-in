@@ -1,5 +1,6 @@
 import { activeTeams, drawsAtLaunch, lobbyTeamRefusal, teamAssignment, teamCountOf, teamModeOf } from '@shared/teams';
 import type { Session } from '@shared/types';
+import { isImageGame } from '@shared/zoomGame';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { SettingsIcon } from '@/components/host/settings/SettingsIcon';
@@ -23,7 +24,7 @@ function teamsStatus(session: Session): string {
 export function TeamsSummaryRow({ session, onPress }: { session: Session; onPress: () => void }) {
   const { row, composer } = strings.teams;
   const teams = activeTeams(teamCountOf(session.settings, Object.keys(session.players).length));
-  const summary = row.summary([composer.modes[teamModeOf(session.settings)], row.teamCount(teams.length), teamsStatus(session)]);
+  const summary = row.summary([composer.modes[teamModeOf(session.settings)], row.teamCount(teams.length), teamsStatus(session)], isImageGame(session.settings) ? '-' : '·');
   return (
     <Pressable
       accessibilityRole="button"

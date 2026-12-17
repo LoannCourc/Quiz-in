@@ -1,0 +1,22 @@
+{
+  "id": "cg-ble-cypres",
+  "pageUrl": "https://www.metmuseum.org/art/collection/search/436535",
+  "consultedAt": "2026-12-15T15:21:53.467Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+  "licenseText": "isPublicDomain = true : « indicates an artwork in the Public Domain ». Documentation de l’API du Met (https://metmuseum.github.io/) : « gives access to all of The Met’s Open Access data and to corresponding high resolution images (JPEG format) that are in the public domain ». Open Access du Met : Creative Commons Zero (CC0), signalé par une icône sur la page de l’œuvre (https://github.com/metmuseum/openaccess).",
+  "declared": {
+    "objectID": 436535,
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg",
+    "title": "Wheat Field with Cypresses",
+    "artistDisplayName": "Vincent van Gogh",
+    "artistEndDate": "1890",
+    "objectDate": "1889",
+    "creditLine": "Purchase, The Annenberg Foundation Gift, 1993",
+    "rightsAndReproduction": ""
+  },
+  "pageCopy": null,
+  "sha256": "b46d02a42fd3bb13b022cefc5beaa997b1d7a28cd7b53e4413d940aa0dc4014d"
+}

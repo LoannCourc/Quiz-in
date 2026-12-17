@@ -4,6 +4,7 @@ import { drawHintsUpdate, drawWordChangeUpdate } from '@shared/drawGuess';
 import type { ValidationDecisions } from '@shared/freeAnswers';
 import {
   drawCancelUpdate,
+  imageCancelUpdate,
   isTransitionLocked,
   nextDeadline,
   transitionKey,
@@ -13,6 +14,7 @@ import {
   type TransitionLock,
 } from '@shared/hostEngine';
 import type { GameQuestion, Session } from '@shared/types';
+import { firstTvImageUpdate } from '@shared/zoomGame';
 import { useEffect, useRef, useState } from 'react';
 import { AppState } from 'react-native';
 
@@ -24,6 +26,8 @@ export interface HostEngine {
   skip: (decisions?: ValidationDecisions) => void;
   // Dessine-moi : « Annuler la manche » (réponse tout de suite, aucun point).
   cancelDrawRound: () => void;
+  // Blur : « Annuler l'image » (aucun point ; une image de réserve la remplace à la fin, s'il en reste).
+  cancelImage: () => void;
   // Dernière écriture de l'hôte refusée par les règles de la base (message à l'écran).
   isWriteRefused: boolean;
 }
@@ -122,6 +126,7 @@ export function useHostEngine({
 
   useBluffChecks(code, session, questions, serverOffsetMs, canWrite, report);
   useDrawJudging(code, session, questions, serverOffsetMs, canWrite, report);
+  useFirstTvImage(code, session, questions, serverOffsetMs, canWrite, report);
 
   // Passer : la transition suivante tout de suite, par le même chemin que le minuteur (même verrou,
   // même état attendu) : un double appui, ou un appui en même temps que le minuteur, est ignoré.
@@ -133,23 +138,28 @@ export function useHostEngine({
   }
 
   // Même verrou que les transitions : un appui pendant la fin du minuteur n'écrit qu'une fois.
-  function cancelDrawRound() {
+  function cancelOnce(build: (current: Session, questions: readonly GameQuestion[], nowServer: number) => SessionUpdate | null, label: string) {
     if (!questions || !canWriteRef.current) return;
     const key = transitionKey({ status: session.status, currentIndex: session.currentIndex });
     if (isTransitionLocked(lock.current, key, Date.now())) return;
     const current: TransitionLock = { key, since: Date.now() };
     lock.current = current;
-    applyHostAction(code, (current, nowServer) => drawCancelUpdate(current, questions, nowServer), Date.now() + serverOffsetMs)
+    applyHostAction(code, (current, nowServer) => build(current, questions, nowServer), Date.now() + serverOffsetMs)
       .then(
-        () => report(null, 'Annulation de la manche'),
-        (error: unknown) => report(error, 'Annulation de la manche'),
+        () => report(null, label),
+        (error: unknown) => report(error, label),
       )
       .finally(() => {
         if (lock.current === current) lock.current = null;
       });
   }
 
-  return { skip, cancelDrawRound, isWriteRefused };
+  return {
+    skip,
+    cancelDrawRound: () => cancelOnce(drawCancelUpdate, 'Annulation de la manche'),
+    cancelImage: () => cancelOnce(imageCancelUpdate, 'Annulation de l’image'),
+    isWriteRefused,
+  };
 }
 
 // Bluff (spec 16) : pendant l'écriture, l'hôte juge chaque nouvelle proposition (vraie réponse, mot
@@ -201,6 +211,19 @@ function useDrawJudging(
         }
       : null;
   useHostVerdicts(code, session, build, serverOffsetMs, canWrite, 'Jugement des essais', report);
+}
+
+// Blur (spec 23) : première image envoyée à la TV dès le salon, pour qu'elle soit prête au lancement.
+function useFirstTvImage(
+  code: string,
+  session: Session,
+  questions: readonly GameQuestion[] | null,
+  serverOffsetMs: number,
+  canWrite: boolean,
+  report: ReportWrite,
+): void {
+  const build = questions && session.status === 'lobby' ? (current: Session) => firstTvImageUpdate(current, questions) : null;
+  useHostVerdicts(code, session, build, serverOffsetMs, canWrite, 'Envoi de la première image', report);
 }
 
 function mergeUpdates(first: SessionUpdate | null, second: SessionUpdate | null): SessionUpdate | null {

@@ -1,0 +1,53 @@
+{
+  "id": "hi-titanic",
+  "theme": "Histoire",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le Titanic",
+    "Le Queen Mary",
+    "Le France",
+    "Le Normandie"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Le Titanic",
+    "Titanic"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur les hublots de la coque, les quatre cheminées arrivent ensuite. Photo du 10 avril 1912.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/RMS_Titanic_3.jpg",
+    "title": "RMS Titanic 3",
+    "author": "Francis Godolphin Osbourne Stuart",
+    "sourceName": "Wikimedia Commons",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "hi-titanic-5a8d08637772.jpg",
+    "width": 5000,
+    "height": 3677,
+    "sha256": "5a8d08637772bf321a2ec649b02b6d31a45d8b8b9c211818afbf9e163003bbc6"
+  },
+  "shortTitle": "Le Titanic",
+  "crop": {
+    "width": 5000,
+    "x": 0,
+    "y": 300
+  },
+  "focus": {
+    "x": 0.3451,
+    "y": 0.7174
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "b5f61611ec58d3c4"
+}

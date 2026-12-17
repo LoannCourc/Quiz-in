@@ -1,0 +1,27 @@
+{
+  "id": "ge-machu-picchu",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Lascar_Machu_Picchu,_the_Urubamba_river_and_Huayna_Picchu_(4548173955).jpg",
+  "consultedAt": "2026-12-15T15:17:53.067Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ALascar+Machu+Picchu%2C+the+Urubamba+river+and+Huayna+Picchu+%284548173955%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1182201500,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Jorge Láscar from Australia",
+    "Credit": "Machu Picchu, the Urubamba river and Huayna Picchu",
+    "DateTimeOriginal": "2009-01-06 13:45",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "ge-machu-picchu-page.html",
+  "sha256": "957a4e6ee5918743dbc012f305adf39f3349bac624ce0fbb87cd4bc1c166017c"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "hi-sphinx",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Giza,_GG,_EGY_(47113266434).jpg",
+  "consultedAt": "2026-12-16T16:18:43.546Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThe+Great+Sphinx%2C+Giza%2C+GG%2C+EGY+%2847113266434%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1311357044,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Warren LeMay from Chicago, IL, United States",
+    "Credit": "The Great Sphinx, Giza, GG, EGY",
+    "DateTimeOriginal": "2019-05-12 09:48",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero"
+    ]
+  },
+  "pageCopy": "hi-sphinx-page.html",
+  "sha256": "f4e8d2af85f9e988514800e2e88b302aaa7e9160fe0f30102c975be7c03bf092"
+}

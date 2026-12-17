@@ -5,6 +5,7 @@ import type { Player, PlayerId, PlayerResult, PublicQuestion, PublicSession, Rev
 import { IDLE_ANSWER, type AnswerState, type FreeText } from '@/lib/playerGame';
 import type { DrawGuessState } from '@/lib/playerDraw';
 
+import { buildZoomScenario, ZOOM_SCENARIO_LABELS, type ZoomScenarioId } from './zoomScenarios';
 import { BLUFF_SCENARIO_LABELS, buildBluffScenario, type BluffScenarioId, type DemoBluff } from './bluffScenarios';
 
 // Données factices de l'écran /debug/player (développement uniquement), du même type que la
@@ -52,6 +53,7 @@ export type ScenarioId =
   | 'ended'
   | 'endedSuspense'
   | DrawScenarioId
+  | ZoomScenarioId
   | BluffScenarioId;
 
 export const SCENARIO_LABELS: Record<ScenarioId, string> = {
@@ -102,6 +104,7 @@ export const SCENARIO_LABELS: Record<ScenarioId, string> = {
   drawRevealMissed: 'Gribouille : révélation, pas trouvé',
   drawCancelled: 'Gribouille : manche annulée',
   drawRevealTeams: 'Gribouille : révélation, autre équipe',
+  ...ZOOM_SCENARIO_LABELS,
   ...BLUFF_SCENARIO_LABELS,
 };
 
@@ -120,6 +123,10 @@ export interface Scenario {
 
 function isBluffScenarioId(id: ScenarioId): id is BluffScenarioId {
   return id in BLUFF_SCENARIO_LABELS;
+}
+
+function isZoomScenarioId(id: ScenarioId): id is ZoomScenarioId {
+  return id in ZOOM_SCENARIO_LABELS;
 }
 
 function player(name: string, avatar: string, score: number, rank: number, connected = true): Player {
@@ -358,6 +365,11 @@ function freeRevealScenario(now: number, myResult: PlayerResult, given: FreeText
 // Construit le scénario au moment où on le choisit, pour que les chronos partent de « maintenant ».
 export function buildScenario(id: ScenarioId, now: number): Scenario {
   const idle = (session: PublicSession): Scenario => ({ session, answer: IDLE_ANSWER });
+  if (isZoomScenarioId(id)) {
+    const isAfter = id !== 'zoomStarting' && id !== 'zoomQuestion' && id !== 'zoomSent';
+    const session = buildZoomScenario(id, { session: baseSession(now, isAfter ? PLAYERS_AFTER : PLAYERS_BEFORE), me: DEMO_UID, teamOf: TEAM_OF }, now);
+    return { session, answer: id === 'zoomSent' ? { kind: 'sent', given: 3 } : IDLE_ANSWER };
+  }
   if (isBluffScenarioId(id)) return { ...buildBluffScenario(id, baseSession(now, PLAYERS_BEFORE), now), answer: IDLE_ANSWER };
 
   switch (id) {

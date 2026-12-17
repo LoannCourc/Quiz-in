@@ -1,0 +1,54 @@
+{
+  "id": "mu-piano",
+  "theme": "Musique",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un accordéon",
+    "Un xylophone",
+    "Un piano",
+    "Une harpe"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Un piano",
+    "Piano",
+    "Un clavier de piano"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur une touche blanche, le clavier apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:PianoKeyboard2.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/PianoKeyboard2.jpg",
+    "title": "PianoKeyboard2",
+    "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "mu-piano-5a56ae407eff.jpg",
+    "width": 4608,
+    "height": 3072,
+    "sha256": "5a56ae407effe0592dc7955593820ad4b96fa38e1f7fc6758a096a20776979e3"
+  },
+  "shortTitle": "Un clavier de piano",
+  "crop": {
+    "width": 4608,
+    "x": 0,
+    "y": 76
+  },
+  "focus": {
+    "x": 0.585,
+    "y": 0.6
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "d2f71377806e8975"
+}

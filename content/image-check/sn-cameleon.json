@@ -1,0 +1,54 @@
+{
+  "id": "sn-cameleon",
+  "theme": "Sciences et nature",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un iguane",
+    "Un gecko",
+    "Un caméléon",
+    "Un varan"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Un caméléon",
+    "Caméléon"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur les écailles colorées, la queue en spirale arrive ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Blue-legged_Chameleon_(Calumma_crypticum),_Ranomafana_National_Park,_Madagascar_(11389223796).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Blue-legged_Chameleon_%28Calumma_crypticum%29%2C_Ranomafana_National_Park%2C_Madagascar_%2811389223796%29.jpg",
+    "title": "Blue-legged Chameleon (Calumma crypticum), Ranomafana National Park, Madagascar (11389223796)",
+    "author": "Frank Vassen from Brussels, Belgium",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "sn-cameleon-4b287b4901e8.jpg",
+    "width": 4213,
+    "height": 3160,
+    "sha256": "4b287b4901e82dc34518d72f6bdbb212aadf24017a25c5c73a0a622098134ecb"
+  },
+  "visibleClue": "Queue enroulée en spirale et œil en petit cône ; aucun des trois autres n’a les deux.",
+  "shortTitle": "Un caméléon de Madagascar",
+  "crop": {
+    "width": 4213,
+    "x": 0,
+    "y": 245
+  },
+  "focus": {
+    "x": 0.4003,
+    "y": 0.2486
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "6b41dbf70b3bcb2f"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "mu-vielle-a-roue",
+  "theme": "Musique",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le nyckelharpa",
+    "La vielle à roue",
+    "Le psaltérion",
+    "Le cistre"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "La vielle à roue",
+    "Vielle à roue",
+    "Vielle"
+  ],
+  "difficulty": 3,
+  "reason": "Départ sur les petites touches, la manivelle apparaît à la fin.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurdy-Gurdy_(32982850693).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Hurdy-Gurdy_%2832982850693%29.jpg",
+    "title": "Hurdy-Gurdy (32982850693)",
+    "author": "Thomas Quine",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "mu-vielle-a-roue-88a99e51f29f.jpg",
+    "width": 5472,
+    "height": 3648,
+    "sha256": "88a99e51f29fb699ed6d9f40934a131e815eba3f297de89be62f6d57c9e6ecf6"
+  },
+  "visibleClue": "Une manivelle au bout de la caisse fait tourner la roue, cachée sous un couvercle bombé.",
+  "shortTitle": "Une vielle à roue",
+  "crop": {
+    "width": 4800,
+    "x": 200,
+    "y": 400
+  },
+  "focus": {
+    "x": 0.65,
+    "y": 0.49
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "61cd3dea26ea2710"
+}

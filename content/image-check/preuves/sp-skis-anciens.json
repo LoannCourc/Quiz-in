@@ -1,0 +1,28 @@
+{
+  "id": "sp-skis-anciens",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Middle_Urals_-_Hunting_skis.jpg",
+  "consultedAt": "2026-12-17T08:43:29.826Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AMuseum+of+the+Middle+Urals+-+Hunting+skis.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1244031382,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Александр Сигачёв",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2025-07-17 13:15:17",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero",
+      "Self"
+    ]
+  },
+  "pageCopy": "sp-skis-anciens-page.html",
+  "sha256": "3fba339de7ae23251561f932a3f29b783ee0cdae305ec120ba1b4d15d1a1534c"
+}

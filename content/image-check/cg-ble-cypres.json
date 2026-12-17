@@ -1,0 +1,60 @@
+{
+  "id": "cg-ble-cypres",
+  "theme": "Culture générale",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Les Iris",
+    "La Nuit étoilée",
+    "Champ de blé aux corbeaux",
+    "Champ de blé avec cyprès"
+  ],
+  "authors": [
+    "Van Gogh",
+    "Van Gogh",
+    "Van Gogh",
+    "Van Gogh"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "Champ de blé avec cyprès",
+    "Champ de blé aux cyprès"
+  ],
+  "difficulty": 2,
+  "visibleClue": "De grands cyprès au bord d’un champ de blé doré, en plein jour ; ni corbeaux, ni étoiles, ni iris.",
+  "reason": "Déjà jugée réussie pendant l'essai sur la box. Départ sur un buisson : les coups de pinceau donnent l'indice. Bords sombres exclus, départ réduit à × 5,5.",
+  "source": {
+    "kind": "met",
+    "pageUrl": "https://www.metmuseum.org/art/collection/search/436535",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg",
+    "title": "Wheat Field with Cypresses",
+    "author": "Vincent van Gogh",
+    "sourceName": "The Metropolitan Museum of Art",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "cg-ble-cypres-b46d02a42fd3.jpg",
+    "width": 4000,
+    "height": 3184,
+    "sha256": "b46d02a42fd3bb13b022cefc5beaa997b1d7a28cd7b53e4413d940aa0dc4014d"
+  },
+  "shortTitle": "Champ de blé avec cyprès",
+  "crop": {
+    "width": 3780,
+    "x": 106,
+    "y": 545
+  },
+  "focus": {
+    "x": 0.2,
+    "y": 0.8
+  },
+  "zoom": 5.5,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "8609d67bf71ddfa6"
+}

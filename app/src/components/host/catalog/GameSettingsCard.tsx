@@ -1,4 +1,4 @@
-import { hasImposedAnswerMode } from '@shared/quizCatalog';
+import { hasFixedRules } from '@shared/quizCatalog';
 import type { SessionSettings } from '@shared/types';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
@@ -10,15 +10,15 @@ import { Spacing } from '@/constants/theme';
 // Résumé des réglages : « Choix multiples · Rapidité activée » ou « … · sans Rapidité », puis
 // « · Contrôle » (Réponse libre), « · Groupe », « · Automatique » (sinon Pas à pas, le mode par défaut) et
 // « · Suspense » s'ils sont activés.
-// Bluff : « Bluff », sans mention de la Rapidité (sans effet).
+// Bluff et Blur : sans mention de la Rapidité (sans effet). Blur : tirets au lieu des points médians.
 export function settingsSummary(settings: SessionSettings): string {
   const parts = [strings.quizSetup.answerModes[settings.answerMode]];
-  if (!hasImposedAnswerMode(settings.answerMode)) parts.push(settings.speedBonus ? strings.quizSetup.speedBonusOn : strings.quizSetup.speedBonusOff);
+  if (!hasFixedRules(settings)) parts.push(settings.speedBonus ? strings.quizSetup.speedBonusOn : strings.quizSetup.speedBonusOff);
   if (settings.control) parts.push(strings.quizSetup.options.control.title);
   if (settings.teams) parts.push(strings.quizSetup.options.teams.title);
   if (!settings.stepByStep) parts.push(strings.quizSetup.automatic.title);
   if (settings.suspense) parts.push(strings.quizSetup.suspense.title);
-  return parts.join(' · ');
+  return parts.join(settings.images ? ' - ' : ' · ');
 }
 
 interface GameSettingsCardProps {

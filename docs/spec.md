@@ -175,6 +175,7 @@ Option de la partie (`settings.control`), disponible seulement en Réponse libre
 - **Choix multiples** : 20 secondes par question.
 - **Réponse libre** : 30 secondes par question, quiz comme blind test (l'extrait joue alors toute la preview de 30 s).
 - **Bluff** : écriture 75 s, vote sans minuteur, révélation : les fausses propositions se retournent (2 s chacune jusqu'à 6, puis de plus en plus vite, 0,4 s à partir de 12, 12 s au plus en tout), puis 4 s pour la vraie réponse (section 16).
+- **Blur** : 20 s par image, toujours ; 10, 15 ou 20 images (section 23).
 - Chaque question peut surcharger sa durée.
 - **Durée d'une partie** : 10 questions représentent environ 5 à 7 minutes selon le mode de réponse (10 questions au MVP, décision 12.5).
 - **Durée affichée sur la fiche** : calculée d'après les réglages choisis (chrono, validation estimée à 15 s avec Contrôle, révélation, et classement sauf en Suspense), au rythme du mode Automatique, aussi en Pas à pas (estimation : l'hôte peut aller plus vite ou plus lentement).
@@ -185,6 +186,7 @@ Option de la partie (`settings.control`), disponible seulement en Réponse libre
 - **Mauvaise réponse ou absence de réponse** : 0 point.
 - **Blind test « les deux » en Réponse libre** : le titre et l'artiste rapportent chacun la moitié des points (Rapidité comprise) ; résultat ✓ (les deux), ½ (un des deux) ou ✗.
 - **Bluff** : 500 points pour un vote sur la vraie réponse, 750 par joueur piégé pour chaque auteur de la proposition ; pas de bonus de rapidité (section 16).
+- **Blur** : de 1 000 à 100 points selon le temps de réponse (section 23).
 - Le temps de réponse est mesuré avec l'horodatage du **serveur**, pas celui du téléphone.
 - Pause pendant une question : le bonus de rapidité des réponses données avant la pause est légèrement surévalué, plafonné à 100 (approximation acceptée au MVP).
 
@@ -212,7 +214,7 @@ Maquettes `docs/design/groupe/` : G1 à G4, L, E, R. Compatible avec tous les mo
   - *Ils choisissent* : chaque joueur choisit son équipe sur son téléphone et peut en changer jusqu'au lancement (pas de tirage, il écraserait leurs choix).
 - **Option proposée** : au salon seulement, dès 4 joueurs connectés (l'hôte compte s'il joue). Jamais coupée d'office : si des joueurs se déconnectent (téléphone en veille) ou sont retirés, l'option et les équipes restent ; le lancement est refusé, en direct au-dessus du bouton grisé, avec « Il faut au moins 4 joueurs pour jouer par équipes. », jusqu'à leur retour ou jusqu'à ce que l'hôte coupe l'option. Changer de jeu garde l'option et les équipes.
 - **Lancement** : au moins 4 joueurs connectés, chacun dans une équipe, au moins 2 joueurs par équipe (avec le tirage du lancement, la taille des équipes qu'il formera). Plus aucun changement d'équipe après le lancement.
-- **Score d'équipe** : à la fin de chaque question, **moyenne** des points des joueurs de l'équipe connectés à ce moment (un joueur présent sans réponse compte 0 ; un joueur déconnecté n'est pas compté). Avec Contrôle, la liste des présents est figée à la fin de la question, avant la validation. Le score d'une équipe est la somme de ces moyennes ; égalités comme pour les joueurs (section 6.5).
+- **Score d'équipe** : à la fin de chaque question, **moyenne** des points des joueurs de l'équipe connectés à ce moment (un joueur présent sans réponse compte 0 ; un joueur déconnecté n'est pas compté). Avec Contrôle, la liste des présents est figée à la fin de la question, avant la validation. Le score d'une équipe est la somme de ces moyennes ; égalités comme pour les joueurs (section 6.5). **Exception, Blur** : pas de moyenne, l'équipe garde sa meilleure réponse, réduite selon ses mauvaises lettres (section 23).
 - **Affichages** : rang de l'équipe, rang du joueur dans son équipe et meilleur joueur de chaque équipe, seulement au classement et à la fin (écrans des sections 4.2 et 4.3).
 - **Changer de jeu** garde les équipes.
 

@@ -1,0 +1,56 @@
+{
+  "id": "sp-stade-panathenaique",
+  "theme": "Sport",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le stade d’Olympie",
+    "Le stade panathénaïque",
+    "Le stade de Delphes",
+    "Le stade d’Éphèse"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Le stade panathénaïque",
+    "Stade panathénaïque",
+    "Kallimarmaro",
+    "Le stade d’Athènes"
+  ],
+  "difficulty": 3,
+  "reason": "Départ sur les gradins, la piste apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Panathenaic_Stadium_of_Athens.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/The_Panathenaic_Stadium_of_Athens.jpg",
+    "title": "The Panathenaic Stadium of Athens",
+    "author": "George E. Koronaios",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "sp-stade-panathenaique-67dd5736ca13.jpg",
+    "width": 6000,
+    "height": 4000,
+    "sha256": "67dd5736ca13839ffe9699bacad2641c21071167505ceef1fc7a0a2a8855315c"
+  },
+  "visibleClue": "Gradins de marbre blanc complets, en forme de fer à cheval ; les trois autres sont en ruine.",
+  "shortTitle": "Le stade panathénaïque, à Athènes",
+  "crop": {
+    "width": 6000,
+    "x": 0,
+    "y": 99
+  },
+  "focus": {
+    "x": 0.75,
+    "y": 0.65
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "ded9b6bc75a532b0"
+}

@@ -10,6 +10,7 @@ import { AppSizes } from '@/constants/appTheme';
 import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
 import { useHomeFit } from '@/hooks/useHomeFit';
+import { lastKnownZoomEnabled } from '@/hooks/useZoomEnabled';
 
 import { SpotlightStep } from './SpotlightStep';
 import type { OnboardingStepProps } from './steps';
@@ -20,7 +21,8 @@ const HAND = { insetX: 16, insetY: 18 };
 
 const noop = () => undefined;
 
-// Étape 1 : le vrai accueil (mêmes composants, données figées) ; trou sur la tuile Quiz.
+// Étape 1 : le vrai accueil (mêmes composants, données figées) ; trou sur la ligne Quiz. Blur : dernier état connu de son
+// interrupteur, ligne grisée sans étiquette à la toute première ouverture (rien n'est encore lu).
 export function ChooseGameStep(props: OnboardingStepProps) {
   const target = useSpotlightTarget();
   const fit = useHomeFit();
@@ -36,6 +38,7 @@ export function ChooseGameStep(props: OnboardingStepProps) {
           onJoinWithCode={noop}
           isBlindTestEnabled
           isDrawEnabled
+          isZoomEnabled={lastKnownZoomEnabled()}
           fit={fit}
           tileTargets={{ quiz: target.targetProps }}
           headerAction={

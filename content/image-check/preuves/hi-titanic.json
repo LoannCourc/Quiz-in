@@ -1,0 +1,37 @@
+{
+  "id": "hi-titanic",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg",
+  "consultedAt": "2026-12-16T16:14:14.930Z",
+  "license": "PDM-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ARMS+Titanic+3.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Public domain",
+  "declared": {
+    "revision": 1294370048,
+    "License": "pd",
+    "LicenseShortName": "Public domain",
+    "LicenseUrl": "",
+    "UsageTerms": "Public domain",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Francis Godolphin Osbourne Stuart",
+    "Credit": "http://www.uwants.com/viewthread.php?tid=3817223&extra=page%3D1",
+    "DateTimeOriginal": "10 April 1912 date QS:P571,+1912-04-10T00:00:00Z/11",
+    "licenseTemplates": [
+      "Cc-pd-mark-footer",
+      "PD-Layout",
+      "PD-Scan",
+      "PD-US-expired-text",
+      "PD-art-category",
+      "PD-art-category/core",
+      "PD-old-X-expired",
+      "PD-old-auto-expired",
+      "PD-old-text",
+      "PD-scan",
+      "PD-scan/en",
+      "PD-scan/layout"
+    ]
+  },
+  "pageCopy": "hi-titanic-page.html",
+  "sha256": "5a8d08637772bf321a2ec649b02b6d31a45d8b8b9c211818afbf9e163003bbc6"
+}

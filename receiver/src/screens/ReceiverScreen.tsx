@@ -1,6 +1,7 @@
 import { withHiddenBluffChoices } from '@shared/bluff'
 import { withDisplayTypography } from '@shared/typography'
 import type { PublicSession } from '@shared/types'
+import { isImageGame } from '@shared/zoomGame'
 
 import { PlayedQuizNameContext } from '../lib/playedQuizName'
 import { strings } from '../strings'
@@ -14,6 +15,7 @@ import { QuestionScreen } from './QuestionScreen'
 import { RevealScreen } from './RevealScreen'
 import { ScoresScreen } from './ScoresScreen'
 import { StartingScreen } from './StartingScreen'
+import { ZoomScreen } from './ZoomScreen'
 
 interface ReceiverScreenProps {
   session: PublicSession
@@ -33,6 +35,10 @@ export function ReceiverScreen({ quizName = null, ...props }: ReceiverScreenProp
 
 function ScreenForStatus({ session: received, roomCode }: ReceiverScreenProps) {
   const session = withDisplayTypography(withHiddenBluffChoices(received))
+  // Blur : un seul écran pour la question et sa révélation, l'image ne bouge pas de son cadre.
+  if (isImageGame(session.settings) && (session.status === 'question' || session.status === 'reveal')) {
+    return <ZoomScreen session={session} roomCode={roomCode} />
+  }
   switch (session.status) {
     case 'lobby':
       return <LobbyScreen session={session} roomCode={roomCode} />

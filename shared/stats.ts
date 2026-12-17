@@ -4,10 +4,11 @@
 // (app/src/lib/stats.ts). Le blind test n'est jamais compté.
 import { connectedPlayerIds } from './players'
 import { poolOf } from './questionPool'
+import { imageProgress, isImageCancelled, isImageGame } from './zoomGame'
 import type { SessionUpdate } from './hostEngine'
 import type { GameQuestion, PlayerId, PlayerResult, Reveal, Session } from './types'
 
-export type StatsMode = 'quiz' | 'bluff' | 'draw'
+export type StatsMode = 'quiz' | 'bluff' | 'draw' | 'zoom'
 
 // Une écriture = une liste de chemins (sous /stats) augmentés de 1 ensemble. Plusieurs écritures quand un
 // compteur doit avancer de plus de 1 (une par unité), ou quand un chemin peut être refusé seul (quiz absent
@@ -26,11 +27,12 @@ export const STATS_MAX_PLAYERS = 20
 
 const ID_PATTERN = /^[a-z0-9-]{1,60}$/
 
-// Jeu compté : Quiz, Bluff, Dessine-moi ; null pour le blind test (questions avec un extrait), jamais compté.
+// Jeu compté : Quiz, Bluff, Dessine-moi, image dézoomée ; null pour le blind test (questions avec un extrait), jamais compté.
 export function statsModeOf(session: Session, questions: readonly GameQuestion[]): StatsMode | null {
   const { answerMode } = session.settings
   if (answerMode === 'bluff') return 'bluff'
   if (answerMode === 'draw') return 'draw'
+  if (isImageGame(session.settings)) return 'zoom'
   return questions.some((question) => 'music' in question && question.music !== undefined) ? null : 'quiz'
 }
 
@@ -42,7 +44,8 @@ export function statsDay(nowServer: number): string {
 // Quiz ou ensemble de la partie : quiz fixe (compteurs par quiz), thèmes ou mélange (compteurs par ensemble),
 // rien pour Dessine-moi (pas de quiz dans la base).
 function gameScope(session: Session, mode: StatsMode): string | null {
-  if (mode === 'draw') return null
+  // Image dézoomée : jamais dans les compteurs des thèmes du Quiz.
+  if (mode === 'draw' || mode === 'zoom') return null
   const pool = poolOf(session.settings)
   if (pool) return `pools/${pool.kind}`
   return ID_PATTERN.test(session.quizId) ? `quizzes/${session.quizId}` : null
@@ -93,9 +96,10 @@ function answerCounts(reveal: Reveal): { answered: number; correct: number } {
 }
 
 // Révélation d'une question de Quiz ou de Bluff : une écriture par réponse donnée (les règles n'acceptent que
-// + 1), la bonne réponse comptée avec elle. Dessine-moi : pas de question du catalogue, rien.
+// + 1), la bonne réponse comptée avec elle. Dessine-moi : pas de question du catalogue, rien. Image dézoomée :
+// rien ici, l'hôte peut encore annuler l'image (voir imageStatsEvent).
 function revealEvent(session: Session, mode: StatsMode, question: GameQuestion | undefined, index: number, reveal: Reveal): StatsEvent | null {
-  if (mode === 'draw' || !question) return null
+  if (mode === 'draw' || mode === 'zoom' || !question) return null
   const ref = questionRef(session, question, index)
   if (!ref) return null
   const base = `questions/${ref.quizId}/${ref.questionId}`
@@ -117,7 +121,8 @@ export function transitionStatsEvent(
   const index = typeof changes.currentIndex === 'number' ? changes.currentIndex : session.currentIndex
   switch (changes.status) {
     case 'question':
-      return questionEvent(mode, index)
+      // Image dézoomée : numéro affiché ; l'image qui remplace une image annulée garde son numéro (compté une fois).
+      return questionEvent(mode, mode === 'zoom' ? imageProgress({ ...session, currentIndex: index }).number - 1 : index)
     case 'reveal': {
       const reveal = changes.reveal as Reveal | null | undefined
       return reveal ? revealEvent(session, mode, questions[index], index, reveal) : null
@@ -127,6 +132,24 @@ export function transitionStatsEvent(
     default:
       return null
   }
+}
+
+// Image dézoomée, image jouée : comptée quand la partie la quitte (image suivante ou fin normale), car l'hôte peut
+// l'annuler jusque-là et un compteur ne redescend jamais. Image annulée : rien. Une écriture pour l'image, puis une par
+// réponse (bonne ou mauvaise), avec le compteur de l'image dans son thème.
+export function imageStatsEvent(session: Session, changes: SessionUpdate, questions: readonly GameQuestion[]): StatsEvent | null {
+  if (!isImageGame(session.settings) || isImageCancelled(session)) return null
+  const isLeaving = (session.status === 'reveal' || session.status === 'scores') && changes.status !== undefined && changes.status !== 'scores'
+  const index = session.currentIndex
+  const question = questions[index]
+  if (!isLeaving || !question) return null
+  const ref = questionRef(session, question, index)
+  const base = ref && `questions/${ref.quizId}/${ref.questionId}`
+  const answers = Object.values(session.reveal?.results ?? {}).map(({ correct }) => [
+    `modes/zoom/${correct ? 'correct' : 'wrong'}`,
+    ...(base ? [`${base}/answered`, ...(correct ? [`${base}/correct`] : [])] : []),
+  ])
+  return { key: `image:${index}`, writes: [['modes/zoom/images'], ...answers] }
 }
 
 // Accès de l'app, remplaçables dans les tests.
@@ -178,7 +201,9 @@ export function createStatsRecorder(deps: StatsDeps): StatsRecorder {
       send(game, startStatsEvent(session, questions, nowServer))
     },
     transition(code, session, changes, questions, nowServer) {
-      send(gameOfCode.get(code) ?? `${code}@resumed`, transitionStatsEvent(session, changes, questions, nowServer))
+      const game = gameOfCode.get(code) ?? `${code}@resumed`
+      send(game, imageStatsEvent(session, changes, questions))
+      send(game, transitionStatsEvent(session, changes, questions, nowServer))
     },
   }
 }

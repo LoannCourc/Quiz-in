@@ -9,6 +9,7 @@ import {
   DEFAULT_MIN_ANSWERS,
   dropOff,
   formatRate,
+  imageStats,
   MODE_LABELS,
   modeRows,
   playerHistogram,
@@ -88,7 +89,10 @@ async function readQuestionTexts(rows) {
     quizIds.map(async (quizId) => {
       const snapshot = await get(ref(db, `questions/${quizId}`)).catch(() => null)
       for (const question of Object.values(snapshot?.val() ?? {})) {
-        if (question && typeof question.id === 'string' && typeof question.text === 'string') texts[`${quizId}/${question.id}`] = question.text
+        if (!question || typeof question.id !== 'string' || typeof question.text !== 'string') continue
+        // Blur : la question est toujours la même, la bonne réponse dit de quelle image il s'agit.
+        const image = question.image ? question.options?.[question.correctIndex] : undefined
+        texts[`${quizId}/${question.id}`] = typeof image === 'string' ? `Image : ${image}` : question.text
       }
     }),
   )
@@ -137,19 +141,32 @@ function games(started, completed, rateValue) {
   return `${number.format(started)} démarrées · ${number.format(completed)} terminées (${formatRate(rateValue)})`
 }
 
+function kpi(value, label) {
+  const card = el('div', 'kpi')
+  card.append(el('strong', '', value), el('span', '', label))
+  return card
+}
+
 function renderKpis() {
   const total = totals(stats)
-  const kpi = (value, label) => {
-    const card = el('div', 'kpi')
-    card.append(el('strong', '', value), el('span', '', label))
-    return card
-  }
   $('kpis').replaceChildren(
     kpi(number.format(total.started), 'parties démarrées'),
     kpi(number.format(total.completed), 'parties terminées'),
     kpi(formatRate(total.rate), 'taux de parties terminées'),
   )
   $('empty').hidden = total.started > 0
+}
+
+function renderImages() {
+  const images = imageStats(stats)
+  $('images-card').hidden = images === null
+  if (!images) return
+  $('images').replaceChildren(
+    kpi(number.format(images.seen), 'images vues'),
+    kpi(number.format(images.correct), 'bonnes réponses'),
+    kpi(number.format(images.wrong), 'mauvaises réponses'),
+    kpi(formatRate(images.rate), 'taux de bonnes réponses'),
+  )
 }
 
 function renderRanked(id, rows) {
@@ -171,7 +188,7 @@ function renderDropOffSelect() {
 
 function renderDropOff() {
   const mode = $('dropoff-mode').value
-  const unit = mode === 'draw' ? 'Manche' : 'Question'
+  const unit = { draw: 'Manche', zoom: 'Image' }[mode] ?? 'Question'
   fill(
     'dropoff',
     dropOff(stats, mode).map((point) => {
@@ -226,6 +243,7 @@ function renderDaily() {
 function render() {
   renderKpis()
   renderRanked('modes', modeRows(stats))
+  renderImages()
   renderRanked('games', topGames(stats, titles))
   renderDropOffSelect()
   renderDropOff()

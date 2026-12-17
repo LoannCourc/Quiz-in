@@ -1,0 +1,27 @@
+{
+  "id": "ge-petra",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Khazneh_(The_Treasury)_(12302239423).jpg",
+  "consultedAt": "2026-12-16T14:58:18.962Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AAl+Khazneh+%28The+Treasury%29+%2812302239423%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1182173609,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Jorge Láscar from Australia",
+    "Credit": "Al Khazneh (The Treasury)",
+    "DateTimeOriginal": "2012-09-07 09:06",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "ge-petra-page.html",
+  "sha256": "03f6cd50566adf63652e2a70f6fc3319c4300ceea478253cb9eef9dcbb4b2abc"
+}

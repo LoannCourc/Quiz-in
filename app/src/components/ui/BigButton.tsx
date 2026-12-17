@@ -9,6 +9,8 @@ interface BigButtonProps {
   label: string;
   onPress: () => void;
   disabled?: boolean;
+  // Bouton grisé touché : de quoi expliquer pourquoi. Absent : le bouton grisé ne réagit pas.
+  onDisabledPress?: () => void;
   variant?: 'primary' | 'secondary';
   // compact : texte plus petit (deux boutons côte à côte).
   size?: 'large' | 'compact';
@@ -18,20 +20,22 @@ interface BigButtonProps {
 
 // Grosse pilule à ombre dure : à l'appui, elle « s'enfonce » (décalage vers le bas, ombre réduite).
 // Texte : règle commune des boutons (ButtonLabel : toujours lisible en entier, deux lignes au plus).
-export function BigButton({ label, onPress, disabled = false, variant = 'primary', size = 'large', singleLine = false }: BigButtonProps) {
+export function BigButton({ label, onPress, disabled = false, onDisabledPress, variant = 'primary', size = 'large', singleLine = false }: BigButtonProps) {
   const isPrimary = variant === 'primary';
   const isCompact = size === 'compact';
+  // Grisé mais touchable : pas annoncé « désactivé », sinon Android ignore l'appui fait avec le lecteur d'écran.
+  const isBlocked = disabled && !onDisabledPress;
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityState={{ disabled }}
-      onPress={onPress}
-      disabled={disabled}
+      accessibilityState={{ disabled: isBlocked }}
+      onPress={disabled ? onDisabledPress : onPress}
+      disabled={isBlocked}
       style={({ pressed }) => [
         styles.button,
         singleLine && styles.singleLine,
         isPrimary ? styles.primary : styles.secondary,
-        pressed && styles.pressed,
+        pressed && !disabled && styles.pressed,
         disabled && styles.disabled,
       ]}>
       <ButtonLabel

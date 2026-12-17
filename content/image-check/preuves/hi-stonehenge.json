@@ -1,0 +1,27 @@
+{
+  "id": "hi-stonehenge",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge_-_6133852570.jpg",
+  "consultedAt": "2026-12-16T16:13:07.080Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AStonehenge+-+6133852570.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1285424239,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Pedro Cambra",
+    "Credit": "https://www.flickr.com/photos/pcambra/6133852570/",
+    "DateTimeOriginal": "2011-08-19 18:18:15",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "hi-stonehenge-page.html",
+  "sha256": "5898c88008b4ce256a20b83376f419fb2678b2c636da8b26cb4719c5c9f516f9"
+}

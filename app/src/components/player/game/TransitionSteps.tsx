@@ -15,12 +15,14 @@ export function TransitionSteps({
   active,
   withRanking = true,
   isLastQuestion = false,
-  labels = strings.game.transition.steps,
+  labels = strings.game.transition.steps.question,
+  maxFontScale,
 }: {
   active: TransitionStep;
   withRanking?: boolean;
   isLastQuestion?: boolean;
   labels?: readonly string[];
+  maxFontScale?: number;
 }) {
   const activeLabel = labels[active];
   const named = isLastQuestion ? [...labels.slice(0, 2), strings.game.transition.finalStep] : labels;
@@ -31,7 +33,9 @@ export function TransitionSteps({
         const isActive = label === activeLabel;
         return (
           <View key={label} style={[styles.step, isActive && styles.activeStep]}>
-            <Text style={[styles.label, isActive && styles.activeLabel]}>{label}</Text>
+            <Text style={[styles.label, isActive && styles.activeLabel]} maxFontSizeMultiplier={maxFontScale}>
+              {label}
+            </Text>
           </View>
         );
       })}

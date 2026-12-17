@@ -1,4 +1,5 @@
 import type { TeamId } from '@shared/types';
+import type { ZoomRevealSizes } from '@shared/zoomRevealFit';
 import { useRef } from 'react';
 import { Animated, Easing, StyleSheet, Text, View } from 'react-native';
 
@@ -42,32 +43,48 @@ interface RevealViewProps {
   free?: FreeRevealInfo;
   // Groupe : pastille de l'équipe du joueur.
   team?: TeamId;
+  // Blur, en équipes : « Pour l’équipe : +581 (1 mauvaise lettre) », et « TA RÉPONSE +775 » dans la pièce.
+  teamResult?: string | null;
   // Série du joueur à montrer (3 et plus, bonne réponse) : badge flamme et « Série de 4 ! ».
   streak?: number | null;
   // Bonne réponse : position du centre de la pièce à l'écran, pour les rayons et les confettis.
   onCoinCenter?: (center: CoinCenter) => void;
+  // Blur, petit écran ou grande police : tailles réduites pour que la bonne réponse se voie sans défiler.
+  sizes?: ZoomRevealSizes | null;
 }
 
 // Écran Réponse : juste ou faux, et les points gagnés. Aucun rang : il n'apparaît qu'au Classement.
 export function RevealView(props: RevealViewProps) {
-  const { outcome, points, speedBonus, correctAnswer, correctChoice, options = [], free, team, streak, onCoinCenter } = props;
+  const { outcome, points, speedBonus, correctAnswer, correctChoice, options = [], free, team, teamResult, streak, onCoinCenter, sizes } = props;
   const isCorrect = outcome === 'correct';
   const isAnimated = !useReduceMotion();
   const motion = useRevealMotion(isCorrect, outcome === 'wrong', isAnimated);
 
+  const maxFontScale = sizes?.maxFontScale;
+  const smallText = sizes && { fontSize: sizes.text };
+
   return (
-    <View style={styles.container}>
-      {team && <TeamChip team={team} />}
-      <Animated.Text style={[textStyles.hero, outcome === 'partial' && styles.partialTitle, motion.title]}>{strings.game.reveal.titles[outcome]}</Animated.Text>
+    <View style={[styles.container, sizes && { gap: sizes.gap }]}>
+      {team && <TeamChip team={team} maxFontScale={maxFontScale} />}
+      <Animated.Text
+        maxFontSizeMultiplier={maxFontScale}
+        style={[textStyles.hero, sizes && { fontSize: sizes.title, lineHeight: Math.round(sizes.title * DISPLAY_LINE_HEIGHT) }, outcome === 'partial' && styles.partialTitle, motion.title]}>
+        {strings.game.reveal.titles[outcome]}
+      </Animated.Text>
 
       {/* Ton plus doux pour une mauvaise réponse ou une absence de réponse : pièce translucide. */}
-      <PointsCoin points={points} isSoft={!isCorrect} isAnimated={isAnimated} onCoinCenter={onCoinCenter} />
-      {streak != null && <StreakNotice streak={streak} />}
-      <Animated.View style={[styles.result, motion.result]}>
+      <PointsCoin points={points} isSoft={!isCorrect} isAnimated={isAnimated} onCoinCenter={onCoinCenter} sizes={sizes} isOwnAnswer={teamResult != null} />
+      {teamResult && (
+        <Text style={[textStyles.label, styles.centered, smallText]} maxFontSizeMultiplier={maxFontScale}>
+          {teamResult}
+        </Text>
+      )}
+      {streak != null && <StreakNotice streak={streak} compact={sizes ?? undefined} />}
+      <Animated.View style={[styles.result, sizes && { gap: sizes.gap }, motion.result]}>
         {free ? (
           <FreeResult free={free} isCorrect={isCorrect} points={points} />
         ) : (
-          <ChoiceResult correctAnswer={correctAnswer} correctChoice={correctChoice} options={options} isCorrect={isCorrect} />
+          <ChoiceResult correctAnswer={correctAnswer} correctChoice={correctChoice} options={options} isCorrect={isCorrect} sizes={sizes} />
         )}
       </Animated.View>
       {isCorrect && free?.artist === undefined && speedBonus !== undefined && speedBonus > 0 && (
@@ -82,6 +99,25 @@ export function RevealView(props: RevealViewProps) {
           />
         </Animated.View>
       )}
+    </View>
+  );
+}
+
+// Blur, image annulée par l'hôte : la bonne réponse, aucun point.
+export function CancelledImageView({ correctAnswer, correctChoice, options = [], team, sizes }: Pick<RevealViewProps, 'correctAnswer' | 'correctChoice' | 'options' | 'team' | 'sizes'>) {
+  const maxFontScale = sizes?.maxFontScale;
+  return (
+    <View style={[styles.container, sizes && { gap: sizes.gap }]}>
+      {team && <TeamChip team={team} maxFontScale={maxFontScale} />}
+      <Text style={[textStyles.hero, sizes && { fontSize: sizes.title, lineHeight: Math.round(sizes.title * DISPLAY_LINE_HEIGHT) }]} maxFontSizeMultiplier={maxFontScale}>
+        {strings.game.zoom.cancelledTitle}
+      </Text>
+      <Text style={[textStyles.label, styles.centered, sizes && { fontSize: sizes.text }]} maxFontSizeMultiplier={maxFontScale}>
+        {strings.game.zoom.cancelledNote}
+      </Text>
+      <View style={[styles.result, sizes && { gap: sizes.gap }]}>
+        <ChoiceResult correctAnswer={correctAnswer} correctChoice={correctChoice} options={options} isCorrect={false} sizes={sizes} />
+      </View>
     </View>
   );
 }
@@ -123,16 +159,27 @@ interface ChoiceResultProps {
   correctChoice?: number;
   options: readonly string[];
   isCorrect: boolean;
+  sizes?: ZoomRevealSizes | null;
 }
 
-function ChoiceResult({ correctAnswer, correctChoice, options, isCorrect }: ChoiceResultProps) {
+function ChoiceResult({ correctAnswer, correctChoice, options, isCorrect, sizes }: ChoiceResultProps) {
   return (
     <>
-      {!isCorrect && <Text style={[textStyles.label, styles.centered]}>{strings.game.reveal.correctAnswerLabel}</Text>}
+      {!isCorrect && (
+        <Text style={[textStyles.label, styles.centered, sizes && { fontSize: sizes.text }]} maxFontSizeMultiplier={sizes?.maxFontScale}>
+          {strings.game.reveal.correctAnswerLabel}
+        </Text>
+      )}
       {correctChoice === undefined ? (
         <Text style={[textStyles.label, styles.centered]}>{correctAnswer}</Text>
       ) : (
-        <ChoicePill choice={correctChoice} text={correctAnswer} textSize={choiceTextSize(options)} />
+        <ChoicePill
+          choice={correctChoice}
+          text={correctAnswer}
+          textSize={choiceTextSize(options)}
+          size={sizes ? 'small' : undefined}
+          compact={sizes ? { minHeight: sizes.pill, maxFontScale: sizes.maxFontScale } : undefined}
+        />
       )}
     </>
   );
@@ -210,6 +257,9 @@ interface PointsCoinProps {
   isSoft: boolean;
   isAnimated: boolean;
   onCoinCenter?: (center: CoinCenter) => void;
+  sizes?: ZoomRevealSizes | null;
+  // Blur, en équipes : « TA RÉPONSE » au-dessus du nombre, à la place de « POINTS ».
+  isOwnAnswer?: boolean;
 }
 
 const COIN_POP_DELAY_MS = 250;
@@ -219,11 +269,13 @@ const HALO_MS = 2_000;
 const PULSE_SCALE = 1.03;
 
 // Pièce des points. Bonne réponse : « pop » à 0,25 s, nombre qui monte, pulsation et halo jaune en boucle. Sinon, apparition douce.
-function PointsCoin({ points, isSoft, isAnimated, onCoinCenter }: PointsCoinProps) {
+function PointsCoin({ points, isSoft, isAnimated, onCoinCenter, sizes, isOwnAnswer = false }: PointsCoinProps) {
   const isFestive = !isSoft && isAnimated;
   const pop = useEntrance({ delayMs: isSoft ? 0 : COIN_POP_DELAY_MS, durationMs: isSoft ? 400 : COIN_POP_MS, isAnimated, easing: Easing.linear });
   const beat = useLoop({ delayMs: COIN_POP_DELAY_MS + COIN_POP_MS, durationMs: HALO_MS, isAnimated: isFestive });
   const ref = useRef<View>(null);
+  const maxFontScale = sizes?.maxFontScale ?? (isOwnAnswer ? OWN_ANSWER_MAX_FONT_SCALE : undefined);
+  const disc = sizes && { width: sizes.coin, height: sizes.coin, borderRadius: sizes.coin / 2 };
   const pulse = beat.interpolate({ inputRange: [0, 0.5, 1], outputRange: [1, PULSE_SCALE, 1] });
   const coinStyle = isSoft
     ? { opacity: pop, transform: [{ scale: pop.interpolate({ inputRange: [0, 1], outputRange: [0.92, 1] }) }] }
@@ -231,13 +283,14 @@ function PointsCoin({ points, isSoft, isAnimated, onCoinCenter }: PointsCoinProp
   return (
     <View
       ref={ref}
-      style={styles.coinBox}
+      style={[styles.coinBox, disc]}
       onLayout={() => ref.current?.measureInWindow((x, y, width, height) => onCoinCenter?.({ x: x + width / 2, y: y + height / 2 }))}>
       {isFestive && (
         <Animated.View
           pointerEvents="none"
           style={[
             styles.halo,
+            disc,
             {
               opacity: beat.interpolate({ inputRange: [0, 0.1, 1], outputRange: [0, 0.55, 0] }),
               transform: [{ scale: beat.interpolate({ inputRange: [0, 1], outputRange: [1, 1.32] }) }],
@@ -245,16 +298,26 @@ function PointsCoin({ points, isSoft, isAnimated, onCoinCenter }: PointsCoinProp
           ]}
         />
       )}
-      <Animated.View style={[styles.coin, isSoft ? styles.softCoin : COIN_GRADIENT, coinStyle]}>
+      <Animated.View style={[styles.coin, disc, sizes && styles.smallCoin, isSoft ? styles.softCoin : COIN_GRADIENT, coinStyle]}>
+        {isOwnAnswer && (
+          <Text style={[styles.coinLabel, sizes && { fontSize: sizes.coinAnswer }, isSoft && styles.softCoinText]} maxFontSizeMultiplier={maxFontScale}>
+            {strings.game.zoom.answerLabel}
+          </Text>
+        )}
         <CountUpText
           to={points}
           delayMs={COIN_POP_DELAY_MS}
           durationMs={COIN_COUNT_MS}
           isAnimated={isAnimated && !isSoft}
           format={strings.game.reveal.coinPoints}
-          style={[styles.coinPoints, isSoft && styles.softCoinText]}
+          style={[styles.coinPoints, sizes && { fontSize: sizes.coinPoints, lineHeight: Math.round(sizes.coinPoints * SMALL_COIN_LINE) }, isSoft && styles.softCoinText]}
+          maxFontSizeMultiplier={maxFontScale}
         />
-        <Text style={[styles.coinLabel, isSoft && styles.softCoinText]}>{strings.game.reveal.coinLabel}</Text>
+        {!isOwnAnswer && (
+          <Text style={[styles.coinLabel, sizes && { fontSize: sizes.coinLabel }, isSoft && styles.softCoinText]} maxFontSizeMultiplier={maxFontScale}>
+            {strings.game.reveal.coinLabel}
+          </Text>
+        )}
       </Animated.View>
     </View>
   );
@@ -262,6 +325,10 @@ function PointsCoin({ points, isSoft, isAnimated, onCoinCenter }: PointsCoinProp
 
 const COIN_GRADIENT = gradientStyle(AppCoinGradient);
 const PART_ICON_SIZE = 36;
+// Pièce réduite : le nombre n'a pas d'accent, ses lignes peuvent être plus serrées.
+const SMALL_COIN_LINE = 1.2;
+// « TA RÉPONSE » doit rester sur une ligne dans la pièce.
+const OWN_ANSWER_MAX_FONT_SCALE = 1.3;
 
 const styles = StyleSheet.create({
   container: {
@@ -299,6 +366,10 @@ const styles = StyleSheet.create({
     paddingHorizontal: Spacing.three,
     backgroundColor: AppColors.accent,
     boxShadow: AppShadows.hard,
+  },
+  smallCoin: {
+    borderWidth: 5,
+    paddingHorizontal: Spacing.one,
   },
   softCoin: {
     borderColor: AppColors.surface,

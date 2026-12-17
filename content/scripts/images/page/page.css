@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; display: grid; grid-template-columns: 290px 1fr; min-height: 100vh; font: 16px/1.45 system-ui, sans-serif; background: #f4f2f8; color: #1b0a45; }
+nav { position: sticky; top: 0; height: 100vh; overflow: auto; padding: 16px; background: #1b0a45; color: #fff; }
+h1 { font-size: 20px; margin: 0 0 4px; }
+h2 { font-size: 24px; margin: 0; }
+h3 { font-size: 18px; margin: 0 0 10px; }
+nav label { display: grid; grid-template-columns: 60px 1fr; align-items: center; margin-top: 8px; }
+nav select { width: 100%; min-width: 0; }
+nav ol { list-style: none; margin: 12px 0 0; padding: 0; }
+nav li button { width: 100%; display: flex; gap: 10px; align-items: center; margin-bottom: 6px; padding: 6px; border: 2px solid transparent; border-radius: 8px; background: #33207a; color: #fff; font: inherit; text-align: left; cursor: pointer; }
+nav li button[aria-current="true"] { border-color: #ffd23d; }
+nav img { width: 64px; height: 41px; object-fit: cover; border-radius: 4px; }
+nav small { display: block; opacity: .85; }
+nav li.group { margin: 14px 0 6px; font-weight: 700; color: #ffd23d; }
+main { padding: 20px 28px 60px; max-width: 1180px; }
+header { display: flex; justify-content: space-between; gap: 20px; align-items: start; }
+header p { margin: 4px 0 0; }
+#state { white-space: nowrap; font-weight: 700; padding: 6px 12px; border-radius: 8px; background: #e3def0; }
+#state[data-state="todo"], #state[data-state="changed"], #state[data-state="started"] { background: #ffe58a; }
+#state[data-state="approved"] { background: #b8f0c6; }
+#state[data-state="rejected"] { background: #ffd0dd; }
+section { background: #fff; border-radius: 12px; padding: 16px; margin-top: 16px; }
+#problems p { margin: 10px 0 0; padding: 8px 12px; border-radius: 8px; }
+.error { background: #ffd0dd; }
+.warning { background: #fff0bd; }
+.help { color: #5b4d80; margin: 0 0 10px; }
+.player { display: flex; gap: 20px; flex-wrap: wrap; }
+/* Cadre de la TV : 37,4 × 23,7 rem, réduit aux deux tiers. */
+#frame { position: relative; width: 748px; height: 474px; overflow: hidden; background: #000; border-radius: 10px; flex: none; }
+#frame img { position: absolute; transform-origin: 0 0; max-width: none; }
+#loading { position: absolute; inset: 0; margin: 0; display: grid; place-items: center; color: #fff; background: rgba(0, 0, 0, .6); }
+.side { flex: 1; min-width: 220px; }
+.side label { display: block; margin-top: 14px; }
+.side input[type="range"] { width: 100%; }
+#editor { position: relative; width: fit-content; max-width: 100%; overflow: hidden; touch-action: none; user-select: none; cursor: crosshair; }
+#preview { display: block; max-width: 100%; max-height: 560px; }
+#crop { position: absolute; border: 3px solid #ffd23d; box-shadow: 0 0 0 4000px rgba(0, 0, 0, .55); pointer-events: none; }
+#focus { position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; border: 3px solid #ff3d8b; border-radius: 50%; background: rgba(255, 255, 255, .5); pointer-events: none; }
+#cropSize { width: 320px; vertical-align: middle; }
+.wide { display: block; margin-top: 12px; }
+.wide input { display: block; width: 100%; }
+input:not([type]), #options input[type="text"], select { font: inherit; padding: 8px; border: 1px solid #9a8fb8; border-radius: 6px; }
+.option { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
+.option input[type="text"] { flex: 1; }
+.option .author { flex: 0 1 190px !important; }
+.option span { width: 64px; }
+#authorsReminder { padding: 8px 12px; border-radius: 8px; }
+#checks label { display: block; padding: 5px 0; }
+dl { display: grid; grid-template-columns: 170px 1fr; gap: 4px 12px; margin: 0; }
+dt { font-weight: 700; }
+dd { margin: 0; overflow-wrap: anywhere; }
+.actions { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+button { font: inherit; }
+.actions button, #play { padding: 10px 16px; border: 0; border-radius: 8px; background: #e3def0; color: #1b0a45; font-weight: 700; cursor: pointer; }
+#approve { background: #7dff9a; }
+#reject { background: #ff9fc0; }
+#play { background: #ffd23d; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+#message { min-height: 24px; font-weight: 700; }

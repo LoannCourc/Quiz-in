@@ -1,0 +1,55 @@
+{
+  "id": "ci-arroseur-arrose",
+  "theme": "Cinéma et séries",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "L’Arrivée d’un train à La Ciotat",
+    "Le Repas de bébé",
+    "La Sortie de l’usine Lumière",
+    "L’Arroseur arrosé"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "L’Arroseur arrosé",
+    "Arroseur arrosé",
+    "Le Jardinier"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur le public, l’écran et le jardinier arrivent à la fin.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cin%C3%A9matographe_Lumi%C3%A8re_-_affiche_-_Marcellin_Auzolle_-_btv1b9005853r.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Cin%C3%A9matographe_Lumi%C3%A8re_-_affiche_-_Marcellin_Auzolle_-_btv1b9005853r.jpg",
+    "title": "Cinématographe Lumière : [affiche] / [Marcellin Auzolle]",
+    "author": "Auzolle, Marcellin (1842-1942). Illustrateur",
+    "sourceName": "Wikimedia Commons",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "ci-arroseur-arrose-bf6c8face7a1.jpg",
+    "width": 11183,
+    "height": 8363,
+    "sha256": "bf6c8face7a18e06b2808fbfbf174d7c7d2e2c4cf59814dcf13f43d577e02a4e"
+  },
+  "visibleClue": "Sur l’écran, un jardinier reçoit le jet d’eau de son tuyau pendant qu’un garçon s’enfuit.",
+  "shortTitle": "L’Arroseur arrosé, film des frères Lumière",
+  "crop": {
+    "width": 7780,
+    "x": 2280,
+    "y": 560
+  },
+  "focus": {
+    "x": 0.12,
+    "y": 0.42
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "d7acdfbe1de4f94a"
+}

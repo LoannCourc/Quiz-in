@@ -1,0 +1,55 @@
+{
+  "id": "sp-aviron",
+  "theme": "Sport",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "L’aviron",
+    "Le canoë",
+    "Le kayak",
+    "Le paddle"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "L’aviron",
+    "Aviron",
+    "Un bateau d’aviron"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur l’attache de la rame, puis les deux rames et le rameur apparaissent.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sculler_(34910923461).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Sculler_%2834910923461%29.jpg",
+    "title": "Sculler (34910923461)",
+    "author": "Ed Dunens",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "sp-aviron-02165a71d289.jpg",
+    "width": 5468,
+    "height": 3076,
+    "sha256": "02165a71d2896d3a4729253d921ecc012c0131e90a76a62c199ab705b32c82ea"
+  },
+  "visibleClue": "Deux longues rames fixées au bateau par des supports ; en canoë, en kayak et en paddle, la pagaie n’est pas fixée.",
+  "shortTitle": "Un rameur d’aviron, vu de dos",
+  "crop": {
+    "width": 4850,
+    "x": 100,
+    "y": 0
+  },
+  "focus": {
+    "x": 0.656,
+    "y": 0.66
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "ddc9ca5d1adf17a5"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "lo-cheval-a-bascule",
+  "theme": "Loisirs",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un cheval de manège",
+    "Un cheval à bascule",
+    "Un traîneau",
+    "Une luge"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Un cheval à bascule",
+    "Cheval à bascule"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur la selle rouge, le cheval et son arceau apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rex_F._Bush,_Rocking_Horse,_c._1937,_NGA_27712.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Rex_F._Bush%2C_Rocking_Horse%2C_c._1937%2C_NGA_27712.jpg",
+    "title": "Rocking Horse",
+    "author": "Rex F. Bush",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "lo-cheval-a-bascule-177e0ab63536.jpg",
+    "width": 4000,
+    "height": 2968,
+    "sha256": "177e0ab6353653724c9710bc2cb9d14bb2745e93707a524825ced8c530fb8f61"
+  },
+  "shortTitle": "Cheval à bascule, aquarelle vers 1937",
+  "crop": {
+    "width": 3580,
+    "x": 332,
+    "y": 195
+  },
+  "focus": {
+    "x": 0.417,
+    "y": 0.419
+  },
+  "zoom": 5,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "c9587a73a5107055"
+}

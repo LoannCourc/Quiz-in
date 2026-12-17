@@ -1,0 +1,54 @@
+{
+  "id": "ci-lanterne-magique",
+  "theme": "Cinéma et séries",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le stéréoscope",
+    "Le kinétoscope",
+    "La lanterne magique",
+    "La chambre noire"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "La lanterne magique",
+    "Lanterne magique"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur le métal sombre, la cheminée et l’objectif apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bovenstuk_van_een_toverlantaarn,_NG-C-2012-18-3.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Bovenstuk_van_een_toverlantaarn%2C_NG-C-2012-18-3.jpg",
+    "title": "Bovenstuk van een toverlantaarn, NG-C-2012-18-3",
+    "author": "Rijksmuseum",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "ci-lanterne-magique-ba56000e8579.jpg",
+    "width": 5866,
+    "height": 6903,
+    "sha256": "ba56000e85792b192646ab4f58bde521126c8dbfad27b9eb48577312375c7126"
+  },
+  "visibleClue": "Petite cheminée côtelée au-dessus de la boîte, pour la fumée de la lampe, et gros objectif devant.",
+  "shortTitle": "Lanterne magique ancienne",
+  "crop": {
+    "width": 5866,
+    "x": 0,
+    "y": 1706
+  },
+  "focus": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "1d23b5e955e263e9"
+}

@@ -16,7 +16,9 @@ import { extractOf } from './audioPlayback'
 import { isValidPreviewUrl } from './audioResolution'
 import { questionDurationS } from './gameFlow'
 import { isBlindTestDecade, isBlindTestGenre } from './blindTestCatalog'
+import { isImageThemeColor, isImageThemeIcon } from './imageThemes'
 import { isQuizIconName } from './themeIcons'
+import { isZoomQuestion, parseZoomImage } from './zoomGame'
 import type {
   AudioSourceId,
   BlindTestAsk,
@@ -70,7 +72,7 @@ function isDifficulty(value: unknown): value is Difficulty {
 }
 
 export function isQuizGameType(value: unknown): value is QuizGameType {
-  return value === 'quiz' || value === 'blindTest' || value === 'bluff'
+  return value === 'quiz' || value === 'blindTest' || value === 'bluff' || value === 'zoom'
 }
 
 function isAudioSource(value: unknown): value is AudioSourceId {
@@ -135,9 +137,9 @@ export function isFeaturedRank(value: unknown): value is number {
 // Une valeur absente ou mal formée prend la valeur par défaut au lieu d'écarter la fiche.
 function catalogDisplayFields(value: Record<string, unknown>): Pick<
   QuizSummary,
-  'description' | 'audience' | 'poster' | 'addedAt' | 'featuredRank' | 'icon' | 'level' | 'genre' | 'decade' | 'levelCounts' | 'featuredTheme' | 'explicitLyrics'
+  'description' | 'audience' | 'poster' | 'addedAt' | 'featuredRank' | 'icon' | 'level' | 'genre' | 'decade' | 'levelCounts' | 'featuredTheme' | 'explicitLyrics' | 'themeIcon' | 'themeColor'
 > {
-  const { description, audience, poster, addedAt, featuredRank, icon, level, genre, decade, levelCounts, featuredTheme, explicitLyrics } = value
+  const { description, audience, poster, addedAt, featuredRank, icon, level, genre, decade, levelCounts, featuredTheme, explicitLyrics, themeIcon, themeColor } = value
   return {
     description:
       typeof description === 'string' && description.length <= QUIZ_DESCRIPTION_MAX_LENGTH ? nbspFr(description) : '',
@@ -152,6 +154,8 @@ function catalogDisplayFields(value: Record<string, unknown>): Pick<
     ...(isLevelCounts(levelCounts) && { levelCounts }),
     ...(featuredTheme === true && { featuredTheme }),
     ...(explicitLyrics === true && { explicitLyrics }),
+    ...(isImageThemeIcon(themeIcon) && { themeIcon }),
+    ...(isImageThemeColor(themeColor) && { themeColor }),
   }
 }
 
@@ -199,7 +203,7 @@ export function parseQuizCatalog(value: unknown): ParsedList<QuizEntry> {
 // Question complète (spec 8), ou null si elle est mal formée.
 export function parseQuestion(value: unknown): Question | null {
   if (!isRecord(value)) return null
-  const { id, text, options, correctIndex, acceptedAnswers, difficulty, explanation, timeLimit, music, ask } = value
+  const { id, text, options, correctIndex, acceptedAnswers, difficulty, explanation, timeLimit, music, ask, image } = value
   if (!isNonEmptyString(id) || !isNonEmptyString(text) || !isChoiceOptions(options) || !isDifficulty(difficulty)) {
     return null
   }
@@ -217,11 +221,15 @@ export function parseQuestion(value: unknown): Question | null {
   // ask n'a de sens que pour un blind test ; une valeur inconnue écarte la question.
   if (ask !== undefined && !(track && isBlindTestAsk(ask))) return null
 
+  const zoomImage = image === undefined ? undefined : parseZoomImage(image)
+  if (zoomImage === null) return null
+
   const question: Question = { id, text, options, correctIndex: correctIndex as number, acceptedAnswers, difficulty }
   if (explanation !== undefined) question.explanation = explanation
   if (timeLimit !== undefined) question.timeLimit = timeLimit
   if (track) question.music = track
   if (ask !== undefined) question.ask = ask
+  if (zoomImage) question.image = zoomImage
   return question
 }
 
@@ -264,6 +272,17 @@ function parseQuestionList<T>(value: unknown, parse: (raw: unknown) => T | null)
 
 export function parseQuestions(value: unknown): ParsedList<Question> {
   return parseQuestionList(value, parseQuestion)
+}
+
+// Images du jeu d'image dézoomée (spec 23) : une question sans image, ou dont les propositions sont trop longues
+// ou en double, est ignorée. Durée toujours fixe : timeLimit n'est pas gardé.
+export function parseZoomQuestions(value: unknown): ParsedList<Question> {
+  return parseQuestionList(value, (raw) => {
+    const question = parseQuestion(raw)
+    if (!question || !isZoomQuestion(question)) return null
+    delete question.timeLimit
+    return question
+  })
 }
 
 // Questions d'un quiz Bluff.

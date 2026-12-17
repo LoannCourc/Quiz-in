@@ -1,0 +1,28 @@
+{
+  "id": "mu-piano",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:PianoKeyboard2.jpg",
+  "consultedAt": "2026-12-17T08:28:11.587Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3APianoKeyboard2.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 920387457,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Raysonho @ Open Grid Scheduler / Grid Engine",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2011-02-22 10:52:16",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero",
+      "Self"
+    ]
+  },
+  "pageCopy": "mu-piano-page.html",
+  "sha256": "5a56ae407effe0592dc7955593820ad4b96fa38e1f7fc6758a096a20776979e3"
+}

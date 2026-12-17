@@ -1,0 +1,53 @@
+{
+  "id": "ge-monument-valley",
+  "theme": "Géographie",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le Grand Canyon",
+    "Monument Valley",
+    "Bryce Canyon",
+    "La Vallée de la Mort"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Monument Valley"
+  ],
+  "difficulty": 2,
+  "visibleClue": "Buttes rouges isolées, debout sur une plaine plate ; ni gorge profonde, ni forêt de colonnes de pierre.",
+  "reason": "Départ sur un éboulis rouge, les grands rochers isolés arrivent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Monument_Valley_(Explored)_-_Flickr_-_M_McBey.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Monument_Valley_%28Explored%29_-_Flickr_-_M_McBey.jpg",
+    "title": "Monument Valley (Explored) - Flickr - M McBey",
+    "author": "Mike McBey",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "ge-monument-valley-66a3f0324534.jpg",
+    "width": 7858,
+    "height": 3689,
+    "sha256": "66a3f032453414e62e2916d320501ade1a3bab22236e1e2c631558d575396739"
+  },
+  "shortTitle": "Monument Valley",
+  "crop": {
+    "width": 5816,
+    "x": 1750,
+    "y": 0
+  },
+  "focus": {
+    "x": 0.5357,
+    "y": 0.3449
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "8c78edce91fc96e5"
+}

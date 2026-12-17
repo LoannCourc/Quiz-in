@@ -1,0 +1,27 @@
+{
+  "id": "mu-accordeon",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Diatonic_button_accordion,_on_the_Victor_Radio_R32_(1929,_New_York)_-_Princeton_%26_District_Museum_and_Archives_(2019-07-30_23.35.27_by_Thomas_Quine).jpg",
+  "consultedAt": "2026-12-17T08:45:01.423Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ADiatonic+button+accordion%2C+on+the+Victor+Radio+R32+%281929%2C+New+York%29+-+Princeton+%26+District+Museum+and+Archives+%282019-07-30+23.35.27+by+Thomas+Quine%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1204254733,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Thomas Quine",
+    "Credit": "Antique accordion",
+    "DateTimeOriginal": "2019-07-30 23:35",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "mu-accordeon-page.html",
+  "sha256": "0147f5162a0d6d15d9c9774f3be3c98746f6296cc0948b466429ab2013263143"
+}

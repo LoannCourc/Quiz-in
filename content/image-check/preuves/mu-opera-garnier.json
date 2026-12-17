@@ -1,0 +1,27 @@
+{
+  "id": "mu-opera-garnier",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Op%C3%A9ra_Garnier,_Paris_(21535910120).jpg",
+  "consultedAt": "2026-12-17T08:30:27.459Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AOp%C3%A9ra+Garnier%2C+Paris+%2821535910120%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1118442563,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Jeanne Menjoulet from Paris, France",
+    "Credit": "Opéra Garnier, Paris",
+    "DateTimeOriginal": "2015-08-05 20:12",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "mu-opera-garnier-page.html",
+  "sha256": "7559265fad9969217dbb063b97d31e9f2f6b30d7924eff6de1e0937632993ffd"
+}

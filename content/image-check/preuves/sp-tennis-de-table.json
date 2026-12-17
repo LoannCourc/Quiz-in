@@ -1,0 +1,27 @@
+{
+  "id": "sp-tennis-de-table",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Ping_pong_table_@_Square_Rambossons_@_Lancy_(50494410981).jpg",
+  "consultedAt": "2026-12-17T09:02:20.415Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3APing+pong+table+%40+Square+Rambossons+%40+Lancy+%2850494410981%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 878869312,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Guilhem Vellut from Annecy, France",
+    "Credit": "Ping pong table @ Square Rambossons @ Lancy",
+    "DateTimeOriginal": "2020-10-11 09:51",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "sp-tennis-de-table-page.html",
+  "sha256": "f65ade81915eac10b34bad618ff6e48d009854fa2cb0f16c64692586cd9c465f"
+}

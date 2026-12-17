@@ -1,0 +1,27 @@
+{
+  "id": "sp-discobole",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Townley_Discobolos_-_52052670228.jpg",
+  "consultedAt": "2026-12-17T08:44:36.919Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThe+Townley+Discobolos+-+52052670228.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1133897855,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "-JvL-",
+    "Credit": "https://www.flickr.com/photos/32051524@N08/52052670228/",
+    "DateTimeOriginal": "2022-04-26 13:39:19",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "sp-discobole-page.html",
+  "sha256": "56104a0905eebb4e08d33bcf5e5e89479a06e19370a67cdd678832324f11e428"
+}

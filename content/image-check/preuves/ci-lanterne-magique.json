@@ -1,0 +1,28 @@
+{
+  "id": "ci-lanterne-magique",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Bovenstuk_van_een_toverlantaarn,_NG-C-2012-18-3.jpg",
+  "consultedAt": "2026-12-16T20:30:05.706Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ABovenstuk+van+een+toverlantaarn%2C+NG-C-2012-18-3.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 830901246,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Rijksmuseum",
+    "Credit": "http://hdl.handle.net/10934/RM0001.COLLECT.517392",
+    "DateTimeOriginal": "between 1750 and 1820 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1750-00-00T00:00:00Z/9,P1326,+1820-00-00T00:00:00Z/9",
+    "licenseTemplates": [
+      "CC-Layout",
+      "CC-zero",
+      "Cc-zero"
+    ]
+  },
+  "pageCopy": "ci-lanterne-magique-page.html",
+  "sha256": "ba56000e85792b192646ab4f58bde521126c8dbfad27b9eb48577312375c7126"
+}

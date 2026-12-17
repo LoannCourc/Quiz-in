@@ -1,0 +1,54 @@
+{
+  "id": "sp-bowling",
+  "theme": "Sport",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "La pétanque",
+    "Le curling",
+    "Le billard",
+    "Le bowling"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "Le bowling",
+    "Bowling"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur le bois verni de la piste, la boule puis les quilles apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bowling_Lane_at_Splitsville_(13519061255).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Bowling_Lane_at_Splitsville_%2813519061255%29.jpg",
+    "title": "Bowling Lane at Splitsville (13519061255)",
+    "author": "Steven Miller",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "sp-bowling-1d10fb66de1b.jpg",
+    "width": 5616,
+    "height": 3744,
+    "sha256": "1d10fb66de1bf4e4ec160ea773d11323a05a282e1e1f3b0ed97c6ce486ec5d72"
+  },
+  "visibleClue": "Une boule roule sur une longue piste en bois, vers des quilles blanches à bandes rouges ; aucun des trois autres n’a de quilles.",
+  "shortTitle": "Une piste de bowling",
+  "crop": {
+    "width": 4480,
+    "x": 554,
+    "y": 120
+  },
+  "focus": {
+    "x": 0.42,
+    "y": 0.72
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "3667da8bda4def2d"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ci-highclere",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Highclere_Castle_(April_2011).jpg",
+  "consultedAt": "2026-12-16T20:31:35.424Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AHighclere+Castle+%28April+2011%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1298129631,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Richard Munckton from Windsor, Melbourne, Australia",
+    "Credit": "Downton Abbey (Highclere Castle)",
+    "DateTimeOriginal": "2011-04-30 17:55",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "ci-highclere-page.html",
+  "sha256": "f87f700d7a4e61c7e31a87d03dcf5c31d87869f2319c7596583e19ad6aa1c085"
+}

@@ -1,12 +1,13 @@
 import { teamDrawTimeline } from '@shared/teamDraw'
 import { activeTeams, teamCountOf } from '@shared/teams'
 import type { PlayerId, PublicSession } from '@shared/types'
+import { isImageGame } from '@shared/zoomGame'
 import { useState } from 'react'
 
 import { TeamColumns } from '../components/TeamColumns'
 import { useFitScale } from '../hooks/useFitScale'
 import { estimateServerNow, useServerTimeOffset } from '../lib/serverTime'
-import { strings } from '../strings'
+import { separatorOf, strings } from '../strings'
 import './TeamDrawScreen.css'
 
 // Tirage des équipes (maquette G2) : affiché quelques secondes après chaque « Tirer au sort » de
@@ -28,7 +29,7 @@ export function TeamDrawScreen({ session }: { session: PublicSession }) {
     <main className="screen team-draw" key={session.teamDrawAt} ref={ref}>
       <header className="team-draw-header">
         <h1 className="hero-title team-draw-title">{strings.teams.drawTitle}</h1>
-        <p className="team-draw-summary">{strings.teams.drawSummary(playerCount, teamCount)}</p>
+        <p className="team-draw-summary">{strings.teams.drawSummary(playerCount, teamCount, separatorOf(isImageGame(session.settings)))}</p>
       </header>
       <TeamColumns session={session} arrivalDelayMs={arrivalDelayMs} />
       <p className="team-draw-footer">{strings.teams.drawFooter}</p>

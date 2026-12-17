@@ -1,0 +1,28 @@
+{
+  "id": "lo-cheval-a-bascule",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Rex_F._Bush,_Rocking_Horse,_c._1937,_NGA_27712.jpg",
+  "consultedAt": "2026-12-17T08:15:56.222Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ARex+F.+Bush%2C+Rocking+Horse%2C+c.+1937%2C+NGA+27712.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 953173349,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Rex F. Bush",
+    "Credit": "This file was donated to Wikimedia Commons as part of a project by the National Gallery of Art . Please see the Gallery's Open Access Policy .",
+    "DateTimeOriginal": "circa 1937 date QS:P571,+1937-00-00T00:00:00Z/9,P1480,Q5727902",
+    "licenseTemplates": [
+      "CC-Layout",
+      "CC0",
+      "Cc-zero"
+    ]
+  },
+  "pageCopy": "lo-cheval-a-bascule-page.html",
+  "sha256": "177e0ab6353653724c9710bc2cb9d14bb2745e93707a524825ced8c530fb8f61"
+}

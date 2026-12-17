@@ -1,0 +1,60 @@
+{
+  "id": "cg-arnolfini",
+  "theme": "Culture générale",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Les Époux Arnolfini",
+    "Un orfèvre dans son atelier",
+    "L’Homme au turban rouge",
+    "Le Prêteur et sa femme"
+  ],
+  "authors": [
+    "Van Eyck",
+    "Petrus Christus",
+    "Van Eyck",
+    "Metsys"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Les Époux Arnolfini",
+    "Le Portrait des époux Arnolfini"
+  ],
+  "difficulty": 3,
+  "visibleClue": "Un couple se tient la main devant un miroir rond et un lustre ; ni atelier, ni balance, ni pièces de monnaie.",
+  "reason": "Départ sur le lustre, puis le miroir rond et le couple.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg",
+    "title": "The Arnolfini Portrait",
+    "author": "Jan van Eyck",
+    "sourceName": "Wikimedia Commons",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "cg-arnolfini-8f36d6ec3f9c.jpg",
+    "width": 4386,
+    "height": 6000,
+    "sha256": "8f36d6ec3f9c7355d74d8136d401dec704a0067797dee809c9dda485486bfed5"
+  },
+  "crop": {
+    "width": 4386,
+    "x": 0,
+    "y": 600
+  },
+  "focus": {
+    "x": 0.5,
+    "y": 0.13
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "shortTitle": "Les Époux Arnolfini",
+  "note": "",
+  "approvedKey": "00d835d206ddfc10"
+}

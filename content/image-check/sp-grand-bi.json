@@ -1,0 +1,54 @@
+{
+  "id": "sp-grand-bi",
+  "theme": "Sport",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un grand bi",
+    "Un tandem",
+    "Une trottinette",
+    "Un monocycle"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Un grand bi",
+    "Grand bi",
+    "Un vélo ancien"
+  ],
+  "difficulty": 1,
+  "reason": "Départ dans les rayons, les deux roues apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Penny_Farthing_Ordinary_Coventry_Transport_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Penny_Farthing_Ordinary_Coventry_Transport_Museum.jpg",
+    "title": "Penny Farthing Ordinary Coventry Transport Museum",
+    "author": "...some guy",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "sp-grand-bi-eb418a95d04e.jpg",
+    "width": 4272,
+    "height": 2848,
+    "sha256": "eb418a95d04eb6a5aa86a04efb186a031292a1ee1ecd60132bad858144ba9e48"
+  },
+  "shortTitle": "Un grand bi, vélo du XIXe siècle",
+  "crop": {
+    "width": 4272,
+    "x": 0,
+    "y": 70
+  },
+  "focus": {
+    "x": 0.5458,
+    "y": 0.4641
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "4c2549d3e55ca58f"
+}

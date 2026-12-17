@@ -1,0 +1,28 @@
+{
+  "id": "sp-stade-panathenaique",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Panathenaic_Stadium_of_Athens.jpg",
+  "consultedAt": "2026-12-17T08:44:14.637Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThe+Panathenaic+Stadium+of+Athens.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1086289987,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "George E. Koronaios",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2018-10-02 13:20:33",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero",
+      "Self"
+    ]
+  },
+  "pageCopy": "sp-stade-panathenaique-page.html",
+  "sha256": "67dd5736ca13839ffe9699bacad2641c21071167505ceef1fc7a0a2a8855315c"
+}

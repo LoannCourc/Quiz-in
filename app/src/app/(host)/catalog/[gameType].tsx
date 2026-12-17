@@ -9,6 +9,7 @@ import { BlindTestCatalog } from '@/components/host/catalog/blindtest/BlindTestC
 import { BluffCatalog } from '@/components/host/catalog/bluff/BluffCatalog';
 import { CatalogView } from '@/components/host/catalog/CatalogView';
 import { DrawCategoryPicker } from '@/components/host/catalog/DrawCategoryPicker';
+import { ZoomPicker } from '@/components/host/catalog/zoom/ZoomPicker';
 import { Screen } from '@/components/ui/Screen';
 import { textStyles } from '@/components/ui/textStyles';
 import { strings, type GameType } from '@/constants/strings';
@@ -16,6 +17,7 @@ import { useBlindTestEnabled } from '@/hooks/useBlindTestEnabled';
 import { useDrawEnabled } from '@/hooks/useDrawEnabled';
 import { useLiveValue } from '@/hooks/useLiveValue';
 import { usePlayedQuizzes } from '@/hooks/usePlayedQuizzes';
+import { useZoomEnabled } from '@/hooks/useZoomEnabled';
 import { warnIgnoredEntries } from '@/lib/devLog';
 import { openAllThemes, openThemesGame } from '@/lib/themeGameNavigation';
 
@@ -44,6 +46,11 @@ function openMixGame(quizIds: string[], questionCount: number, room: string | un
   router.push({ pathname: '/pool', params: { quizIds: quizIds.join(','), count: String(questionCount), ...(room && { room }) } });
 }
 
+// Blur : fiche de la partie tirée dans les thèmes choisis (aucun : « Mélange »).
+function openZoomGame(themes: string[], questionCount: number, room: string | undefined) {
+  router.push({ pathname: '/pool', params: { game: 'zoom', themes: themes.join('|'), count: String(questionCount), ...(room && { room }) } });
+}
+
 // Retour à l'accueil (par la pile si on en vient, sinon en le remplaçant : lien direct).
 function backHome() {
   if (router.canGoBack()) router.back();
@@ -56,10 +63,11 @@ export default function CatalogRoute() {
   const blindTest = useBlindTestEnabled();
   const played = usePlayedQuizzes();
   const draw = useDrawEnabled();
+  const zoom = useZoomEnabled();
   const catalog = useLiveValue<unknown>('quizzes');
   const entries = useMemo(() => (catalog.kind === 'ready' ? toEntries(catalog.value) : []), [catalog]);
   // Jeu fermé ou inconnu : retour à l'accueil ; interrupteur pas encore lu : on attend (shared/quizCatalog.ts).
-  const access = gameAccess(gameType, { blindTest, draw });
+  const access = gameAccess(gameType, { blindTest, draw, zoom });
   if (access === 'closed') return <Redirect href="/" />;
   if (access === 'loading') {
     return (
@@ -70,13 +78,16 @@ export default function CatalogRoute() {
   }
   // Dessine-moi (maquette D1) : choix des catégories de mots, puis la fiche du jeu.
   if (gameType === 'draw') return <DrawCategoryPicker onBack={backHome} onContinue={(categories) => openDrawGame(categories, room)} />;
-  // Accès ouvert : gameType est l'un des quatre jeux (gameAccess).
+  // Accès ouvert : gameType est l'un des jeux (gameAccess).
   const game = gameType as GameType;
 
   // Blind test (maquette BT5) : onglets Genre / Années / Difficulté en tuiles, puis liste filtrée.
   // Bluff (maquette BL4) : liste avec « Mon mélange » et barre « Nombre de questions ».
   if (catalog.kind === 'ready' && game === 'bluff') {
     return <BluffCatalog entries={entries} played={played} onBack={backHome} onContinue={(quizIds, count) => openMixGame(quizIds, count, room)} />;
+  }
+  if (catalog.kind === 'ready' && game === 'zoom') {
+    return <ZoomPicker entries={entries} onBack={backHome} onContinue={(themes, count) => openZoomGame(themes, count, room)} />;
   }
   if (catalog.kind === 'ready' && game === 'blindTest') {
     return <BlindTestCatalog entries={entries} played={played} onOpenQuiz={(quizId) => openQuiz(quizId, room)} onBack={backHome} />;

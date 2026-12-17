@@ -1,0 +1,55 @@
+{
+  "id": "sp-tennis-de-table",
+  "theme": "Sport",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le billard",
+    "Le curling",
+    "Le tennis",
+    "Le tennis de table"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "Le tennis de table",
+    "Tennis de table",
+    "Ping-pong",
+    "Le ping-pong"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur le plateau vert, la ligne puis le filet jaune apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ping_pong_table_@_Square_Rambossons_@_Lancy_(50494410981).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ping_pong_table_%40_Square_Rambossons_%40_Lancy_%2850494410981%29.jpg",
+    "title": "Ping pong table @ Square Rambossons @ Lancy (50494410981)",
+    "author": "Guilhem Vellut from Annecy, France",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "sp-tennis-de-table-f65ade81915e.jpg",
+    "width": 6240,
+    "height": 4160,
+    "sha256": "f65ade81915eac10b34bad618ff6e48d009854fa2cb0f16c64692586cd9c465f"
+  },
+  "shortTitle": "Une table de tennis de table en plein air",
+  "crop": {
+    "width": 4033,
+    "x": 1366,
+    "y": 1200
+  },
+  "focus": {
+    "x": 0.5002,
+    "y": 0.4657
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "134a761bb6784eac"
+}

@@ -23,11 +23,13 @@ import {
   type AcceptedParts,
   type ValidationDecisions,
 } from './freeAnswers'
-import { hasRankingStep, hasValidationPhase, isAwaitingHost, isUntimedPhase, nextPhase, questionDurationS, skipsRankingStep } from './gameFlow'
+import { hasRankingStep, hasValidationPhase, isAwaitingHost, isUntimedPhase, nextPhase, questionDurationS, revealDurationS, skipsRankingStep } from './gameFlow'
 import { canLaunchGame, connectedPlayerIds } from './players'
 import { computeRanks } from './ranking'
 import { computePoints } from './scoring'
 import { nextStreak } from './streak'
+import { isTvPresent } from './tvPresence'
+import { frozenPointsPaths, isImageCancelled, isImageGame, isZoomQuestion, tvImagesFor, zoomResults, zoomTeamResults } from './zoomGame'
 import {
   activeTeams,
   teamCountOf,
@@ -52,6 +54,7 @@ import type {
   Reveal,
   Session,
   SessionSettings,
+  TeamId,
 } from './types'
 
 // Moteur de partie de l'hôte (spec 5 et 6), sans Firebase ni React : chaque fonction lit la
@@ -178,6 +181,7 @@ function questionResults(
   session: Session,
   decisions?: ValidationDecisions,
 ): Record<PlayerId, PlayerResult> {
+  if (isImageGame(session.settings)) return zoomResults(question, session)
   const answers = session.answers?.[session.currentIndex] ?? {}
   const results: Record<PlayerId, PlayerResult> = {}
   for (const playerId of Object.keys(session.players)) {
@@ -218,6 +222,13 @@ export function buildReveal(question: Question, session: Session, decisions?: Va
   if (question.music) {
     const { title, artist, source } = question.music
     reveal.music = { title, artist, source }
+  }
+  // Image dézoomée : crédit, et mauvaises lettres de chaque équipe (écran de résultat du téléphone).
+  if (question.image) reveal.image = question.image.credit
+  if (isImageGame(session.settings) && session.settings.teams) {
+    const teams = gameTeams(session)
+    const teamResults = zoomTeamResults(session, results, teams)
+    reveal.teamErrors = Object.fromEntries(teams.map((team) => [team, teamResults[team]?.wrongLetters ?? 0]))
   }
 
   return withScores(session, reveal, results)
@@ -323,6 +334,7 @@ export function transitionUpdate(
         currentQuestion: toPublicQuestion(question, answerMode, audioUrls[question.id]),
         reveal: null,
         ...clearNextAudio(session),
+        ...tvImagePaths(session, questions, [phase.currentIndex], questionCount),
       }
       return isDrawQuestion(question) ? { ...published, ...drawRoundPaths(session, question, phase.currentIndex) } : published
     }
@@ -352,13 +364,14 @@ export function transitionUpdate(
       // Joueurs comptés pour les équipes : figés à la fin de la question (avant une validation éventuelle).
       const presence = reviewed ? {} : teamPresencePaths(session)
       const next = nextAudioPaths(session, questions, answerMode, audioUrls)
-      return { ...base, ...revealPaths(session, result), ...presence, ...teamPaths(session, result.results), ...next }
+      const images = imageRevealPaths(session, questions, questionCount)
+      return { ...base, ...revealPaths(session, result), ...presence, ...teamPaths(session, result.results), ...next, ...images }
     }
     case 'starting':
       // Pas à pas, 3-2-1 avant la question suivante : rien de la question précédente, rien de la suivante.
       return { ...base, currentQuestion: null, reveal: null }
     case 'ended':
-      return { ...base, currentQuestion: null, reveal: null, ...clearNextAudio(session) }
+      return { ...base, currentQuestion: null, reveal: null, ...clearNextAudio(session), ...clearTvImages(session) }
     default:
       return base
   }
@@ -377,6 +390,74 @@ function nextAudioPaths(session: Session, questions: readonly GameQuestion[], an
 // règles plus anciennes ne sont pas concernées).
 function clearNextAudio(session: Session): SessionUpdate {
   return session.nextAudio ? { nextAudio: null } : {}
+}
+
+// Image dézoomée (spec 23) : images envoyées à la TV, celles de ces numéros seulement. Rien pour un autre jeu :
+// des règles ou une TV plus anciennes ne sont pas concernées.
+function tvImagePaths(session: Session, questions: readonly GameQuestion[], indexes: readonly number[], questionCount: number): SessionUpdate {
+  return isImageGame(session.settings) ? { tvImages: tvImagesFor(questions, indexes, questionCount) } : {}
+}
+
+function clearTvImages(session: Session): SessionUpdate {
+  return session.tvImages ? { tvImages: null } : {}
+}
+
+// Révélation : l'image suivante part tout de suite vers la TV, qui la prépare pendant le classement. Séries
+// d'avant gardées, au cas où l'hôte annule l'image après coup.
+function imageRevealPaths(session: Session, questions: readonly GameQuestion[], questionCount: number): SessionUpdate {
+  if (!isImageGame(session.settings)) return {}
+  const index = session.currentIndex
+  const streakBefore = Object.fromEntries(Object.entries(session.players).map(([id, player]) => [id, player.streak ?? 0]))
+  return { ...tvImagePaths(session, questions, [index, index + 1], questionCount), streakBefore }
+}
+
+// État où l'image en cours peut être annulée : jusqu'au départ de la suivante. En pause, l'état interrompu.
+function cancellableStatus(session: Session): 'question' | 'reveal' | 'scores' | null {
+  if (!isImageGame(session.settings) || isImageCancelled(session)) return null
+  const status = session.status === 'paused' ? session.pausedFrom : session.status
+  return status === 'question' || status === 'reveal' || status === 'scores' ? status : null
+}
+
+// « Annuler l'image » (spec 23) : personne n'y marque de points, elle ne compte ni dans les séries ni dans le
+// nombre d'images. Une image de réserve allonge la partie d'un numéro (elle se joue à la fin) ; sans réserve, la
+// partie compte une image de moins. Un numéro n'est jamais réutilisé : les téléphones retiennent la réponse
+// donnée à chacun.
+// Pendant la question : réponse montrée tout de suite. En pause : la partie reste en pause, sur cette réponse.
+// Après la révélation : même écran ; points, classement et séries remis comme avant l'image.
+export function imageCancelUpdate(session: Session, questions: readonly GameQuestion[], nowServer: number): SessionUpdate | null {
+  const status = cancellableStatus(session)
+  const index = session.currentIndex
+  const question = questions[index]
+  if (!status || !question || !isZoomQuestion(question)) return null
+  const previousCount = session.questionCount ?? questions.length
+  const questionCount = Math.max(previousCount, Math.min(questions.length, previousCount + 1))
+  const reveal: Reveal = { correctAnswer: question.options[question.correctIndex], image: question.image.credit, stats: {}, results: {} }
+  const { scores, ranks } = withScores(session, reveal, {})
+  const update: SessionUpdate = {
+    ...(status === 'question' && cancelledPhasePaths(session, nowServer)),
+    reveal,
+    [`cancelledImages/${index}`]: true,
+    [`answers/${index}`]: null,
+    [`answeredBy/${index}`]: null,
+    ...(questionCount !== previousCount && { questionCount }),
+    ...tvImagePaths(session, questions, [index, index + 1], questionCount),
+    ...teamPaths(session, {}),
+  }
+  for (const playerId of Object.keys(session.players)) {
+    update[`players/${playerId}/score`] = scores[playerId]
+    update[`players/${playerId}/rank`] = ranks[playerId]
+    // Pendant la question, les séries n'ont pas encore bougé.
+    if (status !== 'question') update[`players/${playerId}/streak`] = session.streakBefore?.[playerId] ?? 0
+  }
+  return update
+}
+
+// Image annulée pendant la question : passage à la révélation, ou pause gardée avec la révélation à reprendre.
+function cancelledPhasePaths(session: Session, nowServer: number): SessionUpdate {
+  const durationS = isUntimedPhase({ status: 'reveal', settings: session.settings }) ? null : revealDurationS(session.settings.answerMode)
+  const times = phaseTimes(nowServer, durationS)
+  if (session.status !== 'paused') return { status: 'reveal', ...times }
+  return { ...times, pausedFrom: 'reveal', remainingMs: (durationS ?? 0) * 1000 }
 }
 
 // Dessine-moi, réponse de la manche : le mot (celui du dessinateur, qui a pu en changer), les points des
@@ -442,18 +523,30 @@ function teamPresencePaths(session: Session): SessionUpdate {
   return { [`teamPresence/${session.currentIndex}`]: teamPresenceSnapshot(session.players) }
 }
 
+function gameTeams(session: Session): TeamId[] {
+  return activeTeams(teamCountOf(session.settings, Object.keys(session.players).length))
+}
+
 // Groupe : points d'équipe de la question (moyenne des joueurs comptés), puis score et rang de
 // chaque équipe, recalculés depuis le début : rejouer la révélation ne compte rien deux fois.
 function teamPaths(session: Session, results: Record<PlayerId, PlayerResult>): SessionUpdate {
   if (!session.settings.teams) return {}
   const index = session.currentIndex
-  const teams = activeTeams(teamCountOf(session.settings, Object.keys(session.players).length))
+  const teams = gameTeams(session)
   const presence = session.teamPresence?.[index] ?? teamPresenceSnapshot(session.players)
-  const points = teamQuestionPoints(session.players, presence, results, teams)
+  const points = isImageGame(session.settings)
+    ? zoomTeamPoints(session, results, teams)
+    : teamQuestionPoints(session.players, presence, results, teams)
   const standings = teamStandings({ ...session.teamPoints, [index]: points }, teams, index)
   const update: SessionUpdate = { [`teamPoints/${index}`]: points }
   for (const team of teams) update[`teams/${team}`] = standings[team]
   return update
+}
+
+// Image dézoomée : meilleure réponse de chaque équipe, réduite par ses mauvaises lettres (spec 23), pas une moyenne.
+function zoomTeamPoints(session: Session, results: Record<PlayerId, PlayerResult>, teams: readonly TeamId[]): Partial<Record<TeamId, number>> {
+  const teamResults = zoomTeamResults(session, results, teams)
+  return Object.fromEntries(teams.map((team) => [team, teamResults[team]?.points ?? 0]))
 }
 
 // « Valider » (Contrôle) : révélation avec les décisions de l'hôte, ou null hors de VALIDATION.
@@ -538,6 +631,10 @@ export type LaunchRefusal =
   | 'noQuestions'
   | 'blindTestDisabled'
   | 'audioUnavailable'
+  // Image dézoomée : jeu fermé à distance, aucune TV pour montrer les images, ou pas assez d'images lisibles.
+  | 'zoomDisabled'
+  | 'tvMissing'
+  | 'notEnoughImages'
   | TeamRefusal
 
 // Blind test : interrupteur à distance (BLIND_TEST_ENABLED_PATH) et adresses des extraits.
@@ -568,6 +665,8 @@ export function launchUpdate(
   // Dessine-moi, développement seulement : un seul dessinateur pour toutes les manches (tests à deux
   // appareils).
   singleDrawer = false,
+  // Image dézoomée : interrupteur à distance (ZOOM_ENABLED_PATH).
+  isZoomEnabled = false,
 ): LaunchResult {
   if (session.status !== 'lobby') return { ok: false, reason: 'notLobby' }
   if (!canLaunchGame(session.players)) return { ok: false, reason: 'notEnoughPlayers' }
@@ -578,8 +677,15 @@ export function launchUpdate(
   // Dessine-moi : toutes les manches, dessinateurs à tour de rôle (drawOrderFor), l'hôte compris s'il joue ;
   // un seul dessinateur possible (l'hôte ne joue pas) : il dessine toutes les manches (spec 19).
   if (isDraw && drawEligiblePlayers(session.players).length === 0) return { ok: false, reason: 'notEnoughPlayers' }
-  const gameQuestions = selectGameQuestions(questions, limit ?? gameQuestionCount(session.settings))
+  const requestedCount = limit ?? gameQuestionCount(session.settings)
+  const gameQuestions = selectGameQuestions(questions, requestedCount)
   if (gameQuestions.length === 0) return { ok: false, reason: 'noQuestions' }
+  if (isImageGame(session.settings)) {
+    if (!isZoomEnabled) return { ok: false, reason: 'zoomDisabled' }
+    if (!isTvPresent(session)) return { ok: false, reason: 'tvMissing' }
+    // questions comprend la réserve : elle remplace aussi une image retirée du catalogue depuis le tirage.
+    if (gameQuestions.length < requestedCount || !questions.every(isZoomQuestion)) return { ok: false, reason: 'notEnoughImages' }
+  }
   const musicQuestions = gameQuestions.filter((question) => 'music' in question && question.music)
   if (musicQuestions.length > 0 && !audio.enabled) return { ok: false, reason: 'blindTestDisabled' }
   if (musicQuestions.some((question) => !audio.urls[question.id])) return { ok: false, reason: 'audioUnavailable' }
@@ -598,6 +704,8 @@ export function launchUpdate(
     teamPresence: null,
     ...BLUFF_RESET,
     ...DRAW_RESET,
+    ...imageReset(session),
+    ...tvImagePaths(session, gameQuestions, [0], gameQuestions.length),
     drawOrder: isDraw ? drawOrderOf(session, gameQuestions.length, random, singleDrawer) : null,
   }
   for (const playerId of Object.keys(session.players)) {
@@ -622,6 +730,15 @@ const DRAW_RESET: SessionUpdate = {
   drawFound: null,
   drawWordChange: null,
   drawPoints: null,
+}
+
+// Image dézoomée : nœuds effacés au lancement et à « Changer de jeu », seulement s'ils existent.
+function imageReset(session: Session): SessionUpdate {
+  return {
+    ...clearTvImages(session),
+    ...(session.cancelledImages && { cancelledImages: null }),
+    ...(session.streakBefore && { streakBefore: null }),
+  }
 }
 
 // Bluff : nœuds effacés au lancement et à « Changer de jeu ».
@@ -668,6 +785,8 @@ export function resumeUpdate(session: Session, nowServer: number): SessionUpdate
     phaseEndsAt,
     pausedFrom: null,
     remainingMs: null,
+    // Image dézoomée : une pause ne fait jamais gagner de points.
+    ...frozenPointsPaths(session),
   }
 }
 
@@ -812,6 +931,7 @@ function newGameReset(session: Session, nowServer: number): SessionUpdate {
     ...clearNextAudio(session),
     ...BLUFF_RESET,
     ...DRAW_RESET,
+    ...imageReset(session),
   }
   for (const playerId of Object.keys(session.players)) {
     update[`players/${playerId}/score`] = null
@@ -857,6 +977,8 @@ export interface HostControls {
   canCloseVote: boolean
   // Dessine-moi, manche en cours : « Annuler la manche » (drawCancelUpdate, aucun point).
   canCancelDraw: boolean
+  // Image dézoomée : « Annuler l'image » (imageCancelUpdate), de la question au départ de la suivante.
+  canCancelImage: boolean
 }
 
 // Contrôles disponibles pour l'hôte selon l'état de la partie : aucun en LOBBY (le lancement a
@@ -874,6 +996,7 @@ export function hostControls(session: Session): HostControls {
     canValidate: session.status === 'validation',
     canCloseVote: session.status === 'vote',
     canCancelDraw: session.status === 'question' && session.settings.answerMode === 'draw',
+    canCancelImage: cancellableStatus(session) !== null,
   }
 }
 

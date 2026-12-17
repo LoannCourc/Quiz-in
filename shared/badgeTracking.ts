@@ -52,6 +52,7 @@ function gameOf(session: TrackedSession, previous: BadgeGame | undefined): Badge
   const { answerMode } = session.settings
   if (answerMode === 'bluff') return 'bluff'
   if (answerMode === 'draw') return 'draw'
+  if (session.settings.images) return 'zoom'
   if (previous === 'blindTest' || session.currentQuestion?.audio || session.reveal?.music) return 'blindTest'
   return 'quiz'
 }
@@ -73,6 +74,11 @@ function freshGame(session: TrackedSession, context: TrackContext, questionCount
   }
 }
 
+// Image annulée (spec 23) : une image de réserve allonge la partie d'un numéro, c'est toujours la même.
+function hasGrown(tracked: TrackedGame, session: TrackedSession, questionCount: number): boolean {
+  return tracked.game === 'zoom' && session.settings.images === true && questionCount > tracked.questionCount
+}
+
 // Même partie que celle suivie ? Autre code, autre quiz, autre nombre de questions, autre rôle, ou retour à
 // une question déjà dépassée : une nouvelle partie (« Changer de jeu » garde le code).
 function isSameGame(tracked: TrackedGame, session: TrackedSession, context: TrackContext, questionCount: number): boolean {
@@ -80,7 +86,7 @@ function isSameGame(tracked: TrackedGame, session: TrackedSession, context: Trac
     tracked.code === context.code &&
     tracked.role === context.role &&
     tracked.quizId === session.quizId &&
-    tracked.questionCount === questionCount &&
+    (tracked.questionCount === questionCount || hasGrown(tracked, session, questionCount)) &&
     session.currentIndex >= Math.max(-1, ...tracked.revealed)
   )
 }
@@ -135,7 +141,8 @@ export function trackSession(tracked: TrackedGame | null, session: TrackedSessio
   if (session.status === 'ended') return tracked
   const questionCount = session.questionCount
   if (questionCount === undefined || questionCount <= 0) return tracked
-  const current = tracked && isSameGame(tracked, session, context, questionCount) ? tracked : freshGame(session, context, questionCount)
+  const kept = tracked && isSameGame(tracked, session, context, questionCount) ? tracked : freshGame(session, context, questionCount)
+  const current = kept.questionCount === questionCount ? kept : { ...kept, questionCount }
   const game = gameOf(session, current.game)
   const isRevealShown = session.reveal != null && (session.status === 'reveal' || session.status === 'scores')
   if (isRevealShown && !current.revealed.includes(session.currentIndex)) return withReveal(current, session, context, game)
@@ -204,7 +211,7 @@ export function parseTrackedGame(raw: unknown): TrackedGame | null {
     (value.role === 'player' || value.role === 'organizer') &&
     typeof value.quizId === 'string' &&
     Number.isInteger(value.questionCount) &&
-    (value.game === 'quiz' || value.game === 'blindTest' || value.game === 'bluff' || value.game === 'draw') &&
+    (value.game === 'quiz' || value.game === 'blindTest' || value.game === 'bluff' || value.game === 'draw' || value.game === 'zoom') &&
     isNumberList(value.revealed) &&
     isNumberList(value.correct) &&
     (value.fastestCorrectMs === null || typeof value.fastestCorrectMs === 'number') &&

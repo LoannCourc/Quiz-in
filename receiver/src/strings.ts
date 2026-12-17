@@ -2,12 +2,16 @@ import type { DisplaySettingSource } from '@shared/displayMode'
 import { drawHintText } from '@shared/drawGame'
 import { titleMentionsLevel } from '@shared/quizCatalog'
 import { withNbspFr } from '@shared/typography'
+import { licenseText, mustNoteCrop, ZOOM_GAME_NAME, ZOOM_QUESTION_TEXT } from '@shared/zoom'
 import type { SoundEngineState } from './lib/sound/soundEngine'
 import { debugAlertMs, type DebugEntry, type DebugPrefetch, type DebugWorkKind } from '@shared/tvDebug'
 import type { EmojiSupport } from './lib/emojiSupport'
-import type { AnswerVerdict, AudioSourceId, BlindTestAsk, Difficulty, DifficultyLevel, GameStatus, TeamId } from '@shared/types'
+import type { AnswerVerdict, AudioSourceId, BlindTestAsk, Difficulty, DifficultyLevel, GameStatus, ImageCredit, TeamId } from '@shared/types'
 
 const LEVEL_LABELS: Record<DifficultyLevel, string> = { easy: 'Facile', medium: 'Moyen', hard: 'Difficile', impossible: 'Impossible', mixed: 'Tous niveaux' }
+
+// Séparateur entre deux informations d'une ligne : point médian, ou tiret dans Blur (aucun point médian).
+export const separatorOf = (isImages: boolean) => (isImages ? '-' : '·')
 
 // Textes affichés sur la TV, regroupés ici pour faciliter la traduction.
 export const strings = withNbspFr({
@@ -27,23 +31,26 @@ export const strings = withNbspFr({
   teams: {
     names: { pink: 'Rose', cyan: 'Cyan', gold: 'Or', green: 'Vert' } satisfies Record<TeamId, string>,
     drawTitle: 'Tirage des équipes',
-    drawSummary: (players: number, teams: number) => `${players} joueurs · ${teams} équipes`,
+    drawSummary: (players: number, teams: number, separator: string) => `${players} joueurs ${separator} ${teams} équipes`,
     drawFooter: 'Les joueurs rejoignent leur équipe…',
     unassigned: (count: number) => `Sans équipe (${count})`,
     // Membres d'une équipe qui ne tiennent pas dans sa colonne (garde-fou, nombre exact).
     moreMembers: (count: number) => `+${count}`,
     rankingTitle: 'Classement des équipes',
-    afterQuestion: (index: number, total: number | undefined) => (total ? `Après la question ${index} / ${total}` : `Après la question ${index}`),
-    afterRound: (index: number, total: number | undefined) => (total ? `Après la manche ${index} / ${total}` : `Après la manche ${index}`),
+    after: {
+      question: (index: number, total: number | undefined) => (total ? `Après la question ${index} / ${total}` : `Après la question ${index}`),
+      round: (index: number, total: number | undefined) => (total ? `Après la manche ${index} / ${total}` : `Après la manche ${index}`),
+      image: (index: number, total: number | undefined) => (total ? `Après l’image ${index}/${total}` : `Après l’image ${index}`),
+    },
     averagePoints: (points: number) => `${points} pts de moyenne`,
     averageUnit: 'pts de moyenne',
     bestPlayer: 'Meilleur joueur',
-    bestPlayerScore: (name: string, points: number) => `${name} · ${points}`,
+    bestPlayerScore: (name: string, points: number, separator: string) => `${name} ${separator} ${points}`,
     averageNote: 'Moyenne des points des joueurs de chaque équipe',
     winner: (name: string) => `L’équipe ${name} gagne !`,
     tie: 'Égalité entre les équipes !',
     bestPlayers: 'Meilleurs joueurs',
-    bestPlayerRank: (rank: number, name: string, points: number) => `${rank}. ${name} · ${points}`,
+    bestPlayerRank: (rank: number, name: string, points: number, separator: string) => `${rank}. ${name} ${separator} ${points}`,
   },
   header: {
     // Pendant la partie, à côté du QR code : il ne sert qu'à revenir (pas de nouveau joueur après le lancement).
@@ -52,9 +59,13 @@ export const strings = withNbspFr({
   starting: {
     getReady: 'Prêts ?',
     firstQuestion: 'La première question arrive…',
+    firstImage: 'La première image arrive…',
     // Pas à pas : 3-2-1 avant chaque question suivante.
-    nextQuestion: (number: number, total: number) => `Question ${number} / ${total}`,
-    nextRound: (number: number, total: number) => `Manche ${number} / ${total}`,
+    next: {
+      question: (number: number, total: number) => `Question ${number} / ${total}`,
+      round: (number: number, total: number) => `Manche ${number} / ${total}`,
+      image: (number: number, total: number) => `${ZOOM_GAME_NAME} ${number}/${total}`,
+    },
     // Fin du 3-2-1, avec le son GO.
     go: 'GO !',
   },
@@ -139,12 +150,18 @@ export const strings = withNbspFr({
   },
   // Attente entre deux questions : compte à rebours et annonce de la question suivante.
   transition: {
-    nextQuestionIn: (seconds: number) => `Prochaine question dans ${seconds}…`,
-    // Dessine-moi : des manches.
-    nextRoundIn: (seconds: number) => `Prochaine manche dans ${seconds}…`,
+    // Dessine-moi : des manches ; Blur : des images.
+    nextIn: {
+      question: (seconds: number) => `Prochaine question dans ${seconds}…`,
+      round: (seconds: number) => `Prochaine manche dans ${seconds}…`,
+      image: (seconds: number) => `Prochaine image dans ${seconds}…`,
+    },
     finalRankingIn: (seconds: number) => `Classement final dans ${seconds}…`,
-    announce: (questionNumber: number, questionCount: number) => `Question ${questionNumber}/${questionCount}`,
-    announceRound: (roundNumber: number, roundCount: number) => `Manche ${roundNumber}/${roundCount}`,
+    announce: {
+      question: (number: number, total: number) => `Question ${number}/${total}`,
+      round: (number: number, total: number) => `Manche ${number}/${total}`,
+      image: (number: number, total: number) => `${ZOOM_GAME_NAME} ${number}/${total}`,
+    },
     announceHint: 'Préparez-vous !',
   },
   scores: {
@@ -237,6 +254,23 @@ export const strings = withNbspFr({
     render: (last: string, max: string) => `Rendu d’un paquet : ${last} ms (max. ${max} ms)`,
     repaint: (average: string, max: string) => `Tout repeindre : ${average} ms en moyenne (max. ${max} ms)`,
     canvas: (width: number, height: number) => `Canvas : ${width} × ${height}`,
+  },
+  // Blur (spec 23) : aucun point pendant la question ni à la révélation.
+  zoom: {
+    question: ZOOM_QUESTION_TEXT,
+    progress: (index: number, total: number | undefined) => (total ? `${ZOOM_GAME_NAME} ${index}/${total}` : `${ZOOM_GAME_NAME} ${index}`),
+    loading: 'L’image arrive…',
+    unavailable: 'Image indisponible',
+    unavailableHint: 'L’hôte peut la passer depuis son téléphone : « Annuler l’image »',
+    cancelledTitle: 'Image annulée',
+    cancelledNote: 'Aucun point pour cette image',
+    // Œuvre d'art : l'auteur est déjà sous la bonne réponse, pas répété ici. CC BY : toujours nommé, la licence l'exige, comme
+    // la mention du recadrage.
+    credit: ({ title, shortTitle, author, license, sourceName, modified }: ImageCredit, isAuthorShown: boolean) =>
+      `Image : ${shortTitle ?? title}${isAuthorShown && !license.startsWith('CC-BY') ? '' : `, ${author}`}. ${licenseText(license)}, via ${sourceName}${mustNoteCrop({ license, modified }) ? ', image recadrée' : ''}.`,
+    // Équipes : la meilleure réponse, pas une moyenne.
+    teamPoints: (points: number) => `${points} ${points >= 2 ? 'points' : 'point'}`,
+    teamUnit: (points: number) => (points >= 2 ? 'points' : 'point'),
   },
   // Test du son de la TV (cast-sender.html, spec 17) : moteur des effets et des musiques.
   soundTest: {

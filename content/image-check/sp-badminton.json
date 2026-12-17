@@ -1,0 +1,54 @@
+{
+  "id": "sp-badminton",
+  "theme": "Sport",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le golf",
+    "Le tennis de table",
+    "Le badminton",
+    "Le baseball"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Le badminton",
+    "Badminton",
+    "Un volant de badminton"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur les plumes blanches, le volant apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Federball_(13550356483).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Federball_%2813550356483%29.jpg",
+    "title": "Federball (13550356483)",
+    "author": "Tim Reckmann from Hamm, Deutschland",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "sp-badminton-6ecdb3927715.jpg",
+    "width": 5760,
+    "height": 3840,
+    "sha256": "6ecdb3927715f4a97eeadcdd110aec682c8b14d42d802d5bfeff84bc2669f91f"
+  },
+  "shortTitle": "Un volant de badminton",
+  "crop": {
+    "width": 4396,
+    "x": 381,
+    "y": 14
+  },
+  "focus": {
+    "x": 0.1907,
+    "y": 0.8067
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "55a07f04d9cac2e5"
+}

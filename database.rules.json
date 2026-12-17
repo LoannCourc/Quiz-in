@@ -14,16 +14,28 @@
       "modes": {
         "$mode": {
           "started": {
-            ".write": "auth != null && newData.exists() && $mode.matches(/^(quiz|bluff|draw)$/)",
+            ".write": "auth != null && newData.exists() && $mode.matches(/^(quiz|bluff|draw|zoom)$/)",
             ".validate": "newData.isNumber() && newData.val() == (data.exists() ? data.val() : 0) + 1"
           },
           "completed": {
-            ".write": "auth != null && newData.exists() && $mode.matches(/^(quiz|bluff|draw)$/)",
+            ".write": "auth != null && newData.exists() && $mode.matches(/^(quiz|bluff|draw|zoom)$/)",
+            ".validate": "newData.isNumber() && newData.val() == (data.exists() ? data.val() : 0) + 1"
+          },
+          "images": {
+            ".write": "auth != null && newData.exists() && $mode == 'zoom'",
+            ".validate": "newData.isNumber() && newData.val() == (data.exists() ? data.val() : 0) + 1"
+          },
+          "correct": {
+            ".write": "auth != null && newData.exists() && $mode == 'zoom'",
+            ".validate": "newData.isNumber() && newData.val() == (data.exists() ? data.val() : 0) + 1"
+          },
+          "wrong": {
+            ".write": "auth != null && newData.exists() && $mode == 'zoom'",
             ".validate": "newData.isNumber() && newData.val() == (data.exists() ? data.val() : 0) + 1"
           },
           "reached": {
             "$index": {
-              ".write": "auth != null && newData.exists() && $mode.matches(/^(quiz|bluff|draw)$/) && $index.matches(/^([0-9]|[12][0-9])$/)",
+              ".write": "auth != null && newData.exists() && $mode.matches(/^(quiz|bluff|draw|zoom)$/) && $index.matches(/^([0-9]|[12][0-9])$/)",
               ".validate": "newData.isNumber() && newData.val() == (data.exists() ? data.val() : 0) + 1"
             }
           }
@@ -118,7 +130,7 @@
         },
         "questionCount": {
           ".read": "auth != null",
-          ".validate": "newData.parent().child('status').val() == 'starting' && newData.isNumber() && newData.val() % 1 == 0 && newData.val() >= 1 && newData.val() <= 50"
+          ".validate": "newData.isNumber() && newData.val() % 1 == 0 && newData.val() >= 1 && newData.val() <= 50 && ((newData.parent().child('status').val() == 'starting' && (newData.parent().child('settings/images').val() != true || root.child('config/zoomEnabled').val() == true)) || (newData.parent().child('settings/images').val() == true && newData.val() == data.val() + 1 && newData.parent().child('status').val().matches(/^(reveal|scores|paused)$/) && newData.parent().child('cancelledImages/' + newData.parent().child('currentIndex').val()).val() == true && !data.parent().child('cancelledImages/' + newData.parent().child('currentIndex').val()).exists()))"
         },
         "status": {
           ".read": "auth != null",
@@ -138,7 +150,7 @@
           "drawRounds": { ".validate": "newData.isNumber() && (newData.val() == 4 || newData.val() == 6 || newData.val() == 8)" },
           "questionCount": { ".validate": "newData.isNumber() && newData.val() % 1 == 0 && newData.val() >= 1 && newData.val() <= 30" },
           "themes": {
-            "$i": { ".validate": "$i.matches(/^[0-9]$/) && newData.isString() && newData.val().length >= 1 && newData.val().length <= 40" }
+            "$i": { ".validate": "($i.matches(/^[0-9]$/) || ($i.matches(/^[12][0-9]$/) && newData.parent().parent().child('images').val() == true)) && newData.isString() && newData.val().length >= 1 && newData.val().length <= 40" }
           },
           "levels": {
             "$i": { ".validate": "$i.matches(/^[0-2]$/) && newData.isString() && newData.val().matches(/^(easy|medium|hard)$/) && ($i == '0' || newData.parent().child('0').val() != newData.val()) && ($i == '1' || newData.parent().child('1').val() != newData.val()) && ($i == '2' || newData.parent().child('2').val() != newData.val())" }
@@ -149,6 +161,7 @@
           "drawCategories": {
             "$i": { ".validate": "$i.matches(/^[0-9]{1,2}$/) && newData.isString() && newData.val().matches(/^(animal|nourriture|objet|maison|nature|lieu|transport|metier|sport|loisir|vetement|corps)$/)" }
           },
+          "images": { ".validate": "newData.val() == true && newData.parent().child('answerMode').val() == 'choice' && (data.val() == true || root.child('config/zoomEnabled').val() == true)" },
           "$other": { ".validate": false }
         },
         "currentIndex": {
@@ -207,6 +220,21 @@
             "artist": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 140" },
             "source": { ".validate": "newData.isString() && newData.val().matches(/^deezer$/)" },
             "$other": { ".validate": false }
+          },
+          "image": {
+            ".validate": "newData.hasChildren(['title', 'author', 'license', 'licenseUrl', 'sourceName', 'sourceUrl']) && newData.parent().parent().child('settings/images').val() == true && newData.parent().parent().child('status').val().matches(/^(reveal|scores|paused)$/)",
+            "title": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 140" },
+            "shortTitle": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 140" },
+            "author": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 140" },
+            "license": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 140" },
+            "licenseUrl": { ".validate": "newData.isString() && newData.val().beginsWith('https://') && newData.val().length <= 300" },
+            "sourceName": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 140" },
+            "sourceUrl": { ".validate": "newData.isString() && newData.val().beginsWith('https://') && newData.val().length <= 300" },
+            "modified": { ".validate": "newData.val() == true" },
+            "$other": { ".validate": false }
+          },
+          "teamErrors": {
+            "$team": { ".validate": "$team.matches(/^(pink|cyan|gold|green)$/) && newData.isNumber() && newData.val() % 1 == 0 && newData.val() >= 0 && newData.val() <= 3" }
           },
           "stats": {
             "drawCancelled": { ".validate": "newData.val() == true" },
@@ -330,6 +358,29 @@
             ".write": "auth != null && auth.uid == $tvUid",
             ".validate": "newData.val() == true && newData.parent().parent().child('hostUid').val() != $tvUid && !newData.parent().parent().child('players/' + $tvUid).exists()"
           }
+        },
+        "tvImages": {
+          ".read": "auth != null && data.parent().child('tvPresence/' + auth.uid).exists() && !data.parent().child('players/' + auth.uid).exists()",
+          "$index": {
+            ".validate": "$index.matches(/^[0-9]{1,2}$/) && newData.hasChildren(['full', 'detail', 'focusX', 'focusY', 'detailArea', 'zoom']) && newData.parent().parent().child('settings/images').val() == true",
+            "full": { ".validate": "newData.isString() && newData.val().length <= 300 && newData.val().matches(/^https:\\/\\/[^ ?#]+\\/[0-9a-f]{12,64}\\.webp$/)" },
+            "detail": { ".validate": "newData.isString() && newData.val().length <= 300 && newData.val().matches(/^https:\\/\\/[^ ?#]+\\/[0-9a-f]{12,64}\\.webp$/)" },
+            "focusX": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1" },
+            "focusY": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1" },
+            "detailArea": {
+              ".validate": "newData.hasChildren(['x', 'y', 'width', 'height'])",
+              "$side": { ".validate": "$side.matches(/^(x|y|width|height)$/) && newData.isNumber() && newData.val() >= 0 && newData.val() <= 1" }
+            },
+            "zoom": { ".validate": "newData.isNumber() && newData.val() >= 5 && newData.val() <= 6" },
+            "$other": { ".validate": false }
+          }
+        },
+        "cancelledImages": {
+          ".read": "auth != null",
+          "$index": { ".validate": "$index.matches(/^[0-9]{1,2}$/) && newData.val() == true && newData.parent().parent().child('settings/images').val() == true" }
+        },
+        "streakBefore": {
+          "$uid": { ".validate": "newData.isNumber() && newData.val() % 1 == 0 && newData.val() >= 0 && newData.val() <= 50" }
         },
         "nextAudio": {
           ".read": "auth != null && data.parent().child('tvPresence/' + auth.uid).exists()",

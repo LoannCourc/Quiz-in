@@ -87,11 +87,12 @@ interface CountUpTextProps {
   isAnimated: boolean;
   format: (value: number) => string;
   style?: StyleProp<TextStyle>;
+  maxFontSizeMultiplier?: number;
 }
 
 // Nombre qui monte : seul ce texte se redessine, une trentaine de fois par seconde. La valeur finale reste celle
 // annoncée au lecteur d'écran.
-export function CountUpText({ to, from = 0, delayMs = 0, durationMs, isAnimated, format, style }: CountUpTextProps) {
+export function CountUpText({ to, from = 0, delayMs = 0, durationMs, isAnimated, format, style, maxFontSizeMultiplier }: CountUpTextProps) {
   const [shown, setShown] = useState(from);
   useEffect(() => {
     if (!isAnimated) return;
@@ -105,7 +106,7 @@ export function CountUpText({ to, from = 0, delayMs = 0, durationMs, isAnimated,
     return () => clearInterval(timer);
   }, [from, to, delayMs, durationMs, isAnimated]);
   return (
-    <Text style={style} accessibilityLabel={format(to)}>
+    <Text style={style} maxFontSizeMultiplier={maxFontSizeMultiplier} accessibilityLabel={format(to)}>
       {format(isAnimated ? shown : to)}
     </Text>
   );

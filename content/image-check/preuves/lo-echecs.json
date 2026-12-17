@@ -1,0 +1,28 @@
+{
+  "id": "lo-echecs",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Chess_game_Staunton_No._6_perfil_view_8.jpg",
+  "consultedAt": "2026-12-17T08:14:49.148Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AChess+game+Staunton+No.+6+perfil+view+8.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1309783632,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Wilfredo Rodríguez (Wilfredor)",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2024-04-26 13:32:11",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero",
+      "Self"
+    ]
+  },
+  "pageCopy": "lo-echecs-page.html",
+  "sha256": "2f4dcff23ee0d0029494c2dd2e68c7e40824295db460316db6afe22648cbc282"
+}

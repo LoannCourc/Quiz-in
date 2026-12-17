@@ -1,0 +1,55 @@
+{
+  "id": "sn-eclipse-totale",
+  "theme": "Sciences et nature",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Une éclipse de Lune",
+    "Une éclipse annulaire",
+    "Un transit de Vénus",
+    "Une éclipse totale de Soleil"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "Une éclipse totale de Soleil",
+    "Éclipse totale de Soleil",
+    "Éclipse solaire totale"
+  ],
+  "difficulty": 3,
+  "reason": "Départ sur les filaments blancs, le disque sombre arrive ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_total_solar_eclipse_of_21_August_2017_(eso1822i).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/The_total_solar_eclipse_of_21_August_2017_%28eso1822i%29.jpg",
+    "title": "The total solar eclipse of 21 August 2017 (eso1822i)",
+    "author": "ESO",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "file": "sn-eclipse-totale-3899446f13b5.jpg",
+    "width": 5032,
+    "height": 3355,
+    "sha256": "3899446f13b5c684117b017a35926ec62f613c27f50618e7568baad44f520b87"
+  },
+  "visibleClue": "Le disque sombre cache tout le Soleil et de longs filaments blancs l’entourent ; ni anneau de feu, ni petit point noir.",
+  "shortTitle": "Éclipse totale de Soleil du 21 août 2017",
+  "crop": {
+    "width": 5032,
+    "x": 0,
+    "y": 83
+  },
+  "focus": {
+    "x": 0.15,
+    "y": 0.65
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "083a83c02fc01777"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "sp-panier-basket",
+  "theme": "Sport",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le football",
+    "Le basket",
+    "Le volley",
+    "Le handball"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Le basket",
+    "Basket",
+    "Basket-ball",
+    "Un panier de basket"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur la peinture écaillée, le panier apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Basketball_Hoop_(45655562422).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Basketball_Hoop_%2845655562422%29.jpg",
+    "title": "Basketball Hoop (45655562422)",
+    "author": "Tony Webster from Minneapolis, Minnesota, United States",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "sp-panier-basket-64d22952d480.jpg",
+    "width": 5760,
+    "height": 3840,
+    "sha256": "64d22952d48046a8534012ce076b20e23e245b7ed8ef7a386587451680d02585"
+  },
+  "shortTitle": "Un vieux panier de basket",
+  "crop": {
+    "width": 4700,
+    "x": 86,
+    "y": 299
+  },
+  "focus": {
+    "x": 0.4874,
+    "y": 0.3874
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "e9699880b1a3e1fe"
+}

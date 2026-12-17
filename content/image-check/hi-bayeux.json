@@ -1,0 +1,54 @@
+{
+  "id": "hi-bayeux",
+  "theme": "Histoire",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "La Dame à la licorne",
+    "La Tapisserie de Bayeux",
+    "L’Apocalypse d’Angers",
+    "Les Chasses de Maximilien"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "La Tapisserie de Bayeux",
+    "Tapisserie de Bayeux"
+  ],
+  "difficulty": 2,
+  "visibleClue": "Broderie de laine sur toile claire, avec un texte latin et le nom Harold ; les trois autres sont des tapisseries tissées, à fond rempli.",
+  "reason": "Départ sur les bateaux brodés de la bordure, puis le roi Harold.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_32-33_comet_Halley_Harold.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bayeux_Tapestry_32-33_comet_Halley_Harold.jpg",
+    "title": "Bayeux Tapestry 32-33 comet Halley Harold",
+    "author": "Myrabella",
+    "sourceName": "Wikimedia Commons",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "hi-bayeux-d2abc81fa3ec.jpg",
+    "width": 4021,
+    "height": 2583,
+    "sha256": "d2abc81fa3eceabf90ff0bf74b2f4e407e05389caf0e1a01f47abdaa3e752576"
+  },
+  "shortTitle": "La Tapisserie de Bayeux",
+  "crop": {
+    "width": 4021,
+    "x": 0,
+    "y": 20
+  },
+  "focus": {
+    "x": 0.62,
+    "y": 0.9
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "8b8ee033c18b02f1"
+}

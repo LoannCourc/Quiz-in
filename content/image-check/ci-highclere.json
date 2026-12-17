@@ -1,0 +1,55 @@
+{
+  "id": "ci-highclere",
+  "theme": "Cinéma et séries",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le château d’Alnwick",
+    "Le palais de Blenheim",
+    "Le château de Highclere",
+    "Chatsworth House"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Le château de Highclere",
+    "Highclere",
+    "Highclere Castle"
+  ],
+  "difficulty": 3,
+  "reason": "Départ sur les fenêtres de pierre, les tours apparaissent à la fin.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Highclere_Castle_(April_2011).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Highclere_Castle_%28April_2011%29.jpg",
+    "title": "Highclere Castle (April 2011)",
+    "author": "Richard Munckton from Windsor, Melbourne, Australia",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "ci-highclere-f87f700d7a4e.jpg",
+    "width": 5365,
+    "height": 3576,
+    "sha256": "f87f700d7a4e61c7e31a87d03dcf5c31d87869f2319c7596583e19ad6aa1c085"
+  },
+  "visibleClue": "Haute tour centrale et tours d’angle hérissées de pinacles ; les trois autres n’ont pas cette tour carrée au milieu.",
+  "shortTitle": "Le château de Highclere, en Angleterre",
+  "crop": {
+    "width": 5365,
+    "x": 0,
+    "y": 88
+  },
+  "focus": {
+    "x": 0.35,
+    "y": 0.62
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "bf71596655230726"
+}

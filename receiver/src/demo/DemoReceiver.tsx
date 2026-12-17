@@ -4,6 +4,7 @@ import type { AnswerMode, GameStatus, PublicSession } from '@shared/types'
 import { useState } from 'react'
 
 import { PerfPanel } from '../components/PerfPanel'
+import { ZoomImagesProvider } from '../components/ZoomImagesProvider'
 import { GameAudioStateContext, type GameAudioState } from '../hooks/useGameAudio'
 import { usePerfEnabled } from '../hooks/usePerfEnabled'
 import { useTvMusic } from '../hooks/useTvMusic'
@@ -24,10 +25,13 @@ import {
   withDemoDraw,
   withDemoStreaks,
   withDemoTeams,
+  withDemoZoom,
   withLongNames,
   withLongOptions,
   type DemoOptions,
 } from './demoSession'
+import { demoZoomQuestion, useTrialQuestions } from './zoomTrialImages'
+import { useDemoZoomImages } from './useDemoZoomImages'
 
 const DEMO_STATUSES: GameStatus[] = ['lobby', 'starting', 'question', 'vote', 'validation', 'reveal', 'scores', 'paused', 'ended']
 
@@ -50,6 +54,8 @@ function isDemoStatus(value: string | null): value is GameStatus {
 // &streaks=5,3,0,4 : séries des joueurs dans l'ordre du classement (badge flamme à partir de 3 ; son à la
 // révélation pour une série de 3 ou 5 tout juste).
 // &choosing=1 (avec status=ended) : Changer de jeu, l'hôte choisit le prochain jeu (salon d'attente).
+// &mode=zoom : Blur (status=question ou reveal, &elapsed= : niveau du recul) ; &image=4 : image d'essai n° 4 ;
+// &img=late|missing|broken : image en retard, jamais reçue ou illisible ; &cancelled=1 : image annulée ; &options=A|B|C|D.
 // &mode=bluff : Bluff (status=question : écriture, status=vote, status=reveal) ; &choices=21 : nombre de
 // choix (avec &players=20) ; &long=1 : phrases de 100 caractères.
 function initialOptions(params: URLSearchParams): DemoOptions {
@@ -133,7 +139,13 @@ function DemoGame({ params }: { params: URLSearchParams }) {
   const [choosingAt] = useState(() => (params.get('choosing') === '1' ? Date.now() : undefined))
   const withStreaks = choosingAt === undefined ? streaked : { ...streaked, nextGameAt: choosingAt }
   // &mode=draw : Dessine-moi, la maison du banc d'essai déjà dessinée (manche ou révélation).
-  const session = options.answerMode === 'draw' ? withDemoDraw(withStreaks, params.get('word') ?? undefined, Number(params.get('found')) || 0, params.get('cancelled') === '1', params.get('drawername') ?? undefined) : withStreaks
+  const isZoom = params.get('mode') === 'zoom'
+  const trial = useTrialQuestions(isZoom)
+  const zoomQuestion = isZoom ? demoZoomQuestion(trial, params) : null
+  const otherSession = options.answerMode === 'draw' ? withDemoDraw(withStreaks, params.get('word') ?? undefined, Number(params.get('found')) || 0, params.get('cancelled') === '1', params.get('drawername') ?? undefined) : withStreaks
+  const answeredCount = Number(params.get('answered')) || Math.ceil(Object.keys(otherSession.players).length * 0.7)
+  const session = zoomQuestion ? withDemoZoom(otherSession, zoomQuestion, answeredCount, params.get('cancelled') === '1') : otherSession
+  const zoomImages = useDemoZoomImages(session.currentIndex, zoomQuestion, params.get('img'))
   const audioState: GameAudioState = params.get('audio') === 'unavailable' ? 'unavailable' : 'playing'
   const isCapture = params.get('capture') === '1'
   useTvSound(session, 0)
@@ -171,7 +183,9 @@ function DemoGame({ params }: { params: URLSearchParams }) {
   return (
     <>
       <GameAudioStateContext value={audioState}>
-        <ReceiverScreen session={session} roomCode={DEMO_ROOM_CODE} quizName={demoQuizName(params.get('quizname'))} />
+        <ZoomImagesProvider images={zoomImages}>
+          <ReceiverScreen session={session} roomCode={DEMO_ROOM_CODE} quizName={demoQuizName(params.get('quizname'))} />
+        </ZoomImagesProvider>
       </GameAudioStateContext>
       {isPerfEnabled && <PerfPanel serverOffsetMs={0} />}
       {!isCapture && (
@@ -206,7 +220,7 @@ function withPlayerLimit(session: PublicSession, requested: string | null): Publ
   return count < entries.length ? { ...session, players: Object.fromEntries(entries.slice(0, Math.max(0, count))) } : session
 }
 
-// &mode=free, bluff ou draw (Dessine-moi) ; choix multiples sinon.
+// &mode=free, bluff ou draw (Dessine-moi) ; choix multiples sinon (dont zoom : Blur).
 function demoAnswerMode(value: string | null): AnswerMode {
   return value === 'free' || value === 'bluff' || value === 'draw' ? value : 'choice'
 }

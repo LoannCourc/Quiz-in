@@ -1,0 +1,56 @@
+{
+  "id": "ci-salle-cinema",
+  "theme": "Cinéma et séries",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Une église",
+    "Une salle de cinéma",
+    "Un paquebot",
+    "Une gare"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Une salle de cinéma",
+    "Salle de cinéma",
+    "Un cinéma",
+    "Un théâtre",
+    "Une salle de spectacle"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur les rangées de sièges rouges, la salle apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Seating_(48344084066).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Seating_%2848344084066%29.jpg",
+    "title": "Seating (48344084066)",
+    "author": "Sam Howzit",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "ci-salle-cinema-9d9627cbcb73.jpg",
+    "width": 5472,
+    "height": 3648,
+    "sha256": "9d9627cbcb73704c56eb07e3c3c26f7034a8a7677e361211f68491be54b6d803"
+  },
+  "shortTitle": "Une grande salle de cinéma ancienne",
+  "crop": {
+    "width": 5472,
+    "x": 0,
+    "y": 90
+  },
+  "focus": {
+    "x": 0.2699,
+    "y": 0.4697
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "823bd1fdac69b936"
+}

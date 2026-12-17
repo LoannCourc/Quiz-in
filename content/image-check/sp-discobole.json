@@ -1,0 +1,55 @@
+{
+  "id": "sp-discobole",
+  "theme": "Sport",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le Discobole",
+    "Le Doryphore",
+    "Le Diadumène",
+    "L’Apoxyomène"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Le Discobole",
+    "Discobole",
+    "Le lanceur de disque"
+  ],
+  "difficulty": 3,
+  "reason": "Départ sur le torse de marbre, le bras puis le disque apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Townley_Discobolos_-_52052670228.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/The_Townley_Discobolos_-_52052670228.jpg",
+    "title": "The Townley Discobolos - 52052670228",
+    "author": "-JvL-",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "sp-discobole-56104a0905ee.jpg",
+    "width": 5336,
+    "height": 3557,
+    "sha256": "56104a0905eebb4e08d33bcf5e5e89479a06e19370a67cdd678832324f11e428"
+  },
+  "visibleClue": "L’athlète tient un disque, bras levé en arrière et corps plié.",
+  "shortTitle": "Le Discobole Townley, British Museum",
+  "crop": {
+    "width": 5336,
+    "x": 0,
+    "y": 88
+  },
+  "focus": {
+    "x": 0.44,
+    "y": 0.2
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "14eaf8468bd055bc"
+}

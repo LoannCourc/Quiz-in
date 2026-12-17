@@ -1,0 +1,60 @@
+{
+  "id": "cg-ecole-athenes",
+  "theme": "Culture générale",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le Parnasse",
+    "L’École d’Athènes",
+    "L’Incendie de Borgo",
+    "Le Triomphe de Galatée"
+  ],
+  "authors": [
+    "Raphaël",
+    "Raphaël",
+    "Raphaël",
+    "Raphaël"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "L’École d’Athènes",
+    "École d’Athènes"
+  ],
+  "difficulty": 3,
+  "visibleClue": "Deux philosophes marchent au centre, sous de grandes arches, parmi des hommes qui lisent et écrivent ; ni incendie, ni mer.",
+  "reason": "Départ sur le dallage, puis les philosophes sous les grandes voûtes.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_School_of_Athens_by_Raphael_in_the_Apostolic_Palace.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/The_School_of_Athens_by_Raphael_in_the_Apostolic_Palace.jpg",
+    "title": "The School of Athens by Raphael in the Apostolic Palace",
+    "author": "Bradley Weber",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "cg-ecole-athenes-e1836a16962a.jpg",
+    "width": 5217,
+    "height": 3479,
+    "sha256": "e1836a16962a34da7aeb32f06dd34a7f8cf9c9692bd2de998198bf7ce417356d"
+  },
+  "crop": {
+    "width": 5217,
+    "x": 0,
+    "y": 60
+  },
+  "focus": {
+    "x": 0.52,
+    "y": 0.92
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "shortTitle": "L’École d’Athènes",
+  "note": "",
+  "approvedKey": "c8453c9423ad7a3d"
+}

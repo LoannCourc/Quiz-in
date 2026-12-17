@@ -29,5 +29,8 @@ dist-ssr
 # Sessions de test générées par npm run test-session
 test-data/
 
+# Images d'essai de Blur générées par npm run images:essai (dans content/)
+blur-essai/
+
 # Captures des écrans générées par npm run captures
 captures/

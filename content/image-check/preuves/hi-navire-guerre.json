@@ -1,0 +1,52 @@
+{
+  "id": "hi-navire-guerre",
+  "pageUrl": "https://www.rijksmuseum.nl/en/collection/NG-MC-651",
+  "consultedAt": "2026-12-15T15:21:54.613Z",
+  "license": "PDM-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "apiUrl": "https://id.rijksmuseum.nl/200315848",
+  "licenseText": "Droits déclarés par le Rijksmuseum : https://creativecommons.org/publicdomain/mark/1.0/. Politique (https://data.rijksmuseum.nl/policy/) : « much of the information and data on the Rijksmuseum's collection website and through our open data services can be freely used, including for commercial purposes, without needing to request permission. In some cases, however, usage restrictions apply, which are clearly indicated on our collection website ».",
+  "declared": {
+    "objectNumber": "NG-MC-651",
+    "visualItem": "https://id.rijksmuseum.nl/202315848",
+    "subject_to": [
+      {
+        "type": "Right",
+        "classified_as": [
+          {
+            "id": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "type": "Type",
+            "_label": "Public Domain"
+          }
+        ],
+        "identified_by": [
+          {
+            "type": "Name",
+            "content": "Public Domain",
+            "language": [
+              {
+                "id": "http://vocab.getty.edu/aat/300388277",
+                "type": "Language",
+                "_label": "English"
+              }
+            ]
+          },
+          {
+            "type": "Name",
+            "content": "Publieke domein",
+            "language": [
+              {
+                "id": "http://vocab.getty.edu/aat/300388256",
+                "type": "Language",
+                "_label": "Dutch"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "image": "https://iiif.micr.io/BsWYL/full/max/0/default.jpg"
+  },
+  "pageCopy": "hi-navire-guerre-page.html",
+  "sha256": "0b97bdb2b2dc760238f847358c545607110f2f3d10ee78493915e8cacf48d6ca"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "cg-tour-babel",
+  "theme": "Culture générale",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le Triomphe de la Mort",
+    "Les Chasseurs dans la neige",
+    "Le Dénombrement de Bethléem",
+    "La Tour de Babel"
+  ],
+  "authors": [
+    "Bruegel",
+    "Bruegel",
+    "Bruegel",
+    "Bruegel"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "La Tour de Babel",
+    "Tour de Babel"
+  ],
+  "difficulty": 2,
+  "visibleClue": "Une tour géante en construction, en spirale, au bord d’un port ; ni neige, ni squelettes.",
+  "reason": "Départ sur les bateaux du port, la tour inachevée arrive ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_ProjectFXD.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_ProjectFXD.jpg",
+    "title": "The Tower of Babel",
+    "author": "Pieter Bruegel the Elder",
+    "sourceName": "Wikimedia Commons",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "cg-tour-babel-365289124c3a.jpg",
+    "width": 10000,
+    "height": 7317,
+    "sha256": "365289124c3a2009c59f853e34bf9df07ca1253185e38b556de516ab17e78ad8"
+  },
+  "crop": {
+    "width": 10000,
+    "x": 0,
+    "y": 20
+  },
+  "focus": {
+    "x": 0.93,
+    "y": 0.9
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "shortTitle": "La Tour de Babel",
+  "note": "",
+  "approvedKey": "117339d993f726d8"
+}

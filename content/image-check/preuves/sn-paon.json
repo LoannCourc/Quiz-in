@@ -1,0 +1,27 @@
+{
+  "id": "sn-paon",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Pavo_Real_Venezolano.jpg",
+  "consultedAt": "2026-12-15T15:19:04.666Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3APavo+Real+Venezolano.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1309817675,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Wilfredo Rodríguez (Wilfredor)",
+    "Credit": "Own work Source materials for this file are available from Commons Archive: https://archive.org/details/wiki-commonsarchive",
+    "DateTimeOriginal": "2012-11-10 13:52:58",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero"
+    ]
+  },
+  "pageCopy": "sn-paon-page.html",
+  "sha256": "d2cbcad76211be9c9eacc61c77dd7d85341137fde8b5ebaef388a506b241c6ab"
+}

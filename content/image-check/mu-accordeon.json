@@ -1,0 +1,53 @@
+{
+  "id": "mu-accordeon",
+  "theme": "Musique",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un orgue",
+    "Un accordéon",
+    "Une cornemuse",
+    "Un harmonica"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Un accordéon",
+    "Accordéon"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur les plis du soufflet, les boutons apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Diatonic_button_accordion,_on_the_Victor_Radio_R32_(1929,_New_York)_-_Princeton_%26_District_Museum_and_Archives_(2019-07-30_23.35.27_by_Thomas_Quine).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Diatonic_button_accordion%2C_on_the_Victor_Radio_R32_%281929%2C_New_York%29_-_Princeton_%26_District_Museum_and_Archives_%282019-07-30_23.35.27_by_Thomas_Quine%29.jpg",
+    "title": "Diatonic button accordion, on the Victor Radio R32 (1929, New York) - Princeton & District Museum and Archives",
+    "author": "Thomas Quine",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "mu-accordeon-0147f5162a0d.jpg",
+    "width": 3648,
+    "height": 5472,
+    "sha256": "0147f5162a0d6d15d9c9774f3be3c98746f6296cc0948b466429ab2013263143"
+  },
+  "shortTitle": "Un accordéon diatonique ancien",
+  "crop": {
+    "width": 3648,
+    "x": 0,
+    "y": 1121
+  },
+  "focus": {
+    "x": 0.53,
+    "y": 0.83
+  },
+  "zoom": 5.1,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "ace85427486b564b"
+}

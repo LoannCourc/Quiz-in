@@ -1,0 +1,52 @@
+{
+  "id": "ge-taj-mahal",
+  "theme": "Géographie",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Sainte-Sophie",
+    "La Mosquée bleue",
+    "Le Temple d’or",
+    "Le Taj Mahal"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "Le Taj Mahal"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur le marbre et ses niches, la coupole arrive ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_2018.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Taj_Mahal_2018.jpg",
+    "title": "Taj Mahal 2018",
+    "author": "Almbauer",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "ge-taj-mahal-be175c4d2bcf.jpg",
+    "width": 4943,
+    "height": 3648,
+    "sha256": "be175c4d2bcf7acccab0c152a0d9c54fe2d910555d3cae99c3e706c412042d73"
+  },
+  "shortTitle": "Le Taj Mahal",
+  "crop": {
+    "width": 4943,
+    "x": 0,
+    "y": 430
+  },
+  "focus": {
+    "x": 0.4,
+    "y": 0.66
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "80d79e4e8aac66b3"
+}

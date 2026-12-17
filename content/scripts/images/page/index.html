@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Contrôle des images</title>
+<link rel="stylesheet" href="/page.css">
+</head>
+<body>
+<nav>
+  <h1>Contrôle des images</h1>
+  <p id="summary">Chargement…</p>
+  <label>Thème <select id="filterTheme"><option value="">Tous</option></select></label>
+  <label>État <select id="filterStatus"><option value="">Tous</option><option value="waiting">Tout ce qui reste à faire</option></select></label>
+  <p id="empty" hidden>Aucune image avec ces filtres.</p>
+  <ol id="list"></ol>
+</nav>
+<main id="main" hidden>
+  <header>
+    <div><h2 id="title"></h2><p id="reason"></p></div>
+    <p id="state"></p>
+  </header>
+  <div id="problems"></div>
+
+  <section>
+    <h3>1. Le recul, comme sur la TV</h3>
+    <div class="player">
+      <div id="frame"><img id="full" alt=""><img id="detail" alt=""><p id="loading">Préparation…</p></div>
+      <div class="side">
+        <button id="play" type="button">▶ Voir le recul (20 s)</button>
+        <label>Avancement <input id="progress" type="range" min="0" max="1000" value="0"></label>
+        <p id="zoomNow"></p>
+        <label>Départ <input id="zoom" type="range" step="0.1" min="5"> <b id="zoomValue"></b></label>
+        <p class="help">Trop difficile ? Baisse le départ. Le maximum dépend de la taille de l’image.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h3>2. Cadrage et point de zoom</h3>
+    <p class="help">Glisse le cadre pour le déplacer. Clique dans l’image pour placer le point de départ (le rond rose).</p>
+    <div id="editor"><img id="preview" alt="" draggable="false"><div id="crop"></div><div id="focus"></div></div>
+    <label>Taille du cadre <input id="cropSize" type="range"> <b id="cropValue"></b></label>
+  </section>
+
+  <section>
+    <h3>3. Question</h3>
+    <label class="wide">Titre court pour la TV (facultatif) <input id="shortTitle" maxlength="60"></label>
+    <p id="shortTitleCheck" hidden>Titre court <b>à vérifier</b> : pas encore affiché sur la TV. <button id="shortTitleOk" type="button">Il est juste</button></p>
+    <div id="options"></div>
+    <p class="help">Auteur : seulement pour les œuvres d’art, nom d’usage (Van Gogh, Monet). Les quatre ou aucun, sinon la bonne réponse se repère.</p>
+    <p id="authorsReminder" class="warning" hidden>À vérifier : chaque auteur est-il bien celui de l’œuvre sur la même ligne, même pour les mauvaises réponses ?</p>
+    <label class="wide">Indice visible : ce qui départage la bonne réponse des trois autres (jamais affiché dans le jeu) <input id="visibleClue" maxlength="160"></label>
+    <label class="wide">Réponses acceptées, séparées par des virgules <input id="accepted"></label>
+    <label>Difficulté <select id="difficulty"><option value="1">Facile</option><option value="2">Moyenne</option><option value="3">Difficile</option></select></label>
+  </section>
+
+  <section>
+    <h3>4. Source et licence</h3>
+    <dl id="source"></dl>
+    <p><a id="sourceLink" target="_blank" rel="noopener noreferrer">Ouvrir la page de la source</a></p>
+  </section>
+
+  <section>
+    <h3>5. Décision</h3>
+    <div id="checks"></div>
+    <label class="wide">Note (facultatif) <input id="note" maxlength="300"></label>
+    <div class="actions">
+      <button id="approve" type="button">Approuver</button>
+      <button id="reject" type="button">Refuser</button>
+      <button id="reset" type="button">Remettre en attente</button>
+      <button id="next" type="button">Image suivante →</button>
+    </div>
+    <p id="message" role="status"></p>
+  </section>
+</main>
+<!-- Page rechargée mais commande pas relancée : les nouveaux fichiers manquent. -->
+<script type="module" src="/page.js" onerror="document.getElementById('summary').textContent = 'Arrête la commande (Ctrl + C), puis relance npm run images:review.'"></script>
+</body>
+</html>

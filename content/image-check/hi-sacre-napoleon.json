@@ -1,0 +1,61 @@
+{
+  "id": "hi-sacre-napoleon",
+  "theme": "Histoire",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le Serment des Horaces",
+    "La Distribution des aigles",
+    "Le Serment du Jeu de paume",
+    "Le Sacre de Napoléon"
+  ],
+  "authors": [
+    "David",
+    "David",
+    "David",
+    "David"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "Le Sacre de Napoléon",
+    "Sacre de Napoléon",
+    "Le couronnement de Napoléon"
+  ],
+  "difficulty": 2,
+  "visibleClue": "Un homme lève une couronne devant une femme à genoux, dans une église, avec le pape assis derrière lui.",
+  "reason": "Départ sur le coussin et la traîne de Joséphine, Napoléon arrive ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Le_Sacre_de_Napol%C3%A9on_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3699_;_MR_1437.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Le_Sacre_de_Napol%C3%A9on_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3699_%3B_MR_1437.jpg",
+    "title": "The Coronation of Napoleon",
+    "author": "Jacques-Louis David",
+    "sourceName": "Wikimedia Commons",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "hi-sacre-napoleon-16a4f41af2cd.jpg",
+    "width": 11058,
+    "height": 6874,
+    "sha256": "16a4f41af2cd64e9e1ad82d73cf087dca6bb7ef44c46300a7d669679eabbeae0"
+  },
+  "shortTitle": "Le Sacre de Napoléon",
+  "crop": {
+    "width": 10800,
+    "x": 100,
+    "y": 10
+  },
+  "focus": {
+    "x": 0.7948,
+    "y": 0.6871
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "09bc3fb6f5188f00"
+}

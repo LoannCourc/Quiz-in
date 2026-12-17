@@ -1,0 +1,28 @@
+{
+  "id": "lo-toupie",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Bengaluru_Jatre_2026-9-mount_carmel_college-bengaluru-India.jpg",
+  "consultedAt": "2026-12-17T08:17:25.868Z",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ABengaluru+Jatre+2026-9-mount+carmel+college-bengaluru-India.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 4.0",
+  "declared": {
+    "revision": 1316741381,
+    "License": "cc-by-4.0",
+    "LicenseShortName": "CC BY 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "UsageTerms": "Creative Commons Attribution 4.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Yercaud-elango",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2026-12-05 14:04:14",
+    "licenseTemplates": [
+      "Cc-by-4.0",
+      "Cc-by-layout",
+      "Self"
+    ]
+  },
+  "pageCopy": "lo-toupie-page.html",
+  "sha256": "8d956f0e2f9ba18abbd11c3a52195c5863420f468f0b3c8c9df6f6eee06f27b5"
+}

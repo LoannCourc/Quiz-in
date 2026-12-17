@@ -2,7 +2,7 @@ import { levelDots } from '@shared/blindTestCatalog';
 import { fittedFontSize } from '@shared/fontSize';
 import { quizIconOf, type QuizIconName } from '@shared/themeIcons';
 import type { DifficultyLevel, PosterPalette } from '@shared/types';
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { PixelRatio, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { gradientStyle } from '@/components/ui/gradient';
@@ -20,6 +20,8 @@ interface QuizPosterProps {
   // thème inconnu gardent le « ? ».
   theme: string;
   icon?: QuizIconName;
+  // Blur : icône du thème d'après le catalogue, à la place de icon.
+  renderIcon?: (size: number) => ReactNode;
   width: number;
   // Lu par les lecteurs d'écran ; par défaut, le titre.
   accessibilityLabel?: string;
@@ -126,7 +128,7 @@ function LevelPill({ level, width }: { level: DifficultyLevel; width: number }) 
 
 // Affiche portrait d'un quiz : dégradé propre au quiz (champ poster), icône du quiz (ou grand « ? »)
 // et titre en bas.
-export function QuizPoster({ title, poster, theme, icon: ownIcon, width, accessibilityLabel, onPress, isPlayed = false, level, target }: QuizPosterProps) {
+export function QuizPoster({ title, poster, theme, icon: ownIcon, renderIcon, width, accessibilityLabel, onPress, isPlayed = false, level, target }: QuizPosterProps) {
   const icon = quizIconOf({ theme, icon: ownIcon });
   const height = Math.round(width * AppSizes.posterRatio);
   const titleSize = titleSizeFor(title, width);
@@ -138,7 +140,7 @@ export function QuizPoster({ title, poster, theme, icon: ownIcon, width, accessi
       {level && <LevelPill level={level} width={width} />}
       <View style={[styles.icon, level && styles.iconBelowLevel]}>
         <View>
-          <ThemeIcon name={icon} theme={theme} size={iconSize} />
+          {renderIcon ? renderIcon(iconSize) : <ThemeIcon name={icon} theme={theme} size={iconSize} />}
           {isPlayed && (
             <View style={styles.playedBadge}>
               <MarkIcon kind="check" size={PLAYED_MARK_SIZE} color={AppColors.onCorrect} />

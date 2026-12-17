@@ -1,0 +1,60 @@
+{
+  "id": "cg-joconde",
+  "theme": "Culture générale",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "La Belle Ferronnière",
+    "La Naissance de Vénus",
+    "La Joconde",
+    "La Fornarina"
+  ],
+  "authors": [
+    "Léonard de Vinci",
+    "Botticelli",
+    "Léonard de Vinci",
+    "Raphaël"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "La Joconde",
+    "Mona Lisa",
+    "Monna Lisa"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur le paysage derrière elle, le visage arrive ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+    "title": "Mona Lisa",
+    "author": "Leonardo da Vinci",
+    "sourceName": "Wikimedia Commons",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "cg-joconde-393ba286ba82.jpg",
+    "width": 7479,
+    "height": 11146,
+    "sha256": "393ba286ba82c9633117314a393e0641e47cfa214af5663e2323a20af52306de"
+  },
+  "crop": {
+    "width": 7479,
+    "x": 0,
+    "y": 600
+  },
+  "focus": {
+    "x": 0.84,
+    "y": 0.6
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "shortTitle": "La Joconde",
+  "note": "",
+  "approvedKey": "c683a96c04abda30"
+}

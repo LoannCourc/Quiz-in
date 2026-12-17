@@ -1,0 +1,28 @@
+{
+  "id": "ge-salar-uyuni",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Bolivia_-_Salar_de_Uyuni_01.jpg",
+  "consultedAt": "2026-12-16T14:58:50.130Z",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ABolivia+-+Salar+de+Uyuni+01.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 4.0",
+  "declared": {
+    "revision": 1277524429,
+    "License": "cc-by-4.0",
+    "LicenseShortName": "CC BY 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "UsageTerms": "Creative Commons Attribution 4.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "P. Hughes",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2025",
+    "licenseTemplates": [
+      "Cc-by-4.0",
+      "Cc-by-layout",
+      "Self"
+    ]
+  },
+  "pageCopy": "ge-salar-uyuni-page.html",
+  "sha256": "45a9bed140c8dac93198c17e89321db3d3cc418861989356bf0874dbb9ab8910"
+}

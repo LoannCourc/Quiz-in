@@ -1,0 +1,27 @@
+{
+  "id": "lo-mah-jong",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Stands_and_activities_at_Japan_Impact_2020,_Switzerland;_February_2020_(36).jpg",
+  "consultedAt": "2026-12-17T08:16:18.645Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AStands+and+activities+at+Japan+Impact+2020%2C+Switzerland%3B+February+2020+%2836%29.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1295228689,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Isabelle + Stéphane Gallay",
+    "Credit": "https://www.flickr.com/photos/9423727@N02/49750948286/",
+    "DateTimeOriginal": "2020-02-15 11:21:30",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "lo-mah-jong-page.html",
+  "sha256": "e5680dfd40308afce377ef0a9d3be50885cc1928912f12da133dd2f8abc8d619"
+}

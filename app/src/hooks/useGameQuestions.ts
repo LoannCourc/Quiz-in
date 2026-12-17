@@ -7,7 +7,7 @@ import type { GameQuestion, Session } from '@shared/types';
 import { useEffect, useState } from 'react';
 
 import { toErrorMessage } from '@/lib/errors';
-import { loadQuizQuestions } from '@/lib/hostGame';
+import { loadQuizQuestions, questionKindOf, type QuestionKind } from '@/lib/hostGame';
 import { drawPoolGame, drawWordsGame, loadDrawnQuestions, type LoadedQuestions } from '@/lib/poolQuestions';
 
 export type GameQuestionsState =
@@ -23,7 +23,6 @@ export type GameQuestionsState =
 // catégories choisies (mots dans le code de l'app).
 export function useGameQuestions(code: string, session: Session): GameQuestionsState {
   const { quizId, settings, questionRefs, status } = session;
-  const isBluff = settings.answerMode === 'bluff';
   const isDraw = settings.answerMode === 'draw';
   // Clés texte : un nouveau tableau de même contenu (session relue) ne relance rien.
   const categoriesKey = drawCategoriesOf(settings.drawCategories ?? []).map(drawCategoryId).join(',');
@@ -33,7 +32,7 @@ export function useGameQuestions(code: string, session: Session): GameQuestionsS
   const pool = poolOf(settings);
   const loadKey = JSON.stringify({
     quizId,
-    isBluff,
+    kind: questionKindOf(settings),
     pool,
     count: gameQuestionCount(settings),
     levels: normalizeLevels(settings.levels),
@@ -65,7 +64,7 @@ export function useGameQuestions(code: string, session: Session): GameQuestionsS
 // Ce qui décide des questions à charger (clé texte de l'effet).
 interface LoadInput {
   quizId: string;
-  isBluff: boolean;
+  kind: QuestionKind;
   pool: QuestionPool | null;
   count: number;
   levels: LevelChoice;
@@ -87,12 +86,12 @@ async function loadDrawWords(code: string, draw: DrawInput, refs: string[] | nul
   return kept && refs ? { questions: kept, refs } : drawWordsGame(code, draw.rounds, draw.categories);
 }
 
-async function loadQuestions(code: string, { quizId, isBluff, pool, count, levels, refs, draw }: LoadInput): Promise<LoadedQuestions> {
+async function loadQuestions(code: string, { quizId, kind, pool, count, levels, refs, draw }: LoadInput): Promise<LoadedQuestions> {
   if (draw) return loadDrawWords(code, draw, refs);
   if (pool === null) {
-    const questions = selectGameQuestions(await loadQuizQuestions(quizId, isBluff));
+    const questions = selectGameQuestions(await loadQuizQuestions(quizId, kind));
     return { questions, refs: questions.map((question) => questionRef(quizId, question.id)) };
   }
-  if (refs) return loadDrawnQuestions(refs, isBluff);
-  return drawPoolGame(code, pool, count, isBluff, levels);
+  if (refs) return loadDrawnQuestions(refs, kind);
+  return drawPoolGame(code, pool, count, kind, levels);
 }

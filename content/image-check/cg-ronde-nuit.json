@@ -1,0 +1,60 @@
+{
+  "id": "cg-ronde-nuit",
+  "theme": "Culture générale",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "La Leçon d’anatomie",
+    "La Ronde de nuit",
+    "Le Syndic des drapiers",
+    "La Fiancée juive"
+  ],
+  "authors": [
+    "Rembrandt",
+    "Rembrandt",
+    "Rembrandt",
+    "Rembrandt"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "La Ronde de nuit",
+    "Ronde de nuit"
+  ],
+  "difficulty": 2,
+  "visibleClue": "Une troupe armée de mousquets et de lances, avec un drapeau et un tambour ; ni table, ni cadavre, ni couple.",
+  "reason": "Tableau très connu et très grand fichier. Départ sur le joueur de tambour, qui ne suffit pas à le reconnaître.",
+  "source": {
+    "kind": "rijksmuseum",
+    "pageUrl": "https://www.rijksmuseum.nl/en/collection/SK-C-5",
+    "imageUrl": "https://iiif.micr.io/PJEZO/full/max/0/default.jpg",
+    "title": "The Night Watch Militia Company of District II under the Command of Captain Frans Banninck Cocq",
+    "author": "Rembrandt van Rijn",
+    "sourceName": "Rijksmuseum",
+    "license": "PDM-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "file": "cg-ronde-nuit-7c73d28ccd54.jpg",
+    "width": 7133,
+    "height": 5922,
+    "sha256": "7c73d28ccd547229de27f98923a99bcf2fba44844f9228bc7be787b570022d2f"
+  },
+  "shortTitle": "La Ronde de nuit",
+  "crop": {
+    "width": 7133,
+    "x": 0,
+    "y": 701
+  },
+  "focus": {
+    "x": 0.94,
+    "y": 0.62
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "afdb6238a21e3dda"
+}

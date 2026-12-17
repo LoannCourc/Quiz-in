@@ -1,0 +1,27 @@
+{
+  "id": "ge-santorin",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Blue_Domed_Church_-_Oia,_Santorini,_Greece_-_20_July_2008.jpg",
+  "consultedAt": "2026-12-16T14:58:20.492Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ABlue+Domed+Church+-+Oia%2C+Santorini%2C+Greece+-+20+July+2008.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1143573686,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "George M. Groutas from Dali, Nicosia, Cyprus",
+    "Credit": "Oia Santorini",
+    "DateTimeOriginal": "2008-07-20 12:28",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "ge-santorin-page.html",
+  "sha256": "caf3d8302dc6df6c2aa3065115bef4f3e6b7bc709761f489299e0e82cf9285fe"
+}

@@ -3,18 +3,22 @@ import { drawCategoriesOf } from '@shared/drawWords';
 import { gameQuestionCount, poolOf } from '@shared/questionPool';
 import { estimateGameMinutes, quizLevel, titleMentionsLevel } from '@shared/quizCatalog';
 import type { QuizSummary, SessionSettings, SoundSettings } from '@shared/types';
+import { themeTags } from '@shared/zoomChoice';
+import { isImageGame } from '@shared/zoomGame';
 import { useState } from 'react';
 import { StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 
 import { BackButton } from '@/components/ui/BackButton';
 import { BigButton } from '@/components/ui/BigButton';
 import { BluffRulesLink, BluffRulesSheet } from '@/components/ui/BluffRules';
+import { ImageThemeIcon, imageThemeColor } from '@/components/ui/ImageThemeIcon';
 import type { MeasureTarget } from '@/components/ui/measureTarget';
 import { Screen } from '@/components/ui/Screen';
 import { textStyles } from '@/components/ui/textStyles';
-import { AppColors, AppFonts, AppSizes, DISPLAY_LINE_HEIGHT } from '@/constants/appTheme';
+import { AppColors, AppFonts, AppSizes, DISPLAY_LINE_HEIGHT, TEXT_FIT_SAFETY } from '@/constants/appTheme';
 import { strings } from '@/constants/strings';
 import { Spacing } from '@/constants/theme';
+import type { ChosenImageTheme } from '@/lib/zoomGame';
 
 import { GameSettingsCard } from './GameSettingsCard';
 import { GameSettingsSheet } from './GameSettingsSheet';
@@ -28,6 +32,8 @@ const POSTER_MAX_HEIGHT = 300;
 interface QuizDetailsProps {
   quiz: QuizSummary;
   settings: SessionSettings;
+  // Blur : thèmes choisis, en pastilles à partir de trois ; vide ou absent : « Mélange ».
+  imageThemes?: readonly ChosenImageTheme[];
   onSettingsChange: (settings: SessionSettings) => void;
   // Son de la TV, réglé dans la même feuille (mémorisé sur le téléphone).
   sound: SoundSettings;
@@ -56,11 +62,14 @@ function posterWidthFor(screenHeight: number): number {
 // carte des réglages, fixés en bas de l'écran pour être atteints sans défiler. La carte ouvre la feuille.
 export function QuizDetails(props: QuizDetailsProps) {
   const { quiz, settings, onSettingsChange, sound, onSoundChange, onChoose, isCreating = false, error, errorReference, unavailableReason } = props;
-  const { initialSettingsOpen = false, isPlayed = false, targets } = props;
+  const { initialSettingsOpen = false, isPlayed = false, imageThemes = [], targets } = props;
   const { height } = useWindowDimensions();
   const [isSettingsOpen, setIsSettingsOpen] = useState(initialSettingsOpen);
   const [isRulesOpen, setIsRulesOpen] = useState(false);
   const levelLabel = strings.catalog.difficultyLevels[quizLevel(quiz)];
+  const isImages = isImageGame(settings);
+  // Un seul thème : son icône sur l'affiche.
+  const singleImageTheme = imageThemes.length === 1 ? imageThemes[0] : undefined;
   const questionCount = poolOf(settings) ? gameQuestionCount(settings) : Math.min(quiz.questionCount, QUESTIONS_PER_GAME);
 
   const footer = (
@@ -70,7 +79,7 @@ export function QuizDetails(props: QuizDetailsProps) {
       {unavailableReason && <Text style={textStyles.error}>{unavailableReason}</Text>}
       <View {...targets?.choose}>
         <BigButton
-          label={isCreating ? strings.quizSetup.creating : quiz.gameType === 'draw' ? strings.quizSetup.createGameButton : strings.quizSetup.createButton}
+          label={isCreating ? strings.quizSetup.creating : quiz.gameType === 'draw' || isImages ? strings.quizSetup.createGameButton : strings.quizSetup.createButton}
           onPress={onChoose}
           disabled={isCreating || unavailableReason !== undefined}
         />
@@ -88,15 +97,26 @@ export function QuizDetails(props: QuizDetailsProps) {
           <View style={styles.back}>
             <BackButton />
           </View>
-          <QuizPoster title={quiz.title} poster={quiz.poster} theme={quiz.theme} icon={quiz.icon} width={posterWidthFor(height)} />
+          <QuizPoster
+            title={quiz.title}
+            poster={quiz.poster}
+            theme={quiz.theme}
+            icon={quiz.icon}
+            renderIcon={singleImageTheme && ((size) => <ImageThemeIcon {...singleImageTheme} size={size} />)}
+            width={posterWidthFor(height)}
+          />
         </View>
         <Text style={styles.title} numberOfLines={3}>
           {quiz.title}
         </Text>
-        <Text style={styles.meta}>{strings.quizSetup.meta(questionCount, estimateGameMinutes(questionCount, settings), quiz.gameType === 'draw')}</Text>
+        <Text style={styles.meta}>
+          {isImages
+            ? strings.quizSetup.zoomMeta(questionCount, estimateGameMinutes(questionCount, settings))
+            : strings.quizSetup.meta(questionCount, estimateGameMinutes(questionCount, settings), quiz.gameType === 'draw')}
+        </Text>
         <View style={styles.tags}>
           {/* Pas répété quand le titre le dit déjà (« Années 2010 : tous niveaux »). */}
-          {!titleMentionsLevel(quiz.title, levelLabel) && <Tag label={levelLabel} color={AppColors.tags.difficulty} />}
+          {!isImages && !titleMentionsLevel(quiz.title, levelLabel) && <Tag label={levelLabel} color={AppColors.tags.difficulty} />}
           <Tag label={strings.quizSetup.audiences[quiz.audience]} color={AppColors.tags.audience} />
           <Tag label={strings.catalog.gameTypes[quiz.gameType]} color={AppColors.tags.gameType} />
           {quiz.explicitLyrics && <Tag label={strings.catalog.explicitLyrics} color={AppColors.tags.explicit} />}
@@ -105,6 +125,7 @@ export function QuizDetails(props: QuizDetailsProps) {
         {quiz.gameType === 'draw' && (
           <Text style={styles.meta}>{strings.quizSetup.drawCategories(drawCategoriesOf(settings.drawCategories))}</Text>
         )}
+        <ThemeTags themes={imageThemes} />
         {quiz.description !== '' && (
           <Text style={styles.description} numberOfLines={4}>
             {quiz.description}
@@ -130,6 +151,30 @@ export function QuizDetails(props: QuizDetailsProps) {
 
 function Tag({ label, color }: { label: string; color: string }) {
   return <Text style={[styles.tag, { backgroundColor: color }]}>{label}</Text>;
+}
+
+// Blur, à partir de trois thèmes : une pastille par thème, de la couleur de ce thème dans les catalogues.
+function ThemeTags({ themes }: { themes: readonly ChosenImageTheme[] }) {
+  const texts = strings.catalog.zoomChoice;
+  const { shown, hiddenCount } = themeTags(themes);
+  if (shown.length === 0) return null;
+  return (
+    <View style={styles.tags} accessible accessibilityLabel={texts.themesLine(themes.map(({ theme }) => theme))}>
+      {shown.map(({ theme, look }) => (
+        <ThemeTag key={theme} label={theme} color={imageThemeColor(theme, look)} />
+      ))}
+      {hiddenCount > 0 && <ThemeTag label={texts.moreThemes(hiddenCount)} color={AppColors.text} />}
+    </View>
+  );
+}
+
+// Même pastille que Tag, le fond à part du texte : la marge de sécurité d'Android remplacerait sinon celle de droite.
+function ThemeTag({ label, color }: { label: string; color: string }) {
+  return (
+    <View style={[styles.themeTag, { backgroundColor: color }]}>
+      <Text style={styles.themeTagLabel}>{label}</Text>
+    </View>
+  );
 }
 
 const styles = StyleSheet.create({
@@ -173,6 +218,17 @@ const styles = StyleSheet.create({
     color: AppColors.onTag,
     fontFamily: AppFonts.black,
     fontSize: 14,
+  },
+  themeTag: {
+    paddingHorizontal: Spacing.two,
+    paddingVertical: Spacing.half,
+    borderRadius: AppSizes.radiusPill,
+  },
+  themeTagLabel: {
+    color: AppColors.onTag,
+    fontFamily: AppFonts.black,
+    fontSize: 14,
+    ...TEXT_FIT_SAFETY,
   },
   description: {
     color: AppColors.text,

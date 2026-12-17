@@ -1,0 +1,28 @@
+{
+  "id": "sp-patins-anciens",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Netherlands_ice_skates,_19th_century_-_Bata_Shoe_Museum_-_DSC00252.JPG",
+  "consultedAt": "2026-12-17T08:43:07.887Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ANetherlands+ice+skates%2C+19th+century+-+Bata+Shoe+Museum+-+DSC00252.JPG&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1180408736,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Daderot",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2013-07-04 10:40:24",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero",
+      "Self"
+    ]
+  },
+  "pageCopy": "sp-patins-anciens-page.html",
+  "sha256": "2d87241409850d85c0ede371884e2b0470340c4d6b02378392c115461f9780eb"
+}

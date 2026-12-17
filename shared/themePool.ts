@@ -111,7 +111,7 @@ function priorityOrder(refs: readonly string[], playedAt: Readonly<Record<string
   return [...unplayed, ...played]
 }
 
-function shuffled<T>(items: readonly T[], random: () => number): T[] {
+export function shuffled<T>(items: readonly T[], random: () => number): T[] {
   const result = [...items]
   for (let index = result.length - 1; index > 0; index--) {
     const other = Math.floor(random() * (index + 1))

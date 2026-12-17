@@ -13,6 +13,7 @@ const PROGRESS_TEXTS = {
   blindTest: strings.question.blindTestProgress,
   bluff: strings.question.bluffProgress,
   round: strings.question.roundProgress,
+  zoom: strings.zoom.progress,
 } satisfies Record<ProgressKind, unknown>
 
 interface GameHeaderProps {

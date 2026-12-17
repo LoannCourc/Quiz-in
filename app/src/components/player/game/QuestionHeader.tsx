@@ -13,11 +13,10 @@ const BAR_MARGIN_TOP = 8;
 const BAR_MARGIN_BOTTOM = 18;
 
 interface QuestionHeaderProps {
-  index: number;
-  // Nombre de questions de la partie (absent avant le lancement : « Question 3 » seul).
-  questionCount?: number;
-  // Dessine-moi : « Manche 3 / 8 ».
-  isRound?: boolean;
+  // « Question 3 / 10 », « Manche 3 / 8 », « Blur 3/10 » (progressText).
+  progress: string;
+  // Blur : la barre seule indique le temps (les secondes restent dites par le lecteur d'écran).
+  hidesSeconds?: boolean;
   // Temps de la question ; absent au vote du Bluff (sans minuteur) : votes à la place.
   timing?: PhaseTiming;
   votes?: { voted: number; expected: number };
@@ -25,9 +24,8 @@ interface QuestionHeaderProps {
 
 // En-tête des questions (maquette S1) : « Question 3 / 10 » à gauche, « 18 s » à droite, puis la barre
 // de temps (ou de votes, au Bluff). Fixé en haut de l'écran par PlayerGame.
-export function QuestionHeader({ index, questionCount, isRound = false, timing, votes }: QuestionHeaderProps) {
-  const progress = strings.game.questionProgress(index, questionCount, isRound);
-  if (timing) return <TimedHeader key={`${timing.phaseStartedAt}-${timing.phaseEndsAt}`} progress={progress} timing={timing} />;
+export function QuestionHeader({ progress, hidesSeconds = false, timing, votes }: QuestionHeaderProps) {
+  if (timing) return <TimedHeader key={`${timing.phaseStartedAt}-${timing.phaseEndsAt}`} progress={progress} timing={timing} hidesSeconds={hidesSeconds} />;
   const fraction = votes && votes.expected > 0 ? Math.min(1, votes.voted / votes.expected) : 0;
   return (
     <View>
@@ -39,14 +37,14 @@ export function QuestionHeader({ index, questionCount, isRound = false, timing, 
 
 // Nouvelle clé dès que la phase change ou que sa fin est recalculée (reprise après une pause) : la barre
 // rétrécit vers la gauche (scaleX animé nativement), les secondes changent une fois par seconde.
-function TimedHeader({ progress, timing: timingProp }: { progress: string; timing: PhaseTiming }) {
+function TimedHeader({ progress, timing: timingProp, hidesSeconds }: { progress: string; timing: PhaseTiming; hidesSeconds: boolean }) {
   // Objet stable : les effets ne redémarrent pas à chaque rendu du parent.
   const [timing] = useState<PhaseTiming>(timingProp);
   const seconds = useSecondsLeft(timing);
   const fraction = useRemainingFraction(timing);
   return (
     <View accessibilityLabel={strings.game.secondsLeft(seconds)}>
-      <MetaRow progress={progress} right={strings.game.secondsShort(seconds)} />
+      <MetaRow progress={progress} right={hidesSeconds ? '' : strings.game.secondsShort(seconds)} />
       <Bar fraction={fraction} />
     </View>
   );

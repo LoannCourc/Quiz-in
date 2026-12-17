@@ -1,0 +1,38 @@
+{
+  "id": "cg-tour-babel",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_ProjectFXD.jpg",
+  "consultedAt": "2026-12-16T15:40:15.663Z",
+  "license": "PDM-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3APieter+Bruegel+the+Elder+-+The+Tower+of+Babel+%28Vienna%29+-+Google+Art+ProjectFXD.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Public domain",
+  "declared": {
+    "revision": 849844526,
+    "License": "pd",
+    "LicenseShortName": "Public domain",
+    "LicenseUrl": "",
+    "UsageTerms": "Public domain",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Pieter Bruegel the Elder",
+    "Credit": "This file was derived from: Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project.jpg :",
+    "DateTimeOriginal": "1563",
+    "licenseTemplates": [
+      "Cc-pd-mark-footer",
+      "PD-Art",
+      "PD-Art/en",
+      "PD-Art/layout",
+      "PD-Layout",
+      "PD-US-expired-text",
+      "PD-art-100-expired",
+      "PD-art-category",
+      "PD-art-category/core",
+      "PD-art-old-100-expired",
+      "PD-old-100-expired",
+      "PD-old-X-expired",
+      "PD-old-text"
+    ]
+  },
+  "pageCopy": "cg-tour-babel-page.html",
+  "sha256": "365289124c3a2009c59f853e34bf9df07ca1253185e38b556de516ab17e78ad8"
+}

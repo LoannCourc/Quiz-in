@@ -1,0 +1,27 @@
+{
+  "id": "lo-montgolfiere",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Hot_air_ballon_-_36985563375.jpg",
+  "consultedAt": "2026-12-17T08:15:34.295Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AHot+air+ballon+-+36985563375.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1145244708,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Bob Haarmans",
+    "Credit": "https://www.flickr.com/photos/24204960@N03/36985563375/",
+    "DateTimeOriginal": "2017-09-02 07:48:26",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "lo-montgolfiere-page.html",
+  "sha256": "443c2dc252ab6bf48fa47943e34e929d765057265eff31c70c6a30f208ec0742"
+}

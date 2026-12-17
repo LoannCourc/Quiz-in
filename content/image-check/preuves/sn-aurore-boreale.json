@@ -1,0 +1,28 @@
+{
+  "id": "sn-aurore-boreale",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Church_of_light.jpg",
+  "consultedAt": "2026-12-16T16:40:44.395Z",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AChurch+of+light.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 4.0",
+  "declared": {
+    "revision": 1266043913,
+    "License": "cc-by-4.0",
+    "LicenseShortName": "CC BY 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "UsageTerms": "Creative Commons Attribution 4.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "AstroAnthony",
+    "Credit": "Own work",
+    "DateTimeOriginal": "Taken on 24 November 2017, 21:41:22 (applies to File:Flames in the sky.jpg part) 24 November 2019 (upload date)",
+    "licenseTemplates": [
+      "Cc-by-4.0",
+      "Cc-by-layout",
+      "Self"
+    ]
+  },
+  "pageCopy": "sn-aurore-boreale-page.html",
+  "sha256": "435c9a084c5d00072d2363acdbbb795766302c78c09db08d63143edff0d53bd7"
+}

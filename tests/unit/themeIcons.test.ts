@@ -14,6 +14,7 @@ import {
   themeIconOf,
   themeIdOf,
 } from '../../shared/themeIcons'
+import { IMAGE_THEME_ICONS, imageThemeErrors } from '../../shared/imageThemes'
 
 // Un dossier par type de jeu (content/scripts/quizFiles.mjs).
 const QUIZ_DIRS = ['quiz', 'bluff', 'blind-test'].map((folder) => new URL(`../../content/quizzes/${folder}/`, import.meta.url))
@@ -27,8 +28,16 @@ function contentEntries(): (QuizEntry & { icon?: unknown })[] {
   )
 }
 
+const IMAGE_THEMES = JSON.parse(readFileSync(new URL('../../content/image-themes.json', import.meta.url), 'utf8')) as Record<string, { icon: string; color: string }>
+
 describe('Icônes de thème', () => {
-  test('chaque thème du catalogue actuel a une icône', () => {
+  // Blur : l'icône vient du catalogue ; le nom du thème n'a pas besoin d'être connu de l'application.
+  test('chaque thème de Blur a une icône et une couleur que l’application sait afficher', () => {
+    expect(Object.keys(IMAGE_THEMES).length).toBeGreaterThan(0)
+    expect(Object.entries(IMAGE_THEMES).flatMap(([theme, look]) => imageThemeErrors({ theme, ...look }))).toEqual([])
+  })
+
+  test('chaque thème des autres jeux a une icône d’après son nom', () => {
     const themes = catalogThemes(contentEntries())
     expect(themes.length).toBeGreaterThan(0)
     expect(themes.filter((theme) => !hasThemeIcon(theme))).toEqual([])
@@ -95,6 +104,7 @@ describe('Illustrations', () => {
     const wanted = [
       ...ICON_THEMES.map((theme) => quizIllustrationOf(themeIconOf(theme), theme)),
       ...GENRE_ICONS.map((icon) => quizIllustrationOf(icon)),
+      ...Object.values(IMAGE_THEME_ICONS).map(([set, id]) => ({ set, id })),
       ...['quiz', 'blindTest', 'bluff', 'draw'].map((id) => ({ set: 'jeux', id })),
       ...[...DRAW_CATEGORIES.map(drawCategoryId), 'mix'].map((id) => ({ set: 'gribouille', id })),
     ]

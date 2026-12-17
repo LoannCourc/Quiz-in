@@ -268,6 +268,42 @@ Quiz : manques comblés par le lot Q1 (octobre 2026) ; chaque thème a au moins 
 }
 ```
 
+## Blur : images
+
+Tout se passe sur le PC, dans `content/` (FFmpeg installé, `npm ci` une fois). Rien n'est publié.
+
+1. **Ajouter** : `npm run images:add -- "<adresse de la page source>" --id=ge-petra --theme="Géographie"`.
+   Sources : Wikimedia Commons (page `File:…`), Met, Rijksmuseum. La licence est lue sur la source : domaine public, CC0 et CC BY
+   seulement. Image refusée sous 3 580 px de large après recadrage.
+   Plusieurs images : `--list=<fichier.json>`, un tableau de `{ "url", "id", "theme" }` et, au choix, `options`,
+   `authors`, `correctIndex`, `acceptedAnswers`, `difficulty`, `visibleClue`, `reason`, `focus` (`{ "x": 0.5, "y": 0.5 }`).
+2. **Contrôler** : `npm run images:review`, puis ouvrir `http://localhost:5190`. Les images à contrôler ou à re-valider sont en tête, puis celles à terminer, puis les approuvées. Cadrage, point et force du départ, propositions,
+   licence, cinq cases à cocher. Changer l'image ou les propositions après l'approbation l'annule.
+3. **Fabriquer** : `npm run images:build` (`-- --approved-only` : sans attendre les images pas encore contrôlées).
+   Avant : `npm run build`. Images, crédits et `_headers` dans `C:\dev\images-publiees\` ; catalogue complet dans
+   `import-lancement/` (ignoré par Git). Adresse des images : `images-host.json`, nulle part ailleurs.
+   Mise en ligne : `docs/images-en-ligne.md`.
+4. **Revérifier** les sources et les licences en ligne : `npm run images:check`.
+
+- Propositions : 40 caractères au plus, 32 conseillés (au-delà, la TV réduit le texte). Avec un auteur : 28 au plus.
+- **Mauvaises propositions proches** (moyenne et difficile) : œuvres du même artiste, à défaut du même mouvement et de la même époque ;
+  ailleurs, même catégorie, même région, même époque ou même famille. De vraies réponses distinctes, jamais une autre version, un détail
+  ou un autre nom de la bonne. Une seule réponse juste, vérifiable dans une source. Facile : propositions plus variées.
+- **Sans risque de droits** : ni personne vivante reconnaissable, ni affiche ou pochette protégée, ni film ou série récents, ni personnage de
+  fiction, ni marque. Personnes, artistes et architectes : morts depuis plus de 70 ans. Sujets proposés : `docs/blur-sujets.md`.
+- **Équité** (moyenne et difficile) : l'image montre au moins un indice qui permet à une personne informée de départager la bonne
+  réponse des trois autres ; sinon, changer les propositions ou l'image. `visibleClue` (obligatoire à ces niveaux, 160 caractères au
+  plus) décrit cet indice. Affiché sur la page de contrôle, jamais dans le jeu ; le changer n'annule pas l'approbation.
+- `authors` (facultatif, œuvres d'art seulement) : les quatre auteurs, dans l'ordre des propositions, nom d'usage, 18 caractères au
+  plus. Les quatre ou aucun : la page et la fabrication refusent une fiche incomplète. Le jeu reçoit « Titre – Auteur ».
+- Question : toujours « Qu’est-ce que c’est ? », écrite par le script, jamais à saisir.
+- `shortTitle` (facultatif, 60 caractères au plus) : titre court du crédit sur la TV, à remplir quand le titre officiel est très long
+  (la page le signale). Le titre complet reste dans « À propos et crédits ». Le changer n'annule pas l'approbation.
+- `shortTitleToCheck: true` (facultatif) : titre court proposé mais pas encore contrôlé. Il n'est pas publié (le titre complet le
+  remplace) tant que Loann n'a pas touché « Il est juste » dans la page de contrôle.
+- Fiches : `image-check/<id>.json` ; preuves de licence : `image-check/preuves/<id>.json`. Versionnées.
+- Originaux : `C:\dev\images-originales\`, hors du dépôt, jamais commités, **à sauvegarder**.
+
 ## Après rédaction
 
 1. Déposer le fichier dans `content/quizzes/`, puis `npm run build` dans `content/` (il signale les erreurs).

@@ -56,6 +56,8 @@ interface ChoicePillProps {
   // Remplissage : hauteur minimale de la pilule, sa part de la hauteur disponible (72 à 116 px) ; elle
   // grandit au-delà si son texte le demande (jamais de texte rogné : l'écran défile alors).
   fillHeight?: number;
+  // Blur, petit écran : pastille plus basse (police du système plafonnée à maxFontScale).
+  compact?: { minHeight: number; maxFontScale: number };
   onPress?: () => void;
 }
 
@@ -70,6 +72,7 @@ export function ChoicePill({
   size = 'medium',
   textSize = 'normal',
   fillHeight,
+  compact,
   onPress,
 }: ChoicePillProps) {
   const letter = strings.game.choiceLetters[choice];
@@ -89,21 +92,22 @@ export function ChoicePill({
         style={({ pressed }) => [
           styles.pill,
           fillHeight !== undefined && { minHeight: fillHeight },
+          compact && { minHeight: compact.minHeight, paddingVertical: Spacing.one },
           { backgroundColor: AppColors.choices[choice] },
           pressed && styles.pressed,
           isDimmed && styles.dimmed,
         ]}>
         <View style={[styles.letterDisc, { width: letterSize, height: letterSize, borderRadius: letterSize / 2 }]}>
-          <Text style={[styles.letter, { fontSize: letterFont, lineHeight: Math.round(letterFont * DISPLAY_LINE_HEIGHT) }]}>
+          <Text style={[styles.letter, { fontSize: letterFont, lineHeight: Math.round(letterFont * DISPLAY_LINE_HEIGHT) }]} maxFontSizeMultiplier={compact?.maxFontScale}>
             {letter}
           </Text>
         </View>
         <View style={styles.texts}>
-          <Text style={[styles.text, { fontSize }]} maxFontSizeMultiplier={BUTTON_LABEL_MAX_FONT_SCALE}>
+          <Text style={[styles.text, { fontSize }]} maxFontSizeMultiplier={compact?.maxFontScale ?? BUTTON_LABEL_MAX_FONT_SCALE}>
             {title}
           </Text>
           {artist !== null && (
-            <Text style={[styles.artist, { fontSize: boundedFontSize(Math.round(fontSize * ARTIST_SCALE), fontSize) }]} maxFontSizeMultiplier={BUTTON_LABEL_MAX_FONT_SCALE}>
+            <Text style={[styles.artist, { fontSize: boundedFontSize(Math.round(fontSize * ARTIST_SCALE), fontSize) }]} maxFontSizeMultiplier={compact?.maxFontScale ?? BUTTON_LABEL_MAX_FONT_SCALE}>
               {artist}
             </Text>
           )}

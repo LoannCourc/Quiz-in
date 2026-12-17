@@ -1,0 +1,36 @@
+{
+  "id": "hi-sacre-napoleon",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Le_Sacre_de_Napol%C3%A9on_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3699_;_MR_1437.jpg",
+  "consultedAt": "2026-12-16T16:15:47.292Z",
+  "license": "PDM-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ALe+Sacre+de+Napol%C3%A9on+-+Jacques-Louis+David+-+Mus%C3%A9e+du+Louvre+Peintures+INV+3699+%3B+MR+1437.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Public domain",
+  "declared": {
+    "revision": 1253831797,
+    "License": "pd",
+    "LicenseShortName": "Public domain",
+    "LicenseUrl": "",
+    "UsageTerms": "Public domain",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Jacques-Louis David",
+    "Credit": "photo Shonagon 2025-05-28",
+    "DateTimeOriginal": "1807",
+    "licenseTemplates": [
+      "Cc-pd-mark-footer",
+      "PD-Art",
+      "PD-Art/en",
+      "PD-Art/layout",
+      "PD-Layout",
+      "PD-US-expired-text",
+      "PD-art-category",
+      "PD-art-category/core",
+      "PD-old-X-expired",
+      "PD-old-auto-expired",
+      "PD-old-text"
+    ]
+  },
+  "pageCopy": "hi-sacre-napoleon-page.html",
+  "sha256": "16a4f41af2cd64e9e1ad82d73cf087dca6bb7ef44c46300a7d669679eabbeae0"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "mu-balafon",
+  "theme": "Musique",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le balafon",
+    "Le vibraphone",
+    "L’angklung",
+    "Le ranat"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Le balafon",
+    "Balafon"
+  ],
+  "difficulty": 3,
+  "reason": "Départ sur les lames de bois, les calebasses apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:African_Balafon_in_Museu_Oscar_Niemeyer.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/African_Balafon_in_Museu_Oscar_Niemeyer.jpg",
+    "title": "African Balafon in Museu Oscar Niemeyer",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "mu-balafon-93de4591b5f4.jpg",
+    "width": 7274,
+    "height": 3809,
+    "sha256": "93de4591b5f4c1ca097ba4cbfe57906449645113e0e376d37cdaac2ee243ec83"
+  },
+  "visibleClue": "Des calebasses rondes de tailles différentes sont accrochées sous les lames de bois.",
+  "shortTitle": "Un balafon d’Afrique de l’Ouest",
+  "crop": {
+    "width": 6000,
+    "x": 640,
+    "y": 0
+  },
+  "focus": {
+    "x": 0.3,
+    "y": 0.27
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "80fd40e87b3e19b3"
+}

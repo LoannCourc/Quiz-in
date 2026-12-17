@@ -1,0 +1,54 @@
+{
+  "id": "sp-skis-anciens",
+  "theme": "Sport",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Des skis",
+    "Des raquettes à neige",
+    "Des pagaies",
+    "Une luge"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Des skis",
+    "Skis",
+    "Le ski"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur le bois et la fourrure, les pointes et les bâtons apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Middle_Urals_-_Hunting_skis.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Museum_of_the_Middle_Urals_-_Hunting_skis.jpg",
+    "title": "Museum of the Middle Urals - Hunting skis",
+    "author": "Aleksandr Sigachev",
+    "pageAuthor": "Александр Сигачёв",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "sp-skis-anciens-3fba339de7ae.jpg",
+    "width": 8000,
+    "height": 2831,
+    "sha256": "3fba339de7ae23251561f932a3f29b783ee0cdae305ec120ba1b4d15d1a1534c"
+  },
+  "visibleClue": "Longues planches étroites à bout pointu, avec deux bâtons à rondelle.",
+  "shortTitle": "Skis de chasse en bois, fin du XIXe siècle",
+  "crop": {
+    "x": 100,
+    "y": 0,
+    "width": 4464
+  },
+  "focus": {
+    "x": 0.5,
+    "y": 0.72
+  },
+  "zoom": 6,
+  "checks": {
+    "license": false,
+    "people": false,
+    "marks": false,
+    "answers": false,
+    "difficulty": false
+  },
+  "decision": "rejected"
+}

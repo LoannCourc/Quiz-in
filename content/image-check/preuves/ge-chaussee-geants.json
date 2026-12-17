@@ -1,0 +1,28 @@
+{
+  "id": "ge-chaussee-geants",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Giant%27s_Causeway_landscape.jpg",
+  "consultedAt": "2026-12-16T14:58:27.182Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThe+Giant%27s+Causeway+landscape.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1081025103,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Yujin",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2023-08-29 12:28:13",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero",
+      "Self"
+    ]
+  },
+  "pageCopy": "ge-chaussee-geants-page.html",
+  "sha256": "1e77ef54be66d5eb33b92847103e2b36fa11794cc99682bb9d565a7bbf5d8da4"
+}

@@ -16,7 +16,7 @@ const SCALE_STEP = 0.05
 const BREAKABLE_SPACES = /[^\S\u00A0]+/
 
 // Lignes nécessaires pour ce texte, coupé aux espaces, à cette largeur de caractère (pixels) dans cette largeur.
-function linesNeeded(text: string, charWidth: number, width: number): number {
+export function linesNeeded(text: string, charWidth: number, width: number): number {
   let lines = 1
   let used = 0
   for (const word of text.split(BREAKABLE_SPACES).filter(Boolean)) {

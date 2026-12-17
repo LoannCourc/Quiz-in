@@ -1,0 +1,55 @@
+{
+  "id": "lo-mah-jong",
+  "theme": "Loisirs",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Les dominos",
+    "Le mah-jong",
+    "Le shogi",
+    "Le jeu de go"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Le mah-jong",
+    "Mah-jong",
+    "Mahjong"
+  ],
+  "difficulty": 2,
+  "reason": "Départ sur une tuile blanche, les autres motifs apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Stands_and_activities_at_Japan_Impact_2020,_Switzerland;_February_2020_(36).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Stands_and_activities_at_Japan_Impact_2020%2C_Switzerland%3B_February_2020_%2836%29.jpg",
+    "title": "Stands and activities at Japan Impact 2020, Switzerland; February 2020 (36)",
+    "author": "Isabelle + Stéphane Gallay",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "lo-mah-jong-e5680dfd4030.jpg",
+    "width": 5760,
+    "height": 3840,
+    "sha256": "e5680dfd40308afce377ef0a9d3be50885cc1928912f12da133dd2f8abc8d619"
+  },
+  "visibleClue": "Tuiles blanches épaisses à motifs de cercles, de bambous et de caractères chinois.",
+  "shortTitle": "Des tuiles de mah-jong",
+  "crop": {
+    "width": 5760,
+    "x": 0,
+    "y": 190
+  },
+  "focus": {
+    "x": 0.3662,
+    "y": 0.558
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "c4dc1546275f7b9f"
+}

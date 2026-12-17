@@ -1,0 +1,55 @@
+{
+  "id": "sn-hibou",
+  "theme": "Sciences et nature",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un lynx",
+    "Un hibou",
+    "Un aigle",
+    "Un faucon"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Un hibou",
+    "Hibou",
+    "Grand-duc",
+    "Hibou grand-duc"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur le plumage : les aigrettes sur la tête n'apparaissent qu'à la fin.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:0_Bubo_virginianus_-_Grand-duc_d%27Am%C3%A9rique_(1).JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/0_Bubo_virginianus_-_Grand-duc_d%27Am%C3%A9rique_%281%29.JPG",
+    "title": "0 Bubo virginianus - Grand-duc d'Amérique (1)",
+    "author": "Jean-Pol GRANDMONT",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "file": "sn-hibou-0dc54593751e.jpg",
+    "width": 5184,
+    "height": 3456,
+    "sha256": "0dc54593751ec5ff96292fe0b7f48edc3becb120ea114e1db811978a43e78c1e"
+  },
+  "shortTitle": "Grand-duc d’Amérique",
+  "crop": {
+    "width": 5184,
+    "x": 0,
+    "y": 128
+  },
+  "focus": {
+    "x": 0.5458,
+    "y": 0.5201
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "498269db204dcb15"
+}

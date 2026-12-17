@@ -1,0 +1,55 @@
+{
+  "id": "ge-salar-uyuni",
+  "theme": "Géographie",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "La mer Morte",
+    "Le lac Natron",
+    "Le salar d’Uyuni",
+    "Pamukkale"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Le salar d’Uyuni",
+    "Salar de Uyuni",
+    "Uyuni"
+  ],
+  "difficulty": 3,
+  "visibleClue": "Sel parfaitement plat et sec jusqu’à l’horizon, en polygones ; ni eau salée, ni lac rouge, ni bassins en terrasses.",
+  "reason": "Sel ou glace ? Le doute dure jusqu’à la fin.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bolivia_-_Salar_de_Uyuni_01.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bolivia_-_Salar_de_Uyuni_01.jpg",
+    "title": "Bolivia - Salar de Uyuni 01",
+    "author": "P. Hughes",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "file": "ge-salar-uyuni-45a9bed140c8.jpg",
+    "width": 5873,
+    "height": 3863,
+    "sha256": "45a9bed140c8dac93198c17e89321db3d3cc418861989356bf0874dbb9ab8910"
+  },
+  "shortTitle": "Salar d’Uyuni, Bolivie",
+  "crop": {
+    "width": 5873,
+    "x": 0,
+    "y": 40
+  },
+  "focus": {
+    "x": 0.55,
+    "y": 0.84
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "b92f7e00d313d2fc"
+}

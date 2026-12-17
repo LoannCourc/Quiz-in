@@ -1,0 +1,57 @@
+{
+  "id": "sp-pugiliste",
+  "theme": "Sport",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "L’Hercule Farnèse",
+    "Le Gaulois mourant",
+    "Le Pugiliste des Thermes",
+    "L’Arès Ludovisi"
+  ],
+  "correctIndex": 2,
+  "acceptedAnswers": [
+    "Le Pugiliste des Thermes",
+    "Pugiliste des Thermes",
+    "Le Pugiliste",
+    "Le Boxeur des Thermes",
+    "Le Boxeur au repos"
+  ],
+  "difficulty": 3,
+  "reason": "Départ sur le bronze vert de la jambe, les mains bandées puis le visage apparaissent ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Seated_Boxer_(36466552736).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Seated_Boxer_%2836466552736%29.jpg",
+    "title": "Seated Boxer (36466552736)",
+    "author": "Bradley Weber",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "sp-pugiliste-8dc67429cc1b.jpg",
+    "width": 5616,
+    "height": 3744,
+    "sha256": "8dc67429cc1bd46c8664d6f6567a345844703b2ea88b0dc99bae82e84660ebeb"
+  },
+  "visibleClue": "Homme assis, mains et avant-bras entourés de lanières de cuir, les gants des boxeurs antiques.",
+  "shortTitle": "Le Pugiliste des Thermes, bronze antique, Rome",
+  "crop": {
+    "width": 5616,
+    "x": 0,
+    "y": 92
+  },
+  "focus": {
+    "x": 0.62,
+    "y": 0.8
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "c584a74a48cf6ae3"
+}

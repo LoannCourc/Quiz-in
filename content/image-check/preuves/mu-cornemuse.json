@@ -1,0 +1,27 @@
+{
+  "id": "mu-cornemuse",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Musette_de_Cour_MET_DP167857.jpg",
+  "consultedAt": "2026-12-17T08:30:04.828Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AMusette+de+Cour+MET+DP167857.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1163658871,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Unknown author Unknown author",
+    "Credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+    "DateTimeOriginal": "circa 1700 date QS:P571,+1700-00-00T00:00:00Z/9,P1480,Q5727902",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero"
+    ]
+  },
+  "pageCopy": "mu-cornemuse-page.html",
+  "sha256": "e9f13868705acabaeec6dcc10b08eee7ee8bda8cf92888ad05b25cabf5b0e25e"
+}

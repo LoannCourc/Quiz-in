@@ -213,6 +213,8 @@ export const BLIND_TEST_ENABLED_PATH = 'config/blindTestV2Enabled';
 // Interrupteur à distance de Dessine-moi : absent ou true, le jeu est ouvert ; false (console Firebase),
 // la tuile passe en « Bientôt » sans nouvelle version de l'app.
 export const DRAW_ENABLED_PATH = 'config/drawEnabled';
+// Interrupteur à distance du jeu d'image dézoomée (spec 23) : ouvert seulement s'il vaut true.
+export const ZOOM_ENABLED_PATH = 'config/zoomEnabled';
 // Mise à jour disponible (spec 21) : { android, ios }, chacun { latest, minimum, storeUrl, enabled }, console seulement.
 export const APP_VERSION_PATH = 'config/appVersion';
 

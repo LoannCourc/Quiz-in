@@ -1,0 +1,60 @@
+{
+  "id": "cg-grande-vague",
+  "theme": "Culture générale",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "La Grande Vague",
+    "Les Nymphéas",
+    "Le Naufrage",
+    "Impression, soleil levant"
+  ],
+  "authors": [
+    "Hokusai",
+    "Monet",
+    "Turner",
+    "Monet"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "La Grande Vague",
+    "La Grande Vague de Kanagawa",
+    "La vague"
+  ],
+  "difficulty": 1,
+  "reason": "Œuvre connue de tous. Départ sur l'écume. Original un peu petit et marges blanches exclues : montre le départ réduit automatiquement.",
+  "source": {
+    "kind": "met",
+    "pageUrl": "https://www.metmuseum.org/art/collection/search/39799",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/as/original/DP141042.jpg",
+    "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), or The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+    "author": "Katsushika Hokusai",
+    "sourceName": "The Metropolitan Museum of Art",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "cg-grande-vague-377ae80ab564.jpg",
+    "width": 3867,
+    "height": 2644,
+    "sha256": "377ae80ab5641ede69922f2efd7b475385d65eef6c0eacc55fd204c91f84d94d"
+  },
+  "shortTitle": "La Grande Vague de Kanagawa",
+  "crop": {
+    "width": 3740,
+    "x": 70,
+    "y": 150
+  },
+  "focus": {
+    "x": 0.7312,
+    "y": 0.4243
+  },
+  "zoom": 5.4,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "9ef6fa675e5fd6e4"
+}

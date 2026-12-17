@@ -140,7 +140,7 @@ function verticalGradient([top, bottom]: readonly [string, string]) {
 
 // Case choisie : bordure blanche dessinée par-dessus le dégradé (une bordure transparente laisserait voir le
 // dégradé répété sous elle, en liseré) et pastille de coche verte en haut à droite.
-function SelectedMarks() {
+export function SelectedMarks() {
   return (
     <>
       <View pointerEvents="none" style={styles.selectionRing} />
@@ -154,7 +154,7 @@ function SelectedMarks() {
 const TILE_ICON = 40;
 const BADGE = 32;
 // Bordure blanche d'une case choisie ; la même place est gardée en marge intérieure quand elle est absente.
-const SELECTION_BORDER = 3;
+export const SELECTION_BORDER = 3;
 const BRAND_SIZE = 26;
 
 // Libellés blancs sur les dégradés : ombre dure vers le bas, sans flou.

@@ -1,0 +1,53 @@
+{
+  "id": "hi-colisee",
+  "theme": "Histoire",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Le Panthéon de Rome",
+    "Le Parthénon",
+    "Le château Saint-Ange",
+    "Le Colisée"
+  ],
+  "correctIndex": 3,
+  "acceptedAnswers": [
+    "Le Colisée",
+    "Colisée"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur les vieilles pierres du sommet, puis les arcades éclairées. Panneau portant le nom du monument laissé hors du cadre.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome,_Italy.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Colosseum_of_Rome%2C_Italy.jpg",
+    "title": "Colosseum of Rome, Italy",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "hi-colisee-2b785217a9da.jpg",
+    "width": 8200,
+    "height": 5162,
+    "sha256": "2b785217a9daa645e67a08445a69002ff2a9cf741ad65f9edc42e7af5d4131fe"
+  },
+  "shortTitle": "Le Colisée",
+  "crop": {
+    "width": 8145,
+    "x": 0,
+    "y": 0
+  },
+  "focus": {
+    "x": 0.5654,
+    "y": 0.1633
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "9b2d1dc9fe51b858"
+}

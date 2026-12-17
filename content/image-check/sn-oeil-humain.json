@@ -1,0 +1,55 @@
+{
+  "id": "sn-oeil-humain",
+  "theme": "Sciences et nature",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Un œil de chat",
+    "Un œil humain",
+    "Un œil de chimpanzé",
+    "Un œil de cheval"
+  ],
+  "correctIndex": 1,
+  "acceptedAnswers": [
+    "Un œil humain",
+    "Œil humain",
+    "Un œil"
+  ],
+  "difficulty": 1,
+  "reason": "Départ dans les rayons de l’iris, l’œil entier apparaît ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Human_eye_iris_3.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Human_eye_iris_3.jpg",
+    "title": "Human eye iris 3",
+    "author": "Kamil Saitov",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "file": "sn-oeil-humain-4075c8c834ed.jpg",
+    "width": 5184,
+    "height": 3456,
+    "sha256": "4075c8c834eda57feeda2a05191e7ce404ef5fc8fd0131c3bca41f52d6a5fd74"
+  },
+  "visibleClue": "Beaucoup de blanc autour de l’iris, pupille ronde, sourcil et peau sans pelage.",
+  "shortTitle": "Un œil humain",
+  "crop": {
+    "width": 5184,
+    "x": 0,
+    "y": 85
+  },
+  "focus": {
+    "x": 0.4352,
+    "y": 0.5767
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "0f7b56a6d444dd86"
+}

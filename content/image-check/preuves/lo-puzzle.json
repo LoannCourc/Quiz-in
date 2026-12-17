@@ -1,0 +1,28 @@
+{
+  "id": "lo-puzzle",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Red_jigsaw_puzzle_piece_on_green_pieces.jpg",
+  "consultedAt": "2026-12-17T08:15:11.814Z",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ARed+jigsaw+puzzle+piece+on+green+pieces.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Zero, Public Domain Dedication",
+  "declared": {
+    "revision": 1203916440,
+    "License": "cc0",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+    "AttributionRequired": "false",
+    "Restrictions": "",
+    "Artist": "Profpcde",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2025-07-22 14:50:22",
+    "licenseTemplates": [
+      "CC-Layout",
+      "Cc-zero",
+      "Self"
+    ]
+  },
+  "pageCopy": "lo-puzzle-page.html",
+  "sha256": "6837e6b4d168818aa31ad26622a0fad75922414e3a3f1de9629839f5fc5c673c"
+}

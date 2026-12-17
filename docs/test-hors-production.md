@@ -31,7 +31,7 @@ dépendance native (react-native-svg et expo-screen-orientation sont déjà dans
 
 - `scripts/test-project/seed.mjs` : importe `content/import/quizzes.json` sur `/quizzes`, `questions.json` sur
   `/questions` et met `/config/blindTestV2Enabled` à `true`, **dans le projet de test seulement** ; refuse
-  `quiz-in-7dbd6` et `default` ; sans `--execute`, affiche les commandes sans rien faire.
+  tout autre projet que `quiz-in-test` ; sans `--execute`, affiche les commandes sans rien faire.
 - `content/import/` est à jour : 50 blind tests, build réussi.
 - Aucune modification de `.firebaserc` n'est nécessaire : le test n'utilise pas l'hébergement du projet de test
   (TV et site des joueurs servis par le PC).
@@ -107,5 +107,5 @@ resteraient sur le projet de test). Le projet de test peut rester pour les proch
 ## Garde-fous
 
 - Aucune commande de ce document ne vise `quiz-in-7dbd6` : chacune porte `--project quiz-in-test`.
-- `seed.mjs` refuse la production et n'écrit que trois nœuds, jamais la racine.
+- `seed.mjs` refuse tout autre projet que `quiz-in-test` et n'écrit que trois nœuds, jamais la racine.
 - Les fichiers de clés de test ne sont lus ni par l'export du site des joueurs, ni par le build de la TV, ni par EAS.

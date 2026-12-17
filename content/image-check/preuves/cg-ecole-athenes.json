@@ -1,0 +1,27 @@
+{
+  "id": "cg-ecole-athenes",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:The_School_of_Athens_by_Raphael_in_the_Apostolic_Palace.jpg",
+  "consultedAt": "2026-12-16T15:38:10.700Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThe+School+of+Athens+by+Raphael+in+the+Apostolic+Palace.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1257308308,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "Bradley Weber",
+    "Credit": "https://www.flickr.com/photos/41294655@N00/8590557085/",
+    "DateTimeOriginal": "2012-05-14 20:00:45",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "cg-ecole-athenes-page.html",
+  "sha256": "e1836a16962a34da7aeb32f06dd34a7f8cf9c9692bd2de998198bf7ce417356d"
+}

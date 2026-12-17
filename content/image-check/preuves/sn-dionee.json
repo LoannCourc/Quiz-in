@@ -1,0 +1,28 @@
+{
+  "id": "sn-dionee",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Venus_flytrap_(Dionaea_muscipula)_Zagreb_Botanical_Garden_1060.jpg",
+  "consultedAt": "2026-12-16T16:39:35.648Z",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AVenus+flytrap+%28Dionaea+muscipula%29+Zagreb+Botanical+Garden+1060.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 4.0",
+  "declared": {
+    "revision": 1215931020,
+    "License": "cc-by-4.0",
+    "LicenseShortName": "CC BY 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "UsageTerms": "Creative Commons Attribution 4.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "ImagePerson",
+    "Credit": "Own work",
+    "DateTimeOriginal": "2019-05-17 11:29:40",
+    "licenseTemplates": [
+      "Cc-by-4.0",
+      "Cc-by-layout",
+      "Self"
+    ]
+  },
+  "pageCopy": "sn-dionee-page.html",
+  "sha256": "528a3822d3cca29267a60532d9d626df7c6d6b0d44f42e3a64dea732dd9541d8"
+}

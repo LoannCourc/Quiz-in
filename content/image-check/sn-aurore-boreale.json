@@ -1,0 +1,54 @@
+{
+  "id": "sn-aurore-boreale",
+  "theme": "Sciences et nature",
+  "text": "Qu’est-ce que c’est ?",
+  "options": [
+    "Une aurore boréale",
+    "Un orage",
+    "Un arc-en-ciel",
+    "Un feu d’artifice"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "Une aurore boréale",
+    "Aurore boréale",
+    "Aurore polaire"
+  ],
+  "difficulty": 1,
+  "reason": "Départ sur une lueur verte, le paysage arrive ensuite.",
+  "source": {
+    "kind": "commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Church_of_light.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Church_of_light.jpg",
+    "title": "Church of light",
+    "author": "AstroAnthony",
+    "sourceName": "Wikimedia Commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "file": "sn-aurore-boreale-435c9a084c5d.jpg",
+    "width": 5472,
+    "height": 3648,
+    "sha256": "435c9a084c5d00072d2363acdbbb795766302c78c09db08d63143edff0d53bd7"
+  },
+  "shortTitle": "Une aurore boréale en Islande",
+  "crop": {
+    "width": 5472,
+    "x": 0,
+    "y": 90
+  },
+  "focus": {
+    "x": 0.55,
+    "y": 0.3
+  },
+  "zoom": 6,
+  "checks": {
+    "license": true,
+    "people": true,
+    "marks": true,
+    "answers": true,
+    "difficulty": true
+  },
+  "decision": "approved",
+  "note": "",
+  "approvedKey": "ff4209334d451da3"
+}

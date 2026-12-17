@@ -69,9 +69,12 @@ describe('Polices réelles de la TV', () => {
     expect(missingGlyphs('Ernő', fonts).map(({ char }) => char)).toEqual(['ő', 'Ő'])
   })
 
+  // ✓ et ✕ (Réponse libre) : libellés pour le lecteur d’écran seulement, dessinés en CSS à l’écran.
+  const SYSTEM_MARKS = /[✓✕]/g
+
   test('textes de la TV (receiver/src/strings.ts) dessinés, majuscules comprises', () => {
-    const source = readFileSync(join(__dirname, '../../receiver/src/strings.ts'), 'utf8')
+    const source = readFileSync(join(__dirname, '../../receiver/src/strings.ts'), 'utf8').replace(/^\s*\/\/.*$/gm, '')
     const literals = [...source.matchAll(/'((?:[^'\\]|\\.)*)'|`([^`]*)`/g)].map((match) => match[1] ?? match[2]).join(' ')
-    expect(missingGlyphs(literals, fonts)).toEqual([])
+    expect(missingGlyphs(literals.replace(SYSTEM_MARKS, ''), fonts)).toEqual([])
   })
 })

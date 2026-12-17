@@ -1,0 +1,27 @@
+{
+  "id": "mu-violon",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Violin_001.jpg",
+  "consultedAt": "2026-12-17T08:28:34.279Z",
+  "license": "CC-BY-2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AViolin+001.jpg&prop=imageinfo%7Ctemplates%7Cinfo&tlnamespace=10&tllimit=500&iiprop=url%7Cextmetadata&iiextmetadatalanguage=en",
+  "licenseText": "Creative Commons Attribution 2.0",
+  "declared": {
+    "revision": 1120129837,
+    "License": "cc-by-2.0",
+    "LicenseShortName": "CC BY 2.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "UsageTerms": "Creative Commons Attribution 2.0",
+    "AttributionRequired": "true",
+    "Restrictions": "",
+    "Artist": "mark.drummer",
+    "Credit": "https://www.flickr.com/photos/192379481@N07/51009053431/",
+    "DateTimeOriginal": "2021-03-05 13:20:33",
+    "licenseTemplates": [
+      "Cc-by-2.0",
+      "Cc-by-layout"
+    ]
+  },
+  "pageCopy": "mu-violon-page.html",
+  "sha256": "2218f1c3363e246efc114a9f2b586b131381ae1e8d8682edc54bd6c0dd673c5f"
+}
